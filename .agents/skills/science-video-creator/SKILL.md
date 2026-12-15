@@ -43,6 +43,8 @@ uv run scripts/video_project.py export projects/<项目名>
 
 只需方案时链接分镜稿、解说词和工程目录，标明估算或实测。制作成片时阅读[本地制作说明](../../../docs/production.md)，使用 `uv run scripts/video_build.py` 执行下列子命令。全部从工作空间根目录运行。
 
+用户要求无声版时，保留源时间轴和已有字幕。在下列制作及验证命令中加 `--silent`（`doctor` 除外）。预览用 `--preview --silent`，正式版只加 `--silent`，按工程原定尺寸和帧率输出。分别在 `previews/silent/` 和 `output/silent/` 读取时间轴和检查结果，确认视频没有音轨。用户要求有声版但临时缺配音时，仍按第 3 步交付无配音预览。
+
 1. 用 `doctor` 检查本机工具。用 `voice projects/<项目名>` 测时，读取 `output/timeline.json`。保留工程根目录的原预算。超时先精简解说，再复核动作与旁白。已有录音优先，无声课程跳过语音合成。
 2. 由 Codex 为每幕编写 `scenes/<幕 ID>.py`，每个文件一个 ManimGX 场景。按环境变量 `VIDEO_TIMELINE`、`VIDEO_SCENE` 读取本幕制作时间，画面包含教学标注，配音与字幕留给合成。先查[公共组件与主题](../../../docs/components.md)，需要独立思考时可复用[预测与解释模板](../../../templates/predict-explain.md)。参考[横屏分数课](../../../projects/fractions/scenes/)和[竖屏浮力课](../../../projects/buoyancy-scale/scenes/)。命令行只执行已经写好的场景。
 3. 运行 `build projects/<项目名> --preview`。检查预览片的实际字幕、配音、关键帧、停顿和接缝。修改 JSON 后重新测时。若语音服务不可用且没有录音，使用 `--preview --silent` 输出明确标注的无配音预览，并说明缺口。

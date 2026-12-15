@@ -97,20 +97,44 @@ def digest(data):
     return hashlib.sha256(json.dumps(data, sort_keys=True).encode()).hexdigest()
 
 
-def speech_file(folder, key, text, voice, rate):
+class PiperSpeech:
+    """一次制作只载入一次模型，缓存区分模型、配置和朗读速度。"""
+    def __init__(self, model, length_scale):
+        from importlib.metadata import version
+        try:
+            from piper_tts import PiperVoice, SynthesisConfig
+        except ImportError as exc:
+            raise ValueError("使用 --model 时请运行 uv run --with piper-tts==1.9.1 scripts/video_build.py …") from exc
+        config = Path(str(model) + ".json")
+        with model.open("rb") as stream:
+            checksum = hashlib.file_digest(stream, "sha256").hexdigest()
+        self.key = ["piper", version("piper-tts"), checksum, digest(vp.read_json(config)), length_scale]
+        self.voice = PiperVoice.load(model, config_path=config)
+        self.options = SynthesisConfig(length_scale=length_scale)
+
+    def write(self, text, path):
+        with wave.open(str(path), "wb") as out:
+            self.voice.synthesize_wav(text, out, syn_config=self.options)
+
+
+def speech_file(folder, key, text, voice, rate, piper=None):
     sid, shot, ref = key
     cache = folder / "audio" / "generated" / sid / shot
-    path = cache / f"{ref}-{digest([text, voice, rate])[:16]}.wav"
+    identity = [text, piper.key] if piper else [text, voice, rate]
+    path = cache / f"{ref}-{digest(identity)[:16]}.wav"
     if not path.resolve().is_relative_to(folder / "audio"):
         raise ValueError("语音缓存路径超出工程 audio/ 目录")
     if not path.exists():
         cache.mkdir(parents=True, exist_ok=True)
         with tempfile.TemporaryDirectory(dir=cache) as tmp:
             new = Path(tmp) / "speech.wav"
-            cmd = [binary("say"), "-v", voice, "-o", new, "--data-format=LEI16@48000"]
-            if rate:
-                cmd.extend(["-r", str(rate)])
-            run(cmd, input=text.encode("utf-8"))
+            if piper:
+                piper.write(text, new)
+            else:
+                cmd = [binary("say"), "-v", voice, "-o", new, "--data-format=LEI16@48000"]
+                if rate:
+                    cmd.extend(["-r", str(rate)])
+                run(cmd, input=text.encode("utf-8"))
             if not new.exists() or new.stat().st_size < 44:
                 raise ValueError(f"没有生成配音 {key}")
             new.replace(path)
@@ -143,9 +167,17 @@ def write_audio(folder, destination, timeline, total):
         out.writeframesraw(bytes(2 * (total * (RATE // 1000) - out.tell())))
 
 
+def say_rate(scene, override):
+    rate = override if override is not None else scene.get("parameters", {}).get("say_rate")
+    if rate is not None and (type(rate) is not int or rate <= 0):
+        raise ValueError(f"{scene['id']} 的 say_rate 必须是正整数")
+    return rate
+
+
 def prepare(folder, out, docs, args):
     project, board, plan, total = docs
     recordings = {}
+    piper = None
     if not args.silent:
         for scene, track in zip(board["scenes"], plan["scenes"]):
             for shot, item in zip(scene["shots"], track["shots"]):
@@ -154,7 +186,10 @@ def prepare(folder, out, docs, args):
                     if "audio_path" in event:
                         path = folder / event["audio_path"]
                     else:
-                        path = speech_file(folder, key, line["text"], args.voice, args.rate)
+                        if getattr(args, "model", None) and piper is None:
+                            piper = PiperSpeech(args.model, args.length_scale)
+                        rate = None if piper else say_rate(scene, args.rate)
+                        path = speech_file(folder, key, line["text"], args.voice, rate, piper)
                     samples = pcm(path)
                     if not samples or not any(samples):
                         raise ValueError(f"空录音 {path}")
@@ -394,16 +429,21 @@ def main():
         if name != "doctor":
             p.add_argument("folder", type=Path)
             p.add_argument("--preview", action="store_true", help="短边最多 720 px，30 fps")
-            p.add_argument("--silent", action="store_true", help="仅制作无配音预览")
+            p.add_argument("--silent", action="store_true", help="使用源时间轴，保留字幕、跳过配音，输出到独立的 silent/ 目录")
         if name in ("build", "voice", "doctor"):
             p.add_argument("--voice", default="Tingting")
         if name in ("build", "voice"):
-            p.add_argument("--rate", type=int, help="macOS say 语速，默认跟随系统")
+            p.add_argument("--rate", type=int, help="覆盖各幕 parameters.say_rate，均未设置时跟随系统")
+            p.add_argument("--model", type=Path, help="可选 Piper ONNX 模型，旁边需有 .onnx.json")
+            p.add_argument("--length-scale", type=float, default=1.0, help="Piper 全片发音时长系数")
         if name == "render":
             p.add_argument("--scene")
     args = parser.parse_args()
-    if getattr(args, "silent", False) and not args.preview:
-        parser.error("--silent 只用于 --preview，无旁白工程可直接制作")
+    if args.command in ("build", "voice"):
+        if args.model and (args.rate is not None or args.silent):
+            parser.error("--model 不能与 --rate 或 --silent 一起使用")
+        if not 0 < args.length_scale < float("inf") or (not args.model and args.length_scale != 1.0):
+            parser.error("--length-scale 仅适用于 Piper 模型，须为有限正数")
     try:
         execute(args)
     except (OSError, ValueError, wave.Error) as exc:

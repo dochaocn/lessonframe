@@ -3,7 +3,7 @@ import tempfile
 import unittest
 import wave
 from pathlib import Path
-from unittest.mock import patch
+from unittest.mock import Mock, patch
 
 from scripts import video_build as build
 from scripts import video_project as vp
@@ -79,7 +79,91 @@ class TimingTests(unittest.TestCase):
                 self.assertEqual(audio.readframes(1), b"\x12\x34")
 
 
+class SpeechTests(unittest.TestCase):
+    def test_rate_can_be_set_per_scene_or_overridden(self):
+        self.assertIsNone(build.say_rate({}, None))
+        scene = {"id": "scene_01", "parameters": {"say_rate": 190}}
+        self.assertEqual(build.say_rate(scene, None), 190)
+        self.assertEqual(build.say_rate(scene, 155), 155)
+        for invalid in (0, -1, "190", True):
+            scene["parameters"]["say_rate"] = invalid
+            with self.assertRaisesRegex(ValueError, "scene_01"):
+                build.say_rate(scene, None)
+
+    def test_piper_cache_depends_on_voice_and_text(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            folder = Path(tmp).resolve()
+            voice = Mock(key=["piper", "model-a", 0.89])
+            voice.write.side_effect = lambda text, path: path.write_bytes(b"sample" * 12)
+            def synth(text):
+                return build.speech_file(folder, ("scene_01", "shot", "intro"),
+                                         text, "Tingting", None, voice)
+
+            first = synth("你好")
+            self.assertEqual(first, synth("你好"))
+            voice.write.assert_called_once()
+            self.assertNotEqual(first, synth("早上好"))
+            voice.key = ["piper", "model-b", 0.89]
+            self.assertNotEqual(first, synth("你好"))
+            voice.key = ["piper", "model-a", 1.0]
+            self.assertNotEqual(first, synth("你好"))
+
+
 class EncodingTests(unittest.TestCase):
+    def test_silent_build_keeps_captions_and_isolates_both_sizes(self):
+        # 用短色块代替 ManimGX，实际执行命令行、字幕烧录、编码和解码校验。
+        try:
+            build.binary("ffmpeg")
+            build.binary("ffprobe")
+        except ValueError as exc:
+            self.skipTest(str(exc))
+
+        def render_clip(folder, out, docs, timeline, size, **kwargs):
+            clips = out / "scenes"
+            clips.mkdir()
+            w, h, fps = size
+            build.ff("-f", "lavfi", "-i", f"color=black:s={w}x{h}:r={fps}:d=0.2",
+                     "-c:v", "libx264", clips / "scene_01.mp4")
+
+        with tempfile.TemporaryDirectory() as tmp:
+            folder = Path(tmp)
+            project, board, timeline, _ = vp.validate(vp.TEMPLATE)
+            project["video"].update(target_duration_ms=200, tolerance_ms=0)
+            scene = board["scenes"][0]
+            shot = scene["shots"][0]
+            shot.update(actions=[], narration=shot["narration"][:1])
+            scene.update(estimated_duration_ms=200, shots=[shot])
+            board["scenes"] = [scene]
+            track = timeline["scenes"][0]
+            item = track["shots"][0]
+            item.update(duration_ms=200, actions=[], speech=item["speech"][:1],
+                        captions=item["captions"][:1])
+            item["speech"][0]["duration_ms"] = item["captions"][0]["duration_ms"] = 200
+            track["shots"] = [item]
+            timeline["scenes"] = [track]
+            for name, data in zip(vp.FILES, (project, board, timeline)):
+                build.save_json(folder / f"{name}.json", data)
+
+            for flags, base, expected in [([], "output", (1920, 1080, 60)),
+                                          (["--preview"], "previews", (1280, 720, 30))]:
+                with self.subTest(mode=base):
+                    parent = folder / base
+                    parent.mkdir()
+                    original = parent / "video-project.mp4"
+                    original.write_bytes(b"original")
+                    argv = ["video_build.py", "build", tmp, "--silent", *flags]
+                    with patch("sys.argv", argv), patch.object(build, "render", render_clip), \
+                            patch.object(build, "speech_file") as speech:
+                        build.main()
+                        speech.assert_not_called()
+                    out = parent / "silent"
+                    report = vp.read_json(out / "verify.json")
+                    self.assertEqual((report["width"], report["height"], report["fps"]), expected)
+                    self.assertIsNone(report["audio"])
+                    self.assertFalse((out / "narration.wav").exists())
+                    self.assertEqual((out / "subtitles.srt").read_text(), timing.srt(timeline))
+                    self.assertEqual(original.read_bytes(), b"original")
+
     def test_held_frames_silent_concat_and_stale_segment_rejection(self):
         try:
             build.binary("ffmpeg")

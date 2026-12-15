@@ -12,7 +12,7 @@
 
 在本机运行 `uv run scripts/video_build.py build projects/fractions` 可重建 `projects/fractions/output/fractions.mp4`。将命令中的工程路径换成 `projects/buoyancy-scale` 可重建竖屏样片。媒体输出不纳入 Git。
 
-[黑洞科普课](projects/black-hole-video/review.md)的实测时间轴依赖本地配音。首次克隆后，请在 macOS 上从仓库根目录运行 `python3 projects/black-hole-video/tools/synth_audio.py`，生成配音并更新实测时间轴，再校验该工程。
+[黑洞科普课](projects/black-hole-video/README.md)已接入统一制作流程。七幕共 195 秒，支持 macOS 系统配音和 Piper 华妍。运行 `uv run scripts/video_build.py build projects/black-hole-video --silent` 可另存 1080p60 无声字幕版到 `projects/black-hole-video/output/silent/`。参见[分镜](projects/black-hole-video/storyboard.md)和[实测记录](projects/black-hole-video/review.md)。
 
 在 Codex 对话里用日常语言说明想教什么、教给谁、讲多久。Codex 负责设计课程、编写动画、调用本地工具并检查结果。每部视频保留独立工程，方便以后只改一句旁白或一个镜头。
 

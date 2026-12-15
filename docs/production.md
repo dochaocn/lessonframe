@@ -19,9 +19,31 @@ uv run scripts/video_build.py verify projects/fractions
 
 - 这套流程在 Apple Silicon Mac 上验证。入口脚本通过 `uv` 声明 Python 3.11+、`jsonschema` 和 `ffmpeg-binaries`。首次运行需要下载，后续可复用本地缓存。无需额外启动服务。
 - 渲染使用 PATH 中的 `manimgx`。本机验证版本为 0.1.1。缺少时可用 `uv tool install --python 3.14 manimgx==0.1.1`。渲染会执行工程内 Python 代码，先检查外部导入的脚本。
-- 默认使用 macOS `say` 的 Tingting。使用 `say -v '?'` 查看语音，给 `voice` 或 `build` 加 `--voice Tingting` 和可选的 `--rate 180` 设置语速。中文以外的课程按语言选择合适语音。若旁白已有工程内的 `audio_path`，优先读取该录音，不合成替代品。
+- 默认使用 macOS `say` 的 Tingting。使用 `say -v '?'` 查看语音，给 `voice` 或 `build` 加 `--voice Tingting` 和可选的 `--rate 180` 设置语速。命令行语速优先于各幕 `parameters.say_rate`（正整数），均未指定时跟随系统。中文以外的课程按语言选择合适语音。若旁白已有工程内的 `audio_path`，优先读取该录音，不合成替代品。
 - `doctor` 检查完整的本地合成环境。默认用脚本依赖所带 FFmpeg 和 FFprobe。也可分别通过环境变量 `FFMPEG`、`FFPROBE` 指向本机可执行文件，需支持 libx264、AAC、subtitles 滤镜及中文字体。
-- 无旁白课程可以直接制作无音轨的成片。只有临时缺配音时才使用 `build projects/fractions --preview --silent`，输出放在 `previews/silent/`，单独标注为无配音预览。
+
+## 制作无声视频
+
+没有旁白的课程可以直接构建。已有旁白的课程加 `--silent` 可另存无声版。工具按工程根目录的 `timeline.json` 渲染并烧录已有字幕，跳过语音合成和混音。MP4 不含音轨，独立 SRT 与视频放在同一目录。字幕时间跟随源时间轴，可能与配音测时后的版本不同。
+
+```sh
+uv run scripts/video_build.py build projects/black-hole-video --preview --silent
+uv run scripts/video_build.py build projects/black-hole-video --silent
+uv run scripts/video_build.py verify projects/black-hole-video --silent
+```
+
+预览写入 `previews/silent/`，正式版写入 `output/silent/`。正式规格由 `project.json` 决定，黑洞课为 1920 × 1080、60 fps。分步执行 `voice`、`render`、`compose`、`subtitles` 和 `verify` 时都带上 `--silent`，预览另加 `--preview`。其中 `voice --silent` 只准备时间轴和字幕。
+
+## 可选的 Piper 语音
+
+给 `voice` 或 `build` 传入 `--model`，使用本地 ONNX 模型和相邻的同名 `.onnx.json`。模型只在需要合成新语句时加载。可用 `--length-scale` 指定全片统一的发音时长系数，默认 1.0。Piper 不使用 macOS 语速，不能与 `--rate` 或 `--silent` 同用。已有录音仍然优先。分段缓存区分文本、Piper 版本、模型、配置和发音时长系数。测时、分幕渲染与合成步骤相同。
+
+以下使用[黑洞课](../projects/black-hole-video/README.md)的华妍模型。其他课程可按需选择不同模型。
+
+```sh
+uv run --with piper-tts==1.9.1 scripts/video_build.py voice projects/black-hole-video \
+  --model "$HOME/.cache/lessonframe/zh_CN-huayan-medium.onnx" --length-scale 0.89
+```
 
 ## 制作一部新课
 

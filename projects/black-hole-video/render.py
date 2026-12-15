@@ -1,43 +1,38 @@
-"""完整渲染入口。
-
-用法（在本目录）：
-    ~/.local/share/uv/tools/manimgx/bin/python render.py          # 1080p60 正式成片
-    ~/.local/share/uv/tools/manimgx/bin/python render.py preview  # 720p30 预览
-
-输出：output/black_hole.mp4 与 output/black_hole.srt（字幕随成片自动生成）。
-配音：本地 macOS say（Tingting），无需 FAL_KEY。
-"""
-from __future__ import annotations
-
-import sys
+"""从本课目录调用统一制作工具，保留 Piper 模型选项。"""
+import argparse
+import subprocess
 from pathlib import Path
 
-HERE = Path(__file__).parent
-sys.path.insert(0, str(HERE / "scenes"))
-
-import manimgx as m  # noqa: E402
-from black_hole_film import BlackHoleFilm  # noqa: E402
-
-OUT = HERE / "output"
+PROJECT = Path(__file__).resolve().parent
+ROOT = PROJECT.parents[1]
 
 
-def main() -> int:
-    mode = sys.argv[1] if len(sys.argv) > 1 else "final"
-    OUT.mkdir(exist_ok=True)
-    if mode == "preview":
-        m.config.pixel_width = 1280
-        m.config.pixel_height = 720
-        m.config.frame_rate = 30
-        video = OUT / "preview_720p.mp4"
-    else:
-        video = OUT / "black_hole.mp4"
-    film = BlackHoleFilm().render(video=str(video))
-    srt = video.with_suffix(".srt")
-    if not srt.exists():
-        srt.write_text(film.subtitles(), encoding="utf-8")
-    print(f"video: {video}")
-    print(f"subtitles: {srt}")
-    return 0
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    sound = parser.add_mutually_exclusive_group()
+    sound.add_argument("--model", type=Path, help="华妍 ONNX 模型，默认使用系统语音")
+    sound.add_argument("--silent", action="store_true", help="保留字幕，生成无音轨视频")
+    parser.add_argument("--preview", action="store_true", help="生成 720p30 预览")
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--audio-only", action="store_true", help="仅生成配音、时间轴与字幕")
+    mode.add_argument("--encode-only", action="store_true", help="复用有效的分幕视频合成")
+    args = parser.parse_args()
+    if args.audio_only and args.silent:
+        parser.error("--audio-only 不能与 --silent 一起使用")
+    if args.encode_only and args.model:
+        parser.error("切换语音模型需重新测时，请去掉 --encode-only")
+    command = "voice" if args.audio_only else "compose" if args.encode_only else "build"
+    run = ["uv", "run"]
+    if args.model:
+        run.extend(["--with", "piper-tts==1.9.1"])
+    run.extend(["scripts/video_build.py", command, str(PROJECT)])
+    if args.model:
+        run.extend(["--model", str(args.model.resolve()), "--length-scale", "0.89"])
+    if args.preview:
+        run.append("--preview")
+    if args.silent:
+        run.append("--silent")
+    return subprocess.call(run, cwd=ROOT)
 
 
 if __name__ == "__main__":

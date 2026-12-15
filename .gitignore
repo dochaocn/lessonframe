@@ -11,7 +11,3 @@ __pycache__/
 !/projects/*/previews/.gitkeep
 !/projects/*/output/.gitkeep
 /projects/*/audio/generated/
-
-# 黑洞示例的本地合成配音和渲染器语音缓存
-/projects/black-hole-video/audio/scene_*/*.wav
-/projects/black-hole-video/scenes/voice/
