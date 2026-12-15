@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "教学分镜",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["version", "project_id", "scenes"],
+  "properties": {
+    "$schema": {"type": "string"},
+    "version": {"const": "0.1.0"},
+    "project_id": {"type": "string", "pattern": "^[a-z][a-z0-9]*(-[a-z0-9]+)*$", "maxLength": 80},
+    "scenes": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/scene"}}
+  },
+  "$defs": {
+    "id": {"type": "string", "pattern": "^[a-z][a-z0-9_-]*$"},
+    "text": {"type": "string", "pattern": "\\S"},
+    "scene": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "title", "objective", "estimated_duration_ms", "shots"],
+      "properties": {
+        "id": {"$ref": "#/$defs/id"},
+        "title": {"$ref": "#/$defs/text"},
+        "objective": {"$ref": "#/$defs/text"},
+        "estimated_duration_ms": {"type": "integer", "minimum": 1},
+        "renderer": {"$ref": "#/$defs/text"},
+        "parameters": {
+          "type": "object",
+          "description": "由课程定义，可放入实验量、几何关系、算法输入或历史事件。"
+        },
+        "shots": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/shot"}}
+      }
+    },
+    "shot": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "visual", "actions", "narration"],
+      "properties": {
+        "id": {"$ref": "#/$defs/id"},
+        "visual": {"$ref": "#/$defs/text"},
+        "assets": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/text"}},
+        "actions": {"type": "array", "items": {"$ref": "#/$defs/line"}},
+        "narration": {"type": "array", "items": {"$ref": "#/$defs/line"}}
+      }
+    },
+    "line": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "text"],
+      "properties": {
+        "id": {"$ref": "#/$defs/id"},
+        "text": {"$ref": "#/$defs/text"}
+      }
+    }
+  }
+}

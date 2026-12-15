@@ -1,0 +1,580 @@
+{
+  "$schema": "../../schemas/timeline.schema.json",
+  "version": "0.1.0",
+  "project_id": "black-hole-video",
+  "timing": "measured",
+  "scenes": [
+    {
+      "scene_id": "scene_01",
+      "shots": [
+        {
+          "shot_id": "intro",
+          "duration_ms": 17735,
+          "actions": [
+            {
+              "action_id": "push",
+              "start_ms": 300,
+              "duration_ms": 3983
+            },
+            {
+              "action_id": "mark_shadow",
+              "start_ms": 4283,
+              "duration_ms": 3983
+            },
+            {
+              "action_id": "mark_ring",
+              "start_ms": 8266,
+              "duration_ms": 3983
+            },
+            {
+              "action_id": "mark_asym",
+              "start_ms": 12249,
+              "duration_ms": 3986
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "q1",
+              "start_ms": 300,
+              "duration_ms": 4670,
+              "audio_path": "audio/scene_01/q1.wav"
+            },
+            {
+              "narration_id": "q2",
+              "start_ms": 5470,
+              "duration_ms": 5167,
+              "audio_path": "audio/scene_01/q2.wav"
+            },
+            {
+              "narration_id": "q3",
+              "start_ms": 11137,
+              "duration_ms": 5098,
+              "audio_path": "audio/scene_01/q3.wav"
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "q1",
+              "start_ms": 300,
+              "duration_ms": 4670,
+              "text": "2019年，人类第一次获得了黑洞的照片。"
+            },
+            {
+              "narration_id": "q2",
+              "start_ms": 5470,
+              "duration_ms": 5167,
+              "text": "但黑洞连光都无法逃逸，为什么我们还能看见它？"
+            },
+            {
+              "narration_id": "q3",
+              "start_ms": 11137,
+              "duration_ms": 5098,
+              "text": "为什么它周围有一圈光芒，还有一边亮、一边暗？"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_02",
+      "shots": [
+        {
+          "shot_id": "horizon",
+          "duration_ms": 17071,
+          "actions": [
+            {
+              "action_id": "show_bh",
+              "start_ms": 300,
+              "duration_ms": 3892
+            },
+            {
+              "action_id": "ray_far",
+              "start_ms": 4192,
+              "duration_ms": 3892
+            },
+            {
+              "action_id": "ray_bend",
+              "start_ms": 8084,
+              "duration_ms": 3892
+            },
+            {
+              "action_id": "ray_captured",
+              "start_ms": 11976,
+              "duration_ms": 3895
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "h1",
+              "start_ms": 300,
+              "duration_ms": 3812,
+              "audio_path": "audio/scene_02/h1.wav"
+            },
+            {
+              "narration_id": "h2",
+              "start_ms": 4612,
+              "duration_ms": 4791,
+              "audio_path": "audio/scene_02/h2.wav"
+            },
+            {
+              "narration_id": "h3",
+              "start_ms": 9903,
+              "duration_ms": 5968,
+              "audio_path": "audio/scene_02/h3.wav"
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "h1",
+              "start_ms": 300,
+              "duration_ms": 3812,
+              "text": "黑洞周围有一个边界，叫作事件视界。"
+            },
+            {
+              "narration_id": "h2",
+              "start_ms": 4612,
+              "duration_ms": 4791,
+              "text": "光线一旦穿过这个边界，就再也无法逃出来。"
+            },
+            {
+              "narration_id": "h3",
+              "start_ms": 9903,
+              "duration_ms": 5968,
+              "text": "所以我们看不见黑洞内部的任何东西，它中间看起来是黑的。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_03",
+      "shots": [
+        {
+          "shot_id": "disk",
+          "duration_ms": 20542,
+          "actions": [
+            {
+              "action_id": "spawn_disk",
+              "start_ms": 300,
+              "duration_ms": 6347
+            },
+            {
+              "action_id": "spin_up",
+              "start_ms": 6647,
+              "duration_ms": 6347
+            },
+            {
+              "action_id": "camera_side",
+              "start_ms": 12994,
+              "duration_ms": 6348
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "d1",
+              "start_ms": 300,
+              "duration_ms": 4227,
+              "audio_path": "audio/scene_03/d1.wav"
+            },
+            {
+              "narration_id": "d2",
+              "start_ms": 5027,
+              "duration_ms": 5054,
+              "audio_path": "audio/scene_03/d2.wav"
+            },
+            {
+              "narration_id": "d3",
+              "start_ms": 10581,
+              "duration_ms": 8761,
+              "audio_path": "audio/scene_03/d3.wav"
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "d1",
+              "start_ms": 300,
+              "duration_ms": 4227,
+              "text": "但黑洞周围发光的物质，可以被我们看到。"
+            },
+            {
+              "narration_id": "d2",
+              "start_ms": 5027,
+              "duration_ms": 5054,
+              "text": "气体在引力作用下高速旋转，形成吸积流。"
+            },
+            {
+              "narration_id": "d3",
+              "start_ms": 10581,
+              "duration_ms": 8761,
+              "text": "这些物质发出强烈的辐射。我们看到的亮光，来自黑洞周围的物质，而不是黑洞本身。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_04",
+      "shots": [
+        {
+          "shot_id": "grid",
+          "duration_ms": 24598,
+          "actions": [
+            {
+              "action_id": "flat",
+              "start_ms": 300,
+              "duration_ms": 5774
+            },
+            {
+              "action_id": "dip",
+              "start_ms": 6074,
+              "duration_ms": 5774
+            },
+            {
+              "action_id": "bend",
+              "start_ms": 11848,
+              "duration_ms": 5774
+            },
+            {
+              "action_id": "label",
+              "start_ms": 17622,
+              "duration_ms": 5776
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "g1",
+              "start_ms": 300,
+              "duration_ms": 4871,
+              "audio_path": "audio/scene_04/g1.wav"
+            },
+            {
+              "narration_id": "g2",
+              "start_ms": 5671,
+              "duration_ms": 3638,
+              "audio_path": "audio/scene_04/g2.wav"
+            },
+            {
+              "narration_id": "g3",
+              "start_ms": 9809,
+              "duration_ms": 4014,
+              "audio_path": "audio/scene_04/g3.wav"
+            },
+            {
+              "narration_id": "g4",
+              "start_ms": 14323,
+              "duration_ms": 9075,
+              "audio_path": "audio/scene_04/g4.wav"
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "g1",
+              "start_ms": 300,
+              "duration_ms": 4871,
+              "text": "爱因斯坦告诉我们，引力与时空的弯曲有关。"
+            },
+            {
+              "narration_id": "g2",
+              "start_ms": 5671,
+              "duration_ms": 3638,
+              "text": "黑洞附近的时空，弯曲得非常厉害。"
+            },
+            {
+              "narration_id": "g3",
+              "start_ms": 9809,
+              "duration_ms": 4014,
+              "text": "光经过这里时，路径也会发生偏折。"
+            },
+            {
+              "narration_id": "g4",
+              "start_ms": 14323,
+              "duration_ms": 9075,
+              "text": "这种现象叫作引力透镜效应。注意，网格只是教学比喻，时空并不是真的像一块布。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_05",
+      "shots": [
+        {
+          "shot_id": "compare",
+          "duration_ms": 21280,
+          "actions": [
+            {
+              "action_id": "split",
+              "start_ms": 300,
+              "duration_ms": 6493
+            },
+            {
+              "action_id": "straight",
+              "start_ms": 6793,
+              "duration_ms": 6493
+            },
+            {
+              "action_id": "curve",
+              "start_ms": 13286,
+              "duration_ms": 6494
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "l1",
+              "start_ms": 300,
+              "duration_ms": 5789,
+              "audio_path": "audio/scene_05/l1.wav"
+            },
+            {
+              "narration_id": "l2",
+              "start_ms": 6589,
+              "duration_ms": 5852,
+              "audio_path": "audio/scene_05/l2.wav"
+            },
+            {
+              "narration_id": "l3",
+              "start_ms": 12941,
+              "duration_ms": 6839,
+              "audio_path": "audio/scene_05/l3.wav"
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "l1",
+              "start_ms": 300,
+              "duration_ms": 5789,
+              "text": "正常情况下，被挡住的部分我们看不见。但黑洞不一样。"
+            },
+            {
+              "narration_id": "l2",
+              "start_ms": 6589,
+              "duration_ms": 5852,
+              "text": "吸积盘背面发出的光，会绕过黑洞，到达我们的眼睛。"
+            },
+            {
+              "narration_id": "l3",
+              "start_ms": 12941,
+              "duration_ms": 6839,
+              "text": "于是，原本在背面的吸积盘，看起来就像被抬到了黑洞上方。"
+            }
+          ]
+        },
+        {
+          "shot_id": "observer",
+          "duration_ms": 9951,
+          "actions": [
+            {
+              "action_id": "merge",
+              "start_ms": 300,
+              "duration_ms": 2717
+            },
+            {
+              "action_id": "top_image",
+              "start_ms": 3017,
+              "duration_ms": 2717
+            },
+            {
+              "action_id": "bottom_image",
+              "start_ms": 5734,
+              "duration_ms": 2717
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "l4",
+              "start_ms": 300,
+              "duration_ms": 8151,
+              "audio_path": "audio/scene_05/l4.wav"
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "l4",
+              "start_ms": 300,
+              "duration_ms": 8151,
+              "text": "下方还有一个对应的像。这不是物质真的变了形，而是光线改变了我们看到的模样。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_06",
+      "shots": [
+        {
+          "shot_id": "doppler",
+          "duration_ms": 19312,
+          "actions": [
+            {
+              "action_id": "spin",
+              "start_ms": 300,
+              "duration_ms": 5937
+            },
+            {
+              "action_id": "arrows",
+              "start_ms": 6237,
+              "duration_ms": 5937
+            },
+            {
+              "action_id": "brighten",
+              "start_ms": 12174,
+              "duration_ms": 5938
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "p1",
+              "start_ms": 300,
+              "duration_ms": 6049,
+              "audio_path": "audio/scene_06/p1.wav"
+            },
+            {
+              "narration_id": "p2",
+              "start_ms": 6849,
+              "duration_ms": 6316,
+              "audio_path": "audio/scene_06/p2.wav"
+            },
+            {
+              "narration_id": "p3",
+              "start_ms": 13665,
+              "duration_ms": 4447,
+              "audio_path": "audio/scene_06/p3.wav"
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "p1",
+              "start_ms": 300,
+              "duration_ms": 6049,
+              "text": "吸积流在高速旋转。朝着我们运动的一侧，看起来更亮。"
+            },
+            {
+              "narration_id": "p2",
+              "start_ms": 6849,
+              "duration_ms": 6316,
+              "text": "远离我们的一侧，看起来更暗。这就是相对论性多普勒增亮。"
+            },
+            {
+              "narration_id": "p3",
+              "start_ms": 13665,
+              "duration_ms": 4447,
+              "text": "它让黑洞照片的圆环，一边亮、一边暗。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_07",
+      "shots": [
+        {
+          "shot_id": "real",
+          "duration_ms": 44594,
+          "actions": [
+            {
+              "action_id": "pair",
+              "start_ms": 300,
+              "duration_ms": 8458
+            },
+            {
+              "action_id": "mark_shadow2",
+              "start_ms": 8758,
+              "duration_ms": 8458
+            },
+            {
+              "action_id": "mark_ring2",
+              "start_ms": 17216,
+              "duration_ms": 8458
+            },
+            {
+              "action_id": "mark_data",
+              "start_ms": 25674,
+              "duration_ms": 8458
+            },
+            {
+              "action_id": "ending",
+              "start_ms": 34132,
+              "duration_ms": 8462
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "r1",
+              "start_ms": 300,
+              "duration_ms": 3843,
+              "audio_path": "audio/scene_07/r1.wav"
+            },
+            {
+              "narration_id": "r2",
+              "start_ms": 4643,
+              "duration_ms": 4674,
+              "audio_path": "audio/scene_07/r2.wav"
+            },
+            {
+              "narration_id": "r3",
+              "start_ms": 9817,
+              "duration_ms": 7217,
+              "audio_path": "audio/scene_07/r3.wav"
+            },
+            {
+              "narration_id": "r4",
+              "start_ms": 17534,
+              "duration_ms": 9841,
+              "audio_path": "audio/scene_07/r4.wav"
+            },
+            {
+              "narration_id": "r5",
+              "start_ms": 27875,
+              "duration_ms": 5440,
+              "audio_path": "audio/scene_07/r5.wav"
+            },
+            {
+              "narration_id": "r6",
+              "start_ms": 33815,
+              "duration_ms": 8779,
+              "audio_path": "audio/scene_07/r6.wav"
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "r1",
+              "start_ms": 300,
+              "duration_ms": 3843,
+              "text": "现在，我们可以看懂这张黑洞照片了。"
+            },
+            {
+              "narration_id": "r2",
+              "start_ms": 4643,
+              "duration_ms": 4674,
+              "text": "中央的暗区是黑洞的阴影，它比事件视界更大。"
+            },
+            {
+              "narration_id": "r3",
+              "start_ms": 9817,
+              "duration_ms": 7217,
+              "text": "周围的光环来自黑洞附近的辐射，受到引力透镜和相对论效应的影响。"
+            },
+            {
+              "narration_id": "r4",
+              "start_ms": 17534,
+              "duration_ms": 9841,
+              "text": "这张图不是普通相机拍的照片，而是科学家利用全球射电望远镜的数据，重建出来的图像。"
+            },
+            {
+              "narration_id": "r5",
+              "start_ms": 27875,
+              "duration_ms": 5440,
+              "text": "橙色也不是黑洞的真实颜色，它表示的是辐射的强弱。"
+            },
+            {
+              "narration_id": "r6",
+              "start_ms": 33815,
+              "duration_ms": 8779,
+              "text": "我们虽然看不见黑洞内部，却能通过它对光线的影响，认识这个宇宙中最神秘的天体。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

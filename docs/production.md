@@ -1,0 +1,64 @@
+# 本地配音、渲染与合成
+
+[返回进度](../README.md) · [V0.3 公共组件与主题](components.md) · [工程协议](video-project.md) · [两幕样片工程](../projects/fractions/) · [制作脚本](../scripts/video_build.py)
+
+## 从已有样片开始
+
+在工作空间根目录执行。以下命令会刷新样片的预览和正式输出，保留原始分镜、解说、时间预算和场景源码。
+
+```sh
+uv run scripts/video_build.py doctor
+uv run scripts/video_build.py build projects/fractions --preview
+uv run scripts/video_build.py build projects/fractions
+uv run scripts/video_build.py verify projects/fractions
+```
+
+`build` 依次完成校验、旁白合成与测时、字幕导出、各幕渲染、全片拼接、字幕烧录、音频编码及完整解码检查。每个工程都要有可执行的场景源码。新课由 Codex 根据分镜编写这些文件，命令行工具没有调用大模型，也不会自行把任意文字转换为场景。
+
+## 环境
+
+- 这套流程在 Apple Silicon Mac 上验证。入口脚本通过 `uv` 声明 Python 3.11+、`jsonschema` 和 `ffmpeg-binaries`。首次运行需要下载，后续可复用本地缓存。无需额外启动服务。
+- 渲染使用 PATH 中的 `manimgx`。本机验证版本为 0.1.1。缺少时可用 `uv tool install --python 3.14 manimgx==0.1.1`。渲染会执行工程内 Python 代码，先检查外部导入的脚本。
+- 默认使用 macOS `say` 的 Tingting。使用 `say -v '?'` 查看语音，给 `voice` 或 `build` 加 `--voice Tingting` 和可选的 `--rate 180` 设置语速。中文以外的课程按语言选择合适语音。若旁白已有工程内的 `audio_path`，优先读取该录音，不合成替代品。
+- `doctor` 检查完整的本地合成环境。默认用脚本依赖所带 FFmpeg 和 FFprobe。也可分别通过环境变量 `FFMPEG`、`FFPROBE` 指向本机可执行文件，需支持 libx264、AAC、subtitles 滤镜及中文字体。
+- 无旁白课程可以直接制作无音轨的成片。只有临时缺配音时才使用 `build projects/fractions --preview --silent`，输出放在 `previews/silent/`，单独标注为无配音预览。
+
+## 制作一部新课
+
+1. 使用 [Skill](../.agents/skills/science-video-creator/SKILL.md) 创建并校验工程。先运行 `uv run scripts/video_build.py voice projects/<项目名>`。查看每句话的预算和实测用时，定位超时句。
+2. 按 `output/timeline.json` 编写场景。每幕一个 `scenes/<幕 ID>.py`，每个文件中定义一个可渲染的 ManimGX 场景。示例见 [分纸](../projects/fractions/scenes/scene_01.py)、[叠放](../projects/fractions/scenes/scene_02.py)、[共用画面](../projects/fractions/scenes/paper.py)和[镜头计时](../components/lesson.py)。
+3. 公共组件和练习模板见[使用说明](components.md)。通过环境变量 `VIDEO_TIMELINE` 取得本轮制作时间轴路径，`VIDEO_SCENE` 取得幕 ID。按 `scene_id` 选取本幕，再按 `shot_id`、`action_id` 关联动作。每个镜头都从零计算毫秒。动画结束后补足剩余停留时间。两幕接缝使用一致构图。
+4. 场景文件只绘制画面与教学标注，保留字幕区。合成阶段只取各幕视频流，统一使用全片的配音和字幕。需要修改正式录像的素材、配音或字幕时，请改工程源文件后重新制作。
+5. 先运行 `build --preview`，检查画面中间帧、音画节奏和镜头接缝，再执行正式 `build`。把实际核查结果记入 `review.md`。自动验证仅覆盖媒体技术指标。
+
+## 调整时间与修改单幕
+
+源 `timeline.json` 保留可编辑预算。制作时间轴另存为 `output/timeline.json`，引用的音频路径仍相对于工程根目录。逐句音频按 48 kHz 单声道 PCM 测量，向上取整到毫秒。缓存按语音、语速和原文区分，放在 `audio/generated/` 下。
+
+- 旁白较短时保持下一句原定起点。较长时先用剩余空隙，必要时顺延后续语句和镜头结束位置。独立思考镜头不缩短。超过全片容差时制作失败，需精简超时语句或重新分配预算。
+- 关联字幕按原句内的相对时间缩放。独立字幕、动作仍沿用原定的镜头内时间。语音测时只有整句精度，调整解说后要复核关键词和动作是否对齐。全片字幕起点累加此前所有镜头的实际时长。
+- 修改任一工程 JSON 后先运行 `voice` 更新制作时间轴，再渲染变化的幕。只改场景 Python 时可直接 `render --scene`。修改多个镜头共用的脚本、素材或主题后，优先完整 `build`。不会自动追踪所有外部素材变化。
+
+```sh
+uv run scripts/video_build.py voice projects/fractions
+uv run scripts/video_build.py render projects/fractions --scene scene_02
+uv run scripts/video_build.py compose projects/fractions
+```
+
+`render` 省略 `--scene` 时渲染全部场景。`compose` 会比对本幕源码、同目录公共 Python 文件、静态绝对导入的公共组件与主题源码、分镜、风格、时间与输出尺寸，拒绝缺失或过期片段。只恢复字幕文件可单独执行 `uv run scripts/video_build.py subtitles projects/fractions`。分步制作预览时，所有命令均带 `--preview`。
+
+## 输出和验证
+
+预览位于 `previews/`，短边最多 720 px、30 fps。正式输出位于 `output/`，沿用工程尺寸和帧率。H.264 输出要求宽高均为偶数。制作目录由 Git 忽略，重新制作会刷新同名输出，需要保留的版本请另存。
+
+| 文件 | 内容 |
+| --- | --- |
+| `<项目名>.mp4` | H.264 成片，字幕已烧入画面，有旁白时含 AAC 音轨 |
+| `scenes/<幕 ID>.mp4` | 供合成的独立画面，旁白和字幕在最后合入 |
+| `scenes/*.storyboard*.png` | ManimGX 自动导出的分镜检查图 |
+| `timeline.json`、`subtitles.srt` | 本轮制作时间轴与独立字幕，播放成片时无需重复加载 |
+| `narration.wav` | 含间隔与停顿的全片配音，仅有声制作生成 |
+| `plan.json`、`scenes/*.json` | 制作输入与分段校验信息 |
+| `verify.json` | 媒体参数、解码检查结果与计划时长 |
+
+合成按累计镜头时长换算幕边界帧，保留 ManimGX 的静止尾帧。正式片先在临时目录完成编码、核对视频时长、尺寸、帧率、帧数、音轨和完整解码，再替换旧片。制作失败时旧片可能仍在，不能仅凭文件存在判断本轮成功。

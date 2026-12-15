@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schemas/project.schema.json",
+  "version": "0.1.0",
+  "project_id": "fractions",
+  "title": "半张纸和四分之一张纸，哪块大？",
+  "subject": "数学",
+  "audience": "初识分数的小学生",
+  "language": "zh-CN",
+  "objectives": [
+    "用同样大小的纸解释为什么二分之一大于四分之一"
+  ],
+  "renderer": "manimgx",
+  "style": "light",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "target_duration_ms": 20000,
+    "tolerance_ms": 500
+  }
+}

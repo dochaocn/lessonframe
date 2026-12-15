@@ -1,0 +1,136 @@
+{
+  "$schema": "../../schemas/timeline.schema.json",
+  "version": "0.1.0",
+  "project_id": "buoyancy-scale",
+  "timing": "estimated",
+  "scenes": [
+    {
+      "scene_id": "scene_01",
+      "shots": [
+        {
+          "shot_id": "measure",
+          "duration_ms": 11000,
+          "actions": [
+            {
+              "action_id": "immerse",
+              "start_ms": 2550,
+              "duration_ms": 2800
+            },
+            {
+              "action_id": "question",
+              "start_ms": 8050,
+              "duration_ms": 300
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "air",
+              "start_ms": 150,
+              "duration_ms": 3000
+            },
+            {
+              "narration_id": "water",
+              "start_ms": 5400,
+              "duration_ms": 2800
+            },
+            {
+              "narration_id": "ask",
+              "start_ms": 8350,
+              "duration_ms": 2600
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "air",
+              "start_ms": 150,
+              "duration_ms": 3000,
+              "text": "物体在空气中重六牛。"
+            },
+            {
+              "narration_id": "water",
+              "start_ms": 5400,
+              "duration_ms": 2800,
+              "text": "浸没后，示数变为四牛。"
+            },
+            {
+              "narration_id": "ask",
+              "start_ms": 8350,
+              "duration_ms": 2600,
+              "text": "物体受到多大的浮力？"
+            }
+          ]
+        },
+        {
+          "shot_id": "think",
+          "duration_ms": 5000,
+          "actions": [],
+          "speech": [],
+          "captions": []
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_02",
+      "shots": [
+        {
+          "shot_id": "balance",
+          "duration_ms": 10000,
+          "actions": [
+            {
+              "action_id": "forces",
+              "start_ms": 200,
+              "duration_ms": 1200
+            },
+            {
+              "action_id": "relation",
+              "start_ms": 4000,
+              "duration_ms": 600
+            },
+            {
+              "action_id": "result",
+              "start_ms": 6800,
+              "duration_ms": 600
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "still",
+              "start_ms": 100,
+              "duration_ms": 2600
+            },
+            {
+              "narration_id": "up",
+              "start_ms": 2800,
+              "duration_ms": 2700
+            },
+            {
+              "narration_id": "solve",
+              "start_ms": 5850,
+              "duration_ms": 3900
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "still",
+              "start_ms": 100,
+              "duration_ms": 2600,
+              "text": "物体静止，重力向下。"
+            },
+            {
+              "narration_id": "up",
+              "start_ms": 2800,
+              "duration_ms": 2700,
+              "text": "拉力和浮力一起向上。"
+            },
+            {
+              "narration_id": "solve",
+              "start_ms": 5850,
+              "duration_ms": 3900,
+              "text": "六牛减去四牛，浮力是两牛。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

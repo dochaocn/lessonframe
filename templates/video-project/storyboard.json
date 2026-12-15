@@ -1,0 +1,53 @@
+{
+  "$schema": "../../schemas/storyboard.schema.json",
+  "version": "0.1.0",
+  "project_id": "video-project",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "title": "先猜一猜",
+      "objective": "在两张同样大的纸上比较涂色部分，给出初步判断。",
+      "estimated_duration_ms": 12000,
+      "parameters": {"equal_parts": [2, 4], "selected_parts": 1},
+      "shots": [
+        {
+          "id": "divide",
+          "visual": "正视两条同宽等高的纸带，上下排列，左端对齐。分数标签固定在右侧。题目放在上方，底部留给字幕。",
+          "actions": [
+            {"id": "split", "text": "上面平分成两份，下面平分成四份。"},
+            {"id": "shade", "text": "同时涂亮两行最左侧一份，标出 1/2 和 1/4，在上方显示题目。"}
+          ],
+          "narration": [
+            {"id": "setup", "text": "两张纸一样大。上面取一半，下面取四分之一。"},
+            {"id": "ask", "text": "哪块更大？为什么？"}
+          ]
+        },
+        {
+          "id": "think",
+          "visual": "保留上方题目“哪块更大？为什么？”和两条纸带。画面静止，不显示大小符号或答案提示。",
+          "actions": [],
+          "narration": []
+        }
+      ]
+    },
+    {
+      "id": "scene_02",
+      "title": "把两块叠起来",
+      "objective": "用重叠的面积解释分数大小。",
+      "estimated_duration_ms": 8000,
+      "shots": [
+        {
+          "id": "compare",
+          "visual": "保持纸带和分数标签的位置，叠放后用斜线区分未覆盖部分。结论在演示区，底部保留字幕。",
+          "actions": [
+            {"id": "overlay", "text": "将下行涂色块竖直上移，左端对齐并覆盖上行涂色块的左半边。尺寸不变，保留下行虚线轮廓。"},
+            {"id": "reveal", "text": "用斜线标出上行尚未覆盖的涂色区，再显示 1/2 > 1/4。"}
+          ],
+          "narration": [
+            {"id": "explain", "text": "把小纸片叠上去。四分之一只盖住了半张纸的一半。所以，二分之一更大。"}
+          ]
+        }
+      ]
+    }
+  ]
+}

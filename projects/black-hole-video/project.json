@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/project.schema.json",
+  "version": "0.1.0",
+  "project_id": "black-hole-video",
+  "title": "为什么黑洞的照片长这样？",
+  "subject": "天文与物理科普",
+  "audience": "初中生及普通科普爱好者",
+  "language": "zh-CN",
+  "objectives": [
+    "指出黑洞照片中中央暗区、发光圆环和亮度不对称各自对应什么物理原因",
+    "解释光线进入事件视界后无法逃逸，因此黑洞本体不可见",
+    "说明吸积流是照片中辐射的来源，而不是黑洞内部发出",
+    "用光线偏折解释为什么能看见吸积盘背面被『抬到』黑洞上方的像",
+    "指出真实图像来自射电数据重建，橙色是辐射强度的假彩色映射"
+  ],
+  "renderer": "manimgx",
+  "style": "3Blue1Brown 式科学可视化：深黑蓝背景，吸积流橙金色，光线黄色，时空网格蓝色，沉浸式三维镜头",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "target_duration_ms": 195000,
+    "tolerance_ms": 25000
+  }
+}

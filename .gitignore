@@ -1,0 +1,17 @@
+/artifacts/
+
+# Python 本地环境和缓存
+.venv/
+__pycache__/
+*.py[cod]
+
+# 制作过程中的生成文件，保留工程配置、源代码和专用素材
+/projects/*/previews/*
+/projects/*/output/*
+!/projects/*/previews/.gitkeep
+!/projects/*/output/.gitkeep
+/projects/*/audio/generated/
+
+# 黑洞示例的本地合成配音和渲染器语音缓存
+/projects/black-hole-video/audio/scene_*/*.wav
+/projects/black-hole-video/scenes/voice/

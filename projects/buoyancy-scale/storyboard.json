@@ -1,0 +1,97 @@
+{
+  "$schema": "../../schemas/storyboard.schema.json",
+  "version": "0.1.0",
+  "project_id": "buoyancy-scale",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "title": "测力计的两次读数",
+      "objective": "区分空气中和水中的拉力，用两次读数预测浮力。",
+      "estimated_duration_ms": 16000,
+      "parameters": {
+        "weight_n": 6,
+        "tension_n": 4
+      },
+      "shots": [
+        {
+          "id": "measure",
+          "visual": "固定悬挂方块和数字测力计，保留空气读数 6 N。水槽上升至方块完全浸没，方块不触底。下方留字幕区。",
+          "actions": [
+            {
+              "id": "immerse",
+              "text": "缓慢抬高水槽，随浸入比例把示数从 6 N 降到 4 N。"
+            },
+            {
+              "id": "question",
+              "text": "标题换成浮力问题，保留两次读数。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "air",
+              "text": "物体在空气中重六牛。"
+            },
+            {
+              "id": "water",
+              "text": "浸没后，示数变为四牛。"
+            },
+            {
+              "id": "ask",
+              "text": "物体受到多大的浮力？"
+            }
+          ]
+        },
+        {
+          "id": "think",
+          "visual": "保持题目、空气读数和水中示数，无声静止，不揭晓。",
+          "actions": [],
+          "narration": []
+        }
+      ]
+    },
+    {
+      "id": "scene_02",
+      "title": "三个力的平衡",
+      "objective": "用力的方向与大小解释浮力等于读数之差。",
+      "estimated_duration_ms": 10000,
+      "parameters": {
+        "weight_n": 6,
+        "tension_n": 4
+      },
+      "shots": [
+        {
+          "id": "balance",
+          "visual": "切换到力的大小比较图。三箭从同一水平基准出发，分列展示方向，长度同比例。下方先给关系式再代入。",
+          "actions": [
+            {
+              "id": "forces",
+              "text": "向下的重力与向上的拉力、浮力并列出现。"
+            },
+            {
+              "id": "relation",
+              "text": "先列出拉力加浮力等于重力，再移项求浮力。"
+            },
+            {
+              "id": "result",
+              "text": "保留关系式，下方代入两次读数，得到 2 N。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "still",
+              "text": "物体静止，重力向下。"
+            },
+            {
+              "id": "up",
+              "text": "拉力和浮力一起向上。"
+            },
+            {
+              "id": "solve",
+              "text": "六牛减去四牛，浮力是两牛。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+# V0.3 教学动画组件
+
+[制作流程](production.md) · [预测与解释模板](../templates/predict-explain.md) · [分数课](../projects/fractions/scenes/) · [浮力课](../projects/buoyancy-scale/scenes/)
+
+## 在新工程中使用
+
+在 `project.json` 将 `style` 写成 `light`（浅底）或 `dark`（深底），把题材、构图等文字说明留在 `brief.md`。原协议仍接受自由描述，公共组件对其他值采用浅色主题。自绘场景可自行选择背景，合成字幕沿用所选主题。改主题后重新执行完整构建。
+
+在场景模块顶层导入 [classroom](../components/classroom.py)，它按本轮主题设置背景。布局计算放在 `construct` 里，这时才能取得实际画幅。由 `video_build.py` 调用 ManimGX 时自动提供工作空间导入路径、`VIDEO_STYLE`、本幕 JSON 参数 `VIDEO_PARAMETERS`、`VIDEO_SCENE` 和制作时间轴路径 `VIDEO_TIMELINE`。用完整工程试跑时，从根目录执行以下命令。
+
+```sh
+uv run scripts/video_build.py build projects/fractions --preview
+uv run scripts/video_build.py build projects/buoyancy-scale --preview
+```
+
+## 组件选择
+
+| 需要 | 接口与约定 | 使用位置 |
+| --- | --- | --- |
+| 标题和说明 | `title(value)` 在标题区居中，超宽或过高会报错。`text(value, size=..., color=...)` 用于说明和标注 | [等分纸带](../projects/fractions/scenes/scene_01.py) |
+| 公式 | `formula(tex, size=..., color=...)` 返回 MathTex。分步推导时每一步对应单独动作 | [平衡与代入](../projects/buoyancy-scale/scenes/scene_02.py) |
+| 数值变化 | `reading(value, unit, decimals=1)` 将数值右缘与单位固定。`change_reading(display, value_at)` 使用进度函数更新读数，和对应物体同一次播放 | [水槽上移](../projects/buoyancy-scale/scenes/scene_01.py) |
+| 物理演示 | [physics](../components/physics.py) 的 `force_meter(newtons)` 返回外壳与读数，`tank(width, depth)` 原点为初始水面中心，移动时按位移量平移 | [测力计](../projects/buoyancy-scale/scenes/scene_01.py) |
+| 受力箭头 | `force_arrow(origin, direction, newtons, scale, label)` 在二维平面内归一化方向，长度为力值乘比例尺。同图共用比例尺，零力省略箭头 | [三力比较](../projects/buoyancy-scale/scenes/scene_02.py) |
+| 课堂练习 | `ask_and_hold(shot, heading, question, pause)` 播放题面切换，等待当前镜头结束，再按空轨镜头时长保留题面 | [预测与解释](../templates/predict-explain.md) |
+
+[镜头计时](../components/lesson.py) 使用 `shot = Shot(self, shots()["镜头ID"])`。每次 `shot.play("动作ID", *animations)` 自动补齐前面的空隙并采用对应时长，最后 `shot.finish()` 补齐镜头。同步动画可放在同一次调用。此辅助类适合串行动作，遇到未播放或重叠动作会拒绝继续。不同 ID 需要交错时按协议在场景中自行编排。不要在计时器之外另加等待。
+
+## 画幅与复查
+
+[主题与布局](../styles/classroom.py) 的 `layout_for(width, height)` 给出左右边距和标题、演示、字幕各区间，取值见[视觉规范](../.agents/skills/science-video-creator/references/visual-design.md)。纵向比例从上向下量，换算到场景坐标为 `(.5 - 比例) * m.config.frame_height`。文字和图形要检查实际边缘。标题与合成字幕会随画幅调整，演示区仍由场景作者排版。长字幕按语义拆分，检查两行字幕的真实边界。
+
+`compose` 跟踪场景及同目录共用文件的静态绝对导入，包括间接引用的 `components.*` 和 `styles.*`。公共模块之间也使用绝对导入。动态加载、相对导入和外部素材没有自动追踪，修改后请完整重建。局部更新步骤见[本地制作](production.md)。
+
+在根目录做方形画幅快速检查可运行 `PYTHONPATH=. VIDEO_STYLE=dark manimgx inspect tests/fixtures/classroom_probe.py -o /tmp/classroom-probe.png`。该样例覆盖超宽标题拒绝、方向与箭长、读数从一位整数跨到两位时的单位位置。它不包含字幕合成。

@@ -1,0 +1,73 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "教学视频时间轴（镜头内相对毫秒）",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["version", "project_id", "timing", "scenes"],
+  "properties": {
+    "$schema": {"type": "string"},
+    "version": {"const": "0.1.0"},
+    "project_id": {"type": "string", "pattern": "^[a-z][a-z0-9]*(-[a-z0-9]+)*$", "maxLength": 80},
+    "timing": {"enum": ["estimated", "measured"]},
+    "scenes": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["scene_id", "shots"],
+        "properties": {
+          "scene_id": {"$ref": "#/$defs/id"},
+          "shots": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/shot"}}
+        }
+      }
+    }
+  },
+  "$defs": {
+    "id": {"type": "string", "pattern": "^[a-z][a-z0-9_-]*$"},
+    "shot": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["shot_id", "duration_ms", "actions", "speech", "captions"],
+      "properties": {
+        "shot_id": {"$ref": "#/$defs/id"},
+        "duration_ms": {"type": "integer", "minimum": 1},
+        "actions": {"type": "array", "items": {"$ref": "#/$defs/action"}},
+        "speech": {"type": "array", "items": {"$ref": "#/$defs/speech"}},
+        "captions": {"type": "array", "items": {"$ref": "#/$defs/caption"}}
+      }
+    },
+    "interval": {
+      "type": "object",
+      "required": ["start_ms", "duration_ms"],
+      "properties": {
+        "start_ms": {"type": "integer", "minimum": 0},
+        "duration_ms": {"type": "integer", "minimum": 1}
+      }
+    },
+    "action": {
+      "$ref": "#/$defs/interval",
+      "unevaluatedProperties": false,
+      "required": ["action_id"],
+      "properties": {"action_id": {"$ref": "#/$defs/id"}}
+    },
+    "speech": {
+      "$ref": "#/$defs/interval",
+      "unevaluatedProperties": false,
+      "required": ["narration_id"],
+      "properties": {
+        "narration_id": {"$ref": "#/$defs/id"},
+        "audio_path": {"type": "string", "pattern": "^audio/[^\\\\]+$"}
+      }
+    },
+    "caption": {
+      "$ref": "#/$defs/interval",
+      "unevaluatedProperties": false,
+      "required": ["text"],
+      "properties": {
+        "narration_id": {"$ref": "#/$defs/id"},
+        "text": {"type": "string", "pattern": "\\S"}
+      }
+    }
+  }
+}

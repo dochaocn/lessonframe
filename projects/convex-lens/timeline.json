@@ -1,0 +1,759 @@
+{
+  "$schema": "../../schemas/timeline.schema.json",
+  "version": "0.1.0",
+  "project_id": "convex-lens",
+  "timing": "estimated",
+  "scenes": [
+    {
+      "scene_id": "question",
+      "shots": [
+        {
+          "shot_id": "magnify",
+          "duration_ms": 9000,
+          "actions": [
+            {
+              "action_id": "look",
+              "start_ms": 600,
+              "duration_ms": 3500
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "start",
+              "start_ms": 250,
+              "duration_ms": 8050
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "start",
+              "text": "拿放大镜贴近一个小箭头。",
+              "start_ms": 250,
+              "duration_ms": 3116
+            },
+            {
+              "narration_id": "start",
+              "text": "透过镜片看，箭头变大了，",
+              "start_ms": 3366,
+              "duration_ms": 3116
+            },
+            {
+              "narration_id": "start",
+              "text": "方向也没有变。",
+              "start_ms": 6482,
+              "duration_ms": 1818
+            }
+          ]
+        },
+        {
+          "shot_id": "project",
+          "duration_ms": 9000,
+          "actions": [
+            {
+              "action_id": "reset",
+              "start_ms": 100,
+              "duration_ms": 1800
+            },
+            {
+              "action_id": "focus",
+              "start_ms": 2200,
+              "duration_ms": 2100
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "ask",
+              "start_ms": 100,
+              "duration_ms": 8500
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "ask",
+              "text": "换个距离，光屏上却出现了倒着的箭头。",
+              "start_ms": 100,
+              "duration_ms": 4636
+            },
+            {
+              "narration_id": "ask",
+              "text": "同一块凸透镜，为什么结果不同？",
+              "start_ms": 4736,
+              "duration_ms": 3864
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "rays",
+      "shots": [
+        {
+          "shot_id": "axis",
+          "duration_ms": 10000,
+          "actions": [
+            {
+              "action_id": "axis_marks",
+              "start_ms": 300,
+              "duration_ms": 4000
+            },
+            {
+              "action_id": "distance",
+              "start_ms": 5100,
+              "duration_ms": 3000
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "names",
+              "start_ms": 100,
+              "duration_ms": 9400
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "names",
+              "text": "从光心到焦点的距离，叫焦距。",
+              "start_ms": 100,
+              "duration_ms": 3760
+            },
+            {
+              "narration_id": "names",
+              "text": "这里是十厘米。",
+              "start_ms": 3860,
+              "duration_ms": 1880
+            },
+            {
+              "narration_id": "names",
+              "text": "从物体到透镜的距离，叫物距。",
+              "start_ms": 5740,
+              "duration_ms": 3760
+            }
+          ]
+        },
+        {
+          "shot_id": "parallel",
+          "duration_ms": 11000,
+          "actions": [
+            {
+              "action_id": "tip",
+              "start_ms": 0,
+              "duration_ms": 800
+            },
+            {
+              "action_id": "incoming",
+              "start_ms": 1100,
+              "duration_ms": 3200
+            },
+            {
+              "action_id": "outgoing",
+              "start_ms": 4800,
+              "duration_ms": 4200
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "rule_one",
+              "start_ms": 200,
+              "duration_ms": 9900
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "rule_one",
+              "text": "先看箭头尖端发出的第一条光线。",
+              "start_ms": 200,
+              "duration_ms": 4014
+            },
+            {
+              "narration_id": "rule_one",
+              "text": "它平行于主光轴，经过透镜后，",
+              "start_ms": 4214,
+              "duration_ms": 3745
+            },
+            {
+              "narration_id": "rule_one",
+              "text": "穿过右边的焦点。",
+              "start_ms": 7959,
+              "duration_ms": 2141
+            }
+          ]
+        },
+        {
+          "shot_id": "center",
+          "duration_ms": 11000,
+          "actions": [
+            {
+              "action_id": "straight",
+              "start_ms": 200,
+              "duration_ms": 3800
+            },
+            {
+              "action_id": "intersection",
+              "start_ms": 4100,
+              "duration_ms": 2200
+            },
+            {
+              "action_id": "image",
+              "start_ms": 6800,
+              "duration_ms": 2300
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "rule_two",
+              "start_ms": 150,
+              "duration_ms": 10200
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "rule_two",
+              "text": "第二条光线通过光心，方向不变。",
+              "start_ms": 150,
+              "duration_ms": 3923
+            },
+            {
+              "narration_id": "rule_two",
+              "text": "两条光线在下方相遇。",
+              "start_ms": 4073,
+              "duration_ms": 2615
+            },
+            {
+              "narration_id": "rule_two",
+              "text": "这个交点，就是箭头尖端的像。",
+              "start_ms": 6688,
+              "duration_ms": 3662
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "real",
+      "shots": [
+        {
+          "shot_id": "far",
+          "duration_ms": 14000,
+          "actions": [
+            {
+              "action_id": "align",
+              "start_ms": 500,
+              "duration_ms": 3800
+            },
+            {
+              "action_id": "measure",
+              "start_ms": 5300,
+              "duration_ms": 2800
+            },
+            {
+              "action_id": "record",
+              "start_ms": 9800,
+              "duration_ms": 2300
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "screen",
+              "start_ms": 200,
+              "duration_ms": 6400
+            },
+            {
+              "narration_id": "smaller",
+              "start_ms": 6900,
+              "duration_ms": 6300
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "screen",
+              "text": "把光屏移到交点。",
+              "start_ms": 200,
+              "duration_ms": 2327
+            },
+            {
+              "narration_id": "screen",
+              "text": "屏上接到的清晰图像，叫实像。",
+              "start_ms": 2527,
+              "duration_ms": 4073
+            },
+            {
+              "narration_id": "smaller",
+              "text": "物距三十厘米，超过两倍焦距，",
+              "start_ms": 6900,
+              "duration_ms": 3392
+            },
+            {
+              "narration_id": "smaller",
+              "text": "像倒立，只有原来一半高。",
+              "start_ms": 10292,
+              "duration_ms": 2908
+            }
+          ]
+        },
+        {
+          "shot_id": "twice",
+          "duration_ms": 12000,
+          "actions": [
+            {
+              "action_id": "approach",
+              "start_ms": 300,
+              "duration_ms": 3900
+            },
+            {
+              "action_id": "refocus",
+              "start_ms": 4600,
+              "duration_ms": 2400
+            },
+            {
+              "action_id": "equal",
+              "start_ms": 7600,
+              "duration_ms": 2600
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "equal_case",
+              "start_ms": 200,
+              "duration_ms": 10900
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "equal_case",
+              "text": "把箭头移到二十厘米处，正好是两倍焦距。",
+              "start_ms": 200,
+              "duration_ms": 4816
+            },
+            {
+              "narration_id": "equal_case",
+              "text": "光屏也移到另一侧的二十厘米处。",
+              "start_ms": 5016,
+              "duration_ms": 3803
+            },
+            {
+              "narration_id": "equal_case",
+              "text": "像倒着，大小相同。",
+              "start_ms": 8819,
+              "duration_ms": 2281
+            }
+          ]
+        },
+        {
+          "shot_id": "near",
+          "duration_ms": 14000,
+          "actions": [
+            {
+              "action_id": "approach",
+              "start_ms": 300,
+              "duration_ms": 3800
+            },
+            {
+              "action_id": "slide",
+              "start_ms": 4600,
+              "duration_ms": 3300
+            },
+            {
+              "action_id": "compare",
+              "start_ms": 8800,
+              "duration_ms": 3500
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "larger",
+              "start_ms": 250,
+              "duration_ms": 7800
+            },
+            {
+              "narration_id": "scale",
+              "start_ms": 8250,
+              "duration_ms": 5100
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "larger",
+              "text": "再靠近，物距变成十五厘米。",
+              "start_ms": 250,
+              "duration_ms": 3169
+            },
+            {
+              "narration_id": "larger",
+              "text": "要把光屏移到三十厘米处，",
+              "start_ms": 3419,
+              "duration_ms": 2925
+            },
+            {
+              "narration_id": "larger",
+              "text": "才能重新看清。",
+              "start_ms": 6344,
+              "duration_ms": 1706
+            },
+            {
+              "narration_id": "scale",
+              "text": "现在的像仍然倒立，",
+              "start_ms": 8250,
+              "duration_ms": 2550
+            },
+            {
+              "narration_id": "scale",
+              "text": "却有原来的两倍高。",
+              "start_ms": 10800,
+              "duration_ms": 2550
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "focus",
+      "shots": [
+        {
+          "shot_id": "recede",
+          "duration_ms": 13000,
+          "actions": [
+            {
+              "action_id": "drift",
+              "start_ms": 400,
+              "duration_ms": 5400
+            },
+            {
+              "action_id": "track",
+              "start_ms": 6400,
+              "duration_ms": 3900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "recede",
+              "start_ms": 300,
+              "duration_ms": 11800
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "recede",
+              "text": "物体在焦点外面，越靠近焦点，",
+              "start_ms": 300,
+              "duration_ms": 4347
+            },
+            {
+              "narration_id": "recede",
+              "text": "像就离透镜越远。",
+              "start_ms": 4647,
+              "duration_ms": 2485
+            },
+            {
+              "narration_id": "recede",
+              "text": "注意看，画面里已经看不到交点了。",
+              "start_ms": 7132,
+              "duration_ms": 4968
+            }
+          ]
+        },
+        {
+          "shot_id": "at_focus",
+          "duration_ms": 13000,
+          "actions": [
+            {
+              "action_id": "parallel",
+              "start_ms": 200,
+              "duration_ms": 4200
+            },
+            {
+              "action_id": "scan",
+              "start_ms": 5200,
+              "duration_ms": 4500
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "limit",
+              "start_ms": 200,
+              "duration_ms": 11900
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "limit",
+              "text": "箭头到了焦点，",
+              "start_ms": 200,
+              "duration_ms": 1937
+            },
+            {
+              "narration_id": "limit",
+              "text": "从尖端发出的这两条光线，出来后互相平行。",
+              "start_ms": 2137,
+              "duration_ms": 5535
+            },
+            {
+              "narration_id": "limit",
+              "text": "光屏放得再远，也接不到清晰的像。",
+              "start_ms": 7672,
+              "duration_ms": 4428
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "virtual",
+      "shots": [
+        {
+          "shot_id": "diverge",
+          "duration_ms": 10000,
+          "actions": [
+            {
+              "action_id": "set",
+              "start_ms": 100,
+              "duration_ms": 1900
+            },
+            {
+              "action_id": "trace",
+              "start_ms": 2300,
+              "duration_ms": 5400
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "inside",
+              "start_ms": 200,
+              "duration_ms": 9100
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "inside",
+              "text": "如果把箭头移到五厘米处，",
+              "start_ms": 200,
+              "duration_ms": 2800
+            },
+            {
+              "narration_id": "inside",
+              "text": "它就在一倍焦距以内。",
+              "start_ms": 3000,
+              "duration_ms": 2333
+            },
+            {
+              "narration_id": "inside",
+              "text": "出射光线越走越散，怎么还能看见像？",
+              "start_ms": 5333,
+              "duration_ms": 3967
+            }
+          ]
+        },
+        {
+          "shot_id": "extend",
+          "duration_ms": 12000,
+          "actions": [
+            {
+              "action_id": "back",
+              "start_ms": 500,
+              "duration_ms": 5000
+            },
+            {
+              "action_id": "upright",
+              "start_ms": 6200,
+              "duration_ms": 3400
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "backtrace",
+              "start_ms": 200,
+              "duration_ms": 11000
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "backtrace",
+              "text": "从右边透过镜片看，光好像来自左边。",
+              "start_ms": 200,
+              "duration_ms": 4452
+            },
+            {
+              "narration_id": "backtrace",
+              "text": "把出射光线往回延长，虚线相交的地方，",
+              "start_ms": 4652,
+              "duration_ms": 4715
+            },
+            {
+              "narration_id": "backtrace",
+              "text": "就是像的位置。",
+              "start_ms": 9367,
+              "duration_ms": 1833
+            }
+          ]
+        },
+        {
+          "shot_id": "contrast",
+          "duration_ms": 12000,
+          "actions": [
+            {
+              "action_id": "legend",
+              "start_ms": 300,
+              "duration_ms": 3400
+            },
+            {
+              "action_id": "answer",
+              "start_ms": 4600,
+              "duration_ms": 5200
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "virtual",
+              "start_ms": 100,
+              "duration_ms": 11300
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "virtual",
+              "text": "光线并没有真的在那里相遇，",
+              "start_ms": 100,
+              "duration_ms": 3193
+            },
+            {
+              "narration_id": "virtual",
+              "text": "所以光屏接不到这个虚像。",
+              "start_ms": 3293,
+              "duration_ms": 2948
+            },
+            {
+              "narration_id": "virtual",
+              "text": "这就是放大镜能让你看到正立放大图像的原因。",
+              "start_ms": 6241,
+              "duration_ms": 5159
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "quiz",
+      "shots": [
+        {
+          "shot_id": "ask",
+          "duration_ms": 10000,
+          "actions": [
+            {
+              "action_id": "mark",
+              "start_ms": 200,
+              "duration_ms": 1800
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "question",
+              "start_ms": 200,
+              "duration_ms": 9350
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "question",
+              "text": "焦距十厘米，物距十二厘米。",
+              "start_ms": 200,
+              "duration_ms": 3473
+            },
+            {
+              "narration_id": "question",
+              "text": "光屏能接到像吗？",
+              "start_ms": 3673,
+              "duration_ms": 2137
+            },
+            {
+              "narration_id": "question",
+              "text": "像比物体大还是小，方向怎样？",
+              "start_ms": 5810,
+              "duration_ms": 3740
+            }
+          ]
+        },
+        {
+          "shot_id": "think",
+          "duration_ms": 5000,
+          "actions": [],
+          "speech": [],
+          "captions": []
+        },
+        {
+          "shot_id": "verify",
+          "duration_ms": 10000,
+          "actions": [
+            {
+              "action_id": "range",
+              "start_ms": 100,
+              "duration_ms": 2600
+            },
+            {
+              "action_id": "solve",
+              "start_ms": 2600,
+              "duration_ms": 4100
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "answer",
+              "start_ms": 100,
+              "duration_ms": 9600
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "answer",
+              "text": "十二厘米在一倍和二倍焦距之间。",
+              "start_ms": 100,
+              "duration_ms": 4000
+            },
+            {
+              "narration_id": "answer",
+              "text": "光屏能接到倒立、放大的实像，",
+              "start_ms": 4100,
+              "duration_ms": 3733
+            },
+            {
+              "narration_id": "answer",
+              "text": "所以选第二项。",
+              "start_ms": 7833,
+              "duration_ms": 1867
+            }
+          ]
+        },
+        {
+          "shot_id": "recall",
+          "duration_ms": 5000,
+          "actions": [
+            {
+              "action_id": "summary",
+              "start_ms": 100,
+              "duration_ms": 3100
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "rule",
+              "start_ms": 100,
+              "duration_ms": 4750
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "rule",
+              "text": "一倍焦距分虚实，",
+              "start_ms": 100,
+              "duration_ms": 2111
+            },
+            {
+              "narration_id": "rule",
+              "text": "二倍焦距看实像大小。",
+              "start_ms": 2211,
+              "duration_ms": 2639
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

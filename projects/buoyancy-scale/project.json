@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schemas/project.schema.json",
+  "version": "0.1.0",
+  "project_id": "buoyancy-scale",
+  "title": "浸没后，浮力有多大？",
+  "subject": "物理",
+  "audience": "已学力的平衡的初中生",
+  "language": "zh-CN",
+  "objectives": [
+    "用空气中和水中两次静止读数计算浮力，并用受力平衡解释减法。"
+  ],
+  "renderer": "manimgx",
+  "style": "dark",
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "target_duration_ms": 26000,
+    "tolerance_ms": 500
+  }
+}
