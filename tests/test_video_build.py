@@ -33,8 +33,9 @@ class TimingTests(unittest.TestCase):
         captions = timing.srt(track)
         self.assertIn("00:00:00,000 --> 00:00:01,800", captions)
         self.assertIn("00:00:05,000 --> 00:00:06,800", captions)
-        self.assertIn("00:00:12,200 --> 00:00:13,888", captions)
-        self.assertIn("00:00:19,350", captions)
+        # 第二幕统一顺延 1 秒停留和 0.3 秒交叉淡化。
+        self.assertIn("00:00:13,500 --> 00:00:15,188", captions)
+        self.assertIn("00:00:20,650", captions)
         self.assertEqual(timing.srt_time(3601023), "01:00:01,023")
 
     def test_long_speech_moves_following_events_without_cutting_pause(self):
@@ -45,8 +46,8 @@ class TimingTests(unittest.TestCase):
         self.assertEqual(first[2]["captions"][-1]["start_ms"], 5500)
         self.assertEqual(pause[0], 7300)
         self.assertEqual(pause[2]["duration_ms"], 5000)
-        self.assertEqual(last[0], 12300)
-        self.assertIn("00:00:12,500", timing.srt(track))
+        self.assertEqual(last[0], 13600)
+        self.assertIn("00:00:13,800", timing.srt(track))
 
     def test_excess_overrun_does_not_silently_pass(self):
         self.inputs["scene_01", "divide", "setup"] = ("audio/setup.wav", 6500)
@@ -72,12 +73,12 @@ class TimingTests(unittest.TestCase):
             path = Path(tmp) / "track.wav"
             timeline = timing.retime(self.plan, self.inputs)
             with patch.object(build, "pcm", return_value=b"\x12\x34"*48):
-                build.write_audio(Path(tmp), path, timeline, 20000)
+                build.write_audio(Path(tmp), path, timeline, 21300)
             with wave.open(str(path), "rb") as audio:
-                self.assertEqual(audio.getnframes(), 20*48000)
+                self.assertEqual(audio.getnframes(), 21300*48)
                 audio.setpos(7*48000)
-                self.assertFalse(any(audio.readframes(5*48000)))
-                audio.setpos(12200*48)
+                self.assertFalse(any(audio.readframes(6300*48)))
+                audio.setpos(13500*48)
                 self.assertEqual(audio.readframes(1), b"\x12\x34")
 
 
@@ -236,7 +237,7 @@ class EncodingTests(unittest.TestCase):
                         self.assertEqual(level(samples, 9000) > 200, music)
                     if music:
                         before = level(samples, 9000)
-                        self.assertAlmostEqual(level(samples, 19950), before, delta=before * 0.25)
+                        self.assertAlmostEqual(level(samples, 21250), before, delta=before * 0.25)
                         source = base if narration else base / "silent"
                         self.assertEqual((base / name / "subtitles.srt").read_bytes(),
                                          (source / "subtitles.srt").read_bytes())
@@ -248,13 +249,13 @@ class EncodingTests(unittest.TestCase):
             self.assertIsNone(vp.read_json(base / "silent/verify.json")["audio"])
             self.assertEqual([c.args[1] for c in covers.call_args_list], [base, base])
 
-            # 全量预览用长于成片的立体声音乐，仍应保持 20 秒。
+            # 全量预览用长于成片的立体声音乐，20 秒内容与 1.3 秒幕间转场均保留。
             music_path.unlink()
             build.ff("-f", "lavfi", "-i", "sine=duration=22", "-ac", "2", build.MUSIC_DIR / "long.wav")
             invoke("build", "--preview", "--music", "--no-cover")
             self.assertEqual(covers.call_count, 2)
             preview = vp.read_json(folder / "previews/narration-music/verify.json")
-            self.assertAlmostEqual(preview["audio_duration_ms"], 20000, delta=50)
+            self.assertAlmostEqual(preview["audio_duration_ms"], 21300, delta=50)
 
     def test_silent_build_keeps_captions_and_isolates_both_sizes(self):
         # 用短色块代替 ManimGX，实际执行命令行、字幕烧录、编码和解码校验。
@@ -333,12 +334,16 @@ class EncodingTests(unittest.TestCase):
             size = (160, 90, 30)
             target = out / "silent.mp4"
             build.compose(out, track, False, size, target)
-            report = build.check_video(target, size, 2000, final=True, audio=False)
-            self.assertEqual(report["frames"], 60)
+            report = build.check_video(target, size, 3300, final=True, audio=False)
+            self.assertEqual(report["frames"], 99)
             self.assertIsNone(report["audio"])
             frames = build.ff("-i", target, "-vf", "scale=1:1", "-pix_fmt", "rgb24", "-f", "rawvideo", "-")
             self.assertGreater(frames[29*3], 200)
-            self.assertGreater(frames[30*3+2], 200)
+            # 30 fps 下，30–59 帧保留红色，60–68 帧淡化，69 帧开始第二幕。
+            self.assertGreater(frames[59*3], 200)
+            self.assertGreater(frames[64*3], 50)
+            self.assertGreater(frames[64*3+2], 50)
+            self.assertGreater(frames[69*3+2], 200)
             (folder / "scenes").mkdir()
             (folder / "scenes/first.py").write_text("# changed")
             docs = ({"style": "light", "renderer": "manimgx"}, {"scenes": [{"id": "first"}]})

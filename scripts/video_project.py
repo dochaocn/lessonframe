@@ -10,6 +10,11 @@ from pathlib import Path
 
 from jsonschema import Draft202012Validator
 
+if __package__:
+    from . import component_reuse
+else:
+    import component_reuse
+
 ROOT = Path(__file__).resolve().parents[1]
 TEMPLATE = ROOT / "templates/video-project"
 FILES = ("project", "storyboard", "timeline")
@@ -173,6 +178,8 @@ def main():
     try:
         folder = init_project(args.project_id) if args.command == "init" else args.folder
         project, board, timeline, total = validate(folder)
+        for note in component_reuse.notices(ROOT, folder.name, board):
+            print(f"组件提示 · {note} · 见 CANDIDATES.md")
         if args.command != "check":
             export(folder, project, board, timeline, total)
         print(f"校验通过 · {folder} · {len(board['scenes'])} 幕 · {total} ms · {timeline['timing']}")

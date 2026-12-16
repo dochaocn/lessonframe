@@ -14,7 +14,7 @@
 
 **查看样片与复核记录**　[浅色横屏 · 分数比较 20 秒](projects/fractions/review.md) · [深色竖屏 · 称重法求浮力 26 秒](projects/buoyancy-scale/review.md)
 
-**制作与复用**　[公共组件与主题](docs/components.md) · [预测与解释模板](templates/predict-explain.md) · [本地制作与局部重渲染](docs/production.md)
+**制作与复用**　[可视化组件目录](COMPONENTS.md) · [候选与复核](CANDIDATES.md) · [评分规则](docs/component-reuse.md) · [公共组件与主题](docs/components.md) · [预测与解释模板](templates/predict-explain.md) · [本地制作与局部重渲染](docs/production.md)
 
 **[独立封面](docs/production.md#制作独立封面)**　完整制作默认另存 `output/cover.png`，不改变视频时长。只生成[卫星课封面](projects/satellite-orbit/review.md#独立封面)可运行 `uv run scripts/video_build.py cover projects/satellite-orbit`。
 

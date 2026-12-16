@@ -1,11 +1,11 @@
-import math
 import random
 from pathlib import Path
 
 import manimgx as m
-import numpy as np
+from components.black_hole import cyl, disk, orbit, path_piece
+from components.drawing import p
 from components.classroom import watermark
-from paths import bezier, disk_project, gain
+from paths import bezier
 
 BG = "#070D1C"
 WHITE = "#F0F5FF"
@@ -15,10 +15,6 @@ GOLD = "#FFCB69"
 ORANGE = "#FF8438"
 FONT = "PingFang SC"
 ASSET = Path(__file__).resolve().parents[1] / "assets"
-
-
-def p(x, y):
-    return np.array([x, y, 0.0])
 
 
 def tx(s, x, y, size=28, c=WHITE):
@@ -39,51 +35,8 @@ def dot(x, y, c=GOLD, r=0.057):
     return m.Dot(p(x, y), radius=r, color=c)
 
 
-def cyl(x, y, r=1.03, boundary=CYAN):
-    return m.Circle(
-        radius=r, color=boundary, stroke_width=2.6, fill_color="#030509", fill_opacity=1
-    ).move_to(p(x, y))
-
-
 def photo(w, x, y):
     return m.ImageMobject(str(ASSET / "m87.jpg")).scale_to_fit_width(w).move_to(p(x, y))
-
-
-def orbit(x, y, r, tilt, start, end, c, w, offset=0):
-    o = m.VMobject(color=c, stroke_width=w)
-    o.set_points_as_corners(
-        [
-            p(x + q[0], y + q[1] + offset)
-            for a in np.linspace(start, end, 55)
-            for q in [disk_project(r, a, tilt)]
-        ]
-    )
-    return o
-
-
-def disk(tilt=0.34, asym=False):
-    back = m.VGroup()
-    front = m.VGroup()
-    for k in range(13):
-        r = 1.3 + 0.109 * k
-        color = ["#FFC776", "#F59848", "#E97736", "#C45424", "#963918"][min(k // 3, 4)]
-        if asym:
-            for i in range(24):
-                a = i * math.tau / 24
-                v = min(1, 0.16 + 0.34 * gain(a))
-                col = "#%02x%02x%02x" % (int(255 * v), int(156 * v), int(68 * v))
-                (back if i < 12 else front).add(
-                    orbit(0, 0, r, tilt, a, a + math.tau / 24, col, 2.8)
-                )
-        else:
-            back.add(orbit(0, 0, r, tilt, 0, math.pi, color, 2.2))
-            front.add(orbit(0, 0, r, tilt, math.pi, math.tau, color, 2.2))
-    return m.VGroup(back, cyl(0, 0, 0.93, "#563A39"), front)
-
-
-def path_piece(path, t, c=GOLD):
-    q = path.point_from_proportion(t)
-    return m.Dot(q, color=c, radius=0.07)
 
 
 class Base(m.Scene):

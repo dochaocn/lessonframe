@@ -1,0 +1,65 @@
+[
+  {
+    "id": "bezier", "name": "贝塞尔曲线采样", "origin": "black-hole-video",
+    "source": "components/curves.py#bezier",
+    "scores": {"independence": 2, "scope": 2, "parameters": 2, "cost": 1},
+    "topics": ["space-029", "life-016"],
+    "reason": "按任意控制点采样，可画多条示意光路或植物弯曲轮廓。保留控制点与采样数，不代替物理计算。"
+  },
+  {
+    "id": "parametric", "name": "参数曲线", "origin": "station-reboost",
+    "source": "components/curves.py#parametric",
+    "scores": {"independence": 2, "scope": 2, "parameters": 2, "cost": 0},
+    "topics": ["space-009", "physics-003"],
+    "reason": "输入位置函数即可画地月绕转或平抛路径。颜色、线宽和采样数可调，函数本身很短。"
+  },
+  {
+    "id": "dashed-path", "name": "虚线参照轨迹", "origin": "station-reboost",
+    "source": "components/curves.py#dashed_path",
+    "scores": {"independence": 2, "scope": 2, "parameters": 2, "cost": 0},
+    "topics": ["space-008", "physics-007"],
+    "reason": "可标示原轨道或虚像反向延长线。与参数曲线共用坐标函数，可调整虚线密度和间隔。"
+  },
+  {
+    "id": "height-axes", "name": "时间与高度坐标轴", "origin": "station-reboost",
+    "source": "projects/station-reboost/scenes/art.py#axes",
+    "scores": {"independence": 1, "scope": 2, "parameters": 1, "cost": 0},
+    "topics": ["body-015", "space-028"],
+    "reason": "心率、星光亮度都可按时间作图。位置可调，纵轴仍固定为平均高度，复用前需开放轴名与单位。"
+  },
+  {
+    "id": "gravity-grid", "name": "引力形变网格", "origin": "black-hole-video",
+    "source": "projects/black-hole-video/scenes/scene_04.py#grid",
+    "scores": {"independence": 1, "scope": 1, "parameters": 1, "cost": 2},
+    "topics": ["space-029"],
+    "reason": "可辅助说明引力透镜。形变幅度可调，中心与网格范围固定，需检查遮挡并标明教学比喻。"
+  },
+  {
+    "id": "deck", "name": "人物脚下的支撑面", "origin": "orbital-weightlessness",
+    "source": "projects/orbital-weightlessness/scenes/scene_04.py#deck",
+    "scores": {"independence": 1, "scope": 1, "parameters": 1, "cost": 1},
+    "topics": ["daily-017"],
+    "reason": "可演示站立乘客与车厢的接触。只接受横坐标，需把接触高度、宽度与脚底对齐方式拆开。"
+  },
+  {
+    "id": "beacon", "name": "轨道位置光标", "origin": "station-reboost",
+    "source": "projects/station-reboost/scenes/art.py#beacon",
+    "scores": {"independence": 1, "scope": 2, "parameters": 1, "cost": 0},
+    "topics": ["space-006", "digital-008"],
+    "reason": "可跟踪地面参照点或采样点。仅三层圆形，依赖本课图元和固定尺寸，先确认点径与轨迹线宽的关系。"
+  },
+  {
+    "id": "ray-frame", "name": "黑洞光源与观察者示意框", "origin": "black-hole-video",
+    "source": "projects/black-hole-video/scenes/scene_05.py#frame_ray",
+    "scores": {"independence": 1, "scope": 1, "parameters": 1, "cost": 1},
+    "topics": ["space-029"],
+    "reason": "可用于另一种引力透镜构图。仍绑定黑洞图标和两端标注，需允许替换中间天体及观察者。"
+  },
+  {
+    "id": "altitude-delta", "name": "抬轨前后高度差文案", "origin": "station-reboost",
+    "source": "projects/station-reboost/scenes/art.py#delta",
+    "scores": {"independence": 0, "scope": 0, "parameters": 0, "cost": 0},
+    "topics": [],
+    "reason": "直接读取本课抬轨前后的两个字段并输出固定精度的公里数。保留在本课，作为低分判例。"
+  }
+]

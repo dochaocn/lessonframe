@@ -24,6 +24,29 @@
         "练习读题后保留 5000 ms 再给出答案和依据。",
         "所有解说都有对应的字幕，未配音的时间轴标为 estimated。"
       ]
+    },
+    {
+      "id": 3,
+      "prompt": "为初中生设计一段 20 秒的无旁白横屏动画，展示卫星从地球上方沿圆轨道运动四分之一圈。使用和太空篇卫星课相同的地球与卫星。只要分镜方案，工程名 orbit-quarter。",
+      "expected_output": "方案明确复用可视化目录的地球、远景卫星和圆弧，说明起点、方向和终点。仅导出方案。",
+      "files": [],
+      "assertions": [
+        "检查 COMPONENTS.md、components/astronomy.py 和卫星课实例后选择组件。",
+        "分镜 assets 包含 components.astronomy.earth、components.astronomy.satellite 与 components.astronomy.circle_arc。",
+        "按正上方起步、顺时针移动到右侧设计路径，地心和轨道半径固定。",
+        "未复制旧课源码、未将图例 PNG 用作动画、未改动旧课或渲染成片。"
+      ]
+    },
+    {
+      "id": 4,
+      "prompt": "只读评估一门新课能否复用抬轨课的时间与高度坐标轴，改成随时间变化的心率曲线。给出判断依据，不改文件。",
+      "expected_output": "检索候选、审阅源码和关联选题，分开说明复用前需改造的部分及跨课复核步骤。",
+      "files": [],
+      "assertions": [
+        "查找 height-axes 登记和 axes 实现，识别平均高度标签与本课依赖。",
+        "按照当前登记列出五项分值，说明未来需求只计算已确认适用且尚未成片的其他选题。",
+        "说明新工程需要 candidate:height-axes 后会触发复核，不直接跨工程导入或擅自改库。"
+      ]
     }
   ]
 }

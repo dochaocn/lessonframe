@@ -4,43 +4,9 @@ import random
 
 import manimgx as m
 
+from components.astronomy import detailed_satellite as satellite
 from components.cover import CourseCover, THEME, heading
 from scenes.visuals import earth, ring, dot, line, p
-
-
-def satellite():
-    # 局部横轴沿轨道切线，天线朝地心。
-    obj = m.VGroup()
-
-    def plate(x, y, width, height, color):
-        obj.add(m.Rectangle(width=width, height=height, stroke_width=0,
-                            fill_color=color, fill_opacity=1).move_to(p(x, y)))
-
-    plate(0, 0, 1.68, .13, "#AAC5E5")
-    for side in [-1, 1]:
-        x = 1.38 * side
-        plate(x, 0, 1.46, .86, "#CAE9FF")
-        for i in range(6):
-            for j in range(3):
-                plate(x + (i-2.5)*.232, (j-1)*.263, .21, .24,
-                      ["#18438E", "#225FB6", "#3880DF"][(i+j)//3])
-        plate(x, -.44, 1.46, .055, "#638EB8")
-    plate(0, .04, .94, .89, "#F8B742")
-    plate(0, .18, .94, .55, "#FFDB70")
-    plate(0, -.34, .94, .16, "#E68732")
-    for x in [-.42, .42]:
-        plate(x, .02, .075, .92, THEME.ink)
-    for x in [-.15, 0, .15]:
-        plate(x, .17, .07, .22, "#714326")
-    plate(0, .54, .53, .13, "#A2C5DF")
-    plate(0, .66, .38, .12, THEME.ink)
-    plate(0, -.52, .17, .24, "#B2C7DD")
-    for x in [-.52, .52]:
-        obj.add(line((x, -.87), (0, -1.24), "#D0E5F9", 2))
-    obj.add(m.Arc(radius=.58, start_angle=0, angle=math.pi, arc_center=p(0, -.94),
-                  fill_color="#F5F9FF", fill_opacity=1, stroke_width=0).stretch(.58, 1,
-                  about_point=p(0, -.94)), dot(0, -1.24, THEME.accent, .09))
-    return obj
 
 
 def sky():

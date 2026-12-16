@@ -1,6 +1,8 @@
 # 《十万个为什么》Codex 使用手册
 
-[项目首页](../README.md) · [系列总目录](../series/hundred-thousand-whys/README.md) · [太空篇排期](../series/hundred-thousand-whys/space/README.md) · [全部视频](../VIDEOS.md)
+[项目首页](../README.md) · [系列总目录](../series/hundred-thousand-whys/README.md) · [太空篇排期](../series/hundred-thousand-whys/space/README.md) · [全部视频](../VIDEOS.md) · [可视化组件目录](../COMPONENTS.md)
+
+制作时 Skill 会先查公共组件和[候选目录](../CANDIDATES.md)，按[五项评分](component-reuse.md)决定是否提取。想指定某款造型，直接在需求中写“沿用轮廓版地球，卫星远景用简图，封面用特写版”即可。
 
 在 Codex 中打开项目根目录，也就是同时包含 `AGENTS.md`、`scripts/` 和 `projects/` 的文件夹。文件夹可以放在任意位置，名称也可以更改。
 

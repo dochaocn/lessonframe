@@ -1,6 +1,6 @@
 # 本地配音、渲染与合成
 
-[返回进度](../README.md) · [V0.3 公共组件与主题](components.md) · [工程协议](video-project.md) · [两幕样片工程](../projects/fractions/) · [制作脚本](../scripts/video_build.py)
+[返回进度](../README.md) · [可视化组件目录](../COMPONENTS.md) · [公共组件与主题](components.md) · [工程协议](video-project.md) · [两幕样片工程](../projects/fractions/) · [制作脚本](../scripts/video_build.py)
 
 ## 打开视频目录
 
