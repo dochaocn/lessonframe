@@ -22,6 +22,32 @@ uv run scripts/video_build.py verify projects/fractions
 - 默认使用 macOS `say` 的 Tingting。使用 `say -v '?'` 查看语音，给 `voice` 或 `build` 加 `--voice Tingting` 和可选的 `--rate 180` 设置语速。命令行语速优先于各幕 `parameters.say_rate`（正整数），均未指定时跟随系统。中文以外的课程按语言选择合适语音。若旁白已有工程内的 `audio_path`，优先读取该录音，不合成替代品。
 - `doctor` 检查完整的本地合成环境。默认用脚本依赖所带 FFmpeg 和 FFprobe。也可分别通过环境变量 `FFMPEG`、`FFPROBE` 指向本机可执行文件，需支持 libx264、AAC、subtitles 滤镜及中文字体。
 
+## 组合旁白和背景音乐
+
+把一首音频放进工作空间根目录的 [music/](../music/)，文件名不限。所有课程打开 `--music` 时都用这首曲子。支持 MP3、WAV、M4A、AAC、FLAC、OGG、Opus 和 AIFF。只读取目录第一层的非隐藏文件。文件缺失或有多首时会提示处理，关闭音乐时无需提供文件。曲目保留在本机，不进入 Git。
+
+旁白默认开启，按分镜实际内容制作，背景音乐默认关闭。四种组合均保留已有字幕。以下命令以含旁白的分数课为例。
+
+| 声音 | 追加到 `uv run scripts/video_build.py build projects/fractions` 的参数 | 正式成片目录 |
+| --- | --- | --- |
+| 无声 | `--no-narration --no-music` 或 `--silent` | `output/silent/` |
+| 仅音乐 | `--no-narration --music` | `output/music-only/` |
+| 仅旁白 | `--narration --no-music` 或省略参数 | `output/` |
+| 旁白与音乐 | `--narration --music` 或 `--music` | `output/narration-music/` |
+
+加 `--preview` 时把表中的 `output/` 换成 `previews/`。分镜本来没有旁白时，`--narration` 不会新增解说，开启音乐的成片仍存入 `music-only/`。`--silent` 表示完全无声，不能搭配 `--music`。
+
+配乐从片头开始，短曲循环，长曲裁至全片时长。保留原曲的音量变化，不额外添加淡入淡出。含旁白时音乐音量倍率默认 0.15，仅音乐时默认 0.35。`build` 和 `compose` 可用 `--music-volume` 调整，取值大于 0 且不超过 1。倍率作用于原曲，换曲后需试听旁白与配乐的相对音量。
+
+音乐只在合成时加入。分步制作时保持旁白开关一致，打开旁白从常规目录读取制作时间轴和画面，关闭旁白从 `silent/` 读取。若已有对应的有效分幕片段，只改音乐或音量可直接执行以下命令，无需重做配音或渲染场景。
+
+```sh
+uv run scripts/video_build.py compose projects/fractions --music --music-volume 0.12
+uv run scripts/video_build.py verify projects/fractions --music
+```
+
+音乐版目录单独保存 MP4、SRT 和 `verify.json`，保留原来的无配乐成片。验证报告中的 `narration`、`music` 表示制作选项与实际旁白有无，音轨检查核对合成后的 AAC 和时长。两种声音混在同一条音轨里，仍需试听内容。
+
 ## 制作无声视频
 
 没有旁白的课程可以直接构建。已有旁白的课程加 `--silent` 可另存无声版。工具按工程根目录的 `timeline.json` 渲染并烧录已有字幕，跳过语音合成和混音。MP4 不含音轨，独立 SRT 与视频放在同一目录。字幕时间跟随源时间轴，可能与配音测时后的版本不同。
@@ -75,11 +101,11 @@ uv run scripts/video_build.py compose projects/fractions
 
 | 文件 | 内容 |
 | --- | --- |
-| `<项目名>.mp4` | H.264 成片，字幕已烧入画面，有旁白时含 AAC 音轨 |
+| `<项目名>.mp4` | H.264 成片，字幕已烧入画面，有旁白或音乐时含 AAC 音轨 |
 | `scenes/<幕 ID>.mp4` | 供合成的独立画面，旁白和字幕在最后合入 |
 | `scenes/*.storyboard*.png` | ManimGX 自动导出的分镜检查图 |
 | `timeline.json`、`subtitles.srt` | 本轮制作时间轴与独立字幕，播放成片时无需重复加载 |
-| `narration.wav` | 含间隔与停顿的全片配音，仅有声制作生成 |
+| `narration.wav` | 含间隔与停顿的全片配音，仅有旁白时生成，不含音乐 |
 | `plan.json`、`scenes/*.json` | 制作输入与分段校验信息 |
 | `verify.json` | 媒体参数、解码检查结果与计划时长 |
 

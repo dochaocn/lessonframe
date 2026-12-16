@@ -155,6 +155,8 @@ def init_project(project_id):
         check_schema(name, data)
     folder = ROOT / "projects" / project_id
     shutil.copytree(TEMPLATE, folder)
+    for directory in ("assets", "audio", "scenes", "previews", "output"):
+        (folder / directory).mkdir(exist_ok=True)
     for name, data in zip(FILES, docs):
         text = json.dumps(data, ensure_ascii=False, indent=2)
         (folder / f"{name}.json").write_text(text + "\n", encoding="utf-8")

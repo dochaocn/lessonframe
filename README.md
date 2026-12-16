@@ -10,6 +10,8 @@
 
 **制作与复用**　[公共组件与主题](docs/components.md) · [预测与解释模板](templates/predict-explain.md) · [本地制作与局部重渲染](docs/production.md)
 
+**[旁白和背景音乐](docs/production.md#组合旁白和背景音乐)**　把一首音频放入 [music/](music/)。制作时加 `--music` 给旁白配乐，加 `--no-narration --music` 只保留音乐和字幕。默认按原分镜配音、不加音乐，`--silent` 输出无声版。
+
 在本机运行 `uv run scripts/video_build.py build projects/fractions` 可重建 `projects/fractions/output/fractions.mp4`。将命令中的工程路径换成 `projects/buoyancy-scale` 可重建竖屏样片。媒体输出不纳入 Git。
 
 [黑洞科普课](projects/black-hole-video/README.md)已接入统一制作流程。七幕共 195 秒，支持 macOS 系统配音和 Piper 华妍。运行 `uv run scripts/video_build.py build projects/black-hole-video --silent` 可另存 1080p60 无声字幕版到 `projects/black-hole-video/output/silent/`。参见[分镜](projects/black-hole-video/storyboard.md)和[实测记录](projects/black-hole-video/review.md)。

@@ -34,6 +34,20 @@ class ProjectTests(unittest.TestCase):
         for path, content in expected.items():
             self.assertEqual(content, path.read_bytes())
 
+    def test_init_creates_directories_without_placeholders(self):
+        # 模拟 Git 检出后模板中没有空目录的情况。
+        template = self.folder.parent / "template"
+        template.mkdir()
+        for path in vp.TEMPLATE.iterdir():
+            if path.is_file():
+                shutil.copyfile(path, template / path.name)
+        with patch.object(vp, "ROOT", self.folder.parent), patch.object(vp, "TEMPLATE", template):
+            shutil.copytree(Path("schemas"), vp.ROOT / "schemas")
+            dest = vp.init_project("my-lesson")
+            for name in ("assets", "audio", "scenes", "previews", "output"):
+                self.assertTrue((dest / name).is_dir(), name)
+            self.assertFalse(any(dest.rglob(".gitkeep")))
+
     def test_init_does_not_replace_existing_project(self):
         with patch.object(vp, "ROOT", self.folder.parent):
             shutil.copytree(Path("schemas"), vp.ROOT / "schemas")
@@ -77,6 +91,7 @@ class ProjectTests(unittest.TestCase):
                 for voice in shot["speech"]:
                     voice["audio_path"] = "audio/" + voice["narration_id"] + ".wav"
         self.invalid("找不到配音")
+        (self.folder / "audio").mkdir(exist_ok=True)
         for name in ("setup", "ask", "explain"):
             (self.folder / "audio" / f"{name}.wav").touch()
         self.shot["duration_ms"] += 500

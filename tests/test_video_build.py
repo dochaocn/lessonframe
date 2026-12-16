@@ -2,6 +2,7 @@ import copy
 import tempfile
 import unittest
 import wave
+from array import array
 from pathlib import Path
 from unittest.mock import Mock, patch
 
@@ -110,6 +111,102 @@ class SpeechTests(unittest.TestCase):
 
 
 class EncodingTests(unittest.TestCase):
+    def test_music_requires_one_local_track(self):
+        with tempfile.TemporaryDirectory() as tmp, patch.object(build, "MUSIC_DIR", Path(tmp)):
+            (Path(tmp) / ".hidden.mp3").touch()
+            with self.assertRaisesRegex(ValueError, "放入"):
+                build.default_music()
+            for name in ("a.WAV", "b.mp3"):
+                (Path(tmp) / name).touch()
+            with self.assertRaisesRegex(ValueError, "只保留一首"):
+                build.default_music()
+
+    def test_music_flags_and_volume_validation(self):
+        for flags in (["--music", "--silent"], ["--narration", "--silent"], ["--music-volume", "0.2"],
+                      ["--music", "--music-volume", "nan"], ["--music", "--music-volume", "2"]):
+            with self.subTest(flags=flags), patch("sys.argv", ["video_build.py", "build", ".", *flags]), \
+                    patch("sys.stderr"), self.assertRaises(SystemExit) as error:
+                build.main()
+            self.assertEqual(error.exception.code, 2)
+
+    def test_four_audio_modes_and_recompose(self):
+        try:
+            build.binary("ffmpeg")
+            build.binary("ffprobe")
+        except ValueError as exc:
+            self.skipTest(str(exc))
+
+        def render_clips(folder, out, docs, timeline, size, compose_only=False):
+            if compose_only:
+                return
+            clips = out / "scenes"
+            clips.mkdir()
+            for scene in timeline["scenes"]:
+                length = build.duration(scene) / 1000
+                build.ff("-f", "lavfi", "-i", f"color=black:s=160x90:r={size[2]}:d={length}",
+                         "-c:v", "libx264", clips / f"{scene['scene_id']}.mp4")
+
+        def invoke(command, *flags):
+            with patch("sys.argv", ["video_build.py", command, str(folder), *flags]):
+                build.main()
+
+        def level(samples, ms):
+            return max(map(abs, samples[ms*48:(ms+50)*48]))
+
+        with tempfile.TemporaryDirectory() as tmp, patch.object(build, "render", render_clips), \
+                patch.object(build, "MUSIC_DIR", Path(tmp) / "music"):
+            folder = Path(tmp).resolve()
+            build.MUSIC_DIR.mkdir()
+            (folder / "audio").mkdir()
+            # 旁白仅占每句开头 1 秒，配乐需循环才能覆盖第 9 秒的思考停顿。
+            music_path = build.MUSIC_DIR / "测试 配乐.MP3"
+            for path, tone in [(folder / "audio/test.wav", "440:duration=1"),
+                               (music_path, "880:duration=0.25")]:
+                build.ff("-f", "lavfi", "-i", f"sine=frequency={tone}", "-ar", "48000", path)
+            project, board, timeline, _ = vp.validate(vp.TEMPLATE)
+            project["video"].update(width=160, height=90, fps=10)
+            for _, _, shot in timing.shots(timeline):
+                for line in shot["speech"]:
+                    line["audio_path"] = "audio/test.wav"
+            for name, data in zip(vp.FILES, (project, board, timeline)):
+                build.save_json(folder / f"{name}.json", data)
+
+            base = folder / "output"
+            for narration, music, name in [(True, False, ""), (False, False, "silent"),
+                                           (True, True, "narration-music"), (False, True, "music-only")]:
+                flags = ["--narration" if narration else "--no-narration",
+                         "--music" if music else "--no-music"]
+                with self.subTest(flags=flags):
+                    invoke("build" if not music else "compose", *flags)
+                    invoke("verify", *flags)
+                    report = vp.read_json(base / name / "verify.json")
+                    self.assertEqual((report["narration"], report["music"]), (narration, music))
+                    self.assertEqual(report["audio"], "aac" if narration or music else None)
+                    movie = base / name / "video-project.mp4"
+                    if narration or music:
+                        samples = array("h", build.pcm(movie))
+                        self.assertEqual(level(samples, 500) > 2500, narration)
+                        self.assertEqual(level(samples, 9000) > 200, music)
+                    if music:
+                        before = level(samples, 9000)
+                        self.assertAlmostEqual(level(samples, 19950), before, delta=before * 0.25)
+                        source = base if narration else base / "silent"
+                        self.assertEqual((base / name / "subtitles.srt").read_bytes(),
+                                         (source / "subtitles.srt").read_bytes())
+                        if not narration:
+                            self.assertAlmostEqual(level(samples, 0), before, delta=before * 0.25)
+                            invoke("compose", *flags, "--music-volume", "0.1")
+                            quieter = array("h", build.pcm(movie))
+                            self.assertLess(level(quieter, 9000), before / 2)
+            self.assertIsNone(vp.read_json(base / "silent/verify.json")["audio"])
+
+            # 全量预览用长于成片的立体声音乐，仍应保持 20 秒。
+            music_path.unlink()
+            build.ff("-f", "lavfi", "-i", "sine=duration=22", "-ac", "2", build.MUSIC_DIR / "long.wav")
+            invoke("build", "--preview", "--music")
+            preview = vp.read_json(folder / "previews/narration-music/verify.json")
+            self.assertAlmostEqual(preview["audio_duration_ms"], 20000, delta=50)
+
     def test_silent_build_keeps_captions_and_isolates_both_sizes(self):
         # 用短色块代替 ManimGX，实际执行命令行、字幕烧录、编码和解码校验。
         try:

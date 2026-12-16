@@ -26,6 +26,8 @@ else:
 from styles.classroom import layout_for, theme_for
 
 RATE = 48000
+MUSIC_DIR = vp.ROOT / "music"
+MUSIC_FORMATS = {".mp3", ".wav", ".m4a", ".aac", ".flac", ".ogg", ".opus", ".aiff"}
 
 
 def binary(name):
@@ -61,6 +63,19 @@ def ff(*args):
 def streams(path):
     return json.loads(run([binary("ffprobe"), "-v", "error", "-show_streams",
                            "-of", "json", path]))["streams"]
+
+
+def default_music():
+    files = [p for p in MUSIC_DIR.glob("*") if not p.name.startswith(".")
+             and p.suffix.lower() in MUSIC_FORMATS and p.is_file()]
+    if not files:
+        raise ValueError(f"请将一首背景音乐（如 MP3、WAV、M4A）放入 {MUSIC_DIR}")
+    if len(files) > 1:
+        raise ValueError(f"{MUSIC_DIR} 中有多首背景音乐，请只保留一首")
+    path = files[0]
+    if not any(s["codec_type"] == "audio" for s in streams(path)):
+        raise ValueError(f"背景音乐没有音轨：{path}")
+    return path
 
 
 def doctor(voice):
@@ -178,7 +193,7 @@ def prepare(folder, out, docs, args):
     project, board, plan, total = docs
     recordings = {}
     piper = None
-    if not args.silent:
+    if args.narration:
         for scene, track in zip(board["scenes"], plan["scenes"]):
             for shot, item in zip(scene["shots"], track["shots"]):
                 for line, event in zip(shot["narration"], item["speech"]):
@@ -344,7 +359,7 @@ def render(folder, out, docs, timeline, size, select=None, compose_only=False):
             print(f"{sid} · {info['duration_ms']} ms · {clip}")
 
 
-def compose(out, timeline, audio, size, target, style="light"):
+def compose(out, timeline, audio, size, target, style="light", music=None, music_volume=None):
     args, filters = [], []
     offset = 0
     fps = size[2]
@@ -362,6 +377,20 @@ def compose(out, timeline, audio, size, target, style="light"):
     chain = "".join(f"[v{i}]" for i in range(count)) + f"concat=n={count}:v=1:a=0"
     if audio:
         args.extend(["-i", out / "narration.wav"])
+    sound = f"{count}:a:0" if audio else None
+    if music:
+        args.extend(["-i", music])
+        gain = music_volume if music_volume is not None else (0.15 if audio else 0.35)
+        # 循环已解码的采样，按全片时长裁剪，保留原曲的音量变化。
+        samples = offset * (RATE // 1000)
+        filters.append(
+            f"[{count + int(audio)}:a:0]aresample={RATE},aloop=loop=-1:size={samples},"
+            f"atrim=end_sample={samples},asetpts=N/SR/TB,aformat=channel_layouts=stereo,volume={gain}[bgm]")
+        if audio:
+            filters.append(f"[{sound}]pan=stereo|c0=c0|c1=c0[voice]")
+            filters.append("[voice][bgm]amix=inputs=2:duration=first:normalize=0,"
+                           "alimiter=limit=0.95:level=0:latency=1[mix]")
+        sound = "[mix]" if audio else "[bgm]"
     # 在输出目录内使用固定相对文件名，避免转义用户路径中的空格、冒号和引号。
     if timing.srt(timeline):
         layout = layout_for(*size[:2])
@@ -369,8 +398,8 @@ def compose(out, timeline, audio, size, target, style="light"):
         chain += f",subtitles=filename=subtitles.srt:force_style='{options}'"
     filters.append(chain + "[final]")
     args.extend(["-filter_complex", ";".join(filters), "-map", "[final]"])
-    if audio:
-        args.extend(["-map", f"{count}:a", "-c:a", "aac", "-b:a", "160k"])
+    if sound:
+        args.extend(["-map", sound, "-c:a", "aac", "-b:a", "160k"])
     run([binary("ffmpeg"), "-nostdin", "-v", "error", "-xerror", "-y", *args,
          "-c:v", "libx264", "-pix_fmt", "yuv420p", "-r", str(fps), "-preset", "veryfast",
          "-crf", "17", "-movflags", "+faststart", target], cwd=out)
@@ -383,9 +412,9 @@ def execute(args):
     docs = vp.validate(folder)
     project = docs[0]
     size = dimensions(project, args.preview)
-    out = folder / ("previews" if args.preview else "output")
-    if args.silent:
-        out = out / "silent"
+    base = folder / ("previews" if args.preview else "output")
+    out = base if args.narration else base / "silent"
+    music = default_music() if args.music and args.command in ("build", "compose") else None
     if args.command in ("voice", "build"):
         timeline, total, audio = prepare(folder, out, docs, args)
     else:
@@ -398,21 +427,28 @@ def execute(args):
         return
     if args.command == "render":
         return render(folder, out, docs, timeline, size, args.scene)
-    movie = out / f"{project['project_id']}.mp4"
+    # 音乐只影响合成。复用同一套时间轴、字幕与画面，单独保存音乐版。
+    destination = base / ("narration-music" if audio else "music-only") if args.music else out
+    movie = destination / f"{project['project_id']}.mp4"
+    has_sound = audio or args.music
     if args.command == "verify":
-        report = check_video(movie, size, total, True, audio)
+        report = check_video(movie, size, total, True, has_sound)
     else:
         render(folder, out, docs, timeline, size, compose_only=args.command == "compose")
         if (out / "subtitles.srt").read_text(encoding="utf-8") != timing.srt(timeline):
             raise ValueError("SRT 与时间轴不一致，请重新生成字幕")
         with tempfile.TemporaryDirectory(dir=out) as tmp:
             target = Path(tmp) / movie.name
-            compose(out, timeline, audio, size, target, project["style"])
-            report = check_video(target, size, total, True, audio)
+            compose(out, timeline, audio, size, target, project["style"], music, args.music_volume)
+            report = check_video(target, size, total, True, has_sound)
+            if music:
+                destination.mkdir(exist_ok=True)
+                shutil.copyfile(out / "subtitles.srt", destination / "subtitles.srt")
             target.replace(movie)
-    report.update(file=movie.name, scenes=len(timeline["scenes"]), timeline_ms=total,
+    report.update(file=movie.name, narration=audio, music=args.music,
+                  scenes=len(timeline["scenes"]), timeline_ms=total,
                   captions=sum(len(shot["captions"]) for _, _, shot in timing.shots(timeline)))
-    save_json(out / "verify.json", report)
+    save_json(destination / "verify.json", report)
     print(f"全片解码及规格检查通过 · {movie}\n{report}")
 
 
@@ -429,7 +465,13 @@ def main():
         if name != "doctor":
             p.add_argument("folder", type=Path)
             p.add_argument("--preview", action="store_true", help="短边最多 720 px，30 fps")
-            p.add_argument("--silent", action="store_true", help="使用源时间轴，保留字幕、跳过配音，输出到独立的 silent/ 目录")
+            p.add_argument("--narration", action=argparse.BooleanOptionalAction,
+                           help="按分镜配音（默认开启），关闭时沿用源时间轴与字幕")
+            p.add_argument("--music", action=argparse.BooleanOptionalAction, default=False,
+                           help="合成时加入 music/ 下唯一的背景音乐（默认关闭）")
+            p.add_argument("--silent", action="store_true", help="无声版，等同 --no-narration --no-music")
+        if name in ("build", "compose"):
+            p.add_argument("--music-volume", type=float, help="配乐音量倍率 (0, 1]，有旁白默认 0.15，纯音乐 0.35")
         if name in ("build", "voice", "doctor"):
             p.add_argument("--voice", default="Tingting")
         if name in ("build", "voice"):
@@ -439,9 +481,17 @@ def main():
         if name == "render":
             p.add_argument("--scene")
     args = parser.parse_args()
+    if args.command != "doctor":
+        if args.silent and (args.music or args.narration):
+            parser.error("--silent 不能开启音乐或旁白，纯音乐版请用 --no-narration --music")
+        if args.narration is None:
+            args.narration = not args.silent
+    if args.command in ("build", "compose") and args.music_volume is not None:
+        if not args.music or not 0 < args.music_volume <= 1:
+            parser.error("--music-volume 需与 --music 一起使用，且大于 0、不超过 1")
     if args.command in ("build", "voice"):
-        if args.model and (args.rate is not None or args.silent):
-            parser.error("--model 不能与 --rate 或 --silent 一起使用")
+        if args.model and (args.rate is not None or not args.narration):
+            parser.error("--model 不能与 --rate、--no-narration 或 --silent 一起使用")
         if not 0 < args.length_scale < float("inf") or (not args.model and args.length_scale != 1.0):
             parser.error("--length-scale 仅适用于 Piper 模型，须为有限正数")
     try:

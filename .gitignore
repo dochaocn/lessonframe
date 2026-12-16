@@ -6,8 +6,10 @@ __pycache__/
 *.py[cod]
 
 # 制作过程中的生成文件，保留工程配置、源代码和专用素材
-/projects/*/previews/*
-/projects/*/output/*
-!/projects/*/previews/.gitkeep
-!/projects/*/output/.gitkeep
+/projects/*/previews/
+/projects/*/output/
 /projects/*/audio/generated/
+
+# 全局默认配乐由本机提供
+/music/*
+!/music/.gitkeep

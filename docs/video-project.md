@@ -20,7 +20,7 @@ uv run scripts/video_project.py check projects/my-lesson
 uv run scripts/video_project.py export projects/my-lesson
 ```
 
-`init` 将示例复制到 `projects/my-lesson/`，同步设置三个 `project_id`，已有目录会拒绝覆盖。新工程保留数学样例供替换。把课程改成其他学科时，同步更新两份教学说明、工程配置、分镜和时间轴。
+`init` 将示例复制到 `projects/my-lesson/`，同步设置三个 `project_id`，已有目录会拒绝覆盖。初始化时自动创建 `assets/`、`audio/`、`scenes/`、`previews/` 和 `output/`，无需提交空目录占位文件。新工程保留数学样例供替换。把课程改成其他学科时，同步更新两份教学说明、工程配置、分镜和时间轴。
 
 `check` 不修改文件。失败时返回非零退出码，指出出错字段或场景。`export` 先校验，再刷新 `storyboard.md` 和 `narration.md`。它只覆盖带有工具生成标记的稿件。请把人工修改写回 JSON，独立笔记留在 `review.md`。
 
