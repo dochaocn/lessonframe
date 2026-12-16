@@ -1,0 +1,412 @@
+{
+  "$schema": "../../schemas/timeline.schema.json",
+  "version": "0.1.0",
+  "project_id": "ship-buoyancy",
+  "timing": "estimated",
+  "scenes": [
+    {
+      "scene_id": "scene_01",
+      "shots": [
+        {
+          "shot_id": "hook",
+          "duration_ms": 18000,
+          "speech": [],
+          "actions": [
+            {
+              "action_id": "open",
+              "start_ms": 400,
+              "duration_ms": 1500
+            },
+            {
+              "action_id": "compare",
+              "start_ms": 5200,
+              "duration_ms": 4400
+            },
+            {
+              "action_id": "ask",
+              "start_ms": 11600,
+              "duration_ms": 1000
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 550,
+              "duration_ms": 4000,
+              "text": "一小块铁会沉；载着货物的大轮船，却能浮在水上。"
+            },
+            {
+              "start_ms": 5300,
+              "duration_ms": 5300,
+              "text": "轮船也有钢制的船体。为什么更重的东西反而没沉？"
+            },
+            {
+              "start_ms": 11650,
+              "duration_ms": 5850,
+              "text": "要比较的不只是重量，还要看它排开了多少水。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_02",
+      "shots": [
+        {
+          "shot_id": "pressure",
+          "duration_ms": 26000,
+          "speech": [],
+          "actions": [
+            {
+              "action_id": "tank",
+              "start_ms": 500,
+              "duration_ms": 1300
+            },
+            {
+              "action_id": "sides",
+              "start_ms": 5400,
+              "duration_ms": 1300
+            },
+            {
+              "action_id": "vertical",
+              "start_ms": 10900,
+              "duration_ms": 2000
+            },
+            {
+              "action_id": "net",
+              "start_ms": 17800,
+              "duration_ms": 1800
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 700,
+              "duration_ms": 4100,
+              "text": "先把一个方块浸在静止的水里。水从各个方向挤压它。"
+            },
+            {
+              "start_ms": 5550,
+              "duration_ms": 4650,
+              "text": "左右同样深，水对两侧的推力大小相同，方向相反。"
+            },
+            {
+              "start_ms": 10950,
+              "duration_ms": 6000,
+              "text": "越深的地方，水压越大。方块底面的水把它向上推得更用力。"
+            },
+            {
+              "start_ms": 17900,
+              "duration_ms": 4050,
+              "text": "下面往上推得比上面往下推的更大，合起来就向上。"
+            },
+            {
+              "start_ms": 22250,
+              "duration_ms": 3250,
+              "text": "这个由水产生的向上合力，就是浮力。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_03",
+      "shots": [
+        {
+          "shot_id": "overflow",
+          "duration_ms": 28000,
+          "speech": [],
+          "actions": [
+            {
+              "action_id": "setup",
+              "start_ms": 450,
+              "duration_ms": 1000
+            },
+            {
+              "action_id": "dip",
+              "start_ms": 5700,
+              "duration_ms": 5200
+            },
+            {
+              "action_id": "measure",
+              "start_ms": 12200,
+              "duration_ms": 1500
+            },
+            {
+              "action_id": "law",
+              "start_ms": 19400,
+              "duration_ms": 1200
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 600,
+              "duration_ms": 4650,
+              "text": "把水加到溢水口，再用细线把物体慢慢放进去。"
+            },
+            {
+              "start_ms": 5750,
+              "duration_ms": 5950,
+              "text": "物体浸入的部分占了原来水的位置，等体积的水流出来。"
+            },
+            {
+              "start_ms": 12250,
+              "duration_ms": 4500,
+              "text": "这次收集到 0.50 升淡水，它的质量就是 0.50 千克。"
+            },
+            {
+              "start_ms": 17000,
+              "duration_ms": 3900,
+              "text": "这份水重约 5 牛，所以物体受到的浮力也是 5 牛。"
+            },
+            {
+              "start_ms": 21250,
+              "duration_ms": 5900,
+              "text": "阿基米德原理：浮力，等于物体排开的液体的重量。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_04",
+      "shots": [
+        {
+          "shot_id": "balance",
+          "duration_ms": 24000,
+          "speech": [],
+          "actions": [
+            {
+              "action_id": "panels",
+              "start_ms": 400,
+              "duration_ms": 1100
+            },
+            {
+              "action_id": "down",
+              "start_ms": 5300,
+              "duration_ms": 1200
+            },
+            {
+              "action_id": "up",
+              "start_ms": 10100,
+              "duration_ms": 1200
+            },
+            {
+              "action_id": "equal",
+              "start_ms": 15100,
+              "duration_ms": 1400
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 600,
+              "duration_ms": 4200,
+              "text": "水向上托，重力向下拉。光知道有浮力，还不能判断会不会沉。"
+            },
+            {
+              "start_ms": 5400,
+              "duration_ms": 4400,
+              "text": "浮力小于重力，合力向下；如果从静止开始，就会下沉。"
+            },
+            {
+              "start_ms": 10250,
+              "duration_ms": 4400,
+              "text": "浮力大于重力，合力向上；物体可以从水下上浮。"
+            },
+            {
+              "start_ms": 15200,
+              "duration_ms": 4350,
+              "text": "轮船静止漂浮时，浮力和重力一样大。"
+            },
+            {
+              "start_ms": 20000,
+              "duration_ms": 3550,
+              "text": "平衡不是没有力，而是这两个方向的力抵消了。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_05",
+      "shots": [
+        {
+          "shot_id": "equal_mass",
+          "duration_ms": 32000,
+          "speech": [],
+          "actions": [
+            {
+              "action_id": "same",
+              "start_ms": 400,
+              "duration_ms": 1200
+            },
+            {
+              "action_id": "solid",
+              "start_ms": 6000,
+              "duration_ms": 3000
+            },
+            {
+              "action_id": "hull",
+              "start_ms": 13300,
+              "duration_ms": 4400
+            },
+            {
+              "action_id": "key",
+              "start_ms": 24700,
+              "duration_ms": 1300
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 600,
+              "duration_ms": 4700,
+              "text": "现在比较同样重的两件东西：一块实心铁和一个空心铁壳。"
+            },
+            {
+              "start_ms": 5700,
+              "duration_ms": 3800,
+              "text": "它们的质量都是 1 千克，重力都约 10 牛。"
+            },
+            {
+              "start_ms": 9650,
+              "duration_ms": 4400,
+              "text": "铁块全部浸没，只排开约 0.127 升淡水，浮力约 1.27 牛。"
+            },
+            {
+              "start_ms": 14400,
+              "duration_ms": 4600,
+              "text": "空心船壳把水挡在外面。它只浸入一部分，就可以排开更多水。"
+            },
+            {
+              "start_ms": 19450,
+              "duration_ms": 4600,
+              "text": "当它排开 1.00 升淡水，浮力达到 10 牛，正好托住整艘小船。"
+            },
+            {
+              "start_ms": 25000,
+              "duration_ms": 6250,
+              "text": "不是铁变轻了，是空心船体能在水线以下占据更大的体积。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_06",
+      "shots": [
+        {
+          "shot_id": "tonnes",
+          "duration_ms": 27000,
+          "speech": [],
+          "actions": [
+            {
+              "action_id": "form",
+              "start_ms": 450,
+              "duration_ms": 1500
+            },
+            {
+              "action_id": "math",
+              "start_ms": 6400,
+              "duration_ms": 1700
+            },
+            {
+              "action_id": "cargo",
+              "start_ms": 13200,
+              "duration_ms": 4100
+            },
+            {
+              "action_id": "limit",
+              "start_ms": 20100,
+              "duration_ms": 1200
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 550,
+              "duration_ms": 4850,
+              "text": "这里的“一万吨”，指船、货物等加在一起的总质量。"
+            },
+            {
+              "start_ms": 5850,
+              "duration_ms": 5000,
+              "text": "静止漂浮时，船的总重等于排开的水重。排开的淡水也重一万吨。"
+            },
+            {
+              "start_ms": 11050,
+              "duration_ms": 3300,
+              "text": "淡水每立方米约重一吨，因此需要排开约一万立方米。"
+            },
+            {
+              "start_ms": 14600,
+              "duration_ms": 4900,
+              "text": "再加货，船变重，得沉得更深一些，排开更多水才能重新平衡。"
+            },
+            {
+              "start_ms": 20050,
+              "duration_ms": 5800,
+              "text": "但不能一直加。实际装载还要保留干舷、遵守载重线等安全要求。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_07",
+      "shots": [
+        {
+          "shot_id": "ask",
+          "duration_ms": 8000,
+          "speech": [],
+          "actions": [
+            {
+              "action_id": "question",
+              "start_ms": 250,
+              "duration_ms": 850
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 1200,
+              "duration_ms": 5800,
+              "text": "同一条船，没加减货。驶入密度更大的海水后，吃水深浅怎样变？"
+            }
+          ]
+        },
+        {
+          "shot_id": "think",
+          "duration_ms": 5000,
+          "speech": [],
+          "actions": [],
+          "captions": []
+        },
+        {
+          "shot_id": "answer",
+          "duration_ms": 12000,
+          "speech": [],
+          "actions": [
+            {
+              "action_id": "reveal",
+              "start_ms": 150,
+              "duration_ms": 1500
+            },
+            {
+              "action_id": "summary",
+              "start_ms": 6100,
+              "duration_ms": 1000
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 800,
+              "duration_ms": 4200,
+              "text": "吃水变浅。相同体积的海水更重，所以托住同一条船，需要排开的体积更小。"
+            },
+            {
+              "start_ms": 6200,
+              "duration_ms": 5400,
+              "text": "从浮力方向到船体形状，只抓住一句：船漂浮时，排开的水和船一样重。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

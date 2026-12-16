@@ -1,0 +1,338 @@
+{
+  "$schema": "../../schemas/timeline.schema.json",
+  "version": "0.1.0",
+  "project_id": "satellite-orbit",
+  "timing": "estimated",
+  "scenes": [
+    {
+      "scene_id": "scene_01",
+      "shots": [
+        {
+          "shot_id": "hook",
+          "duration_ms": 12000,
+          "speech": [],
+          "actions": [
+            {
+              "action_id": "enter",
+              "start_ms": 300,
+              "duration_ms": 1200
+            },
+            {
+              "action_id": "circle",
+              "start_ms": 3200,
+              "duration_ms": 5300
+            },
+            {
+              "action_id": "question",
+              "start_ms": 9000,
+              "duration_ms": 750
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 550,
+              "duration_ms": 3650,
+              "text": "卫星没有被绳子吊着，地球也一直在拉它。"
+            },
+            {
+              "start_ms": 4400,
+              "duration_ms": 3750,
+              "text": "奇怪的是：一圈又一圈，它都没有落到地面。"
+            },
+            {
+              "start_ms": 8400,
+              "duration_ms": 3400,
+              "text": "要解开这个问题，先看看它往哪儿飞。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_02",
+      "shots": [
+        {
+          "shot_id": "vectors",
+          "duration_ms": 18000,
+          "speech": [],
+          "actions": [
+            {
+              "action_id": "origin",
+              "start_ms": 400,
+              "duration_ms": 1000
+            },
+            {
+              "action_id": "straight",
+              "start_ms": 3800,
+              "duration_ms": 2100
+            },
+            {
+              "action_id": "gravity",
+              "start_ms": 7150,
+              "duration_ms": 900
+            },
+            {
+              "action_id": "bend",
+              "start_ms": 9200,
+              "duration_ms": 5300
+            },
+            {
+              "action_id": "labels",
+              "start_ms": 15300,
+              "duration_ms": 1000
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 500,
+              "duration_ms": 3100,
+              "text": "从上方这个点出发，卫星一开始向右飞。"
+            },
+            {
+              "start_ms": 3700,
+              "duration_ms": 3350,
+              "text": "如果没有引力，它会沿着灰色切线直飞。"
+            },
+            {
+              "start_ms": 7250,
+              "duration_ms": 3250,
+              "text": "但地球的引力，总是朝着地心。"
+            },
+            {
+              "start_ms": 10800,
+              "duration_ms": 3400,
+              "text": "引力让速度不断转向，轨迹就向内弯。"
+            },
+            {
+              "start_ms": 14700,
+              "duration_ms": 3000,
+              "text": "在圆轨道上，速度方向和引力方向垂直。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_03",
+      "shots": [
+        {
+          "shot_id": "paths",
+          "duration_ms": 20000,
+          "speech": [],
+          "actions": [
+            {
+              "action_id": "setup",
+              "start_ms": 250,
+              "duration_ms": 1000
+            },
+            {
+              "action_id": "slow",
+              "start_ms": 3700,
+              "duration_ms": 2300
+            },
+            {
+              "action_id": "mid",
+              "start_ms": 8000,
+              "duration_ms": 2600
+            },
+            {
+              "action_id": "circle",
+              "start_ms": 12200,
+              "duration_ms": 4000
+            },
+            {
+              "action_id": "sum",
+              "start_ms": 17100,
+              "duration_ms": 800
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 500,
+              "duration_ms": 3000,
+              "text": "做个思想实验：在同一高度，朝同一方向送出物体。"
+            },
+            {
+              "start_ms": 3800,
+              "duration_ms": 3600,
+              "text": "横向速度太小时，还没绕多远就碰到地面。"
+            },
+            {
+              "start_ms": 7700,
+              "duration_ms": 3800,
+              "text": "速度更大，可以飞得更远，但这个例子仍会碰地。"
+            },
+            {
+              "start_ms": 12300,
+              "duration_ms": 4300,
+              "text": "恰好达到这里的圆轨道速度，轨迹就绕地球闭合。"
+            },
+            {
+              "start_ms": 17150,
+              "duration_ms": 2700,
+              "text": "它不是没在落，而是一直落向地球、一直绕开地面。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_04",
+      "shots": [
+        {
+          "shot_id": "zoom",
+          "duration_ms": 20000,
+          "speech": [],
+          "actions": [
+            {
+              "action_id": "ruler",
+              "start_ms": 400,
+              "duration_ms": 1100
+            },
+            {
+              "action_id": "shift",
+              "start_ms": 4400,
+              "duration_ms": 3600
+            },
+            {
+              "action_id": "gap",
+              "start_ms": 9300,
+              "duration_ms": 1300
+            },
+            {
+              "action_id": "condition",
+              "start_ms": 14300,
+              "duration_ms": 1000
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 450,
+              "duration_ms": 3750,
+              "text": "拿离地约 400 公里的圆轨道举例。"
+            },
+            {
+              "start_ms": 4450,
+              "duration_ms": 4200,
+              "text": "一秒内，卫星沿轨道前进约 7.67 公里。"
+            },
+            {
+              "start_ms": 9100,
+              "duration_ms": 4200,
+              "text": "它偏离了无引力的直线约 4.35 米，离地高度没变。"
+            },
+            {
+              "start_ms": 13700,
+              "duration_ms": 3650,
+              "text": "图上把竖向偏离放大了，否则几乎看不见。"
+            },
+            {
+              "start_ms": 17600,
+              "duration_ms": 2300,
+              "text": "每一小段都向内拐，合起来就是绕行。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_05",
+      "shots": [
+        {
+          "shot_id": "drag",
+          "duration_ms": 13000,
+          "speech": [],
+          "actions": [
+            {
+              "action_id": "pairs",
+              "start_ms": 400,
+              "duration_ms": 1000
+            },
+            {
+              "action_id": "decay",
+              "start_ms": 4400,
+              "duration_ms": 3800
+            },
+            {
+              "action_id": "note",
+              "start_ms": 9400,
+              "duration_ms": 800
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 500,
+              "duration_ms": 3500,
+              "text": "理想真空里，卫星不必一直开着发动机。"
+            },
+            {
+              "start_ms": 4400,
+              "duration_ms": 4100,
+              "text": "但很低的轨道仍有稀薄大气，阻力会带走轨道能量。"
+            },
+            {
+              "start_ms": 8800,
+              "duration_ms": 3900,
+              "text": "轨道可能逐渐降低，最后再入大气层。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_06",
+      "shots": [
+        {
+          "shot_id": "ask",
+          "duration_ms": 6000,
+          "speech": [],
+          "actions": [
+            {
+              "action_id": "question",
+              "start_ms": 250,
+              "duration_ms": 750
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 1200,
+              "duration_ms": 4600,
+              "text": "假想横向速度瞬间变成零，只剩地球引力。"
+            }
+          ]
+        },
+        {
+          "shot_id": "think",
+          "duration_ms": 5000,
+          "speech": [],
+          "actions": [],
+          "captions": []
+        },
+        {
+          "shot_id": "answer",
+          "duration_ms": 6000,
+          "speech": [],
+          "actions": [
+            {
+              "action_id": "reveal",
+              "start_ms": 200,
+              "duration_ms": 1850
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 700,
+              "duration_ms": 2400,
+              "text": "没有横向速度，就会朝地心方向落下。"
+            },
+            {
+              "start_ms": 3300,
+              "duration_ms": 2500,
+              "text": "关掉发动机不会让原有的横向速度消失。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,323 @@
+{
+  "$schema": "../../schemas/timeline.schema.json",
+  "version": "0.1.0",
+  "project_id": "black-hole-time-dilation",
+  "timing": "estimated",
+  "scenes": [
+    {
+      "scene_id": "scene_01",
+      "shots": [
+        {
+          "shot_id": "setup",
+          "duration_ms": 12000,
+          "actions": [
+            {
+              "action_id": "hole",
+              "start_ms": 400,
+              "duration_ms": 1200
+            },
+            {
+              "action_id": "clocks",
+              "start_ms": 3100,
+              "duration_ms": 1000
+            },
+            {
+              "action_id": "prompt",
+              "start_ms": 7200,
+              "duration_ms": 800
+            }
+          ],
+          "speech": [],
+          "captions": [
+            {
+              "start_ms": 500,
+              "duration_ms": 3100,
+              "text": "把两只一样的钟，放在离黑洞不同的地方。"
+            },
+            {
+              "start_ms": 3800,
+              "duration_ms": 3500,
+              "text": "一只留在远方，另一只在黑洞外悬停。"
+            },
+            {
+              "start_ms": 7600,
+              "duration_ms": 4000,
+              "text": "远方过去 12 秒，近处的钟会走多久？"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_02",
+      "shots": [
+        {
+          "shot_id": "compare",
+          "duration_ms": 18000,
+          "actions": [
+            {
+              "action_id": "start",
+              "start_ms": 300,
+              "duration_ms": 1150
+            },
+            {
+              "action_id": "run",
+              "start_ms": 4000,
+              "duration_ms": 8000
+            },
+            {
+              "action_id": "result",
+              "start_ms": 12800,
+              "duration_ms": 800
+            }
+          ],
+          "speech": [],
+          "captions": [
+            {
+              "start_ms": 500,
+              "duration_ms": 3200,
+              "text": "先假定黑洞不旋转，两只钟都不绕行。"
+            },
+            {
+              "start_ms": 4100,
+              "duration_ms": 3300,
+              "text": "在同一段远方时间里，两只钟一起累积秒数。"
+            },
+            {
+              "start_ms": 7700,
+              "duration_ms": 3900,
+              "text": "在这个例子里，近处的钟只走了远处的一半。"
+            },
+            {
+              "start_ms": 12350,
+              "duration_ms": 2750,
+              "text": "远方 12 秒，近处 6 秒。"
+            },
+            {
+              "start_ms": 15300,
+              "duration_ms": 2600,
+              "text": "近处的人看自己的钟，每一秒依然正常。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_03",
+      "shots": [
+        {
+          "shot_id": "signals",
+          "duration_ms": 17000,
+          "actions": [
+            {
+              "action_id": "axis",
+              "start_ms": 400,
+              "duration_ms": 1000
+            },
+            {
+              "action_id": "far",
+              "start_ms": 3500,
+              "duration_ms": 2000
+            },
+            {
+              "action_id": "near",
+              "start_ms": 6500,
+              "duration_ms": 2000
+            },
+            {
+              "action_id": "interval",
+              "start_ms": 11200,
+              "duration_ms": 1000
+            }
+          ],
+          "speech": [],
+          "captions": [
+            {
+              "start_ms": 500,
+              "duration_ms": 3000,
+              "text": "让两只钟每过自己的 1 秒，就闪一下。"
+            },
+            {
+              "start_ms": 3650,
+              "duration_ms": 2750,
+              "text": "远处发出的闪光，远方接收时约每秒一束。"
+            },
+            {
+              "start_ms": 6650,
+              "duration_ms": 3850,
+              "text": "近处发出的闪光，远方却每两秒收到一束。"
+            },
+            {
+              "start_ms": 10800,
+              "duration_ms": 3150,
+              "text": "比较的是相邻信号的间隔，不是先到还是后到。"
+            },
+            {
+              "start_ms": 14200,
+              "duration_ms": 2600,
+              "text": "这种节奏差，体现了引力时间膨胀。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_04",
+      "shots": [
+        {
+          "shot_id": "metric",
+          "duration_ms": 20000,
+          "actions": [
+            {
+              "action_id": "coordinates",
+              "start_ms": 400,
+              "duration_ms": 1000
+            },
+            {
+              "action_id": "curve",
+              "start_ms": 4000,
+              "duration_ms": 2400
+            },
+            {
+              "action_id": "mark",
+              "start_ms": 8200,
+              "duration_ms": 1000
+            },
+            {
+              "action_id": "formula",
+              "start_ms": 12500,
+              "duration_ms": 1300
+            }
+          ],
+          "speech": [],
+          "captions": [
+            {
+              "start_ms": 450,
+              "duration_ms": 3400,
+              "text": "爱因斯坦的广义相对论：引力会改变时空几何。"
+            },
+            {
+              "start_ms": 4050,
+              "duration_ms": 3900,
+              "text": "同样是静止的钟，放在不同位置，刻度速率可以不同。"
+            },
+            {
+              "start_ms": 8250,
+              "duration_ms": 3700,
+              "text": "横轴是到中心的距离，用视界半径作单位。"
+            },
+            {
+              "start_ms": 12450,
+              "duration_ms": 3750,
+              "text": "这条曲线适用于不旋转的黑洞和视界外的悬停钟。"
+            },
+            {
+              "start_ms": 16500,
+              "duration_ms": 3250,
+              "text": "越接近视界，悬停钟相对于远方钟越慢。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_05",
+      "shots": [
+        {
+          "shot_id": "horizon",
+          "duration_ms": 17000,
+          "actions": [
+            {
+              "action_id": "boundary",
+              "start_ms": 450,
+              "duration_ms": 1150
+            },
+            {
+              "action_id": "fall",
+              "start_ms": 4000,
+              "duration_ms": 5000
+            },
+            {
+              "action_id": "observed",
+              "start_ms": 10200,
+              "duration_ms": 1800
+            }
+          ],
+          "speech": [],
+          "captions": [
+            {
+              "start_ms": 450,
+              "duration_ms": 3250,
+              "text": "不能把悬停公式用到视界上：那里无法悬停。"
+            },
+            {
+              "start_ms": 4200,
+              "duration_ms": 4200,
+              "text": "自由下落的人，会在有限的自身时间内穿过视界。"
+            },
+            {
+              "start_ms": 8750,
+              "duration_ms": 2800,
+              "text": "对他来说，自己的钟不会在这里停下。"
+            },
+            {
+              "start_ms": 11850,
+              "duration_ms": 4900,
+              "text": "越靠近视界发出的光，远方收到时越红、越弱。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_06",
+      "shots": [
+        {
+          "shot_id": "ask",
+          "duration_ms": 5000,
+          "actions": [
+            {
+              "action_id": "question",
+              "start_ms": 200,
+              "duration_ms": 600
+            }
+          ],
+          "speech": [],
+          "captions": [
+            {
+              "start_ms": 950,
+              "duration_ms": 3800,
+              "text": "仍等远方 12 秒：把近钟移远，它会走几秒？"
+            }
+          ]
+        },
+        {
+          "shot_id": "think",
+          "duration_ms": 5000,
+          "actions": [],
+          "speech": [],
+          "captions": []
+        },
+        {
+          "shot_id": "answer",
+          "duration_ms": 6000,
+          "actions": [
+            {
+              "action_id": "reveal",
+              "start_ms": 150,
+              "duration_ms": 800
+            }
+          ],
+          "speech": [],
+          "captions": [
+            {
+              "start_ms": 650,
+              "duration_ms": 5000,
+              "text": "离黑洞远一点，钟速更接近远方，所以会多于 6 秒。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

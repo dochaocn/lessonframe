@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schemas/project.schema.json",
+  "version": "0.1.0",
+  "project_id": "satellite-orbit",
+  "title": "为什么卫星一直在坠落，却掉不下来？",
+  "subject": "物理 · 运动与万有引力",
+  "audience": "初中生及普通科普观众",
+  "language": "zh-CN",
+  "objectives": [
+    "指出圆轨道上的速度沿切线、引力朝地心",
+    "比较同一高度不同初始横向速度造成的轨迹差异",
+    "解释为何撤掉横向速度会落下而关闭发动机并不等于停车"
+  ],
+  "renderer": "manimgx",
+  "style": "dark",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "target_duration_ms": 100000,
+    "tolerance_ms": 0
+  }
+}

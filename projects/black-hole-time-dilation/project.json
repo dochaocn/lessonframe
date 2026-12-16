@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schemas/project.schema.json",
+  "version": "0.1.0",
+  "project_id": "black-hole-time-dilation",
+  "title": "为什么黑洞附近的时间会变慢？",
+  "subject": "物理 · 广义相对论入门",
+  "audience": "初中生及普通科普观众",
+  "language": "zh-CN",
+  "objectives": [
+    "在同一远方时间基准下比较远近悬停钟的读数，并用闪光接收间隔解释",
+    "区分悬停钟的速率比较、自由下落者的本地时间和远方收到的光",
+    "预测将悬停钟移远后读数怎样改变"
+  ],
+  "renderer": "manimgx",
+  "style": "dark",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "target_duration_ms": 100000,
+    "tolerance_ms": 0
+  }
+}

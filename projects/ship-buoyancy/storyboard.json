@@ -1,0 +1,261 @@
+{
+  "$schema": "../../schemas/storyboard.schema.json",
+  "version": "0.1.0",
+  "project_id": "ship-buoyancy",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "title": "万吨轮船，为什么没沉？",
+      "objective": "区分物体重和物体能否排开足量的水。",
+      "parameters": {},
+      "estimated_duration_ms": 18000,
+      "shots": [
+        {
+          "id": "hook",
+          "visual": "海面横切画面：左侧钢实块下沉，右侧轮船到达水线。水面水平不动。",
+          "narration": [],
+          "actions": [
+            {
+              "id": "open",
+              "text": "显出同一水面和两个物体。"
+            },
+            {
+              "id": "compare",
+              "text": "铁块降到水下，轮船落到水面并停住。"
+            },
+            {
+              "id": "ask",
+              "text": "显出本课问题。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_02",
+      "title": "浮力来自哪里？",
+      "objective": "根据同一深度的压力与上下差异判断水对物体的合力方向。",
+      "parameters": {},
+      "estimated_duration_ms": 26000,
+      "shots": [
+        {
+          "id": "pressure",
+          "visual": "淡水箱中浸没一个长方体，上下表面和两侧水压力以不同长度箭头表示。",
+          "narration": [],
+          "actions": [
+            {
+              "id": "tank",
+              "text": "放入固定的示意物和水深标识。"
+            },
+            {
+              "id": "sides",
+              "text": "对称画出两侧压力箭头。"
+            },
+            {
+              "id": "vertical",
+              "text": "绘制上下压力箭头，下方箭头更长。"
+            },
+            {
+              "id": "net",
+              "text": "右侧显示差值方向，标出浮力。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_03",
+      "title": "怎样量出排开的水？",
+      "objective": "用同一个溢水实验连接排开体积、排开水的重量与浮力。",
+      "parameters": {
+        "displaced_l": 0.5,
+        "density_kg_m3": 1000,
+        "g_n_kg": 10
+      },
+      "estimated_duration_ms": 28000,
+      "shots": [
+        {
+          "id": "overflow",
+          "visual": "溢水杯先加到溢水口，物体逐渐完全浸没，集水杯水位同步升高。",
+          "narration": [],
+          "actions": [
+            {
+              "id": "setup",
+              "text": "摆出溢水杯、集水杯和悬挂物。"
+            },
+            {
+              "id": "dip",
+              "text": "固定水面，物体向下；开始浸入后溢水并升高集水尺。"
+            },
+            {
+              "id": "measure",
+              "text": "呈现 0.50 L、0.50 kg 和 5 N 的对应关系。"
+            },
+            {
+              "id": "law",
+              "text": "显出阿基米德原理与公式。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_04",
+      "title": "浮力和重力，谁更大？",
+      "objective": "比较同一尺度的受力箭头并区分运动趋势、静止漂浮。",
+      "parameters": {
+        "weight_n": 10,
+        "buoyant_n": [
+          6,
+          14,
+          10
+        ]
+      },
+      "estimated_duration_ms": 24000,
+      "shots": [
+        {
+          "id": "balance",
+          "visual": "三个等宽画框共用力的标尺。重力箭头等长，浮力分别为 6、14 和 10 牛。",
+          "narration": [],
+          "actions": [
+            {
+              "id": "panels",
+              "text": "展示同重的三组对象。"
+            },
+            {
+              "id": "down",
+              "text": "显出浮力小于重力与向下加速。"
+            },
+            {
+              "id": "up",
+              "text": "显出浮力大于重力与向上加速。"
+            },
+            {
+              "id": "equal",
+              "text": "显出浮力等于重力的静止漂浮例；保留三组比较。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_05",
+      "title": "同样 1 千克，一块沉，一艘浮",
+      "objective": "用共同的质量和箭头标尺证明形状通过排开的体积改变浮力。",
+      "parameters": {
+        "mass_kg": 1,
+        "iron_kg_m3": 7870,
+        "water_kg_m3": 1000,
+        "g_n_kg": 10
+      },
+      "estimated_duration_ms": 32000,
+      "shots": [
+        {
+          "id": "equal_mass",
+          "visual": "同一水线，实块和薄壳模型并排，浸没部分用金色斜纹标注，不能把船内涂成进水。",
+          "narration": [],
+          "actions": [
+            {
+              "id": "same",
+              "text": "摆出同样 1 kg 的两件物体。"
+            },
+            {
+              "id": "solid",
+              "text": "铁块下沉、完全浸没但尚未触底；显示排水量和受力。"
+            },
+            {
+              "id": "hull",
+              "text": "空心船体下降至平衡水线，标明船内干燥、外排水增加。"
+            },
+            {
+              "id": "key",
+              "text": "并列高亮两个读数并总结。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_06",
+      "title": "一万吨船，要排开多少水？",
+      "objective": "在浮力平衡、淡水和总质量给定的前提下求排水量，并能解释加货后吃水增加。",
+      "parameters": {
+        "ship_total_mass_t": 10000,
+        "freshwater_kg_m3": 1000,
+        "g_n_kg": 10
+      },
+      "estimated_duration_ms": 27000,
+      "shots": [
+        {
+          "id": "tonnes",
+          "visual": "左侧船剖面显示装载前后水线；右侧只在给定总质量的工况下逐步导出排水量。",
+          "narration": [],
+          "actions": [
+            {
+              "id": "form",
+              "text": "显出万总吨位的例题与未加货水线。"
+            },
+            {
+              "id": "math",
+              "text": "显示排开的淡水质量为 10,000 t 和体积为 10,000 m³。"
+            },
+            {
+              "id": "cargo",
+              "text": "加货后船体相对固定水面下沉，吃水加深。"
+            },
+            {
+              "id": "limit",
+              "text": "显出安全装载提醒，不把演示当作载重许可。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_07",
+      "title": "想一想：淡水驶入海水，有什么变化？",
+      "objective": "由海水密度更大解释同质量、同船型进入海水后排水体积更小、吃水较浅。",
+      "parameters": {
+        "rho_fresh_kg_m3": 1000,
+        "rho_seawater_kg_m3": 1025,
+        "mass_t": 10000,
+        "think_ms": 5000
+      },
+      "estimated_duration_ms": 25000,
+      "shots": [
+        {
+          "id": "ask",
+          "visual": "题面说明同一条船未加减货、海水比淡水密度大；三个选项同色同形。",
+          "narration": [],
+          "actions": [
+            {
+              "id": "question",
+              "text": "淡入题目与均匀选项，全程不泄露答案。"
+            }
+          ]
+        },
+        {
+          "id": "think",
+          "visual": "原地停留五秒，题面可见；字幕、动作、语音三轨皆空。",
+          "narration": [],
+          "actions": []
+        },
+        {
+          "id": "answer",
+          "visual": "高亮较浅，并对照同一造型的淡水与海水水线。用同一公式概括结尾。",
+          "narration": [],
+          "actions": [
+            {
+              "id": "reveal",
+              "text": "仅在停顿后显示正确项，画出不同吃水。"
+            },
+            {
+              "id": "summary",
+              "text": "给出定量对照与总结。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

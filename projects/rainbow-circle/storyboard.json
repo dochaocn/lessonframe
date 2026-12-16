@@ -1,0 +1,214 @@
+{
+  "$schema": "../../schemas/storyboard.schema.json",
+  "version": "0.1.0",
+  "project_id": "rainbow-circle",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "title": "照片里只看见一道弧？",
+      "objective": "依据太阳和雨滴的位置提出圆形主虹为何常被看成弧。",
+      "parameters": {},
+      "estimated_duration_ms": 14000,
+      "shots": [
+        {
+          "id": "window",
+          "visual": "正面天空图中只展示可见上弧。地平线固定，右侧以小图标标明太阳在身后、水滴在前方。",
+          "narration": [],
+          "actions": [
+            {
+              "id": "sky",
+              "text": "显出地平线和地景。"
+            },
+            {
+              "id": "arc",
+              "text": "从左至右描出可见彩虹。"
+            },
+            {
+              "id": "where",
+              "text": "显出观察位置关系。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_02",
+      "title": "一颗水滴，怎样把光送回来？",
+      "objective": "辨认折射、一次内部反射与再次折射，区分主虹与水滴的任意反光。",
+      "parameters": {
+        "n_red": 1.331,
+        "n_violet": 1.343
+      },
+      "estimated_duration_ms": 20000,
+      "shots": [
+        {
+          "id": "droplet",
+          "visual": "放大球形水滴的剖面。平行阳光从左来，光路依次折射、内部反射、出射；红紫的代表光线用各自折射率计算。",
+          "narration": [],
+          "actions": [
+            {
+              "id": "drop",
+              "text": "出现水滴剖面和阳光来向。"
+            },
+            {
+              "id": "enter",
+              "text": "描出入射段与入水折射。"
+            },
+            {
+              "id": "reflect",
+              "text": "描出一次内部反射段。"
+            },
+            {
+              "id": "exit",
+              "text": "描出红色代表光出水。"
+            },
+            {
+              "id": "color",
+              "text": "添加紫色代表光路线和出射方向说明。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_03",
+      "title": "42° 是从哪里量的？",
+      "objective": "从眼睛沿背太阳方向量角，区分红在外、紫在内。",
+      "parameters": {
+        "red_deg": 42,
+        "violet_deg": 40
+      },
+      "estimated_duration_ms": 18000,
+      "shots": [
+        {
+          "id": "angle",
+          "visual": "观察者位于左侧，太阳在身后；背太阳轴向右。两条视线从眼睛出发，与轴夹角约 42°、40°，视线与光传播方向分开标注。",
+          "narration": [],
+          "actions": [
+            {
+              "id": "axis",
+              "text": "画出背太阳方向的轴线与眼睛。"
+            },
+            {
+              "id": "red",
+              "text": "从同一眼睛画约 42° 的红色视线，显示红角。"
+            },
+            {
+              "id": "violet",
+              "text": "画约 40° 的紫色视线并标注。"
+            },
+            {
+              "id": "key",
+              "text": "强调这些是从眼睛量的角度，不是水滴距离。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_04",
+      "title": "把同一个角度转一圈",
+      "objective": "用角度不变的圆锥和正面视图解释圆形主虹。",
+      "parameters": {
+        "red_deg": 42
+      },
+      "estimated_duration_ms": 20000,
+      "shots": [
+        {
+          "id": "cone",
+          "visual": "左侧眼睛是圆锥尖端；截面椭圆是立体圆锥的投影。绕背太阳轴扫过多条等角度视线；接着切换到正面视图。",
+          "narration": [],
+          "actions": [
+            {
+              "id": "cone_axis",
+              "text": "先画轴与单条视线。"
+            },
+            {
+              "id": "sweep",
+              "text": "等角度视线绕轴扫一周，同时描绘截面圆。"
+            },
+            {
+              "id": "drops",
+              "text": "用亮点标出不同方向有合适水滴。"
+            },
+            {
+              "id": "face",
+              "text": "转成正面示意，显出各色环和中心。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_05",
+      "title": "地面挡住了什么？",
+      "objective": "对照地面和高处的可见方向，知道高处全圆仍需要有受光水滴。",
+      "parameters": {},
+      "estimated_duration_ms": 20000,
+      "shots": [
+        {
+          "id": "views",
+          "visual": "同一低太阳条件的两个正面小窗；左框近地黑色剪裁区挡住下半方向，右框演示有下方受光水滴的圆环。",
+          "narration": [],
+          "actions": [
+            {
+              "id": "compare",
+              "text": "显出两个等尺寸观察窗口、背太阳点和地平参照。"
+            },
+            {
+              "id": "ground",
+              "text": "在左框只画地平线以上彩虹。"
+            },
+            {
+              "id": "air",
+              "text": "在右框描出完整圆环，点亮下方水滴。"
+            },
+            {
+              "id": "condition",
+              "text": "显示全圆的观察条件。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_06",
+      "title": "想一想：太阳升高，彩虹会怎样？",
+      "objective": "用圆心是背太阳方向推出太阳升高时地面可见部分变小。",
+      "parameters": {
+        "think_s": 5
+      },
+      "estimated_duration_ms": 18000,
+      "shots": [
+        {
+          "id": "ask",
+          "visual": "题干说明地平线平坦、仍有水滴；三个等样式选项；图不提前画出答案。",
+          "narration": [],
+          "actions": [
+            {
+              "id": "question",
+              "text": "显出题面和选项。"
+            }
+          ]
+        },
+        {
+          "id": "think",
+          "visual": "保留无提示题面五秒，三轨为空。",
+          "narration": [],
+          "actions": []
+        },
+        {
+          "id": "answer",
+          "visual": "高亮可见弧变短，画出不变半径但向下移动的背太阳圆心与较短的可见上弧。",
+          "narration": [],
+          "actions": [
+            {
+              "id": "reveal",
+              "text": "显出答案，并列比较太阳较低与升高时的两段弧。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

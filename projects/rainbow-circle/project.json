@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schemas/project.schema.json",
+  "version": "0.1.0",
+  "project_id": "rainbow-circle",
+  "title": "为什么彩虹其实是一个圆？",
+  "subject": "初中物理 · 光的传播与天空几何",
+  "audience": "初中生及普通科普观众",
+  "language": "zh-CN",
+  "objectives": [
+    "指出主虹光线在水滴里经过两次折射及一次内部反射",
+    "用背太阳方向和固定视角解释主虹成圆",
+    "比较地面和空中视角并预测太阳升高的变化"
+  ],
+  "renderer": "manimgx",
+  "style": "dark",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "target_duration_ms": 110000,
+    "tolerance_ms": 0
+  }
+}

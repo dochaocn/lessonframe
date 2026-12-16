@@ -1,0 +1,328 @@
+{
+  "$schema": "../../schemas/timeline.schema.json",
+  "version": "0.1.0",
+  "project_id": "rainbow-circle",
+  "timing": "estimated",
+  "scenes": [
+    {
+      "scene_id": "scene_01",
+      "shots": [
+        {
+          "shot_id": "window",
+          "duration_ms": 14000,
+          "speech": [],
+          "actions": [
+            {
+              "action_id": "sky",
+              "start_ms": 400,
+              "duration_ms": 1100
+            },
+            {
+              "action_id": "arc",
+              "start_ms": 3100,
+              "duration_ms": 3100
+            },
+            {
+              "action_id": "where",
+              "start_ms": 8300,
+              "duration_ms": 1000
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 500,
+              "duration_ms": 3750,
+              "text": "在地面看彩虹，最常见的是一段弧。"
+            },
+            {
+              "start_ms": 4400,
+              "duration_ms": 4000,
+              "text": "可为什么从飞机上，有时能看到完整的彩虹圆环？"
+            },
+            {
+              "start_ms": 8550,
+              "duration_ms": 4950,
+              "text": "先把太阳放在身后，面对前方有阳光照到的水滴。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_02",
+      "shots": [
+        {
+          "shot_id": "droplet",
+          "duration_ms": 20000,
+          "speech": [],
+          "actions": [
+            {
+              "action_id": "drop",
+              "start_ms": 450,
+              "duration_ms": 1200
+            },
+            {
+              "action_id": "enter",
+              "start_ms": 3300,
+              "duration_ms": 2000
+            },
+            {
+              "action_id": "reflect",
+              "start_ms": 7000,
+              "duration_ms": 1800
+            },
+            {
+              "action_id": "exit",
+              "start_ms": 10600,
+              "duration_ms": 1500
+            },
+            {
+              "action_id": "color",
+              "start_ms": 14400,
+              "duration_ms": 2200
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 550,
+              "duration_ms": 3200,
+              "text": "先放大一颗球形水滴，看看太阳光是怎么走的。"
+            },
+            {
+              "start_ms": 3800,
+              "duration_ms": 3150,
+              "text": "阳光进水滴时改变方向，这叫折射。"
+            },
+            {
+              "start_ms": 7000,
+              "duration_ms": 3200,
+              "text": "光到达水滴背面，一部分在里面反射了一次。"
+            },
+            {
+              "start_ms": 10450,
+              "duration_ms": 3500,
+              "text": "离开水滴时，光线再次折射，返回观察者这边。"
+            },
+            {
+              "start_ms": 14400,
+              "duration_ms": 5250,
+              "text": "不同颜色折射程度不同，出来的方向就略有差别。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_03",
+      "shots": [
+        {
+          "shot_id": "angle",
+          "duration_ms": 18000,
+          "speech": [],
+          "actions": [
+            {
+              "action_id": "axis",
+              "start_ms": 400,
+              "duration_ms": 1150
+            },
+            {
+              "action_id": "red",
+              "start_ms": 4600,
+              "duration_ms": 2100
+            },
+            {
+              "action_id": "violet",
+              "start_ms": 9200,
+              "duration_ms": 1900
+            },
+            {
+              "action_id": "key",
+              "start_ms": 13500,
+              "duration_ms": 1000
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 500,
+              "duration_ms": 3800,
+              "text": "想象从眼睛沿正背对太阳的方向，画一条线。"
+            },
+            {
+              "start_ms": 4650,
+              "duration_ms": 4050,
+              "text": "向外偏约 42° 看，合适的水滴会把主虹的红光送来。"
+            },
+            {
+              "start_ms": 9300,
+              "duration_ms": 3700,
+              "text": "紫光的位置约在 40°，比红光更靠近那条轴。"
+            },
+            {
+              "start_ms": 13550,
+              "duration_ms": 4050,
+              "text": "这些角从观察者量起，标的是视线方向，不是水滴离你多远。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_04",
+      "shots": [
+        {
+          "shot_id": "cone",
+          "duration_ms": 20000,
+          "speech": [],
+          "actions": [
+            {
+              "action_id": "cone_axis",
+              "start_ms": 400,
+              "duration_ms": 1150
+            },
+            {
+              "action_id": "sweep",
+              "start_ms": 4100,
+              "duration_ms": 5100
+            },
+            {
+              "action_id": "drops",
+              "start_ms": 10650,
+              "duration_ms": 1250
+            },
+            {
+              "action_id": "face",
+              "start_ms": 14500,
+              "duration_ms": 1450
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 550,
+              "duration_ms": 3200,
+              "text": "不只往上看：往左、往右、往下，也可以偏开 42°。"
+            },
+            {
+              "start_ms": 4200,
+              "duration_ms": 5150,
+              "text": "保持这个角度，围着轴转一圈，所有视线围成一个圆锥。"
+            },
+            {
+              "start_ms": 9700,
+              "duration_ms": 4450,
+              "text": "圆锥不是一堵挂在天上的水墙。不同距离的合适水滴都能贡献颜色。"
+            },
+            {
+              "start_ms": 14600,
+              "duration_ms": 4950,
+              "text": "从你的眼睛正对着轴看，这些等角方向排成一个圆。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_05",
+      "shots": [
+        {
+          "shot_id": "views",
+          "duration_ms": 20000,
+          "speech": [],
+          "actions": [
+            {
+              "action_id": "compare",
+              "start_ms": 400,
+              "duration_ms": 1600
+            },
+            {
+              "action_id": "ground",
+              "start_ms": 4400,
+              "duration_ms": 2500
+            },
+            {
+              "action_id": "air",
+              "start_ms": 9650,
+              "duration_ms": 4000
+            },
+            {
+              "action_id": "condition",
+              "start_ms": 15200,
+              "duration_ms": 1000
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 550,
+              "duration_ms": 3600,
+              "text": "站在地面，背太阳点通常在地平线下。"
+            },
+            {
+              "start_ms": 4500,
+              "duration_ms": 4650,
+              "text": "圆的下部方向往下看，常被地面挡住，或者没有可见的受光水滴。"
+            },
+            {
+              "start_ms": 9750,
+              "duration_ms": 5050,
+              "text": "在飞机或很高的地方，如果脚下也有受阳光照亮的水滴，就可能补齐下部。"
+            },
+            {
+              "start_ms": 15350,
+              "duration_ms": 4200,
+              "text": "你看到的是这些方向上的光。换一个位置，送光给你的水滴也会变。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_06",
+      "shots": [
+        {
+          "shot_id": "ask",
+          "duration_ms": 6000,
+          "speech": [],
+          "actions": [
+            {
+              "action_id": "question",
+              "start_ms": 250,
+              "duration_ms": 800
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 1100,
+              "duration_ms": 4600,
+              "text": "水滴条件不变，太阳升高，地面看见的主虹会怎样？"
+            }
+          ]
+        },
+        {
+          "shot_id": "think",
+          "duration_ms": 5000,
+          "speech": [],
+          "actions": [],
+          "captions": []
+        },
+        {
+          "shot_id": "answer",
+          "duration_ms": 7000,
+          "speech": [],
+          "actions": [
+            {
+              "action_id": "reveal",
+              "start_ms": 160,
+              "duration_ms": 1450
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 700,
+              "duration_ms": 5900,
+              "text": "太阳升高，背太阳点下降。圆没有变小，露在地平线之上的那段弧变短了。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

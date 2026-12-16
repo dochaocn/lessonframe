@@ -1,0 +1,212 @@
+{
+  "$schema": "../../schemas/storyboard.schema.json",
+  "version": "0.1.0",
+  "project_id": "black-hole-time-dilation",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "title": "两块一样的表",
+      "objective": "指出比较的是两只相同的钟，而不是坏表或不同钟型。",
+      "estimated_duration_ms": 12000,
+      "parameters": {},
+      "shots": [
+        {
+          "id": "setup",
+          "visual": "固定黑洞剖面居左，右侧两块相同的钟并置；青色始终表示远方，金色始终表示近处。",
+          "actions": [
+            {
+              "id": "hole",
+              "text": "由暗处显出黑洞边界与橙色光环。"
+            },
+            {
+              "id": "clocks",
+              "text": "淡入两个同尺寸钟面与位置标签。"
+            },
+            {
+              "id": "prompt",
+              "text": "显示问题，钟面仍停在相同起始位置。"
+            }
+          ],
+          "narration": []
+        }
+      ]
+    },
+    {
+      "id": "scene_02",
+      "title": "同一次比较，两种读数",
+      "objective": "根据共享比较基准解释 12 秒与 6 秒。",
+      "estimated_duration_ms": 18000,
+      "parameters": {
+        "near_r_over_rs": 1.3333333333333333,
+        "distant_seconds": 12
+      },
+      "shots": [
+        {
+          "id": "compare",
+          "visual": "左右两个同尺寸的钟盘与读数固定；读数同起点，横进度条共用尺度。",
+          "actions": [
+            {
+              "id": "start",
+              "text": "从零显示两只钟及相同尺度。"
+            },
+            {
+              "id": "run",
+              "text": "两钟同时开始；近钟指针角速度是远钟一半，计数和条长同步。"
+            },
+            {
+              "id": "result",
+              "text": "在两表最终读数下显示二比一提示。"
+            }
+          ],
+          "narration": []
+        }
+      ]
+    },
+    {
+      "id": "scene_03",
+      "title": "看闪光怎样到达远方",
+      "objective": "通过同单位的接收时间轴区分信号间隔变大和单纯路程延迟。",
+      "estimated_duration_ms": 17000,
+      "parameters": {
+        "far_signal_interval_s": 1,
+        "near_signal_interval_s": 2
+      },
+      "shots": [
+        {
+          "id": "signals",
+          "visual": "两条水平接收时间轴对齐，六秒刻度共享；第一束在示意里对齐用来比较间隔。",
+          "actions": [
+            {
+              "id": "axis",
+              "text": "显示远方接收的两条时间轴。"
+            },
+            {
+              "id": "far",
+              "text": "在上轨依次点亮每秒一束的闪光。"
+            },
+            {
+              "id": "near",
+              "text": "在下轨依次点亮每两秒一束的闪光。"
+            },
+            {
+              "id": "interval",
+              "text": "标出首两束闪光相隔 1 秒和 2 秒。"
+            }
+          ],
+          "narration": []
+        }
+      ]
+    },
+    {
+      "id": "scene_04",
+      "title": "离黑洞越近，钟慢多少？",
+      "objective": "读懂悬停钟速随距中心半径变化的趋势及适用条件。",
+      "estimated_duration_ms": 20000,
+      "parameters": {
+        "r_over_rs": [
+          1.3333333333333333,
+          2,
+          4
+        ],
+        "near_rate": 0.5,
+        "model": "Schwarzschild static clocks"
+      },
+      "shots": [
+        {
+          "id": "metric",
+          "visual": "横轴 r/r_s，纵轴为与远方相比的钟速。右面显示公式与前提；图示仅绘制视界外。",
+          "actions": [
+            {
+              "id": "coordinates",
+              "text": "显示共用刻度和远方钟速为 1 的参照线。"
+            },
+            {
+              "id": "curve",
+              "text": "从视界外向远处展开计算曲线。"
+            },
+            {
+              "id": "mark",
+              "text": "标出 4/3 和 2 两个半径的点。"
+            },
+            {
+              "id": "formula",
+              "text": "显现钟速公式与适用条件。"
+            }
+          ],
+          "narration": []
+        }
+      ]
+    },
+    {
+      "id": "scene_05",
+      "title": "在视界上，时间会停止吗？",
+      "objective": "用自由下落者的本地时间与远方收到的信号区别回答。",
+      "estimated_duration_ms": 17000,
+      "parameters": {},
+      "shots": [
+        {
+          "id": "horizon",
+          "visual": "清楚标示视界的剖面竖线，示意飞船向左穿过；远方时间轨另画，不把两轨误当成同一坐标。",
+          "actions": [
+            {
+              "id": "boundary",
+              "text": "显出事件视界、飞船和轨道说明。"
+            },
+            {
+              "id": "fall",
+              "text": "飞船跨过视界；随船本地钟照常走。"
+            },
+            {
+              "id": "observed",
+              "text": "在远方信号组显出间隔增大和变弱的脉冲。"
+            }
+          ],
+          "narration": []
+        }
+      ]
+    },
+    {
+      "id": "scene_06",
+      "title": "检验一下：如果把近钟移远？",
+      "objective": "迁移：无须背公式，判断 r 从 4/3 r_s 变为 2 r_s 时的读数变化。",
+      "estimated_duration_ms": 16000,
+      "parameters": {
+        "near_r_change": [
+          1.3333333333333333,
+          2
+        ],
+        "hold_s": 5
+      },
+      "shots": [
+        {
+          "id": "ask",
+          "visual": "屏幕显示已知数据与问题，选项同色同形，不显示答案。",
+          "actions": [
+            {
+              "id": "question",
+              "text": "显出题干与三个同色选项。"
+            }
+          ],
+          "narration": []
+        },
+        {
+          "id": "think",
+          "visual": "保持完整题面 5 秒，不显示字幕、动效或答案提示。",
+          "actions": [],
+          "narration": []
+        },
+        {
+          "id": "answer",
+          "visual": "保留题面，高亮‘多于 6 秒’并显示约 8.5 秒及适用条件。",
+          "actions": [
+            {
+              "id": "reveal",
+              "text": "只高亮正确选项，并给出 12×√(1/2) 的约值。"
+            }
+          ],
+          "narration": []
+        }
+      ]
+    }
+  ]
+}

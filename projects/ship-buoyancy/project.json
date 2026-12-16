@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schemas/project.schema.json",
+  "version": "0.1.0",
+  "project_id": "ship-buoyancy",
+  "title": "为什么万吨轮船不会沉入海底？",
+  "subject": "初中物理 · 浮力与漂浮",
+  "audience": "初中生及普通科普观众",
+  "language": "zh-CN",
+  "objectives": [
+    "用上下压力差解释浮力方向",
+    "用排开水的重量解释同质量铁块与空心船体的不同浮沉",
+    "根据漂浮平衡解释装载或水密度变化后的吃水"
+  ],
+  "renderer": "manimgx",
+  "style": "dark",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "target_duration_ms": 180000,
+    "tolerance_ms": 0
+  }
+}

@@ -1,0 +1,218 @@
+{
+  "$schema": "../../schemas/storyboard.schema.json",
+  "version": "0.1.0",
+  "project_id": "satellite-orbit",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "title": "一直在落，为什么没落地？",
+      "objective": "把坠落和落地分开：轨道物体仍受引力。",
+      "parameters": {},
+      "estimated_duration_ms": 12000,
+      "shots": [
+        {
+          "id": "hook",
+          "visual": "蓝色地球剖面居左，轨道圈和卫星共用圆心；右侧留图解。",
+          "narration": [],
+          "actions": [
+            {
+              "id": "enter",
+              "text": "显示地球和卫星。"
+            },
+            {
+              "id": "circle",
+              "text": "沿地心圆轨道移动半圈并描出环。"
+            },
+            {
+              "id": "question",
+              "text": "在右侧保留要解释的问题。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_02",
+      "title": "地球的引力，让直线变弯",
+      "objective": "比较无引力的切线与受引力的轨迹；识别速度和加速度方向。",
+      "parameters": {},
+      "estimated_duration_ms": 18000,
+      "shots": [
+        {
+          "id": "vectors",
+          "visual": "同一初始位置和初始速度。灰色切线为反事实，青色箭头随轨道保持切向，金色箭头指向地心。",
+          "narration": [],
+          "actions": [
+            {
+              "id": "origin",
+              "text": "显示同一起点和向右的速度。"
+            },
+            {
+              "id": "straight",
+              "text": "延长灰色切线代表无引力的运动。"
+            },
+            {
+              "id": "gravity",
+              "text": "显现金色指向地心的箭头。"
+            },
+            {
+              "id": "bend",
+              "text": "同时旋转箭头和卫星，并描出偏离切线的轨道。"
+            },
+            {
+              "id": "labels",
+              "text": "在右侧归纳两个方向。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_03",
+      "title": "同一个起点，只改变横向速度",
+      "objective": "观察两条撞地轨迹和一条圆轨道，并指出只有适当的切向速度才留在该圆轨道。",
+      "parameters": {
+        "r0_over_R": 1.2,
+        "v_over_vc": [
+          0.7,
+          0.9,
+          1
+        ]
+      },
+      "estimated_duration_ms": 20000,
+      "shots": [
+        {
+          "id": "paths",
+          "visual": "固定地球与起点，同一切向方向，依次对比三条按中心引力方程计算的轨迹，撞地处截断。",
+          "narration": [],
+          "actions": [
+            {
+              "id": "setup",
+              "text": "升起地球剖面与同一起点。"
+            },
+            {
+              "id": "slow",
+              "text": "描出较慢轨迹并标记触地。"
+            },
+            {
+              "id": "mid",
+              "text": "描出更快但仍触地的轨迹。"
+            },
+            {
+              "id": "circle",
+              "text": "描出闭合圆轨道。"
+            },
+            {
+              "id": "sum",
+              "text": "高亮‘不断落向地球，却一直绕过地面’。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_04",
+      "title": "放大一秒：前进 7.67 公里，弯下 4.35 米",
+      "objective": "用近地圆轨道例子把‘前进’和‘偏离切线’联系起来。",
+      "parameters": {
+        "radius_earth_km": 6371,
+        "height_km": 400,
+        "mu_m3_s2": 398600441800000.0,
+        "delta_t_s": 1
+      },
+      "estimated_duration_ms": 20000,
+      "shots": [
+        {
+          "id": "zoom",
+          "visual": "局部比较：相同起点，灰色直线是无引力路径，青色是圆轨道局部，竖向偏离放大。",
+          "narration": [],
+          "actions": [
+            {
+              "id": "ruler",
+              "text": "显示公里高度、切线与起点。"
+            },
+            {
+              "id": "shift",
+              "text": "同一秒内沿青色轨道向右推进并在切线显示反事实位置。"
+            },
+            {
+              "id": "gap",
+              "text": "画出两点间的竖向落差。"
+            },
+            {
+              "id": "condition",
+              "text": "显示距离比例标注与圆轨道前提。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_05",
+      "title": "现实里，轨道不是永久不变",
+      "objective": "区分滑行和持续推进，指出大气阻力可令近地轨道逐渐降低。",
+      "parameters": {},
+      "estimated_duration_ms": 13000,
+      "shots": [
+        {
+          "id": "drag",
+          "visual": "左侧真空近似保持同一圆轨道；右侧用缩小的轨道圈表示大气阻力的长期作用，不按比例。",
+          "narration": [],
+          "actions": [
+            {
+              "id": "pairs",
+              "text": "显示同尺寸地球及初始轨道比较。"
+            },
+            {
+              "id": "decay",
+              "text": "保持左侧不变，缩小右侧轨道并显出稀薄大气示意。"
+            },
+            {
+              "id": "note",
+              "text": "标明示意时间压缩与低轨限制。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_06",
+      "title": "想一想：如果横向速度突然变成零？",
+      "objective": "用去掉初始横向速度的反例说明绕行所需条件。",
+      "parameters": {
+        "hold_s": 5
+      },
+      "estimated_duration_ms": 17000,
+      "shots": [
+        {
+          "id": "ask",
+          "visual": "三项同色，题面清楚写明速度突然为零，不把关发动机当成相同条件。",
+          "narration": [],
+          "actions": [
+            {
+              "id": "question",
+              "text": "依次显出题面和等样式答案选项。"
+            }
+          ]
+        },
+        {
+          "id": "think",
+          "visual": "保持题面不变，五秒内不给答案与字幕。",
+          "narration": [],
+          "actions": []
+        },
+        {
+          "id": "answer",
+          "visual": "将卫星沿半径移向蓝色地球，给出正确项，随后强调与关闭发动机不同。",
+          "narration": [],
+          "actions": [
+            {
+              "id": "reveal",
+              "text": "揭示‘朝地心落下’，显示径向小动画。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
