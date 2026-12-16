@@ -26,7 +26,7 @@
 
 > 给初中生设计一个 90 秒的杠杆原理教学视频方案。用跷跷板演示力臂，最后留 5 秒让学生预测哪边会下降。
 
-查看已完成的三分钟凸透镜方案：[教学大纲](projects/convex-lens/brief.md) · [完整分镜](projects/convex-lens/storyboard.md) · [解说词](projects/convex-lens/narration.md) · [核查记录](projects/convex-lens/review.md)。需要续作时可以说“只改 convex-lens 的第三幕，保留总时长和最后的练习”。
+查看三分钟轮船浮力课的[教学大纲](projects/ship-buoyancy/brief.md)、[完整分镜](projects/ship-buoyancy/storyboard.md)和[核查记录](projects/ship-buoyancy/review.md)。需要续作时可以说“只改 ship-buoyancy 的第三幕，保留总时长和最后的练习”。
 
 在根目录运行以下命令即可只读校验模板。
 
