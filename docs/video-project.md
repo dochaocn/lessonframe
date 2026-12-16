@@ -90,4 +90,4 @@ uv run scripts/video_project.py export projects/my-lesson
 
 **局部修改示例。** 模板第一镜 7000 ms，第二镜思考 5000 ms，下一幕从 12000 ms 开始。若第一镜变长 500 ms，下一幕自动从 12500 ms 开始，其内部事件无须改写。全片变为 20500 ms，恰好落在示例容差上限。若仍在估算阶段，同步把第一幕预算改为 12500 ms。
 
-全片事件起点等于前面全部镜头时长之和加上该事件的 `start_ms`。导出字幕和合成时统一换算，避免跨幕累计偏差。工程根目录的 `timeline.json` 用于编辑，Markdown 审阅稿按该文件导出。配音后另存制作时间轴到 `output/timeline.json` 或 `previews/timeline.json`。音频测量、SRT 与视频合成见[本地制作说明](production.md)。
+分镜中的事件起点等于前面全部镜头时长之和加上该事件的 `start_ms`。工程根目录的 `timeline.json` 用于编辑，Markdown 审阅稿按该文件导出。配音后另存制作时间轴到 `output/timeline.json` 或 `previews/timeline.json`。上述时间轴和工程目标时长均按内容计算。合成时每跨一幕另加 1300 ms，画面、旁白和 SRT 同步顺延。上例中第二幕在成片中从 13300 ms 开始播放，第一镜延长后从 13800 ms 开始。见[默认幕间转场](production.md#默认幕间转场)。

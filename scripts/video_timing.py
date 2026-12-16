@@ -1,14 +1,26 @@
 """按实测语音长度调整镜头内时间，并以同一时间基准导出全片字幕。"""
 from copy import deepcopy
 
+HOLD_MS = 1000
+FADE_MS = 300
+SCENE_GAP_MS = HOLD_MS + FADE_MS
 
-def shots(timeline):
-    """逐镜头给出全片偏移（毫秒）。"""
+
+def playback_ms(timeline):
+    """分幕素材保持原长，成片只在相邻两幕间插入停留和淡化。"""
+    scenes = timeline["scenes"]
+    content = sum(shot["duration_ms"] for scene in scenes for shot in scene["shots"])
+    return content + (len(scenes) - 1) * SCENE_GAP_MS
+
+
+def shots(timeline, gap_ms=SCENE_GAP_MS):
+    """逐镜头给出含幕间转场的成片偏移（毫秒）。"""
     offset = 0
     for scene in timeline["scenes"]:
         for shot in scene["shots"]:
             yield offset, scene["scene_id"], shot
             offset += shot["duration_ms"]
+        offset += gap_ms
 
 
 def retime(plan, recordings):
@@ -48,9 +60,9 @@ def srt_time(ms):
     return f"{hours:02}:{minutes:02}:{seconds:02},{millis:03}"
 
 
-def srt(timeline):
+def srt(timeline, gap_ms=SCENE_GAP_MS):
     blocks = []
-    for offset, _, shot in shots(timeline):
+    for offset, _, shot in shots(timeline, gap_ms):
         for caption in shot["captions"]:
             start = offset + caption["start_ms"]
             end = start + caption["duration_ms"]

@@ -55,10 +55,12 @@
     "title": "为什么空间站里的宇航员会失重？",
     "focus": "共同自由落体",
     "level": 1,
-    "status": "待制作",
+    "status": "已成片",
     "visual": "切换地球和舱内视角，追踪松手后的小球与舱底",
     "season": 1,
     "episode": 4,
+    "project": "orbital-weightlessness",
+    "movie": "projects/orbital-weightlessness/output/music-only/orbital-weightlessness.mp4",
     "related": [
       "space-003",
       "space-005"

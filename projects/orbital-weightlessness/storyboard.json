@@ -1,0 +1,228 @@
+{
+  "$schema": "../../schemas/storyboard.schema.json",
+  "version": "0.1.0",
+  "project_id": "orbital-weightlessness",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "title": "松手的瞬间",
+      "objective": "找出小球和舱底这两个参照。",
+      "parameters": {
+        "relative_speed": 0
+      },
+      "estimated_duration_ms": 14000,
+      "shots": [
+        {
+          "id": "release",
+          "visual": "舱内正视，宇航员手套贴着球下缘。以舱底的亮线为参照，观察松手后的间距。",
+          "actions": [
+            {
+              "id": "let_go",
+              "text": "手臂绕肩向下收回，球留在原位。"
+            },
+            {
+              "id": "gap",
+              "text": "沿球底到舱底展开距离标记。"
+            },
+            {
+              "id": "mark",
+              "text": "在标记旁写明短时观察结果。"
+            },
+            {
+              "id": "focus",
+              "text": "收起标注，保留原景。"
+            }
+          ],
+          "narration": []
+        }
+      ]
+    },
+    {
+      "id": "scene_02",
+      "title": "地球视角",
+      "objective": "指出轨道运动中的引力方向，辨认一起绕行的物体。",
+      "parameters": {
+        "arc_degrees": 245
+      },
+      "estimated_duration_ms": 18000,
+      "shots": [
+        {
+          "id": "orbit",
+          "visual": "舱体缩到右边作局部放大，左侧地球固定。空间站从轨道顶端顺时针运动，金箭头随之转动。",
+          "actions": [
+            {
+              "id": "out",
+              "text": "拉远，原舱体缩小到画面右边。"
+            },
+            {
+              "id": "world",
+              "text": "在左侧显出地球和空间站，右侧标出舱内放大图。"
+            },
+            {
+              "id": "vector",
+              "text": "沿地心方向标出引力。"
+            },
+            {
+              "id": "turn",
+              "text": "沿圆弧描出轨迹，箭头持续指向地心。"
+            },
+            {
+              "id": "name",
+              "text": "在放大图下点明共同自由落体。"
+            }
+          ],
+          "narration": []
+        }
+      ]
+    },
+    {
+      "id": "scene_03",
+      "title": "让底板也落下",
+      "objective": "用同高释放的两球判断间距变化的原因。",
+      "parameters": {
+        "initial_gap": 1.18
+      },
+      "estimated_duration_ms": 18000,
+      "shots": [
+        {
+          "id": "drop",
+          "visual": "地面附近，两个箱子的底板起初等高。水平虚线固定，右箱和球一起下落，左箱不动。慢放到左球刚接触底板。",
+          "actions": [
+            {
+              "id": "start",
+              "text": "标出共同的初始底板高度。"
+            },
+            {
+              "id": "measure",
+              "text": "显示两段等长间距。"
+            },
+            {
+              "id": "fall",
+              "text": "左球、右球和右箱同步加速，左间距缩短至零，右间距随箱平移。"
+            },
+            {
+              "id": "left",
+              "text": "标出左球触底处。"
+            },
+            {
+              "id": "right",
+              "text": "指明右球离底距离没变。"
+            }
+          ],
+          "narration": []
+        }
+      ]
+    },
+    {
+      "id": "scene_04",
+      "title": "脚底的感觉",
+      "objective": "用接触情况区分支持力和引力。",
+      "parameters": {},
+      "estimated_duration_ms": 15000,
+      "shots": [
+        {
+          "id": "feet",
+          "visual": "并排画地面站立与舱内漂浮的宇航员。两侧地板等高，突出鞋底接触与间隙。",
+          "actions": [
+            {
+              "id": "support",
+              "text": "从地板向上画支持力箭头。"
+            },
+            {
+              "id": "float",
+              "text": "右侧显出脚离舱底的宇航员。"
+            },
+            {
+              "id": "clear",
+              "text": "标出鞋底和舱底的间隙。"
+            },
+            {
+              "id": "weightless",
+              "text": "在右侧标出失重。"
+            }
+          ],
+          "narration": []
+        }
+      ]
+    },
+    {
+      "id": "scene_05",
+      "title": "换个条件",
+      "objective": "在舱内视角预测相对运动。",
+      "parameters": {
+        "shift_left": 1.85
+      },
+      "estimated_duration_ms": 20000,
+      "shots": [
+        {
+          "id": "ask",
+          "visual": "球对准舱体中线，两边留等量空间，题目保持在上方。",
+          "actions": [
+            {
+              "id": "arrow",
+              "text": "显示舱体将向右加速的条件。"
+            }
+          ],
+          "narration": []
+        },
+        {
+          "id": "think",
+          "visual": "保留完整题面、居中小球和舱体加速条件，五秒内不提示。",
+          "actions": [],
+          "narration": []
+        },
+        {
+          "id": "reveal",
+          "visual": "舱内视角固定，球从中线向左加速，在碰壁前定格。",
+          "actions": [
+            {
+              "id": "move",
+              "text": "按时间平方增大向左位移，保留起始中线。"
+            },
+            {
+              "id": "answer",
+              "text": "标出相对舱体向左的位移方向。"
+            },
+            {
+              "id": "reason",
+              "text": "补上球未受到推力的说明。"
+            }
+          ],
+          "narration": []
+        }
+      ]
+    },
+    {
+      "id": "scene_06",
+      "title": "再看一遍松手",
+      "objective": "用共同下落与脚下的空隙解释失重。",
+      "parameters": {},
+      "estimated_duration_ms": 15000,
+      "shots": [
+        {
+          "id": "return",
+          "visual": "回到开头舱内画面。保留球与舱底间距，再引向悬空的鞋底。",
+          "actions": [
+            {
+              "id": "again",
+              "text": "重放不加推力时松手的动作。"
+            },
+            {
+              "id": "distance",
+              "text": "恢复球底距离标记。"
+            },
+            {
+              "id": "boots",
+              "text": "突出脚下的空隙。"
+            },
+            {
+              "id": "result",
+              "text": "保留间距，标出共同自由下落。"
+            }
+          ],
+          "narration": []
+        }
+      ]
+    }
+  ]
+}

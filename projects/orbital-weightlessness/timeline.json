@@ -1,0 +1,348 @@
+{
+  "$schema": "../../schemas/timeline.schema.json",
+  "version": "0.1.0",
+  "project_id": "orbital-weightlessness",
+  "timing": "estimated",
+  "scenes": [
+    {
+      "scene_id": "scene_01",
+      "shots": [
+        {
+          "shot_id": "release",
+          "duration_ms": 14000,
+          "actions": [
+            {
+              "action_id": "let_go",
+              "start_ms": 600,
+              "duration_ms": 1800
+            },
+            {
+              "action_id": "gap",
+              "start_ms": 4000,
+              "duration_ms": 1000
+            },
+            {
+              "action_id": "mark",
+              "start_ms": 8600,
+              "duration_ms": 600
+            },
+            {
+              "action_id": "focus",
+              "start_ms": 12000,
+              "duration_ms": 800
+            }
+          ],
+          "speech": [],
+          "captions": [
+            {
+              "text": "松开手，别推小球。",
+              "start_ms": 300,
+              "duration_ms": 3500
+            },
+            {
+              "text": "盯住球和舱底之间的空隙。",
+              "start_ms": 4000,
+              "duration_ms": 4100
+            },
+            {
+              "text": "球没落到舱底。地球的引力去哪儿了？",
+              "start_ms": 8500,
+              "duration_ms": 5200
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_02",
+      "shots": [
+        {
+          "shot_id": "orbit",
+          "duration_ms": 18000,
+          "actions": [
+            {
+              "action_id": "out",
+              "start_ms": 0,
+              "duration_ms": 1400
+            },
+            {
+              "action_id": "world",
+              "start_ms": 1400,
+              "duration_ms": 700
+            },
+            {
+              "action_id": "vector",
+              "start_ms": 3400,
+              "duration_ms": 800
+            },
+            {
+              "action_id": "turn",
+              "start_ms": 5000,
+              "duration_ms": 9000
+            },
+            {
+              "action_id": "name",
+              "start_ms": 14200,
+              "duration_ms": 700
+            }
+          ],
+          "speech": [],
+          "captions": [
+            {
+              "text": "把镜头拉远，看看整个空间站。",
+              "start_ms": 200,
+              "duration_ms": 3800
+            },
+            {
+              "text": "地球的引力一直把空间站拉向地心。",
+              "start_ms": 4300,
+              "duration_ms": 4500
+            },
+            {
+              "text": "空间站飞得够快，一边下落，一边绕过地球。",
+              "start_ms": 9000,
+              "duration_ms": 4700
+            },
+            {
+              "text": "舱里的人和球，也在一起自由下落。",
+              "start_ms": 14000,
+              "duration_ms": 3900
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_03",
+      "shots": [
+        {
+          "shot_id": "drop",
+          "duration_ms": 18000,
+          "actions": [
+            {
+              "action_id": "start",
+              "start_ms": 600,
+              "duration_ms": 1000
+            },
+            {
+              "action_id": "measure",
+              "start_ms": 4000,
+              "duration_ms": 800
+            },
+            {
+              "action_id": "fall",
+              "start_ms": 6000,
+              "duration_ms": 4000
+            },
+            {
+              "action_id": "left",
+              "start_ms": 10200,
+              "duration_ms": 600
+            },
+            {
+              "action_id": "right",
+              "start_ms": 13800,
+              "duration_ms": 600
+            }
+          ],
+          "speech": [],
+          "captions": [
+            {
+              "text": "在地面附近，把两个小球放在同一高度。",
+              "start_ms": 100,
+              "duration_ms": 3700
+            },
+            {
+              "text": "同时松手，右边的箱子也一起放开。",
+              "start_ms": 4000,
+              "duration_ms": 5600
+            },
+            {
+              "text": "左边底板不动，球落到了底板上。",
+              "start_ms": 10000,
+              "duration_ms": 3600
+            },
+            {
+              "text": "右边底板也在落，球就像浮在箱里。",
+              "start_ms": 14000,
+              "duration_ms": 3800
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_04",
+      "shots": [
+        {
+          "shot_id": "feet",
+          "duration_ms": 15000,
+          "actions": [
+            {
+              "action_id": "support",
+              "start_ms": 1000,
+              "duration_ms": 1000
+            },
+            {
+              "action_id": "float",
+              "start_ms": 5000,
+              "duration_ms": 800
+            },
+            {
+              "action_id": "clear",
+              "start_ms": 8500,
+              "duration_ms": 700
+            },
+            {
+              "action_id": "weightless",
+              "start_ms": 11400,
+              "duration_ms": 700
+            }
+          ],
+          "speech": [],
+          "captions": [
+            {
+              "text": "站在地上，你能感觉到地面托着脚。",
+              "start_ms": 300,
+              "duration_ms": 4200
+            },
+            {
+              "text": "在轨道上，人和空间站一起下落。",
+              "start_ms": 5000,
+              "duration_ms": 3800
+            },
+            {
+              "text": "脚下没有舱底托着，人就感到失重。",
+              "start_ms": 9000,
+              "duration_ms": 5700
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_05",
+      "shots": [
+        {
+          "shot_id": "ask",
+          "duration_ms": 5000,
+          "actions": [
+            {
+              "action_id": "arrow",
+              "start_ms": 200,
+              "duration_ms": 600
+            }
+          ],
+          "speech": [],
+          "captions": [
+            {
+              "text": "刚松手，只有舱体受到向右的推力。",
+              "start_ms": 200,
+              "duration_ms": 4600
+            }
+          ]
+        },
+        {
+          "shot_id": "think",
+          "duration_ms": 5000,
+          "actions": [],
+          "speech": [],
+          "captions": []
+        },
+        {
+          "shot_id": "reveal",
+          "duration_ms": 10000,
+          "actions": [
+            {
+              "action_id": "move",
+              "start_ms": 0,
+              "duration_ms": 3000
+            },
+            {
+              "action_id": "answer",
+              "start_ms": 3200,
+              "duration_ms": 700
+            },
+            {
+              "action_id": "reason",
+              "start_ms": 6500,
+              "duration_ms": 600
+            }
+          ],
+          "speech": [],
+          "captions": [
+            {
+              "text": "舱体向右加速了。",
+              "start_ms": 0,
+              "duration_ms": 3100
+            },
+            {
+              "text": "从舱里看，球向左偏了。",
+              "start_ms": 3300,
+              "duration_ms": 3000
+            },
+            {
+              "text": "球没受到这股推力，跟不上舱体。",
+              "start_ms": 6500,
+              "duration_ms": 3300
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_06",
+      "shots": [
+        {
+          "shot_id": "return",
+          "duration_ms": 15000,
+          "actions": [
+            {
+              "action_id": "again",
+              "start_ms": 500,
+              "duration_ms": 1800
+            },
+            {
+              "action_id": "distance",
+              "start_ms": 3500,
+              "duration_ms": 800
+            },
+            {
+              "action_id": "boots",
+              "start_ms": 7200,
+              "duration_ms": 800
+            },
+            {
+              "action_id": "result",
+              "start_ms": 10600,
+              "duration_ms": 700
+            }
+          ],
+          "speech": [],
+          "captions": [
+            {
+              "text": "再看一次，这回舱体没有额外推力。",
+              "start_ms": 200,
+              "duration_ms": 3300
+            },
+            {
+              "text": "球和舱底一起落，间距几乎不变。",
+              "start_ms": 3700,
+              "duration_ms": 3500
+            },
+            {
+              "text": "地球也一直拉着宇航员。",
+              "start_ms": 7300,
+              "duration_ms": 3500
+            },
+            {
+              "text": "人和舱体一起自由下落，脚下没了支撑，就会失重。",
+              "start_ms": 11000,
+              "duration_ms": 3800
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

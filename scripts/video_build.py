@@ -183,6 +183,19 @@ def write_audio(folder, destination, timeline, total):
         out.writeframesraw(bytes(2 * (total * (RATE // 1000) - out.tell())))
 
 
+def write_tracks(folder, out, timeline, audio, inputs):
+    total = timing.playback_ms(timeline)
+    with tempfile.TemporaryDirectory(dir=out) as tmp:
+        if audio:
+            wav = Path(tmp) / "narration.wav"
+            write_audio(folder, wav, timeline, total)
+            wav.replace(out / wav.name)
+        (out / "subtitles.srt").write_text(timing.srt(timeline), encoding="utf-8")
+        save_json(out / "plan.json", {"inputs": inputs, "audio": audio,
+                                     "timeline": digest(timeline), "gap_ms": timing.SCENE_GAP_MS})
+    return total
+
+
 def say_rate(scene, override):
     rate = override if override is not None else scene.get("parameters", {}).get("say_rate")
     if rate is not None and (type(rate) is not int or rate <= 0):
@@ -191,7 +204,7 @@ def say_rate(scene, override):
 
 
 def prepare(folder, out, docs, args):
-    project, board, plan, total = docs
+    project, board, plan, _ = docs
     recordings = {}
     piper = None
     if args.narration:
@@ -215,21 +228,14 @@ def prepare(folder, out, docs, args):
                     print(f"{'/'.join(key)} · {ms} ms（预算 {event['duration_ms']} ms）")
     timeline = timing.retime(plan, recordings) if recordings else plan
     try:
-        _, _, _, total = vp.validate_documents(folder, project, board, timeline)
+        vp.validate_documents(folder, project, board, timeline)
     except ValueError as exc:
         raise ValueError(f"测时后校验失败：{exc}。请调整旁白或镜头安排，保留思考时间。") from exc
     out.mkdir(parents=True, exist_ok=True)
-    with tempfile.TemporaryDirectory(dir=out) as tmp:
-        if recordings:
-            wav = Path(tmp) / "narration.wav"
-            write_audio(folder, wav, timeline, total)
-            wav.replace(out / wav.name)
-        schema = os.path.relpath(vp.ROOT / "schemas/timeline.schema.json", out)
-        copy = dict(timeline, **{"$schema": schema})
-        save_json(out / "timeline.json", copy)
-        (out / "subtitles.srt").write_text(timing.srt(timeline), encoding="utf-8")
-        save_json(out / "plan.json", {"inputs": digest(docs), "audio": bool(recordings),
-                                     "timeline": digest(copy)})
+    schema = os.path.relpath(vp.ROOT / "schemas/timeline.schema.json", out)
+    copy = dict(timeline, **{"$schema": schema})
+    save_json(out / "timeline.json", copy)
+    total = write_tracks(folder, out, copy, bool(recordings), digest(docs))
     return copy, total, bool(recordings)
 
 
@@ -238,8 +244,8 @@ def load_prepared(folder, out, docs):
     track = vp.read_json(out / "timeline.json")
     if info["inputs"] != digest(docs) or info["timeline"] != digest(track):
         raise ValueError("源工程或实测时间轴已更新，请重新运行 voice 或 build")
-    _, _, _, total = vp.validate_documents(folder, docs[0], docs[1], track)
-    return track, total, info["audio"]
+    vp.validate_documents(folder, docs[0], docs[1], track)
+    return track, timing.playback_ms(track), info["audio"]
 
 
 def dimensions(project, preview):
@@ -388,18 +394,35 @@ def compose(out, timeline, audio, size, target, style="light", music=None, music
     args, filters = [], []
     offset = 0
     fps = size[2]
+    count = len(timeline["scenes"])
+    chain = "[v0]null"
     for i, scene in enumerate(timeline["scenes"]):
         args.extend(["-i", out / "scenes" / f"{scene['scene_id']}.mp4"])
+        # 对同一个累计时间取整，避免分幕取整使画面与字幕、旁白渐渐错位。
         start = round(offset * fps / 1000)
+        fade_start = round((offset - timing.FADE_MS) * fps / 1000) if i else start
+        fade_frames = start - fade_start
         offset += duration(scene)
-        frames = round(offset * fps / 1000) - start
+        end = round(offset * fps / 1000)
+        frames = end - start
         if frames < 1:
             raise ValueError("场景时长不足一帧")
-        # ManimGX 可能仅编码一张持续数秒的尾帧。先补齐静止画面，再按累计帧边界裁剪。
+        if i < count - 1:
+            offset += timing.SCENE_GAP_MS
+        tail = round(offset * fps / 1000) - end
+        # 先还原 ManimGX 的静止尾帧，再用前幕末帧和后幕首帧交叠，不占用正文。
         filters.append(f"[{i}:v]tpad=stop_mode=clone:stop=-1,fps={fps},"
-                       f"trim=end_frame={frames},setpts=PTS-STARTPTS[v{i}]")
-    count = len(timeline["scenes"])
-    chain = "".join(f"[v{i}]" for i in range(count)) + f"concat=n={count}:v=1:a=0"
+                       f"trim=end_frame={frames},setpts=PTS-STARTPTS,"
+                       f"tpad=start_mode=clone:start={fade_frames}:stop_mode=clone:stop={tail},"
+                       f"setpts=N[v{i}]")
+        if i:
+            if fade_frames < 1:
+                raise ValueError("当前帧率不足以显示 0.3 秒交叉淡化")
+            previous = "v0" if i == 1 else f"mix{i-1}"
+            chain = (f"[{previous}][v{i}]xfade=transition=fade:"
+                     f"duration={fade_frames / fps:.9f}:offset={fade_start / fps:.9f}")
+            if i < count - 1:
+                filters.append(chain + f"[mix{i}]")
     if audio:
         args.extend(["-i", out / "narration.wav"])
     sound = f"{count}:a:0" if audio else None
@@ -465,11 +488,21 @@ def execute(args):
     movie = destination / f"{project['project_id']}.mp4"
     has_sound = audio or args.music
     if args.command == "verify":
+        # 旧成片仍按制作时的无转场时长检查，单独验证不更新其音画素材。
+        report_path = destination / "verify.json"
+        content_ms = total - (len(timeline["scenes"]) - 1) * timing.SCENE_GAP_MS
+        if report_path.exists() and vp.read_json(report_path).get("timeline_ms") == content_ms:
+            total = content_ms
         report = check_video(movie, size, total, True, has_sound)
     else:
         render(folder, out, docs, timeline, size, compose_only=args.command == "compose")
-        if (out / "subtitles.srt").read_text(encoding="utf-8") != timing.srt(timeline):
+        # 仅在显式重合成旧工程时，按新转场重新排布已有录音和字幕。
+        gap_ms = vp.read_json(out / "plan.json").get("gap_ms", 0)
+        subtitles = (out / "subtitles.srt").read_text(encoding="utf-8")
+        if subtitles not in (timing.srt(timeline, gap_ms), timing.srt(timeline)):
             raise ValueError("SRT 与时间轴不一致，请重新生成字幕")
+        if gap_ms != timing.SCENE_GAP_MS:
+            write_tracks(folder, out, timeline, audio, digest(docs))
         with tempfile.TemporaryDirectory(dir=out) as tmp:
             target = Path(tmp) / movie.name
             compose(out, timeline, audio, size, target, project["style"], music, args.music_volume)

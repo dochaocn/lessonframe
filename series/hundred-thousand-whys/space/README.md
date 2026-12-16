@@ -3,7 +3,7 @@
 
 [返回总目录](../README.md) · [选题源文件](topics.json)
 
-**接下来 · 第 1 季 EP04**　为什么空间站里的宇航员会失重？
+**接下来 · 第 1 季 EP05**　为什么空间站需要定期抬高轨道？
 
 ## 第 1 季
 
@@ -14,7 +14,7 @@
 | EP01 | [为什么黑洞的照片长这样？](../../../projects/black-hole-video/output/music-only/black-hole-video.mp4) | 从照片上的亮环追踪光线，再回到观测图 | 挑战 | [已成片](../../../projects/black-hole-video/brief.md) |
 | EP02 | [为什么黑洞附近的时间会变慢？](../../../projects/black-hole-time-dilation/output/music-only/black-hole-time-dilation.mp4) | 固定远方计时区间，比较两只钟的累计读数 | 挑战 | [已成片](../../../projects/black-hole-time-dilation/brief.md) |
 | EP03 | [为什么卫星一直在坠落，却掉不下来？](../../../projects/satellite-orbit/output/music-only/satellite-orbit.mp4) | 同一高度改变横向初速度，叠加三条轨迹 | 进阶 | [已成片](../../../projects/satellite-orbit/brief.md) |
-| EP04 | 为什么空间站里的宇航员会失重？ | 切换地球和舱内视角，追踪松手后的小球与舱底 | 入门 | 待制作 |
+| EP04 | [为什么空间站里的宇航员会失重？](../../../projects/orbital-weightlessness/output/music-only/orbital-weightlessness.mp4) | 切换地球和舱内视角，追踪松手后的小球与舱底 | 入门 | [已成片](../../../projects/orbital-weightlessness/brief.md) |
 | EP05 | 为什么空间站需要定期抬高轨道？ | 对照理想轨道与逐渐降低的轨道，标出变轨时刻 | 进阶 | 待制作 |
 
 ### 从地球出发

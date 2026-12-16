@@ -1,7 +1,7 @@
 <!-- 由 video_build.py catalog 自动生成。 -->
 # 视频目录
 
-本机共 **7** 个正片版本，点击片名播放 MP4。
+本机共 **8** 个正片版本，点击片名播放 MP4。
 
 按[系列总目录](series/hundred-thousand-whys/README.md)分栏。点击栏目名查看选题和排期，独立作品不占集号。
 
@@ -11,7 +11,8 @@
 | --- | --- | --- | ---: | --- | --- |
 | 第 1 季 EP01 | [为什么黑洞的照片长这样？](projects/black-hole-video/output/music-only/black-hole-video.mp4) | 纯音乐 | 03:15 | 1920×1080 | 2026-12-16 10:09 |
 | 第 1 季 EP02 | [为什么黑洞附近的时间会变慢？](projects/black-hole-time-dilation/output/music-only/black-hole-time-dilation.mp4) | 纯音乐 | 01:40 | 1920×1080 | 2026-12-16 10:10 |
-| 第 1 季 EP03 | [为什么卫星一直在坠落，却掉不下来？](projects/satellite-orbit/output/music-only/satellite-orbit.mp4) | 纯音乐 | 01:40 | 1920×1080 | 2026-12-16 10:10 |
+| 第 1 季 EP03 | [为什么卫星一直在坠落，却掉不下来？](projects/satellite-orbit/output/music-only/satellite-orbit.mp4) | 纯音乐 | 01:46 | 1920×1080 | 2026-12-16 11:01 |
+| 第 1 季 EP04 | [为什么空间站里的宇航员会失重？](projects/orbital-weightlessness/output/music-only/orbital-weightlessness.mp4) | 纯音乐 | 01:46 | 1920×1080 | 2026-12-16 11:05 |
 
 ## [自然篇 · 神奇自然](series/hundred-thousand-whys/nature/README.md)
 
