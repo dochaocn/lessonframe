@@ -33,4 +33,12 @@ uv run scripts/video_build.py build projects/buoyancy-scale --preview
 
 `compose` 跟踪场景及同目录共用文件的静态绝对导入，包括间接引用的 `components.*` 和 `styles.*`。公共模块之间也使用绝对导入。动态加载、相对导入和外部素材没有自动追踪，修改后请完整重建。局部更新步骤见[本地制作](production.md)。
 
-在根目录做方形画幅快速检查可运行 `PYTHONPATH=. VIDEO_STYLE=dark manimgx inspect tests/fixtures/classroom_probe.py -o /tmp/classroom-probe.png`。该样例覆盖超宽标题拒绝、方向与箭长、读数从一位整数跨到两位时的单位位置。它不包含字幕合成。
+在项目根目录运行以下命令，检查方形画幅。预览图写入系统分配的临时目录，最后一行打印图片位置。
+
+```sh
+preview_dir="$(mktemp -d)" &&
+  PYTHONPATH=. VIDEO_STYLE=dark manimgx inspect tests/fixtures/classroom_probe.py -o "$preview_dir/classroom-probe.png" &&
+  printf '%s\n' "$preview_dir/classroom-probe.png"
+```
+
+该样例覆盖超宽标题拒绝、方向与箭长、读数从一位整数跨到两位时的单位位置。它不包含字幕合成。
