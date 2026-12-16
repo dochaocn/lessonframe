@@ -72,10 +72,12 @@
     "title": "为什么空间站需要定期抬高轨道？",
     "focus": "稀薄大气阻力",
     "level": 2,
-    "status": "待制作",
+    "status": "已成片",
     "visual": "对照理想轨道与逐渐降低的轨道，标出变轨时刻",
     "season": 1,
     "episode": 5,
+    "project": "station-reboost",
+    "movie": "projects/station-reboost/output/music-only/station-reboost.mp4",
     "related": [
       "space-004",
       "space-006"

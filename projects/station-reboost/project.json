@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schemas/project.schema.json",
+  "version": "0.1.0",
+  "project_id": "station-reboost",
+  "title": "为什么空间站需要定期抬高轨道？",
+  "subject": "航天与物理",
+  "audience": "初中生和普通科普观众",
+  "language": "zh-CN",
+  "objectives": [
+    "对照同一起点的两条轨迹，解释稀薄大气怎样影响近地空间站的平均轨道高度。",
+    "指出顺向加速后轨道哪一侧升高，并解释为何要反复变轨。",
+    "保持其他条件相同，预测空气密度增大对降到同一高度下限所需时间的影响。"
+  ],
+  "renderer": "manimgx",
+  "style": "dark",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "target_duration_ms": 97000,
+    "tolerance_ms": 0
+  }
+}

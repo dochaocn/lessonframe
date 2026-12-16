@@ -12,7 +12,3 @@ __pycache__/
 /projects/*/previews/
 /projects/*/output/
 /projects/*/audio/generated/
-
-# 全局默认配乐由本机提供
-/music/*
-!/music/.gitkeep
