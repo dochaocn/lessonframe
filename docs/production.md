@@ -28,6 +28,21 @@ uv run scripts/video_build.py verify projects/fractions
 - 默认使用 macOS `say` 的 Tingting。使用 `say -v '?'` 查看语音，给 `voice` 或 `build` 加 `--voice Tingting` 和可选的 `--rate 180` 设置语速。命令行语速优先于各幕 `parameters.say_rate`（正整数），均未指定时跟随系统。中文以外的课程按语言选择合适语音。若旁白已有工程内的 `audio_path`，优先读取该录音，不合成替代品。
 - `doctor` 检查完整的本地合成环境。默认用脚本依赖所带 FFmpeg 和 FFprobe。也可分别通过环境变量 `FFMPEG`、`FFPROBE` 指向本机可执行文件，需支持 libx264、AAC、subtitles 滤镜及中文字体。
 
+## 制作独立封面
+
+`build` 默认生成与本次视频同尺寸的 PNG。正式封面存入工程的 `output/cover.png`，预览存入 `previews/cover.png`。各声音版本共用同一张图。封面不加入 MP4、分镜或时间轴。加 `--no-cover` 可以跳过生成并保留已有封面。`compose` 只重合成正片。
+
+用 `cover` 可在配音前预览，也可给已完成的课程补图。它只校验 `project.json`，无需正片、分幕片段或录音。新图通过格式和尺寸检查后才替换同名文件。
+
+```sh
+uv run scripts/video_build.py cover projects/satellite-orbit --preview
+uv run scripts/video_build.py cover projects/satellite-orbit
+```
+
+[通用封面](../components/cover.py)按课程主题和画幅排版，文字只显示课程标题，省略学科标签。宽屏将文字和图形左右排列，竖屏和方形上下排列。需要课程插图或精确断行时，在工程根目录编写独立的 `cover.py`，参考[卫星课](../projects/satellite-orbit/cover.py)。该文件优先于通用封面，放在 `scenes/` 之外，避免改图导致分幕缓存失效。
+
+封面源码只定义一个静态 ManimGX 场景。可继承 `CourseCover` 并实现 `draw_cover(self, project, w, h)`，其中宽高为场景单位。把标题和插图直接添加到首帧。渲染时提供 `VIDEO_PROJECT` 配置路径和 `VIDEO_STYLE` 主题。导出后查看原图和缩略图，核对标题、断行和插图，不提前揭示练习答案。
+
 ## 组合旁白和背景音乐
 
 把一首音频放进工作空间根目录的 [music/](../music/)，文件名不限。所有课程打开 `--music` 时都用这首曲子。支持 MP3、WAV、M4A、AAC、FLAC、OGG、Opus 和 AIFF。只读取目录第一层的非隐藏文件。文件缺失或有多首时会提示处理，关闭音乐时无需提供文件。曲目保留在本机，不进入 Git。

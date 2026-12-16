@@ -1,4 +1,5 @@
 import copy
+import shutil
 import tempfile
 import unittest
 import wave
@@ -110,6 +111,51 @@ class SpeechTests(unittest.TestCase):
             self.assertNotEqual(first, synth("你好"))
 
 
+class CoverTests(unittest.TestCase):
+    @unittest.skipUnless(shutil.which("manimgx"), "未安装 ManimGX")
+    def test_cover_only_needs_project_and_preserves_movie(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            folder = Path(tmp)
+            project = vp.read_json(vp.TEMPLATE / "project.json")
+            project["video"].update(width=1080, height=1920)
+            build.save_json(folder / "project.json", project)
+            out = folder / "output"
+            out.mkdir()
+            movie = out / "video-project.mp4"
+            movie.write_bytes(b"original")
+            argv = ["video_build.py", "cover", tmp]
+            with patch("sys.argv", [*argv, "--preview"]):
+                build.main()
+            preview = folder / "previews/cover.png"
+            self.assertEqual(list(out.iterdir()), [movie])
+            self.assertEqual(build.streams(preview)[0]["width"], 720)
+
+            # 学科是课程元数据，改变它不应影响封面。
+            before = preview.read_bytes()
+            project["subject"] = "物理 · 运动与万有引力"
+            build.save_json(folder / "project.json", project)
+            with patch("sys.argv", [*argv, "--preview"]):
+                build.main()
+            self.assertEqual(preview.read_bytes(), before)
+
+            # 工程根目录的专用封面优先，失败后保留已有封面。
+            source = folder / "cover.py"
+            source.write_text("import manimgx as m\nclass Cover(m.Scene):\n"
+                              "    def construct(self): self.add(m.Circle())\n")
+            with patch("sys.argv", argv):
+                build.main()
+            cover = out / "cover.png"
+            info = build.streams(cover)[0]
+            self.assertEqual((info["codec_name"], info["width"], info["height"]), ("png", 1080, 1920))
+            original = cover.read_bytes()
+            source.write_text("raise ValueError('broken cover')")
+            with patch("sys.argv", argv), patch("sys.stderr"), self.assertRaises(SystemExit):
+                build.main()
+            self.assertEqual(cover.read_bytes(), original)
+            self.assertEqual(movie.read_bytes(), b"original")
+            self.assertEqual(set(out.iterdir()), {cover, movie})
+
+
 class EncodingTests(unittest.TestCase):
     def test_music_requires_one_local_track(self):
         with tempfile.TemporaryDirectory() as tmp, patch.object(build, "MUSIC_DIR", Path(tmp)):
@@ -154,6 +200,7 @@ class EncodingTests(unittest.TestCase):
             return max(map(abs, samples[ms*48:(ms+50)*48]))
 
         with tempfile.TemporaryDirectory() as tmp, patch.object(build, "render", render_clips), \
+                patch.object(build, "render_cover") as covers, \
                 patch.object(build, "MUSIC_DIR", Path(tmp) / "music"):
             folder = Path(tmp).resolve()
             build.MUSIC_DIR.mkdir()
@@ -199,11 +246,13 @@ class EncodingTests(unittest.TestCase):
                             quieter = array("h", build.pcm(movie))
                             self.assertLess(level(quieter, 9000), before / 2)
             self.assertIsNone(vp.read_json(base / "silent/verify.json")["audio"])
+            self.assertEqual([c.args[1] for c in covers.call_args_list], [base, base])
 
             # 全量预览用长于成片的立体声音乐，仍应保持 20 秒。
             music_path.unlink()
             build.ff("-f", "lavfi", "-i", "sine=duration=22", "-ac", "2", build.MUSIC_DIR / "long.wav")
-            invoke("build", "--preview", "--music")
+            invoke("build", "--preview", "--music", "--no-cover")
+            self.assertEqual(covers.call_count, 2)
             preview = vp.read_json(folder / "previews/narration-music/verify.json")
             self.assertAlmostEqual(preview["audio_duration_ms"], 20000, delta=50)
 
@@ -250,8 +299,10 @@ class EncodingTests(unittest.TestCase):
                     original.write_bytes(b"original")
                     argv = ["video_build.py", "build", tmp, "--silent", *flags]
                     with patch("sys.argv", argv), patch.object(build, "render", render_clip), \
+                            patch.object(build, "render_cover") as cover, \
                             patch.object(build, "speech_file") as speech:
                         build.main()
+                        cover.assert_called_once_with(folder.resolve(), parent.resolve(), project, expected)
                         speech.assert_not_called()
                     out = parent / "silent"
                     report = vp.read_json(out / "verify.json")

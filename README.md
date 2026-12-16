@@ -12,6 +12,8 @@
 
 **制作与复用**　[公共组件与主题](docs/components.md) · [预测与解释模板](templates/predict-explain.md) · [本地制作与局部重渲染](docs/production.md)
 
+**[独立封面](docs/production.md#制作独立封面)**　完整制作默认另存 `output/cover.png`，不改变视频时长。只生成[卫星课封面](projects/satellite-orbit/review.md#独立封面)可运行 `uv run scripts/video_build.py cover projects/satellite-orbit`。
+
 **[旁白和背景音乐](docs/production.md#组合旁白和背景音乐)**　把一首音频放入 [music/](music/)。制作时加 `--music` 给旁白配乐，加 `--no-narration --music` 只保留音乐和字幕。默认按原分镜配音、不加音乐，`--silent` 输出无声版。
 
 在本机运行 `uv run scripts/video_build.py build projects/fractions` 可重建 `projects/fractions/output/fractions.mp4`。将命令中的工程路径换成 `projects/buoyancy-scale` 可重建竖屏样片。媒体输出不纳入 Git。
@@ -63,7 +65,7 @@ uv run scripts/video_project.py check templates/video-project
 
 > 第三幕光线画得太快。让三条光线依次出现，每条都停一下，保留其他场景和配音。
 
-**交付结果**包括可播放的 MP4、逐幕视频、可编辑源码、解说词、音频、SRT 字幕、分镜、时间轴和检查报告。交付时列出成片路径、实测规格及仍需人工确认的内容。
+**交付结果**包括可播放的 MP4、独立 PNG 封面、逐幕视频、可编辑源码、解说词、音频、SRT 字幕、分镜、时间轴和检查报告。交付时列出成片路径、实测规格及仍需人工确认的内容。
 
 ## 3. 一部视频的制作流程
 

@@ -253,6 +253,30 @@ def dimensions(project, preview):
     return w, h, v["fps"]
 
 
+def render_cover(folder, base, project, size):
+    """各声音版本共用一张独立封面，单独制作时不读取或准备正片时间轴。"""
+    width, height, _ = size
+    source = folder / "cover.py"
+    if not source.is_file():
+        source = vp.ROOT / "components/cover.py"
+    env = dict(os.environ, VIDEO_PROJECT=str(folder / "project.json"),
+               VIDEO_STYLE=project["style"], PYTHONDONTWRITEBYTECODE="1")
+    env["PYTHONPATH"] = os.pathsep.join(filter(None, [str(vp.ROOT), env.get("PYTHONPATH")]))
+    base.mkdir(parents=True, exist_ok=True)
+    with tempfile.TemporaryDirectory(dir=base) as tmp:
+        # inspect 的图带检查标记。只取独立静态场景的首帧，不把它接入成片。
+        clip = Path(tmp) / "still.mp4"
+        image = Path(tmp) / "cover.png"
+        run([binary("manimgx"), "render", source, "-o", clip, "-r", f"{width}x{height}",
+             "--fps", "1", "--crf", "1"], env=env)
+        ff("-i", clip, "-frames:v", "1", image)
+        info = streams(image)[0]
+        if (info["codec_name"], info["width"], info["height"]) != ("png", width, height):
+            raise ValueError("封面格式或尺寸与工程不符")
+        path = image.replace(base / image.name)
+    print(f"独立封面 · {width}×{height} · {path}")
+
+
 def duration(scene):
     return sum(s["duration_ms"] for s in scene["shots"])
 
@@ -412,12 +436,18 @@ def execute(args):
     if args.command == "doctor":
         return doctor(args.voice)
     folder = args.folder.resolve()
+    base = folder / ("previews" if args.preview else "output")
+    if args.command == "cover":
+        project = vp.read_json(folder / "project.json")
+        vp.check_schema("project", project)
+        return render_cover(folder, base, project, dimensions(project, args.preview))
     docs = vp.validate(folder)
     project = docs[0]
     size = dimensions(project, args.preview)
-    base = folder / ("previews" if args.preview else "output")
     out = base if args.narration else base / "silent"
     music = default_music() if args.music and args.command in ("build", "compose") else None
+    if args.command == "build" and args.cover:
+        render_cover(folder, base, project, size)
     if args.command in ("voice", "build"):
         timeline, total, audio = prepare(folder, out, docs, args)
     else:
@@ -465,6 +495,7 @@ def main():
     commands = parser.add_subparsers(dest="command", required=True)
     commands.add_parser("catalog", help="重新扫描本机正片，更新 VIDEOS.md")
     for name, description in [
+        ("cover", "仅生成独立封面 PNG"),
         ("doctor", "检查工具、默认语音和编码器"), ("voice", "配音、测时、生成时间轴与 SRT"),
         ("render", "渲染画面，可用 --scene 指定一幕"), ("subtitles", "从制作时间轴重新导出字幕"),
         ("compose", "复用各幕画面合成并验证"), ("verify", "核对规格并完整解码"),
@@ -474,6 +505,9 @@ def main():
         if name != "doctor":
             p.add_argument("folder", type=Path)
             p.add_argument("--preview", action="store_true", help="短边最多 720 px，30 fps")
+        if name == "build":
+            p.add_argument("--no-cover", action="store_false", dest="cover", help="跳过独立封面，保留已有图片")
+        if name not in ("doctor", "cover"):
             p.add_argument("--narration", action=argparse.BooleanOptionalAction,
                            help="按分镜配音（默认开启），关闭时沿用源时间轴与字幕")
             p.add_argument("--music", action=argparse.BooleanOptionalAction, default=False,
@@ -490,7 +524,7 @@ def main():
         if name == "render":
             p.add_argument("--scene")
     args = parser.parse_args()
-    if args.command not in ("doctor", "catalog"):
+    if args.command not in ("doctor", "cover", "catalog"):
         if args.silent and (args.music or args.narration):
             parser.error("--silent 不能开启音乐或旁白，纯音乐版请用 --no-narration --music")
         if args.narration is None:

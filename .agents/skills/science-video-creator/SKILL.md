@@ -39,6 +39,12 @@ uv run scripts/video_project.py export projects/<项目名>
 
 把实际检查结果、假设与待验证项写入 `review.md`，不要预先勾选未执行的试听或渲染检查。
 
+## 独立封面
+
+默认随成片交付一张独立 PNG，不给视频增加片头。新课优先在工程根目录编写 `cover.py`，复用本课主题和一个有辨识度的图形。封面文字只显示课程标题，按语义断行，省略“数学”“物理”等学科标签，避免提前透露练习答案。没有专用源码时使用通用封面。参见[制作独立封面](../../../docs/production.md#制作独立封面)。
+
+`build` 自动生成封面。只补图或改图时用 `uv run scripts/video_build.py cover projects/<项目名>`，预览加 `--preview`，无需声音参数。检查 `previews/cover.png` 和 `output/cover.png` 的原图及缩略图，交付时链接正式封面。用户要求跳过时给 `build` 加 `--no-cover`。
+
 ## 渲染与交付
 
 只需方案时链接分镜稿、解说词和工程目录，标明估算或实测。制作成片时阅读[本地制作说明](../../../docs/production.md)，使用 `uv run scripts/video_build.py` 执行下列子命令。全部从工作空间根目录运行。
