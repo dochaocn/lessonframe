@@ -6,6 +6,7 @@ import sys
 
 import manimgx as m
 import numpy as np
+from components.classroom import watermark
 from styles.classroom import layout_for, theme_for
 
 T=theme_for(os.environ.get("VIDEO_STYLE","dark"))
@@ -38,7 +39,7 @@ def arrow(a,b,c=AQUA,w=4.0):
     return m.VGroup(seg(a,(px,py),c,w),poly([(bx,by),(px-uy*hw,py+ux*hw),(px+uy*hw,py-ux*hw)],c,w=.2))
 def ui(scene,n,head):
     y=(.5-layout_for(m.config.frame_width,m.config.frame_height).title[0])*m.config.frame_height
-    scene.add(txt("浮力实验室  /  BUOYANCY LAB",-4.43,y,20,AQUA),txt(f"{n:02} / 07",5.79,y,21,MUTED),
+    scene.add(watermark(),txt(f"{n:02} / 07",5.79,y,21,MUTED),
        txt(head,0,2.89,42),
        seg((-6.16,2.49),(6.16,2.49),EDGE,1.4),seg((-6.16,2.49),(-6.16+12.32*n/7,2.49),AQUA,2.4),
        seg((-6.16,-2.12),(6.16,-2.12),EDGE,1.1))

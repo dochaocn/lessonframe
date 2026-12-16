@@ -17,6 +17,7 @@ uv run scripts/video_build.py build projects/buoyancy-scale --preview
 
 | 需要 | 接口与约定 | 使用位置 |
 | --- | --- | --- |
+| 固定水印 | 每幕在首次播放动画前调用 `self.add(watermark())`，或在共用页眉里添加一次。左上角固定显示 `LF实验室 / DOCHAO`，颜色跟随主题 | [公共组件](../components/classroom.py) · [卫星课页眉](../projects/satellite-orbit/scenes/visuals.py) |
 | 标题和说明 | `title(value)` 在标题区居中，超宽或过高会报错。`text(value, size=..., color=...)` 用于说明和标注 | [等分纸带](../projects/fractions/scenes/scene_01.py) |
 | 公式 | `formula(tex, size=..., color=...)` 返回 MathTex。分步推导时每一步对应单独动作 | [平衡与代入](../projects/buoyancy-scale/scenes/scene_02.py) |
 | 数值变化 | `reading(value, unit, decimals=1)` 将数值右缘与单位固定。`change_reading(display, value_at)` 使用进度函数更新读数，和对应物体同一次播放 | [水槽上移](../projects/buoyancy-scale/scenes/scene_01.py) |

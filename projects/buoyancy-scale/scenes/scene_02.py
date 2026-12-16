@@ -3,7 +3,7 @@ import os
 
 import manimgx as m
 
-from components.classroom import THEME, formula, text, title
+from components.classroom import THEME, formula, text, title, watermark
 from components.lesson import Shot, shots
 from components.physics import force_arrow
 
@@ -15,7 +15,7 @@ class Balance(m.Scene):
         g, t = params["weight_n"], params["tension_n"]
         scale = .34
         y = .94
-        self.add(title("静止时，三力平衡"),
+        self.add(watermark(), title("静止时，三力平衡"),
                  text("力的方向与大小", color=THEME.muted, size=THEME.label).shift(3.52 * m.UP),
                  m.Line([-3.02, y, 0], [3.02, y, 0], color=THEME.line, stroke_width=3))
         gravity = force_arrow([-2, y, 0], m.DOWN, g, scale, f"重力 G  {g} N", color=THEME.ink)

@@ -17,8 +17,9 @@ from fractions import Fraction
 from pathlib import Path
 
 if __package__:
-    from . import video_project as vp, video_timing as timing
+    from . import video_catalog, video_project as vp, video_timing as timing
 else:
+    import video_catalog
     import video_project as vp
     import video_timing as timing
     sys.path.insert(0, str(vp.ROOT))
@@ -406,6 +407,8 @@ def compose(out, timeline, audio, size, target, style="light", music=None, music
 
 
 def execute(args):
+    if args.command == "catalog":
+        return video_catalog.refresh(vp.ROOT, streams)
     if args.command == "doctor":
         return doctor(args.voice)
     folder = args.folder.resolve()
@@ -450,11 +453,17 @@ def execute(args):
                   captions=sum(len(shot["captions"]) for _, _, shot in timing.shots(timeline)))
     save_json(destination / "verify.json", report)
     print(f"全片解码及规格检查通过 · {movie}\n{report}")
+    if not args.preview and args.command in ("build", "compose") and folder.parent == vp.ROOT / "projects":
+        try:
+            video_catalog.refresh(vp.ROOT, streams)
+        except (OSError, ValueError) as exc:
+            print(f"视频已保存，目录更新失败，请重试 catalog · {exc}", file=sys.stderr)
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     commands = parser.add_subparsers(dest="command", required=True)
+    commands.add_parser("catalog", help="重新扫描本机正片，更新 VIDEOS.md")
     for name, description in [
         ("doctor", "检查工具、默认语音和编码器"), ("voice", "配音、测时、生成时间轴与 SRT"),
         ("render", "渲染画面，可用 --scene 指定一幕"), ("subtitles", "从制作时间轴重新导出字幕"),
@@ -481,7 +490,7 @@ def main():
         if name == "render":
             p.add_argument("--scene")
     args = parser.parse_args()
-    if args.command != "doctor":
+    if args.command not in ("doctor", "catalog"):
         if args.silent and (args.music or args.narration):
             parser.error("--silent 不能开启音乐或旁白，纯音乐版请用 --no-narration --music")
         if args.narration is None:

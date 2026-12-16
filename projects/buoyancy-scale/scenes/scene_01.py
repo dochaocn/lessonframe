@@ -3,7 +3,7 @@ import os
 
 import manimgx as m
 
-from components.classroom import THEME, ask_and_hold, change_reading, text, title
+from components.classroom import THEME, ask_and_hold, change_reading, text, title, watermark
 from components.lesson import Shot, shots
 from components.physics import force_meter, tank
 
@@ -31,6 +31,6 @@ class Measure(m.Scene):
             submerged = (start + lift*t - (center - edge/2)) / edge
             return weight - (weight - tension) * min(1, max(0, submerged))
 
-        self.add(heading, mount, link, wire, meter, reference, cube, water)
+        self.add(watermark(), heading, mount, link, wire, meter, reference, cube, water)
         shot.play("immerse", water.animate.shift(lift * m.UP), change_reading(meter[1], value_at))
         ask_and_hold(shot, heading, "浮力有多大？", tracks["think"])

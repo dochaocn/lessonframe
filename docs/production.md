@@ -2,6 +2,12 @@
 
 [返回进度](../README.md) · [V0.3 公共组件与主题](components.md) · [工程协议](video-project.md) · [两幕样片工程](../projects/fractions/) · [制作脚本](../scripts/video_build.py)
 
+## 打开视频目录
+
+在本机打开[视频目录](../VIDEOS.md)，点击片名播放 MP4。每次在 `projects/` 下执行 `build` 或 `compose` 并通过成片验证后，工具会刷新目录。目录只收录正片，按文件更新时间倒序排列，同一课程的不同声音版本各有一个链接。
+
+手动导入、改名或移除视频后，运行 `uv run scripts/video_build.py catalog` 即可刷新，无需重新渲染。目录收录各工程 `output/` 及其 `silent/`、`music-only/`、`narration-music/` 中的完整 MP4，跳过预览和分幕片段。视频文件保存在本机，单独下载 Markdown 无法播放。
+
 ## 从已有样片开始
 
 在工作空间根目录执行。以下命令会刷新样片的预览和正式输出，保留原始分镜、解说、时间预算和场景源码。

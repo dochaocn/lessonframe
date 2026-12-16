@@ -9,6 +9,7 @@
 
 ## 新建与修改课程
 
+- 所有课程视频每一幕都要在左上角常驻显示 `LF实验室 / DOCHAO`。统一调用 [components.classroom.watermark()](components/classroom.py)，不另加课程专属栏目名。横屏、竖屏、方形及所有声音版本均适用。
 - 编写课程大纲、旁白或练习前，应用[教学设计规范](.agents/skills/science-video-creator/references/teaching-design.md)，把学习目标、支撑镜头、学生任务和判断依据对应起来。
 - 设计分镜、修改画幅或审片时，应用[动画视觉规范](.agents/skills/science-video-creator/references/visual-design.md)。按实际画幅选择布局，并检查动作路径、字幕和关键证据。记录分镜审阅与实帧检查的不同结果。
 
@@ -18,6 +19,7 @@
 4. 先做估算时间轴，录音测时后再标为实测。局部修改时沿场景、镜头、旁白或动作 ID 追踪影响，保留无关片段。改时长后重新导出全片时间，复查相邻镜头。
 5. 在根目录运行 `uv run scripts/video_project.py export projects/<项目名>`。校验通过后检查两份生成稿，尤其是停顿、动作顺序、字幕与旁白的对应关系。修改生成稿请回到 JSON 源文件。
 6. 制作成片时使用 `uv run scripts/video_build.py voice projects/<项目名>`，按制作时间轴编写独立场景。先用 `build projects/<项目名> --preview` 检查预览，再去掉 `--preview` 正式制作。交付时给出文件路径、已做的检查和未完成项。将重要修改和复核结果记入 `review.md`。
+7. 交付正片前确认[视频目录](VIDEOS.md)中有本次正片的可用链接。`build` 和 `compose` 正式制作成功后自动更新目录，预览版不收录。若另行导入、移动或重命名成片，运行 `uv run scripts/video_build.py catalog` 刷新。
 
 ## 维护工程协议
 

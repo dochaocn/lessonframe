@@ -7,6 +7,7 @@ import sys
 import manimgx as m
 import numpy as np
 
+from components.classroom import watermark
 from styles.classroom import layout_for, theme_for
 
 T = theme_for(os.environ.get("VIDEO_STYLE", "dark"))
@@ -42,7 +43,7 @@ def blank_stars():
 def ui(scene,n,head):
     h=m.config.frame_height
     y=(.5-layout_for(m.config.frame_width,h).title[0])*h
-    scene.add(blank_stars(),txt("轨道实验室  /  ORBIT LAB",-4.66,y,20,FLOW),
+    scene.add(blank_stars(),watermark(),
       txt(f"{n:02} / 06",5.79,y,21,MUTED),txt(head,0,2.89,42),
       line((-6.17,2.49),(6.17,2.49),LINE,1.4),line((-6.17,2.49),(-6.17+12.34*n/6,2.49),FLOW,2.4),
       line((-6.17,-2.11),(6.17,-2.11),LINE,1.1))

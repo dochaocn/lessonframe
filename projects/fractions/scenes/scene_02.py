@@ -1,6 +1,6 @@
 import manimgx as m
 
-from components.classroom import THEME, formula, title
+from components.classroom import THEME, formula, title, watermark
 from components.lesson import Shot, shots
 from paper import QUESTION, TOP, BOTTOM, bar, papers, rule
 
@@ -9,7 +9,7 @@ class Compare(m.Scene):
     def construct(self):
         shot = Shot(self, shots()["compare"])
         bases, seams, labels, half, fourth = papers()
-        self.add(rule(), title(QUESTION), bases, seams, labels, half)
+        self.add(watermark(), rule(), title(QUESTION), bases, seams, labels, half)
         outline = m.Rectangle(width=2.35, height=.98, color=THEME.primary, stroke_width=3)
         outline.move_to(fourth.get_center())
         self.add(m.DashedVMobject(outline, num_dashes=22), fourth)

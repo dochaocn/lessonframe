@@ -14,6 +14,16 @@ def text(value, *, size=None, color=None):
     return m.Text(value, font=THEME.font, font_size=size or THEME.body, color=color or THEME.ink)
 
 
+def watermark():
+    """所有课程每幕常驻的左上角水印，左缘对齐当前画幅的安全边距。"""
+    w, h = m.config.frame_width, m.config.frame_height
+    layout = layout_for(w, h)
+    mark = text("LF实验室 / DOCHAO", size=20, color=THEME.primary)
+    x = (layout.margin - .5) * w + mark.width / 2
+    y = (.5 - layout.title[0]) * h
+    return mark.move_to([x, y, 0])
+
+
 def title(value):
     w, h = m.config.frame_width, m.config.frame_height
     layout = layout_for(w, h)

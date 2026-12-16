@@ -7,6 +7,7 @@ import random
 
 import manimgx as m
 import numpy as np
+from components.classroom import watermark
 from styles.classroom import theme_for,layout_for
 
 T=theme_for(os.environ.get("VIDEO_STYLE","dark"))
@@ -38,7 +39,7 @@ def sky(x,y,w,h):
     return g
 def ui(scene,i,title):
     h=m.config.frame_height; yy=(.5-layout_for(m.config.frame_width,h).title[0])*h
-    scene.add(txt("光学实验室  /  SKY OPTICS",-4.52,yy,20,AQUA),txt(f"{i:02} / 06",5.78,yy,21,MUTED),txt(title,0,2.87,42),
+    scene.add(watermark(),txt(f"{i:02} / 06",5.78,yy,21,MUTED),txt(title,0,2.87,42),
               line((-6.16,2.46),(6.16,2.46),EDGE,1.4),line((-6.16,2.46),(-6.16+12.32*i/6,2.46),AQUA,2.4),
               line((-6.16,-2.12),(6.16,-2.12),EDGE,1.1))
 def rainbow(x,y,r,horizon=None,gap=.043,width=4.9):

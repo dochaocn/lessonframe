@@ -4,6 +4,7 @@ from pathlib import Path
 
 import manimgx as m
 import numpy as np
+from components.classroom import watermark
 from paths import bezier, disk_project, gain
 
 BG = "#070D1C"
@@ -105,7 +106,7 @@ class Base(m.Scene):
         )
         self.add(stars)
         self.add(
-            tx("光线档案   /   M87*", -5.36, 3.54, 19, CYAN),
+            watermark(),
             tx(f"{self.idx:02d}  /  07", 6.21, 3.54, 19, MUTED),
             line((-6.75, 3.22), (6.75, 3.22), "#2B4160", 1.25),
             line((-6.75, 3.22), (-6.75 + 13.5 * self.idx / 7, 3.22), CYAN, 2),

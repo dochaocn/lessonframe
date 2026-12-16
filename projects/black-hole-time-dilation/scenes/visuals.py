@@ -5,6 +5,7 @@ import random
 import sys
 import numpy as np
 import manimgx as m
+from components.classroom import watermark
 from styles.classroom import layout_for, theme_for
 
 THEME = theme_for(os.environ.get("VIDEO_STYLE", "dark"))
@@ -27,7 +28,7 @@ def base(scene, n, heading):
     w,h=m.config.frame_width,m.config.frame_height
     layout=layout_for(w,h)
     y=(.5-layout.title[0])*h
-    scene.add(txt("时空实验室  /  GRAVITY & TIME", -4.48,y,19,FAR),
+    scene.add(watermark(),
               txt(f"{n:02} / 06",5.82,y,20,MUTED),
               txt(heading,0,2.88,43),
               seg((-6.19,2.49),(6.19,2.49),EDGE,1.4),

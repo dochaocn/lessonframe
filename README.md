@@ -1,5 +1,7 @@
 # LessonFrame · 帧课
 
+**[打开视频目录](VIDEOS.md)**　点击片名播放本机 MP4。目录只收录正片，每次正式制作或重新合成成功后自动更新，最新视频排在前面。
+
 用 Codex 和 ManimGX 把一句教学需求做成带配音和字幕的动画课。每一幕都能单独修改和渲染。
 
 **方案一 · Codex + 项目级 Skill + 本地视频工具**
@@ -84,6 +86,7 @@ uv run scripts/video_project.py check templates/video-project
 ```text
 lessonframe/
 ├── README.md                         方案、进度和验收标准
+├── VIDEOS.md                         本机正片播放目录
 ├── AGENTS.md                         项目约定与常用命令
 ├── docs/video-project.md             工程、分镜与时间轴协议
 ├── docs/production.md                环境、制作命令与交付检查
