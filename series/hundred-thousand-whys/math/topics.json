@@ -1,0 +1,350 @@
+[
+  {
+    "id": "math-001",
+    "group": "图形的秘密",
+    "title": "为什么三角形的三个角拼起来是平角？",
+    "focus": "平面上的平行线与内错角",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "math-002"
+    ]
+  },
+  {
+    "id": "math-002",
+    "group": "图形的秘密",
+    "title": "为什么圆的面积是半径平方乘圆周率？",
+    "focus": "扇形切分与极限",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "math-001",
+      "math-003"
+    ]
+  },
+  {
+    "id": "math-003",
+    "group": "图形的秘密",
+    "title": "为什么每个圆的周长除以直径都一样？",
+    "focus": "相似图形的长度比",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "math-002",
+      "math-004"
+    ]
+  },
+  {
+    "id": "math-004",
+    "group": "图形的秘密",
+    "title": "为什么蜂巢常常呈六边形？",
+    "focus": "规则铺砌下比较等面积周长",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "math-003",
+      "math-005"
+    ]
+  },
+  {
+    "id": "math-005",
+    "group": "图形的秘密",
+    "title": "为什么球面三角形的内角和可以超过一百八十度？",
+    "focus": "沿经线和赤道画三角形",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "math-004"
+    ]
+  },
+  {
+    "id": "math-006",
+    "group": "数字的规律",
+    "title": "为什么负数乘负数得正数？",
+    "focus": "分配律与相反数",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "math-007"
+    ]
+  },
+  {
+    "id": "math-007",
+    "group": "数字的规律",
+    "title": "为什么零不能作除数？",
+    "focus": "从乘法逆运算检验唯一性",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "math-006",
+      "math-008"
+    ]
+  },
+  {
+    "id": "math-008",
+    "group": "数字的规律",
+    "title": "为什么三分之一写成小数会一直重复？",
+    "focus": "长除法中的余数循环",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "math-007",
+      "math-009"
+    ]
+  },
+  {
+    "id": "math-009",
+    "group": "数字的规律",
+    "title": "为什么 0.999… 等于 1？",
+    "focus": "数轴上不断缩小的差距",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "math-008",
+      "math-010"
+    ]
+  },
+  {
+    "id": "math-010",
+    "group": "数字的规律",
+    "title": "为什么前几个连续奇数从一加起总能得到平方数？",
+    "focus": "用直角形方块拼正方形",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "math-009"
+    ]
+  },
+  {
+    "id": "math-011",
+    "group": "随机与直觉",
+    "title": "为什么抛硬币连出正面后下一次未必更容易出反面？",
+    "focus": "独立试验的树形图",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "math-012"
+    ]
+  },
+  {
+    "id": "math-012",
+    "group": "随机与直觉",
+    "title": "为什么两枚骰子的点数和更容易是七而不是十二？",
+    "focus": "等可能结果的方格表",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "math-011",
+      "math-013"
+    ]
+  },
+  {
+    "id": "math-013",
+    "group": "随机与直觉",
+    "title": "为什么二十三个人里就很可能有两人同一天生日？",
+    "focus": "均匀独立假设下的互补事件",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "math-012",
+      "math-014"
+    ]
+  },
+  {
+    "id": "math-014",
+    "group": "随机与直觉",
+    "title": "为什么多次抽样的平均值通常更稳定？",
+    "focus": "样本均值的波动范围",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "math-013",
+      "math-015"
+    ]
+  },
+  {
+    "id": "math-015",
+    "group": "随机与直觉",
+    "title": "为什么平均工资和多数人的感受可能差很远？",
+    "focus": "极端值对均值和中位数的影响",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "math-014"
+    ]
+  },
+  {
+    "id": "math-016",
+    "group": "路径与选择",
+    "title": "为什么有些图案没法一笔画完？",
+    "focus": "连通图的奇度顶点",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "math-017"
+    ]
+  },
+  {
+    "id": "math-017",
+    "group": "路径与选择",
+    "title": "为什么纸条扭半圈粘起来只有一个面？",
+    "focus": "沿莫比乌斯带画线",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "math-016",
+      "math-018"
+    ]
+  },
+  {
+    "id": "math-018",
+    "group": "路径与选择",
+    "title": "为什么立方体有不止一种展开图？",
+    "focus": "沿不同棱剪开再折回",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "math-017",
+      "math-019"
+    ]
+  },
+  {
+    "id": "math-019",
+    "group": "路径与选择",
+    "title": "为什么过三个不共线的点只能画一个圆？",
+    "focus": "两条垂直平分线的交点",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "math-018",
+      "math-020"
+    ]
+  },
+  {
+    "id": "math-020",
+    "group": "路径与选择",
+    "title": "为什么直角三角形的两条直角边平方和等于斜边平方？",
+    "focus": "同一外框内的面积拼补",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "math-019"
+    ]
+  },
+  {
+    "id": "math-021",
+    "group": "增长与无限",
+    "title": "为什么一张纸反复对折会很快变厚？",
+    "focus": "理想模型中的指数增长",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "math-022"
+    ]
+  },
+  {
+    "id": "math-022",
+    "group": "增长与无限",
+    "title": "为什么一半加四分之一再不断减半会趋近于一？",
+    "focus": "单位正方形递归分割",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "math-021",
+      "math-023"
+    ]
+  },
+  {
+    "id": "math-023",
+    "group": "增长与无限",
+    "title": "为什么正整数和正偶数能一一配对？",
+    "focus": "无限集合间的双射",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "math-022",
+      "math-024"
+    ]
+  },
+  {
+    "id": "math-024",
+    "group": "增长与无限",
+    "title": "为什么有些图形周长无限，面积却有限？",
+    "focus": "科赫雪花的逐层增量",
+    "level": 3,
+    "status": "候选",
+    "related": [
+      "math-023",
+      "math-025"
+    ]
+  },
+  {
+    "id": "math-025",
+    "group": "增长与无限",
+    "title": "为什么圆周率的小数不会循环？",
+    "focus": "无理性与无限不循环小数的关系",
+    "level": 3,
+    "status": "候选",
+    "related": [
+      "math-024"
+    ]
+  },
+  {
+    "id": "math-026",
+    "group": "生活中的数",
+    "title": "为什么打八折再涨两成回不到原价？",
+    "focus": "百分比的基准量变化",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "math-027"
+    ]
+  },
+  {
+    "id": "math-027",
+    "group": "生活中的数",
+    "title": "为什么往返同一路程的平均速度不能直接取两次速度的平均？",
+    "focus": "总路程与总时间",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "math-026",
+      "math-028"
+    ]
+  },
+  {
+    "id": "math-028",
+    "group": "生活中的数",
+    "title": "为什么地图放大两倍，图上面积会变成四倍？",
+    "focus": "长度比和面积比",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "math-027",
+      "math-029"
+    ]
+  },
+  {
+    "id": "math-029",
+    "group": "生活中的数",
+    "title": "为什么 A4 纸沿长边对折后，长宽比例还能保持不变？",
+    "focus": "A 系列纸张的相似比",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "math-028",
+      "math-030"
+    ]
+  },
+  {
+    "id": "math-030",
+    "group": "生活中的数",
+    "title": "为什么同样的围栏围成正方形比细长方形面积大？",
+    "focus": "定周长矩形的面积变化",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "math-029"
+    ]
+  }
+]

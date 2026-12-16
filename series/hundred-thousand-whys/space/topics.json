@@ -1,0 +1,582 @@
+[
+  {
+    "id": "space-001",
+    "group": "黑洞与轨道",
+    "title": "为什么黑洞的照片长这样？",
+    "focus": "黑洞阴影与亮环",
+    "level": 3,
+    "status": "已成片",
+    "visual": "从照片上的亮环追踪光线，再回到观测图",
+    "season": 1,
+    "episode": 1,
+    "project": "black-hole-video",
+    "movie": "projects/black-hole-video/output/music-only/black-hole-video.mp4",
+    "related": [
+      "space-002"
+    ]
+  },
+  {
+    "id": "space-002",
+    "group": "黑洞与轨道",
+    "title": "为什么黑洞附近的时间会变慢？",
+    "focus": "引力时间膨胀",
+    "level": 3,
+    "status": "已成片",
+    "visual": "固定远方计时区间，比较两只钟的累计读数",
+    "season": 1,
+    "episode": 2,
+    "project": "black-hole-time-dilation",
+    "movie": "projects/black-hole-time-dilation/output/music-only/black-hole-time-dilation.mp4",
+    "related": [
+      "space-001",
+      "space-003"
+    ]
+  },
+  {
+    "id": "space-003",
+    "group": "黑洞与轨道",
+    "title": "为什么卫星一直在坠落，却掉不下来？",
+    "focus": "轨道运动",
+    "level": 2,
+    "status": "已成片",
+    "visual": "同一高度改变横向初速度，叠加三条轨迹",
+    "season": 1,
+    "episode": 3,
+    "project": "satellite-orbit",
+    "movie": "projects/satellite-orbit/output/music-only/satellite-orbit.mp4",
+    "related": [
+      "space-002",
+      "space-004"
+    ]
+  },
+  {
+    "id": "space-004",
+    "group": "黑洞与轨道",
+    "title": "为什么空间站里的宇航员会失重？",
+    "focus": "共同自由落体",
+    "level": 1,
+    "status": "待制作",
+    "visual": "切换地球和舱内视角，追踪松手后的小球与舱底",
+    "season": 1,
+    "episode": 4,
+    "related": [
+      "space-003",
+      "space-005"
+    ]
+  },
+  {
+    "id": "space-005",
+    "group": "黑洞与轨道",
+    "title": "为什么空间站需要定期抬高轨道？",
+    "focus": "稀薄大气阻力",
+    "level": 2,
+    "status": "待制作",
+    "visual": "对照理想轨道与逐渐降低的轨道，标出变轨时刻",
+    "season": 1,
+    "episode": 5,
+    "related": [
+      "space-004",
+      "space-006"
+    ]
+  },
+  {
+    "id": "space-006",
+    "group": "从地球出发",
+    "title": "为什么有的卫星看起来停在空中？",
+    "focus": "地球静止轨道",
+    "level": 2,
+    "status": "待制作",
+    "visual": "让赤道地标和卫星一起转动，再改动公转周期",
+    "season": 1,
+    "episode": 6,
+    "related": [
+      "space-005",
+      "space-007"
+    ]
+  },
+  {
+    "id": "space-007",
+    "group": "从地球出发",
+    "title": "为什么高轨道上的卫星绕一圈更久？",
+    "focus": "轨道半径与周期",
+    "level": 2,
+    "status": "待制作",
+    "visual": "比较两条圆轨道上卫星一小时扫过的角度",
+    "season": 1,
+    "episode": 7,
+    "related": [
+      "space-006",
+      "space-008"
+    ]
+  },
+  {
+    "id": "space-008",
+    "group": "从地球出发",
+    "title": "为什么绕地球飞行的飞船要减速才能回来？",
+    "focus": "离轨与近地点",
+    "level": 2,
+    "status": "待制作",
+    "visual": "叠加减速前后轨迹，观察近地点与大气层的位置",
+    "season": 1,
+    "episode": 8,
+    "related": [
+      "space-007",
+      "space-009"
+    ]
+  },
+  {
+    "id": "space-009",
+    "group": "从地球出发",
+    "title": "为什么月球绕着地球转，地球也在动？",
+    "focus": "地月质心",
+    "level": 2,
+    "status": "待制作",
+    "visual": "固定共同质心，描出两个球心的轨迹",
+    "season": 1,
+    "episode": 9,
+    "related": [
+      "space-008",
+      "space-010"
+    ]
+  },
+  {
+    "id": "space-010",
+    "group": "从地球出发",
+    "title": "为什么我们总能看到月球大致相同的一面？",
+    "focus": "同步自转",
+    "level": 1,
+    "status": "待制作",
+    "visual": "给月面做标记，对照自转一周和不自转",
+    "season": 1,
+    "episode": 10,
+    "related": [
+      "space-009",
+      "space-011"
+    ]
+  },
+  {
+    "id": "space-011",
+    "group": "月亮的光与影",
+    "title": "为什么月亮有时像弯钩，有时像圆盘？",
+    "focus": "月相",
+    "level": 1,
+    "status": "待制作",
+    "visual": "并排显示俯视光照和地面所见的亮面",
+    "season": 1,
+    "episode": 11,
+    "related": [
+      "space-010",
+      "space-012"
+    ]
+  },
+  {
+    "id": "space-012",
+    "group": "月亮的光与影",
+    "title": "为什么白天也能看到月亮？",
+    "focus": "月球与太阳的角距离",
+    "level": 1,
+    "status": "待制作",
+    "visual": "转动观察者的地平线，寻找日月同时在天空的时段",
+    "season": 1,
+    "episode": 12,
+    "related": [
+      "space-011",
+      "space-013"
+    ]
+  },
+  {
+    "id": "space-013",
+    "group": "月亮的光与影",
+    "title": "为什么月食不会每个月都发生？",
+    "focus": "轨道倾角",
+    "level": 2,
+    "status": "待制作",
+    "visual": "侧视月球在满月时从地影上方或下方掠过的情形",
+    "season": 1,
+    "episode": 13,
+    "related": [
+      "space-012",
+      "space-014"
+    ]
+  },
+  {
+    "id": "space-014",
+    "group": "月亮的光与影",
+    "title": "为什么日食有时会留下一个亮环？",
+    "focus": "日月视直径",
+    "level": 1,
+    "status": "待制作",
+    "visual": "固定太阳，改变月地距离并叠合视圆面",
+    "season": 1,
+    "episode": 14,
+    "related": [
+      "space-013",
+      "space-015"
+    ]
+  },
+  {
+    "id": "space-015",
+    "group": "月亮的光与影",
+    "title": "为什么月全食时月亮会变红？",
+    "focus": "地球大气与月食",
+    "level": 2,
+    "status": "待制作",
+    "visual": "从地球边缘跟随折射的阳光走到月面",
+    "season": 1,
+    "episode": 15,
+    "related": [
+      "space-014",
+      "space-016"
+    ]
+  },
+  {
+    "id": "space-016",
+    "group": "走近太阳和行星",
+    "title": "为什么太阳能发光几十亿年？",
+    "focus": "恒星能源",
+    "level": 2,
+    "status": "待制作",
+    "visual": "从太阳表面推到核心，用粒子示意核聚变前后",
+    "season": 1,
+    "episode": 16,
+    "related": [
+      "space-015",
+      "space-017"
+    ]
+  },
+  {
+    "id": "space-017",
+    "group": "走近太阳和行星",
+    "title": "为什么太阳黑子看起来是黑的？",
+    "focus": "亮度对比",
+    "level": 1,
+    "status": "待制作",
+    "visual": "保持黑子亮度，遮住再恢复周围的明亮光球",
+    "season": 1,
+    "episode": 17,
+    "related": [
+      "space-016",
+      "space-018"
+    ]
+  },
+  {
+    "id": "space-018",
+    "group": "走近太阳和行星",
+    "title": "为什么金星比水星离太阳远，表面却更热？",
+    "focus": "行星大气与温室效应",
+    "level": 2,
+    "status": "待制作",
+    "visual": "并列两个行星剖面，追踪能量进出",
+    "season": 1,
+    "episode": 18,
+    "related": [
+      "space-017",
+      "space-019"
+    ]
+  },
+  {
+    "id": "space-019",
+    "group": "走近太阳和行星",
+    "title": "为什么火星有时会在星空中倒着走？",
+    "focus": "视运动与逆行",
+    "level": 2,
+    "status": "待制作",
+    "visual": "从地球向火星连线，在背景星图上逐日描点",
+    "season": 1,
+    "episode": 19,
+    "related": [
+      "space-018",
+      "space-020"
+    ]
+  },
+  {
+    "id": "space-020",
+    "group": "走近太阳和行星",
+    "title": "为什么土星环有时看起来像一条线？",
+    "focus": "环面投影",
+    "level": 1,
+    "status": "待制作",
+    "visual": "让观察视线逐渐接近环面，保持环的形状不变",
+    "season": 1,
+    "episode": 20,
+    "related": [
+      "space-019",
+      "space-021"
+    ]
+  },
+  {
+    "id": "space-021",
+    "group": "从太阳系看星空",
+    "title": "为什么彗星的尾巴不总是拖在身后？",
+    "focus": "彗尾方向",
+    "level": 2,
+    "status": "待制作",
+    "visual": "比较彗星接近和远离太阳时离子尾与速度的方向",
+    "season": 1,
+    "episode": 21,
+    "related": [
+      "space-020",
+      "space-022"
+    ]
+  },
+  {
+    "id": "space-022",
+    "group": "从太阳系看星空",
+    "title": "为什么流星雨看起来从同一个点飞出来？",
+    "focus": "辐射点与透视",
+    "level": 1,
+    "status": "待制作",
+    "visual": "将一组近乎平行的轨迹切换到地面仰视图",
+    "season": 1,
+    "episode": 22,
+    "related": [
+      "space-021",
+      "space-023"
+    ]
+  },
+  {
+    "id": "space-023",
+    "group": "从太阳系看星空",
+    "title": "为什么有阳光的太空看起来还是黑的？",
+    "focus": "光的散射",
+    "level": 1,
+    "status": "待制作",
+    "visual": "固定侧面观察位置，对照有无大气时进入眼睛的光",
+    "season": 1,
+    "episode": 23,
+    "related": [
+      "space-022",
+      "space-024"
+    ]
+  },
+  {
+    "id": "space-024",
+    "group": "从太阳系看星空",
+    "title": "为什么星星看起来会眨眼？",
+    "focus": "大气闪烁",
+    "level": 2,
+    "status": "待制作",
+    "visual": "让星光穿过变化的空气层，比较接收到的亮度",
+    "season": 1,
+    "episode": 24,
+    "related": [
+      "space-023",
+      "space-025"
+    ]
+  },
+  {
+    "id": "space-025",
+    "group": "从太阳系看星空",
+    "title": "为什么恒星有红色，也有蓝色？",
+    "focus": "恒星颜色与温度",
+    "level": 2,
+    "status": "待制作",
+    "visual": "并排显示不同温度恒星的可见光谱和综合色",
+    "season": 1,
+    "episode": 25,
+    "related": [
+      "space-024",
+      "space-026"
+    ]
+  },
+  {
+    "id": "space-026",
+    "group": "看向宇宙深处",
+    "title": "为什么看得越远，就能看到越久以前的宇宙？",
+    "focus": "光行时",
+    "level": 1,
+    "status": "待制作",
+    "visual": "同一接收时刻，沿不同距离的光路反推发光时刻",
+    "season": 1,
+    "episode": 26,
+    "related": [
+      "space-025",
+      "space-027"
+    ]
+  },
+  {
+    "id": "space-027",
+    "group": "看向宇宙深处",
+    "title": "为什么地球绕太阳转能帮我们测量星星的距离？",
+    "focus": "周年视差",
+    "level": 2,
+    "status": "待制作",
+    "visual": "相隔半年从两处观测，比较近星和远星的偏移",
+    "season": 1,
+    "episode": 27,
+    "related": [
+      "space-026",
+      "space-028"
+    ]
+  },
+  {
+    "id": "space-028",
+    "group": "看向宇宙深处",
+    "title": "为什么有些星星会有规律地变暗？",
+    "focus": "凌星法",
+    "level": 2,
+    "status": "待制作",
+    "visual": "同步显示行星遮挡恒星的面积和亮度曲线",
+    "season": 1,
+    "episode": 28,
+    "related": [
+      "space-027",
+      "space-029"
+    ]
+  },
+  {
+    "id": "space-029",
+    "group": "看向宇宙深处",
+    "title": "为什么同一个星系会在照片里出现好几次？",
+    "focus": "强引力透镜",
+    "level": 3,
+    "status": "待制作",
+    "visual": "从同一光源沿不同路径到达望远镜，反推像的位置",
+    "season": 1,
+    "episode": 29,
+    "related": [
+      "space-028",
+      "space-030"
+    ]
+  },
+  {
+    "id": "space-030",
+    "group": "看向宇宙深处",
+    "title": "为什么连光也逃不出黑洞？",
+    "focus": "事件视界",
+    "level": 3,
+    "status": "待制作",
+    "visual": "在标明坐标的时空图里比较视界内外向外发出的光",
+    "season": 1,
+    "episode": 30,
+    "related": [
+      "space-029"
+    ]
+  },
+  {
+    "id": "space-031",
+    "group": "太阳系拾遗",
+    "title": "为什么行星大多在同一个平面附近绕太阳转？",
+    "focus": "原行星盘",
+    "level": 2,
+    "status": "候选",
+    "visual": "从倾斜侧面展示盘面和行星轨道",
+    "related": [
+      "space-032"
+    ]
+  },
+  {
+    "id": "space-032",
+    "group": "太阳系拾遗",
+    "title": "为什么火星上的日落有时呈蓝色？",
+    "focus": "尘埃散射",
+    "level": 2,
+    "status": "候选",
+    "visual": "并排比较火星和地球落日附近的光分布",
+    "related": [
+      "space-031",
+      "space-033"
+    ]
+  },
+  {
+    "id": "space-033",
+    "group": "太阳系拾遗",
+    "title": "为什么木星的卫星会在木星表面投下黑点？",
+    "focus": "卫星影子",
+    "level": 1,
+    "status": "候选",
+    "visual": "在太阳方向与地球视角之间切换，区分卫星和影子",
+    "related": [
+      "space-032",
+      "space-034"
+    ]
+  },
+  {
+    "id": "space-034",
+    "group": "太阳系拾遗",
+    "title": "为什么月球上有那么多保存完好的环形坑？",
+    "focus": "撞击与地表更新",
+    "level": 1,
+    "status": "候选",
+    "visual": "让相似的撞击坑分别经历两种地表环境",
+    "related": [
+      "space-033",
+      "space-035"
+    ]
+  },
+  {
+    "id": "space-035",
+    "group": "太阳系拾遗",
+    "title": "为什么天王星像是躺着绕太阳转？",
+    "focus": "自转轴倾角",
+    "level": 1,
+    "status": "候选",
+    "visual": "固定轨道面，对照地球和天王星两极的朝向",
+    "related": [
+      "space-034"
+    ]
+  },
+  {
+    "id": "space-036",
+    "group": "观星与测量",
+    "title": "为什么北极星看起来几乎不动？",
+    "focus": "天球北极",
+    "level": 1,
+    "status": "候选",
+    "visual": "延长地轴，叠加一夜星轨",
+    "related": [
+      "space-037"
+    ]
+  },
+  {
+    "id": "space-037",
+    "group": "观星与测量",
+    "title": "为什么南北半球看到的星空不完全一样？",
+    "focus": "纬度与可见天区",
+    "level": 1,
+    "status": "候选",
+    "visual": "同时转动两个不同纬度的地平面",
+    "related": [
+      "space-036",
+      "space-038"
+    ]
+  },
+  {
+    "id": "space-038",
+    "group": "观星与测量",
+    "title": "为什么同一星座的星星可能离得很远？",
+    "focus": "星座投影",
+    "level": 1,
+    "status": "候选",
+    "visual": "把平面星图旋转成有深度的星点分布",
+    "related": [
+      "space-037",
+      "space-039"
+    ]
+  },
+  {
+    "id": "space-039",
+    "group": "观星与测量",
+    "title": "为什么银河看起来像一条带子？",
+    "focus": "银河系盘面",
+    "level": 2,
+    "status": "候选",
+    "visual": "从盘内比较沿盘面和垂直盘面两条视线",
+    "related": [
+      "space-038",
+      "space-040"
+    ]
+  },
+  {
+    "id": "space-040",
+    "group": "观星与测量",
+    "title": "为什么科学家能从星光里认出元素？",
+    "focus": "吸收光谱",
+    "level": 2,
+    "status": "候选",
+    "visual": "对齐恒星暗线和实验室参考谱线",
+    "related": [
+      "space-039"
+    ]
+  }
+]

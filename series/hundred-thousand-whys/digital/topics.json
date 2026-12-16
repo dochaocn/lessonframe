@@ -1,0 +1,350 @@
+[
+  {
+    "id": "digital-001",
+    "group": "信息变成数字",
+    "title": "为什么计算机喜欢用零和一？",
+    "focus": "两个稳定状态与逻辑编码",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "digital-002"
+    ]
+  },
+  {
+    "id": "digital-002",
+    "group": "信息变成数字",
+    "title": "为什么八个二进制位能表示二百五十六种状态？",
+    "focus": "逐位翻倍与组合计数",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "digital-001",
+      "digital-003"
+    ]
+  },
+  {
+    "id": "digital-003",
+    "group": "信息变成数字",
+    "title": "为什么二维码能存下文字？",
+    "focus": "字符编码与二维方格",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "digital-002",
+      "digital-004"
+    ]
+  },
+  {
+    "id": "digital-004",
+    "group": "信息变成数字",
+    "title": "为什么照片放大后会出现小方块？",
+    "focus": "像素与采样分辨率",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "digital-003",
+      "digital-005"
+    ]
+  },
+  {
+    "id": "digital-005",
+    "group": "信息变成数字",
+    "title": "为什么屏幕上的三种颜色能混出那么多颜色？",
+    "focus": "红绿蓝子像素与加色混合",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "digital-004"
+    ]
+  },
+  {
+    "id": "digital-006",
+    "group": "图像与声音",
+    "title": "为什么同一张照片能压缩得那么小？",
+    "focus": "分块变换与细节取舍",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "digital-007"
+    ]
+  },
+  {
+    "id": "digital-007",
+    "group": "图像与声音",
+    "title": "为什么视频不用把每一帧都完整保存？",
+    "focus": "帧间预测与运动补偿",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "digital-006",
+      "digital-008"
+    ]
+  },
+  {
+    "id": "digital-008",
+    "group": "图像与声音",
+    "title": "为什么数字录音能还原连续的声音？",
+    "focus": "采样与波形重建",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "digital-007",
+      "digital-009"
+    ]
+  },
+  {
+    "id": "digital-009",
+    "group": "图像与声音",
+    "title": "为什么视频里的车轮有时像在倒转？",
+    "focus": "帧率与周期运动的混叠",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "digital-008",
+      "digital-010"
+    ]
+  },
+  {
+    "id": "digital-010",
+    "group": "图像与声音",
+    "title": "为什么放慢普通视频会显得一卡一卡？",
+    "focus": "单位时间内独立画面的数量",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "digital-009"
+    ]
+  },
+  {
+    "id": "digital-011",
+    "group": "网络通信",
+    "title": "为什么一张图片要分成许多小包传输？",
+    "focus": "分组与重组",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "digital-012"
+    ]
+  },
+  {
+    "id": "digital-012",
+    "group": "网络通信",
+    "title": "为什么视频通话会有延迟？",
+    "focus": "采集、传输和播放的时间预算",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "digital-011",
+      "digital-013"
+    ]
+  },
+  {
+    "id": "digital-013",
+    "group": "网络通信",
+    "title": "为什么看视频时先缓冲几秒能减少卡顿？",
+    "focus": "比较下载和播放速度",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "digital-012",
+      "digital-014"
+    ]
+  },
+  {
+    "id": "digital-014",
+    "group": "网络通信",
+    "title": "为什么网页第二次打开可能更快？",
+    "focus": "本地缓存与资源复用",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "digital-013",
+      "digital-015"
+    ]
+  },
+  {
+    "id": "digital-015",
+    "group": "网络通信",
+    "title": "为什么隔了几堵墙后无线网络会变慢？",
+    "focus": "信号衰减与传输速率",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "digital-014"
+    ]
+  },
+  {
+    "id": "digital-016",
+    "group": "算法的效率",
+    "title": "为什么猜数字时从中间猜很有效？",
+    "focus": "有序区间的二分查找",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "digital-017"
+    ]
+  },
+  {
+    "id": "digital-017",
+    "group": "算法的效率",
+    "title": "为什么导航能在很多条路中找到短路程？",
+    "focus": "带权图上的最短路径",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "digital-016",
+      "digital-018"
+    ]
+  },
+  {
+    "id": "digital-018",
+    "group": "算法的效率",
+    "title": "为什么排好序的两摞牌合并起来很快？",
+    "focus": "双指针归并",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "digital-017",
+      "digital-019"
+    ]
+  },
+  {
+    "id": "digital-019",
+    "group": "算法的效率",
+    "title": "为什么有些排队问题适合用先进先出？",
+    "focus": "队列的入队和出队",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "digital-018",
+      "digital-020"
+    ]
+  },
+  {
+    "id": "digital-020",
+    "group": "算法的效率",
+    "title": "为什么撤销操作通常先退回最近的一步？",
+    "focus": "栈的后进先出",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "digital-019"
+    ]
+  },
+  {
+    "id": "digital-021",
+    "group": "认识人工智能",
+    "title": "为什么计算机能从例子里学会认图？",
+    "focus": "带标签样本与分类边界",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "digital-022"
+    ]
+  },
+  {
+    "id": "digital-022",
+    "group": "认识人工智能",
+    "title": "为什么训练时全对，换张图却认错了？",
+    "focus": "过拟合与新样本",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "digital-021",
+      "digital-023"
+    ]
+  },
+  {
+    "id": "digital-023",
+    "group": "认识人工智能",
+    "title": "为什么手机能猜到你接下来想打的字？",
+    "focus": "上下文与候选概率",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "digital-022",
+      "digital-024"
+    ]
+  },
+  {
+    "id": "digital-024",
+    "group": "认识人工智能",
+    "title": "为什么相似的词能在计算机里靠得很近？",
+    "focus": "词向量与相似度",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "digital-023",
+      "digital-025"
+    ]
+  },
+  {
+    "id": "digital-025",
+    "group": "认识人工智能",
+    "title": "为什么同一个问题问两次，生成的答案可能不同？",
+    "focus": "概率分布与采样",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "digital-024"
+    ]
+  },
+  {
+    "id": "digital-026",
+    "group": "计算机怎样画画",
+    "title": "为什么三维模型表面常由三角形组成？",
+    "focus": "顶点与网格近似",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "digital-027"
+    ]
+  },
+  {
+    "id": "digital-027",
+    "group": "计算机怎样画画",
+    "title": "为什么三维游戏里的远处物体看起来更小？",
+    "focus": "透视投影与视角",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "digital-026",
+      "digital-028"
+    ]
+  },
+  {
+    "id": "digital-028",
+    "group": "计算机怎样画画",
+    "title": "为什么电脑能判断哪个物体挡住了另一个？",
+    "focus": "逐像素深度比较",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "digital-027",
+      "digital-029"
+    ]
+  },
+  {
+    "id": "digital-029",
+    "group": "计算机怎样画画",
+    "title": "为什么屏幕上的斜线边缘会有锯齿？",
+    "focus": "覆盖率采样与抗锯齿",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "digital-028",
+      "digital-030"
+    ]
+  },
+  {
+    "id": "digital-030",
+    "group": "计算机怎样画画",
+    "title": "为什么虚拟场景里也能出现镜面倒影？",
+    "focus": "沿反射方向追踪光线",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "digital-029"
+    ]
+  }
+]

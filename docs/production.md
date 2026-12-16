@@ -4,9 +4,13 @@
 
 ## 打开视频目录
 
-在本机打开[视频目录](../VIDEOS.md)，点击片名播放 MP4。每次在 `projects/` 下执行 `build` 或 `compose` 并通过成片验证后，工具会刷新目录。目录只收录正片，按文件更新时间倒序排列，同一课程的不同声音版本各有一个链接。
+在本机打开[视频目录](../VIDEOS.md)，点击片名播放 MP4，点击栏目名查看选题和排期。每次在 `projects/` 下执行正式 `build` 或 `compose` 并通过成片验证后，工具会刷新目录。
 
-手动导入、改名或移除视频后，运行 `uv run scripts/video_build.py catalog` 即可刷新，无需重新渲染。目录收录各工程 `output/` 及其 `silent/`、`music-only/`、`narration-music/` 中的完整 MP4，跳过预览和分幕片段。视频文件保存在本机，单独下载 Markdown 无法播放。
+目录按[系列总目录](../series/hundred-thousand-whys/README.md)的栏目顺序展示有本机正片的栏目。各篇按季号、集号升序排列，同一集的不同声音版本各有一个链接，最近更新的版本在前。栏目中的独立作品排在分集之后。没有登记归属的工程集中显示在末尾的“未归类”。
+
+系列片在对应栏目的 `topics.json` 中登记 `project`、`season` 和 `episode`。状态为“制作中”或“已成片”且本机已有正片时，工具按工程目录名匹配。独立作品只需在[分类配置](../series/hundred-thousand-whys/categories.json)的对应栏目下，把工程目录名加入 `standalone_projects` 数组，不占集号。同一工程只能登记一次。
+
+调整归类、排期或手动导入、改名、移除视频后，运行 `uv run scripts/video_build.py catalog` 即可刷新，无需重新渲染。目录收录各工程 `output/` 及其 `silent/`、`music-only/`、`narration-music/` 中的完整 MP4，跳过预览和分幕片段。视频文件保存在本机，单独下载 Markdown 无法播放。
 
 ## 从已有样片开始
 

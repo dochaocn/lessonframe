@@ -1,0 +1,350 @@
+[
+  {
+    "id": "engineering-001",
+    "group": "桥梁与建筑",
+    "title": "为什么三角形常出现在桥架里？",
+    "focus": "比较铰接三角形与四边形的变形",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "engineering-002"
+    ]
+  },
+  {
+    "id": "engineering-002",
+    "group": "桥梁与建筑",
+    "title": "为什么拱桥能把重量传到两岸？",
+    "focus": "沿拱圈追踪压力",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "engineering-001",
+      "engineering-003"
+    ]
+  },
+  {
+    "id": "engineering-003",
+    "group": "桥梁与建筑",
+    "title": "为什么悬索桥的主缆会向下弯？",
+    "focus": "主缆拉力的方向变化",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "engineering-002",
+      "engineering-004"
+    ]
+  },
+  {
+    "id": "engineering-004",
+    "group": "桥梁与建筑",
+    "title": "为什么桥面上要留伸缩缝？",
+    "focus": "桥面长度随温度变化",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "engineering-003",
+      "engineering-005"
+    ]
+  },
+  {
+    "id": "engineering-005",
+    "group": "桥梁与建筑",
+    "title": "为什么高楼里要挂一个巨大的摆球？",
+    "focus": "调谐质量阻尼器与楼体运动",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "engineering-004"
+    ]
+  },
+  {
+    "id": "engineering-006",
+    "group": "铁路旅行",
+    "title": "为什么高铁的车头那么长？",
+    "focus": "列车入隧道时的压力波",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "engineering-007"
+    ]
+  },
+  {
+    "id": "engineering-007",
+    "group": "铁路旅行",
+    "title": "为什么火车车轮的踏面有斜度？",
+    "focus": "同一轮对两侧的滚动半径",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "engineering-006",
+      "engineering-008"
+    ]
+  },
+  {
+    "id": "engineering-008",
+    "group": "铁路旅行",
+    "title": "为什么铁轨下面常铺碎石？",
+    "focus": "道床分散载荷与排水",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "engineering-007",
+      "engineering-009"
+    ]
+  },
+  {
+    "id": "engineering-009",
+    "group": "铁路旅行",
+    "title": "为什么铁路转弯处外轨会高一点？",
+    "focus": "倾角与向心加速度",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "engineering-008",
+      "engineering-010"
+    ]
+  },
+  {
+    "id": "engineering-010",
+    "group": "铁路旅行",
+    "title": "为什么磁悬浮列车能离开轨道？",
+    "focus": "比较两种磁悬浮的受力",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "engineering-009"
+    ]
+  },
+  {
+    "id": "engineering-011",
+    "group": "飞行器",
+    "title": "为什么飞机机翼能产生升力？",
+    "focus": "机翼周围压强分布与气流偏转",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "engineering-012"
+    ]
+  },
+  {
+    "id": "engineering-012",
+    "group": "飞行器",
+    "title": "为什么飞机起降时会伸出襟翼？",
+    "focus": "比较机翼弯度与低速升力",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "engineering-011",
+      "engineering-013"
+    ]
+  },
+  {
+    "id": "engineering-013",
+    "group": "飞行器",
+    "title": "为什么直升机尾部还有一个小旋翼？",
+    "focus": "主旋翼反扭矩与尾桨推力",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "engineering-012",
+      "engineering-014"
+    ]
+  },
+  {
+    "id": "engineering-014",
+    "group": "飞行器",
+    "title": "为什么四旋翼无人机能原地转向？",
+    "focus": "两组旋翼的扭矩变化",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "engineering-013",
+      "engineering-015"
+    ]
+  },
+  {
+    "id": "engineering-015",
+    "group": "飞行器",
+    "title": "为什么热气球能带人升空？",
+    "focus": "球内空气密度与总重力",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "engineering-014"
+    ]
+  },
+  {
+    "id": "engineering-016",
+    "group": "城市地下",
+    "title": "为什么自来水能流到高楼上？",
+    "focus": "水压与分区供水",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "engineering-017"
+    ]
+  },
+  {
+    "id": "engineering-017",
+    "group": "城市地下",
+    "title": "为什么下水管常有一个弯？",
+    "focus": "存水弯的水封作用",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "engineering-016",
+      "engineering-018"
+    ]
+  },
+  {
+    "id": "engineering-018",
+    "group": "城市地下",
+    "title": "为什么有的井盖是圆的？",
+    "focus": "对照不同方向的宽度与洞口",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "engineering-017",
+      "engineering-019"
+    ]
+  },
+  {
+    "id": "engineering-019",
+    "group": "城市地下",
+    "title": "为什么地铁进站前会有一阵风？",
+    "focus": "列车在隧道中的活塞效应",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "engineering-018",
+      "engineering-020"
+    ]
+  },
+  {
+    "id": "engineering-020",
+    "group": "城市地下",
+    "title": "为什么盾构机能一边挖隧道一边砌墙？",
+    "focus": "刀盘推进与管片拼装",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "engineering-019"
+    ]
+  },
+  {
+    "id": "engineering-021",
+    "group": "发电与储能",
+    "title": "为什么水从高处流下来能发电？",
+    "focus": "水轮机到发电机的能量变化",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "engineering-022"
+    ]
+  },
+  {
+    "id": "engineering-022",
+    "group": "发电与储能",
+    "title": "为什么风力发电机的叶片常常很长？",
+    "focus": "扫风面积与半径",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "engineering-021",
+      "engineering-023"
+    ]
+  },
+  {
+    "id": "engineering-023",
+    "group": "发电与储能",
+    "title": "为什么太阳能板能把光变成电？",
+    "focus": "光生载流子与内建电场",
+    "level": 3,
+    "status": "候选",
+    "related": [
+      "engineering-022",
+      "engineering-024"
+    ]
+  },
+  {
+    "id": "engineering-024",
+    "group": "发电与储能",
+    "title": "为什么抽水蓄能电站要把水送回山上？",
+    "focus": "用电低谷与重力势能",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "engineering-023",
+      "engineering-025"
+    ]
+  },
+  {
+    "id": "engineering-025",
+    "group": "发电与储能",
+    "title": "为什么输电线要用很高的电压？",
+    "focus": "相同功率下的电流与线路损耗",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "engineering-024"
+    ]
+  },
+  {
+    "id": "engineering-026",
+    "group": "机械传动",
+    "title": "为什么小齿轮能带动大齿轮慢慢转？",
+    "focus": "啮合处线速度与转速比",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "engineering-027"
+    ]
+  },
+  {
+    "id": "engineering-027",
+    "group": "机械传动",
+    "title": "为什么汽车转弯时两侧车轮能转得不一样快？",
+    "focus": "差速器的齿轮运动",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "engineering-026",
+      "engineering-028"
+    ]
+  },
+  {
+    "id": "engineering-028",
+    "group": "机械传动",
+    "title": "为什么液压千斤顶能举起汽车？",
+    "focus": "两个活塞的面积与位移",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "engineering-027",
+      "engineering-029"
+    ]
+  },
+  {
+    "id": "engineering-029",
+    "group": "机械传动",
+    "title": "为什么滑轮组省力却要多拉一段绳子？",
+    "focus": "承重绳段数与绳长约束",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "engineering-028",
+      "engineering-030"
+    ]
+  },
+  {
+    "id": "engineering-030",
+    "group": "机械传动",
+    "title": "为什么钟表的齿轮不会一下子转完？",
+    "focus": "擒纵机构逐齿释放",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "engineering-029"
+    ]
+  }
+]

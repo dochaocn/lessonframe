@@ -1,0 +1,60 @@
+[
+  {
+    "id": "space",
+    "name": "太空",
+    "title": "宇宙之谜",
+    "accent": "#B6A4FF"
+  },
+  {
+    "id": "nature",
+    "standalone_projects": ["rainbow-circle"],
+    "name": "自然",
+    "title": "神奇自然",
+    "accent": "#54DACA"
+  },
+  {
+    "id": "daily",
+    "standalone_projects": ["ship-buoyancy"],
+    "name": "生活",
+    "title": "生活解密",
+    "accent": "#FFB56B"
+  },
+  {
+    "id": "body",
+    "name": "人体",
+    "title": "身体的秘密",
+    "accent": "#FF928F"
+  },
+  {
+    "id": "life",
+    "name": "生物",
+    "title": "生命奇迹",
+    "accent": "#74DC96"
+  },
+  {
+    "id": "engineering",
+    "name": "工程",
+    "title": "超级工程",
+    "accent": "#86BFF6"
+  },
+  {
+    "id": "physics",
+    "standalone_projects": ["buoyancy-scale"],
+    "name": "理化",
+    "title": "万物原理",
+    "accent": "#5FD8FF"
+  },
+  {
+    "id": "math",
+    "standalone_projects": ["fractions"],
+    "name": "数学",
+    "title": "数学之美",
+    "accent": "#F5D36A"
+  },
+  {
+    "id": "digital",
+    "name": "科技",
+    "title": "数字世界",
+    "accent": "#ADACFF"
+  }
+]

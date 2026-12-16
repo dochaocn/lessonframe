@@ -1,0 +1,466 @@
+[
+  {
+    "id": "daily-001",
+    "group": "厨房里的热",
+    "title": "为什么冰箱能制冷？",
+    "focus": "追踪制冷剂把热量带到哪里",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "daily-002"
+    ]
+  },
+  {
+    "id": "daily-002",
+    "group": "厨房里的热",
+    "title": "为什么空调制冷时室外机会吹热风？",
+    "focus": "室内外换热与输入功",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "daily-001",
+      "daily-003"
+    ]
+  },
+  {
+    "id": "daily-003",
+    "group": "厨房里的热",
+    "title": "为什么微波炉能把食物加热？",
+    "focus": "交变电场与介质加热",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "daily-002",
+      "daily-004"
+    ]
+  },
+  {
+    "id": "daily-004",
+    "group": "厨房里的热",
+    "title": "为什么保温杯能让冷饮也保持低温？",
+    "focus": "对照双层杯壁的传热路径",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "daily-003",
+      "daily-005"
+    ]
+  },
+  {
+    "id": "daily-005",
+    "group": "厨房里的热",
+    "title": "为什么金属勺摸起来比木勺凉？",
+    "focus": "比较相同室温下的传热速率",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "daily-004"
+    ]
+  },
+  {
+    "id": "daily-006",
+    "group": "杯子里的科学",
+    "title": "为什么吸管能把饮料送到嘴里？",
+    "focus": "对照液面两侧的气压",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "daily-007"
+    ]
+  },
+  {
+    "id": "daily-007",
+    "group": "杯子里的科学",
+    "title": "为什么冰饮杯外会冒水珠？",
+    "focus": "水汽凝结的位置",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "daily-006",
+      "daily-008"
+    ]
+  },
+  {
+    "id": "daily-008",
+    "group": "杯子里的科学",
+    "title": "为什么汽水打开后会冒泡？",
+    "focus": "气压变化与二氧化碳溶解",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "daily-007",
+      "daily-009"
+    ]
+  },
+  {
+    "id": "daily-009",
+    "group": "杯子里的科学",
+    "title": "为什么两张湿玻璃片很难拉开？",
+    "focus": "薄水层与毛细作用",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "daily-008",
+      "daily-010"
+    ]
+  },
+  {
+    "id": "daily-010",
+    "group": "杯子里的科学",
+    "title": "为什么咖啡干了会留下一圈深色痕迹？",
+    "focus": "液滴边缘蒸发与颗粒迁移",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "daily-009"
+    ]
+  },
+  {
+    "id": "daily-011",
+    "group": "镜子与玻璃",
+    "title": "为什么镜子里能看到另一个自己？",
+    "focus": "反射光线与虚像",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "daily-012"
+    ]
+  },
+  {
+    "id": "daily-012",
+    "group": "镜子与玻璃",
+    "title": "为什么玻璃能透光，墙却不行？",
+    "focus": "光的吸收和散射",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "daily-011",
+      "daily-013"
+    ]
+  },
+  {
+    "id": "daily-013",
+    "group": "镜子与玻璃",
+    "title": "为什么晚上窗户会变成镜子？",
+    "focus": "比较反射光和透射光的亮度",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "daily-012",
+      "daily-014"
+    ]
+  },
+  {
+    "id": "daily-014",
+    "group": "镜子与玻璃",
+    "title": "为什么水里的筷子看起来折了？",
+    "focus": "从眼睛反向延长折射光线",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "daily-013",
+      "daily-015"
+    ]
+  },
+  {
+    "id": "daily-015",
+    "group": "镜子与玻璃",
+    "title": "为什么哈哈镜能把人拉长？",
+    "focus": "曲面反射与像的比例",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "daily-014"
+    ]
+  },
+  {
+    "id": "daily-016",
+    "group": "出门在外",
+    "title": "为什么自行车骑起来更容易保持平衡？",
+    "focus": "转向修正与车身倾斜",
+    "level": 3,
+    "status": "候选",
+    "related": [
+      "daily-017"
+    ]
+  },
+  {
+    "id": "daily-017",
+    "group": "出门在外",
+    "title": "为什么公交车刹车时人会向前倾？",
+    "focus": "身体不同部位的速度变化",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "daily-016",
+      "daily-018"
+    ]
+  },
+  {
+    "id": "daily-018",
+    "group": "出门在外",
+    "title": "为什么拉行李箱比拖纸箱省力？",
+    "focus": "滚动与滑动阻力",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "daily-017",
+      "daily-019"
+    ]
+  },
+  {
+    "id": "daily-019",
+    "group": "出门在外",
+    "title": "为什么湿雨伞一转，水滴就飞出去了？",
+    "focus": "从伞边切线追踪水滴",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "daily-018",
+      "daily-020"
+    ]
+  },
+  {
+    "id": "daily-020",
+    "group": "出门在外",
+    "title": "为什么车窗上的雨滴有时往上跑？",
+    "focus": "比较气流作用和重力",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "daily-019"
+    ]
+  },
+  {
+    "id": "daily-021",
+    "group": "衣物与清洁",
+    "title": "为什么肥皂能洗掉油污？",
+    "focus": "追踪两亲分子围住油滴",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "daily-022"
+    ]
+  },
+  {
+    "id": "daily-022",
+    "group": "衣物与清洁",
+    "title": "为什么毛巾能吸水？",
+    "focus": "纤维缝隙与毛细作用",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "daily-021",
+      "daily-023"
+    ]
+  },
+  {
+    "id": "daily-023",
+    "group": "衣物与清洁",
+    "title": "为什么风一吹衣服干得更快？",
+    "focus": "比较织物表面水汽的更新",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "daily-022",
+      "daily-024"
+    ]
+  },
+  {
+    "id": "daily-024",
+    "group": "衣物与清洁",
+    "title": "为什么羽绒服蓬松时更保暖？",
+    "focus": "比较空气层厚度和热量散失",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "daily-023",
+      "daily-025"
+    ]
+  },
+  {
+    "id": "daily-025",
+    "group": "衣物与清洁",
+    "title": "为什么脱毛衣时会噼啪响？",
+    "focus": "电荷转移和微小放电",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "daily-024"
+    ]
+  },
+  {
+    "id": "daily-026",
+    "group": "身边的声音",
+    "title": "为什么空房间说话有回声？",
+    "focus": "比较软硬表面的声反射",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "daily-027"
+    ]
+  },
+  {
+    "id": "daily-027",
+    "group": "身边的声音",
+    "title": "为什么隔着墙更容易听见低沉的鼓声？",
+    "focus": "比较不同频率的隔声效果",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "daily-026",
+      "daily-028"
+    ]
+  },
+  {
+    "id": "daily-028",
+    "group": "身边的声音",
+    "title": "为什么录音里的自己听起来很陌生？",
+    "focus": "空气传声和骨传声",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "daily-027",
+      "daily-029"
+    ]
+  },
+  {
+    "id": "daily-029",
+    "group": "身边的声音",
+    "title": "为什么吹空瓶子能发出声音？",
+    "focus": "瓶口空气与瓶内空气的共振",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "daily-028",
+      "daily-030"
+    ]
+  },
+  {
+    "id": "daily-030",
+    "group": "身边的声音",
+    "title": "为什么迎面开来的车经过后声音变低？",
+    "focus": "声源移动与波峰间距",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "daily-029"
+    ]
+  },
+  {
+    "id": "daily-031",
+    "group": "小工具",
+    "title": "为什么吸盘能贴在玻璃上？",
+    "focus": "比较吸盘内外压强",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "daily-032"
+    ]
+  },
+  {
+    "id": "daily-032",
+    "group": "小工具",
+    "title": "为什么拉链一拉就能合上？",
+    "focus": "拉头通道如何让链牙交错",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "daily-031",
+      "daily-033"
+    ]
+  },
+  {
+    "id": "daily-033",
+    "group": "小工具",
+    "title": "为什么剪刀靠近转轴的地方剪东西更省力？",
+    "focus": "固定手的位置改变阻力臂",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "daily-032",
+      "daily-034"
+    ]
+  },
+  {
+    "id": "daily-034",
+    "group": "小工具",
+    "title": "为什么卷尺弯成弧面就不容易垂下来？",
+    "focus": "比较横截面与弯曲刚度",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "daily-033",
+      "daily-035"
+    ]
+  },
+  {
+    "id": "daily-035",
+    "group": "小工具",
+    "title": "为什么不倒翁被推倒后会自己立起来？",
+    "focus": "重心高度与回复力矩",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "daily-034"
+    ]
+  },
+  {
+    "id": "daily-036",
+    "group": "家里的电器",
+    "title": "为什么手机不用插线也能充电？",
+    "focus": "两组线圈间的电磁感应",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "daily-037"
+    ]
+  },
+  {
+    "id": "daily-037",
+    "group": "家里的电器",
+    "title": "为什么电风扇让人凉快，却很难降低室温？",
+    "focus": "人体散热与房间能量收支",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "daily-036",
+      "daily-038"
+    ]
+  },
+  {
+    "id": "daily-038",
+    "group": "家里的电器",
+    "title": "为什么洗衣机转得快就能甩干衣服？",
+    "focus": "跟踪衣物与水穿过筒孔的不同轨迹",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "daily-037",
+      "daily-039"
+    ]
+  },
+  {
+    "id": "daily-039",
+    "group": "家里的电器",
+    "title": "为什么电饭锅会从煮饭切到保温？",
+    "focus": "传统机械电饭锅的温度变化",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "daily-038",
+      "daily-040"
+    ]
+  },
+  {
+    "id": "daily-040",
+    "group": "家里的电器",
+    "title": "为什么降噪耳机能让轰鸣声变小？",
+    "focus": "在耳边叠加两列声波",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "daily-039"
+    ]
+  }
+]

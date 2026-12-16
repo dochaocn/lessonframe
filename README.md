@@ -1,6 +1,10 @@
 # LessonFrame · 帧课
 
-**[打开视频目录](VIDEOS.md)**　点击片名播放本机 MP4。目录只收录正片，每次正式制作或重新合成成功后自动更新，最新视频排在前面。
+**[Codex 使用手册 · 复制提示词开始制作](docs/codex-manual.md)**　续做下一集、只看预览、修改旧片、管理选题和验收。
+
+**[打开视频目录](VIDEOS.md)**　按系列栏目、季号和集号查看本机正片。点击片名播放 MP4，点击栏目名查看排期。正式制作或重新合成成功后自动更新。
+
+**[十万个为什么 · 太空篇第一季](series/hundred-thousand-whys/space/README.md)**　按集号查看成片和后续选题。[系列总目录](series/hundred-thousand-whys/README.md)按栏目分开管理，各篇独立编号。
 
 用 Codex 和 ManimGX 把一句教学需求做成带配音和字幕的动画课。每一幕都能单独修改和渲染。
 

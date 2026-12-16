@@ -1,0 +1,350 @@
+[
+  {
+    "id": "life-001",
+    "group": "水中生活",
+    "title": "为什么鱼能在水里呼吸？",
+    "focus": "鱼鳃两侧水流和血流的方向",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "life-002"
+    ]
+  },
+  {
+    "id": "life-002",
+    "group": "水中生活",
+    "title": "为什么有些鱼不用划水也能悬在水中？",
+    "focus": "鱼鳔体积和平均密度",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "life-001",
+      "life-003"
+    ]
+  },
+  {
+    "id": "life-003",
+    "group": "水中生活",
+    "title": "为什么鲸鱼要浮出水面呼吸？",
+    "focus": "肺与呼吸孔的气流路径",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "life-002",
+      "life-004"
+    ]
+  },
+  {
+    "id": "life-004",
+    "group": "水中生活",
+    "title": "为什么章鱼能从很窄的缝里钻过去？",
+    "focus": "软体结构与喙的尺寸",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "life-003",
+      "life-005"
+    ]
+  },
+  {
+    "id": "life-005",
+    "group": "水中生活",
+    "title": "为什么水母一收一放就能前进？",
+    "focus": "伞部收缩与水流方向",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "life-004"
+    ]
+  },
+  {
+    "id": "life-006",
+    "group": "飞行的秘密",
+    "title": "为什么鸟翼末端的羽毛会分开？",
+    "focus": "翼尖羽毛与涡流",
+    "level": 3,
+    "status": "候选",
+    "related": [
+      "life-007"
+    ]
+  },
+  {
+    "id": "life-007",
+    "group": "飞行的秘密",
+    "title": "为什么蜂鸟能停在半空中？",
+    "focus": "翅膀往返运动中的升力",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "life-006",
+      "life-008"
+    ]
+  },
+  {
+    "id": "life-008",
+    "group": "飞行的秘密",
+    "title": "为什么有些鸟会排成人字形飞行？",
+    "focus": "比较队形中的上升气流位置",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "life-007",
+      "life-009"
+    ]
+  },
+  {
+    "id": "life-009",
+    "group": "飞行的秘密",
+    "title": "为什么蝙蝠在黑暗中也能找到飞虫？",
+    "focus": "回声延迟和方位",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "life-008",
+      "life-010"
+    ]
+  },
+  {
+    "id": "life-010",
+    "group": "飞行的秘密",
+    "title": "为什么猫头鹰飞起来声音很小？",
+    "focus": "羽毛边缘与气流噪声",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "life-009"
+    ]
+  },
+  {
+    "id": "life-011",
+    "group": "微小的动物",
+    "title": "为什么蚂蚁会排队走？",
+    "focus": "信息素路线的强化与消退",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "life-012"
+    ]
+  },
+  {
+    "id": "life-012",
+    "group": "微小的动物",
+    "title": "为什么蜜蜂跳舞能告诉同伴花在哪里？",
+    "focus": "摇摆舞的角度与时长",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "life-011",
+      "life-013"
+    ]
+  },
+  {
+    "id": "life-013",
+    "group": "微小的动物",
+    "title": "为什么水黾能站在水面上？",
+    "focus": "腿部结构与水面变形",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "life-012",
+      "life-014"
+    ]
+  },
+  {
+    "id": "life-014",
+    "group": "微小的动物",
+    "title": "为什么蜘蛛不会轻易被自己的网黏住？",
+    "focus": "比较网丝黏性和落脚位置",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "life-013",
+      "life-015"
+    ]
+  },
+  {
+    "id": "life-015",
+    "group": "微小的动物",
+    "title": "为什么蝴蝶翅膀换个角度就会变色？",
+    "focus": "鳞片微结构与反射光",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "life-014"
+    ]
+  },
+  {
+    "id": "life-016",
+    "group": "植物找光和水",
+    "title": "为什么窗边的幼苗会朝光弯曲？",
+    "focus": "茎两侧生长速度差",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "life-017"
+    ]
+  },
+  {
+    "id": "life-017",
+    "group": "植物找光和水",
+    "title": "为什么植物的根通常向下长？",
+    "focus": "根尖感知重力与弯曲生长",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "life-016",
+      "life-018"
+    ]
+  },
+  {
+    "id": "life-018",
+    "group": "植物找光和水",
+    "title": "为什么大树能把水送到树梢？",
+    "focus": "叶片蒸腾与木质部水柱",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "life-017",
+      "life-019"
+    ]
+  },
+  {
+    "id": "life-019",
+    "group": "植物找光和水",
+    "title": "为什么荷叶上的水会滚成小珠子？",
+    "focus": "叶面微结构与润湿性",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "life-018",
+      "life-020"
+    ]
+  },
+  {
+    "id": "life-020",
+    "group": "植物找光和水",
+    "title": "为什么仙人掌的叶子变成了刺？",
+    "focus": "比较水分散失与茎的功能",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "life-019"
+    ]
+  },
+  {
+    "id": "life-021",
+    "group": "种子去旅行",
+    "title": "为什么蒲公英种子能飞得很远？",
+    "focus": "冠毛与下降速度",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "life-022"
+    ]
+  },
+  {
+    "id": "life-022",
+    "group": "种子去旅行",
+    "title": "为什么枫树的果实掉下来时会旋转？",
+    "focus": "翅果自转与空气动力",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "life-021",
+      "life-023"
+    ]
+  },
+  {
+    "id": "life-023",
+    "group": "种子去旅行",
+    "title": "为什么椰子能漂在海上？",
+    "focus": "果皮分层与浮力",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "life-022",
+      "life-024"
+    ]
+  },
+  {
+    "id": "life-024",
+    "group": "种子去旅行",
+    "title": "为什么苍耳会挂在衣服上？",
+    "focus": "果实小钩与纤维的咬合",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "life-023",
+      "life-025"
+    ]
+  },
+  {
+    "id": "life-025",
+    "group": "种子去旅行",
+    "title": "为什么有些松果遇水会合起来？",
+    "focus": "鳞片两层吸水膨胀差异",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "life-024"
+    ]
+  },
+  {
+    "id": "life-026",
+    "group": "颜色与信号",
+    "title": "为什么大多数叶子是绿色的？",
+    "focus": "叶片吸收与反射的光谱",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "life-027"
+    ]
+  },
+  {
+    "id": "life-027",
+    "group": "颜色与信号",
+    "title": "为什么有些树叶秋天会变黄？",
+    "focus": "色素比例的季节变化",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "life-026",
+      "life-028"
+    ]
+  },
+  {
+    "id": "life-028",
+    "group": "颜色与信号",
+    "title": "为什么斑马鱼的条纹能随生长扩展？",
+    "focus": "色素细胞的空间分布",
+    "level": 3,
+    "status": "候选",
+    "related": [
+      "life-027",
+      "life-029"
+    ]
+  },
+  {
+    "id": "life-029",
+    "group": "颜色与信号",
+    "title": "为什么乌贼能迅速改变身体的图案？",
+    "focus": "色素囊的舒展与收缩",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "life-028",
+      "life-030"
+    ]
+  },
+  {
+    "id": "life-030",
+    "group": "颜色与信号",
+    "title": "为什么萤火虫能一闪一闪地发光？",
+    "focus": "发光器内的化学反应与调节",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "life-029"
+    ]
+  }
+]

@@ -1,0 +1,350 @@
+[
+  {
+    "id": "physics-001",
+    "group": "力与运动",
+    "title": "为什么同样用力推，空车更容易加速？",
+    "focus": "固定合力比较加速度",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "physics-002"
+    ]
+  },
+  {
+    "id": "physics-002",
+    "group": "力与运动",
+    "title": "为什么真空里羽毛和铁球能同时落地？",
+    "focus": "空气阻力与重力加速度",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "physics-001",
+      "physics-003"
+    ]
+  },
+  {
+    "id": "physics-003",
+    "group": "力与运动",
+    "title": "为什么水平抛出的球会画出一条抛物线？",
+    "focus": "分解两个方向的运动",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "physics-002",
+      "physics-004"
+    ]
+  },
+  {
+    "id": "physics-004",
+    "group": "力与运动",
+    "title": "为什么旋转时收起双臂会转得更快？",
+    "focus": "转动惯量与角动量",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "physics-003",
+      "physics-005"
+    ]
+  },
+  {
+    "id": "physics-005",
+    "group": "力与运动",
+    "title": "为什么短摆通常比长摆摆得快？",
+    "focus": "小角度下摆长与周期",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "physics-004"
+    ]
+  },
+  {
+    "id": "physics-006",
+    "group": "光的旅程",
+    "title": "为什么三棱镜能把白光分开？",
+    "focus": "折射率随波长变化",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "physics-007"
+    ]
+  },
+  {
+    "id": "physics-007",
+    "group": "光的旅程",
+    "title": "为什么凸透镜能在屏幕上形成倒像？",
+    "focus": "追踪物体两端的光线",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "physics-006",
+      "physics-008"
+    ]
+  },
+  {
+    "id": "physics-008",
+    "group": "光的旅程",
+    "title": "为什么肥皂泡会出现流动的彩色条纹？",
+    "focus": "薄膜厚度与干涉",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "physics-007",
+      "physics-009"
+    ]
+  },
+  {
+    "id": "physics-009",
+    "group": "光的旅程",
+    "title": "为什么两片偏振片转一转就能变暗？",
+    "focus": "透光轴方向与光强",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "physics-008",
+      "physics-010"
+    ]
+  },
+  {
+    "id": "physics-010",
+    "group": "光的旅程",
+    "title": "为什么光能沿着弯曲的光纤前进？",
+    "focus": "全反射与入射角",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "physics-009"
+    ]
+  },
+  {
+    "id": "physics-011",
+    "group": "波与振动",
+    "title": "为什么两列水波相遇后还能继续前进？",
+    "focus": "波的叠加与独立传播",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "physics-012"
+    ]
+  },
+  {
+    "id": "physics-012",
+    "group": "波与振动",
+    "title": "为什么声波遇到狭缝后能绕开障碍物？",
+    "focus": "波长与衍射",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "physics-011",
+      "physics-013"
+    ]
+  },
+  {
+    "id": "physics-013",
+    "group": "波与振动",
+    "title": "为什么琴弦按得越短，音调越高？",
+    "focus": "有效弦长与驻波",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "physics-012",
+      "physics-014"
+    ]
+  },
+  {
+    "id": "physics-014",
+    "group": "波与振动",
+    "title": "为什么两个接近的音会忽强忽弱？",
+    "focus": "频率差与拍频",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "physics-013",
+      "physics-015"
+    ]
+  },
+  {
+    "id": "physics-015",
+    "group": "波与振动",
+    "title": "为什么真空里听不到声音？",
+    "focus": "机械波与介质",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "physics-014"
+    ]
+  },
+  {
+    "id": "physics-016",
+    "group": "电与磁",
+    "title": "为什么磁铁能吸起铁钉？",
+    "focus": "铁磁材料中的磁畴",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "physics-017"
+    ]
+  },
+  {
+    "id": "physics-017",
+    "group": "电与磁",
+    "title": "为什么指南针会转向南北方向？",
+    "focus": "磁针转矩与地磁方向",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "physics-016",
+      "physics-018"
+    ]
+  },
+  {
+    "id": "physics-018",
+    "group": "电与磁",
+    "title": "为什么电流能让旁边的磁针偏转？",
+    "focus": "导线周围的磁场",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "physics-017",
+      "physics-019"
+    ]
+  },
+  {
+    "id": "physics-019",
+    "group": "电与磁",
+    "title": "为什么移动磁铁能在线圈里产生电流？",
+    "focus": "闭合线圈与磁通量变化",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "physics-018",
+      "physics-020"
+    ]
+  },
+  {
+    "id": "physics-020",
+    "group": "电与磁",
+    "title": "为什么串联和并联的灯泡亮度不同？",
+    "focus": "相同电源下同规格灯泡的功率",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "physics-019"
+    ]
+  },
+  {
+    "id": "physics-021",
+    "group": "物质的变化",
+    "title": "为什么冰化成水后体积反而变小？",
+    "focus": "比较冰和液态水的分子排列",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "physics-022"
+    ]
+  },
+  {
+    "id": "physics-022",
+    "group": "物质的变化",
+    "title": "为什么水在高山上更容易烧开？",
+    "focus": "外界压强与沸点",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "physics-021",
+      "physics-023"
+    ]
+  },
+  {
+    "id": "physics-023",
+    "group": "物质的变化",
+    "title": "为什么干冰能直接变成气体？",
+    "focus": "常压下的相变路径",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "physics-022",
+      "physics-024"
+    ]
+  },
+  {
+    "id": "physics-024",
+    "group": "物质的变化",
+    "title": "为什么气体压缩后可能升温？",
+    "focus": "快速压缩时的功与内能",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "physics-023",
+      "physics-025"
+    ]
+  },
+  {
+    "id": "physics-025",
+    "group": "物质的变化",
+    "title": "为什么空气里的微小颗粒会不停抖动？",
+    "focus": "随机碰撞与布朗运动",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "physics-024"
+    ]
+  },
+  {
+    "id": "physics-026",
+    "group": "分子之间",
+    "title": "为什么油和水搅匀后又会分层？",
+    "focus": "互溶性与密度差",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "physics-027"
+    ]
+  },
+  {
+    "id": "physics-027",
+    "group": "分子之间",
+    "title": "为什么盐溶进水里就看不见了？",
+    "focus": "离子分散与水合",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "physics-026",
+      "physics-028"
+    ]
+  },
+  {
+    "id": "physics-028",
+    "group": "分子之间",
+    "title": "为什么糖水能长出糖晶体？",
+    "focus": "过饱和与结晶",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "physics-027",
+      "physics-029"
+    ]
+  },
+  {
+    "id": "physics-029",
+    "group": "分子之间",
+    "title": "为什么铁锈常常是红褐色的？",
+    "focus": "铁的氧化产物",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "physics-028",
+      "physics-030"
+    ]
+  },
+  {
+    "id": "physics-030",
+    "group": "分子之间",
+    "title": "为什么切开的苹果会慢慢变褐？",
+    "focus": "细胞破损与酶促氧化",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "physics-029"
+    ]
+  }
+]

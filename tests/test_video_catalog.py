@@ -23,6 +23,53 @@ class CatalogTests(unittest.TestCase):
         with patch("sys.argv", ["video_build.py", *args]):
             build.main()
 
+    def test_series_order_seasons_versions_and_standalone(self):
+        base = self.root / build.video_catalog.SERIES
+        categories = [
+            {"id": "space", "name": "太空", "title": "宇宙之谜"},
+            {"id": "nature", "name": "自然", "title": "神奇自然", "standalone_projects": ["rainbow"]},
+            {"id": "daily", "name": "生活", "title": "生活解密"},
+        ]
+        for category in categories:
+            folder = base / category["id"]
+            folder.mkdir(parents=True)
+            build.save_json(folder / "topics.json", [])
+        build.save_json(base / "categories.json", categories)
+        topics = [
+            {"status": "制作中", "project": "second", "season": 2, "episode": 1},
+            {"status": "已成片", "project": "satellite", "season": 1, "episode": 10},
+            {"status": "已成片", "project": "hole", "season": 1, "episode": 2},
+            {"status": "已成片", "project": "missing", "season": 1, "episode": 1},
+            {"status": "待制作", "season": 2, "episode": 2},
+            {"status": "候选"},
+        ]
+        build.save_json(base / "space/topics.json", topics)
+        for name in ("second", "satellite", "hole", "rainbow", "lesson"):
+            output = self.root / "projects" / name / "output"
+            output.mkdir(parents=True)
+            (output / f"{name}.mp4").touch()
+        silent = self.root / "projects/hole/output/silent"
+        silent.mkdir()
+        (silent / "hole.mp4").touch()
+        tracks = [{"codec_type": "video", "width": 1920, "height": 1080, "duration": "100"}]
+        with patch.object(build, "streams", return_value=tracks):
+            self.invoke("catalog")
+        text = self.catalog.read_text(encoding="utf-8")
+        expected = ["太空篇 · 宇宙之谜", "第 1 季 EP02", "第 1 季 EP10", "第 2 季 EP01",
+                    "自然篇 · 神奇自然", "独立作品 | [rainbow]", "未归类", "[lesson]"]
+        positions = [text.index(label) for label in expected]
+        self.assertEqual(positions, sorted(positions))
+        self.assertEqual(text.count("第 1 季 EP02 | [hole]"), 2)
+        self.assertEqual(text.count(".mp4)"), 6)
+        self.assertNotIn("missing", text)
+        self.assertNotIn("生活篇", text)
+
+        categories[1]["standalone_projects"].append("hole")
+        build.save_json(base / "categories.json", categories)
+        with self.assertRaisesRegex(ValueError, "重复归类"):
+            build.video_catalog.refresh(self.root, build.streams)
+        self.assertEqual(self.catalog.read_text(encoding="utf-8"), text)
+
     def test_existing_movies_and_manual_refresh(self):
         build.save_json(self.folder / "project.json", {"title": "彩虹 | 光学"})
         output = self.folder / "output"

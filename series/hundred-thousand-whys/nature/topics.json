@@ -1,0 +1,466 @@
+[
+  {
+    "id": "nature-001",
+    "group": "天气里的颜色",
+    "title": "为什么晴天的天空是蓝色的？",
+    "focus": "比较不同波长的散射",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "nature-002"
+    ]
+  },
+  {
+    "id": "nature-002",
+    "group": "天气里的颜色",
+    "title": "为什么夕阳常常是红色的？",
+    "focus": "比较日光穿过大气的路径长度",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "nature-001",
+      "nature-003"
+    ]
+  },
+  {
+    "id": "nature-003",
+    "group": "天气里的颜色",
+    "title": "为什么云看起来是白的？",
+    "focus": "追踪不同颜色的光穿过云滴群",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "nature-002",
+      "nature-004"
+    ]
+  },
+  {
+    "id": "nature-004",
+    "group": "天气里的颜色",
+    "title": "为什么厚厚的雨云底下很暗？",
+    "focus": "比较薄云与厚云下方的光照",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "nature-003",
+      "nature-005"
+    ]
+  },
+  {
+    "id": "nature-005",
+    "group": "天气里的颜色",
+    "title": "为什么云雾中自己的影子会带光环？",
+    "focus": "雾滴与宝光的观察方向",
+    "level": 3,
+    "status": "候选",
+    "related": [
+      "nature-004"
+    ]
+  },
+  {
+    "id": "nature-006",
+    "group": "从水汽到降水",
+    "title": "为什么清晨草叶上会有露珠？",
+    "focus": "比较叶片温度与露点",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "nature-007"
+    ]
+  },
+  {
+    "id": "nature-007",
+    "group": "从水汽到降水",
+    "title": "为什么雾会在日出后慢慢散去？",
+    "focus": "观察雾滴蒸发",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "nature-006",
+      "nature-008"
+    ]
+  },
+  {
+    "id": "nature-008",
+    "group": "从水汽到降水",
+    "title": "为什么云能飘在天上？",
+    "focus": "比较微小云滴的沉降和气流",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "nature-007",
+      "nature-009"
+    ]
+  },
+  {
+    "id": "nature-009",
+    "group": "从水汽到降水",
+    "title": "为什么会下雨？",
+    "focus": "追踪小水滴长大后的下落",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "nature-008",
+      "nature-010"
+    ]
+  },
+  {
+    "id": "nature-010",
+    "group": "从水汽到降水",
+    "title": "为什么大雨滴不像画里的水滴形？",
+    "focus": "对比气流对不同尺寸雨滴的作用",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "nature-009"
+    ]
+  },
+  {
+    "id": "nature-011",
+    "group": "冰雪世界",
+    "title": "为什么雪花常有六个角？",
+    "focus": "从冰晶排列到晶枝对称",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "nature-012"
+    ]
+  },
+  {
+    "id": "nature-012",
+    "group": "冰雪世界",
+    "title": "为什么雪是白色的，冰块却可以透明？",
+    "focus": "比较冰晶间的光路",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "nature-011",
+      "nature-013"
+    ]
+  },
+  {
+    "id": "nature-013",
+    "group": "冰雪世界",
+    "title": "为什么屋檐下的冰锥越来越长？",
+    "focus": "追踪融水在尖端冻结",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "nature-012",
+      "nature-014"
+    ]
+  },
+  {
+    "id": "nature-014",
+    "group": "冰雪世界",
+    "title": "为什么冬天的湖面先结冰？",
+    "focus": "水温与密度分层",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "nature-013",
+      "nature-015"
+    ]
+  },
+  {
+    "id": "nature-015",
+    "group": "冰雪世界",
+    "title": "为什么夏天也会下冰雹？",
+    "focus": "雷暴云里的上升气流与结冰",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "nature-014"
+    ]
+  },
+  {
+    "id": "nature-016",
+    "group": "风与雷",
+    "title": "为什么海边白天常吹向岸的风？",
+    "focus": "陆海温差与局地环流",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "nature-017"
+    ]
+  },
+  {
+    "id": "nature-017",
+    "group": "风与雷",
+    "title": "为什么峡谷里有时风特别大？",
+    "focus": "比较地形收窄前后的气流",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "nature-016",
+      "nature-018"
+    ]
+  },
+  {
+    "id": "nature-018",
+    "group": "风与雷",
+    "title": "为什么台风中心有时反而风小？",
+    "focus": "对照台风眼和眼墙",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "nature-017",
+      "nature-019"
+    ]
+  },
+  {
+    "id": "nature-019",
+    "group": "风与雷",
+    "title": "为什么先看见闪电，后听见雷声？",
+    "focus": "比较光与声的传播时间",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "nature-018",
+      "nature-020"
+    ]
+  },
+  {
+    "id": "nature-020",
+    "group": "风与雷",
+    "title": "为什么一道闪电能带来一长串雷声？",
+    "focus": "沿弯曲放电通道标出声波到达时刻",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "nature-019"
+    ]
+  },
+  {
+    "id": "nature-021",
+    "group": "四季与地球",
+    "title": "为什么地球上会有四季？",
+    "focus": "比较地轴倾斜时的日照角度与时长",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "nature-022"
+    ]
+  },
+  {
+    "id": "nature-022",
+    "group": "四季与地球",
+    "title": "为什么越靠近两极，夏天白昼越长？",
+    "focus": "地球自转与昼夜分界线",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "nature-021",
+      "nature-023"
+    ]
+  },
+  {
+    "id": "nature-023",
+    "group": "四季与地球",
+    "title": "为什么同一天不同地方的正午影子长短不同？",
+    "focus": "纬度和太阳高度角",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "nature-022",
+      "nature-024"
+    ]
+  },
+  {
+    "id": "nature-024",
+    "group": "四季与地球",
+    "title": "为什么高山上比山脚冷？",
+    "focus": "上升空气的膨胀与冷却",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "nature-023",
+      "nature-025"
+    ]
+  },
+  {
+    "id": "nature-025",
+    "group": "四季与地球",
+    "title": "为什么山的两侧降雨量差很多？",
+    "focus": "迎风坡与背风坡的空气变化",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "nature-024"
+    ]
+  },
+  {
+    "id": "nature-026",
+    "group": "江河与海洋",
+    "title": "为什么海水是咸的？",
+    "focus": "追踪河流带入的盐和水的去向",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "nature-027"
+    ]
+  },
+  {
+    "id": "nature-027",
+    "group": "江河与海洋",
+    "title": "为什么河流会越流越弯？",
+    "focus": "对比河湾两侧的侵蚀和堆积",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "nature-026",
+      "nature-028"
+    ]
+  },
+  {
+    "id": "nature-028",
+    "group": "江河与海洋",
+    "title": "为什么河口会长出三角洲？",
+    "focus": "比较泥沙输入和海水搬运",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "nature-027",
+      "nature-029"
+    ]
+  },
+  {
+    "id": "nature-029",
+    "group": "江河与海洋",
+    "title": "为什么海浪靠近岸边会翻卷？",
+    "focus": "浅水区波速与波形变化",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "nature-028",
+      "nature-030"
+    ]
+  },
+  {
+    "id": "nature-030",
+    "group": "江河与海洋",
+    "title": "为什么有些海岸一天能看到两次涨潮？",
+    "focus": "理想潮汐模型与海岸差异",
+    "level": 3,
+    "status": "候选",
+    "related": [
+      "nature-029"
+    ]
+  },
+  {
+    "id": "nature-031",
+    "group": "脚下的大地",
+    "title": "为什么大陆会移动？",
+    "focus": "板块运动的长期轨迹",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "nature-032"
+    ]
+  },
+  {
+    "id": "nature-032",
+    "group": "脚下的大地",
+    "title": "为什么海底也有山脉？",
+    "focus": "洋中脊与新洋壳形成",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "nature-031",
+      "nature-033"
+    ]
+  },
+  {
+    "id": "nature-033",
+    "group": "脚下的大地",
+    "title": "为什么有的火山像盾牌，有的像圆锥？",
+    "focus": "比较熔岩流动与堆积形态",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "nature-032",
+      "nature-034"
+    ]
+  },
+  {
+    "id": "nature-034",
+    "group": "脚下的大地",
+    "title": "为什么沙丘会慢慢移动？",
+    "focus": "追踪沙粒越过丘顶",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "nature-033",
+      "nature-035"
+    ]
+  },
+  {
+    "id": "nature-035",
+    "group": "脚下的大地",
+    "title": "为什么溶洞里会长出石笋？",
+    "focus": "含矿物质的水滴与沉积",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "nature-034"
+    ]
+  },
+  {
+    "id": "nature-036",
+    "group": "罕见的景象",
+    "title": "为什么极光常出现在高纬度？",
+    "focus": "地球磁场和高层大气发光区",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "nature-037"
+    ]
+  },
+  {
+    "id": "nature-037",
+    "group": "罕见的景象",
+    "title": "为什么沙漠里会出现海市蜃楼？",
+    "focus": "空气温度分层与光路弯曲",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "nature-036",
+      "nature-038"
+    ]
+  },
+  {
+    "id": "nature-038",
+    "group": "罕见的景象",
+    "title": "为什么云层的缝隙里能看到一束束光？",
+    "focus": "光束散射和透视",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "nature-037",
+      "nature-039"
+    ]
+  },
+  {
+    "id": "nature-039",
+    "group": "罕见的景象",
+    "title": "为什么太阳旁边有时会出现两个小太阳？",
+    "focus": "冰晶折射与幻日位置",
+    "level": 3,
+    "status": "候选",
+    "related": [
+      "nature-038",
+      "nature-040"
+    ]
+  },
+  {
+    "id": "nature-040",
+    "group": "罕见的景象",
+    "title": "为什么海面上偶尔会出现绿色的闪光？",
+    "focus": "落日边缘的折射与色散",
+    "level": 3,
+    "status": "候选",
+    "related": [
+      "nature-039"
+    ]
+  }
+]

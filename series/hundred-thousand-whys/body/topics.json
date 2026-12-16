@@ -1,0 +1,350 @@
+[
+  {
+    "id": "body-001",
+    "group": "眼睛与视觉",
+    "title": "为什么从室外进屋会先觉得很暗？",
+    "focus": "瞳孔与视网膜适应的不同时间尺度",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "body-002"
+    ]
+  },
+  {
+    "id": "body-002",
+    "group": "眼睛与视觉",
+    "title": "为什么看近处和远处都能对上焦？",
+    "focus": "晶状体形状与焦点位置",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "body-001",
+      "body-003"
+    ]
+  },
+  {
+    "id": "body-003",
+    "group": "眼睛与视觉",
+    "title": "为什么两只眼睛能帮我们判断远近？",
+    "focus": "双眼视差",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "body-002",
+      "body-004"
+    ]
+  },
+  {
+    "id": "body-004",
+    "group": "眼睛与视觉",
+    "title": "为什么盯着一种颜色后会看到另一种颜色的残影？",
+    "focus": "视觉适应与后像",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "body-003",
+      "body-005"
+    ]
+  },
+  {
+    "id": "body-005",
+    "group": "眼睛与视觉",
+    "title": "为什么视野里有盲点却很少察觉？",
+    "focus": "视神经出口与周围图案",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "body-004"
+    ]
+  },
+  {
+    "id": "body-006",
+    "group": "听觉与平衡",
+    "title": "为什么我们能听出声音来自左边还是右边？",
+    "focus": "双耳接收时间和响度差",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "body-007"
+    ]
+  },
+  {
+    "id": "body-007",
+    "group": "听觉与平衡",
+    "title": "为什么耳朵里面有三块小骨头？",
+    "focus": "鼓膜到内耳的振动传递",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "body-006",
+      "body-008"
+    ]
+  },
+  {
+    "id": "body-008",
+    "group": "听觉与平衡",
+    "title": "为什么坐飞机时耳朵会发闷？",
+    "focus": "鼓膜两侧的压强变化",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "body-007",
+      "body-009"
+    ]
+  },
+  {
+    "id": "body-009",
+    "group": "听觉与平衡",
+    "title": "为什么转了几圈停下来还觉得在转？",
+    "focus": "半规管中液体的惯性",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "body-008",
+      "body-010"
+    ]
+  },
+  {
+    "id": "body-010",
+    "group": "听觉与平衡",
+    "title": "为什么闭眼单脚站更难？",
+    "focus": "视觉与身体平衡信息",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "body-009"
+    ]
+  },
+  {
+    "id": "body-011",
+    "group": "呼吸与循环",
+    "title": "为什么吸气时胸腔会变大？",
+    "focus": "膈肌运动与胸腔容积",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "body-012"
+    ]
+  },
+  {
+    "id": "body-012",
+    "group": "呼吸与循环",
+    "title": "为什么肺里面有那么多小气泡？",
+    "focus": "比较相同体积的气体交换面积",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "body-011",
+      "body-013"
+    ]
+  },
+  {
+    "id": "body-013",
+    "group": "呼吸与循环",
+    "title": "为什么心脏跳动能在手腕上摸到？",
+    "focus": "沿动脉传播的压力波",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "body-012",
+      "body-014"
+    ]
+  },
+  {
+    "id": "body-014",
+    "group": "呼吸与循环",
+    "title": "为什么血液能在心脏里单向流动？",
+    "focus": "瓣膜两侧的压力变化",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "body-013",
+      "body-015"
+    ]
+  },
+  {
+    "id": "body-015",
+    "group": "呼吸与循环",
+    "title": "为什么运动时心跳和呼吸会一起加快？",
+    "focus": "肌肉活动与氧气运输",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "body-014"
+    ]
+  },
+  {
+    "id": "body-016",
+    "group": "动作与反应",
+    "title": "为什么弯曲手臂需要肌肉配合？",
+    "focus": "拮抗肌与肘关节运动",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "body-017"
+    ]
+  },
+  {
+    "id": "body-017",
+    "group": "动作与反应",
+    "title": "为什么手指能做出那么精细的动作？",
+    "focus": "肌腱传力与关节配合",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "body-016",
+      "body-018"
+    ]
+  },
+  {
+    "id": "body-018",
+    "group": "动作与反应",
+    "title": "为什么骨头内部有许多小梁？",
+    "focus": "骨小梁的空间结构",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "body-017",
+      "body-019"
+    ]
+  },
+  {
+    "id": "body-019",
+    "group": "动作与反应",
+    "title": "为什么碰到烫的东西会迅速缩手？",
+    "focus": "脊髓反射与感觉通路",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "body-018",
+      "body-020"
+    ]
+  },
+  {
+    "id": "body-020",
+    "group": "动作与反应",
+    "title": "为什么膝盖下方被轻敲时小腿会弹起？",
+    "focus": "牵张反射的传递顺序",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "body-019"
+    ]
+  },
+  {
+    "id": "body-021",
+    "group": "皮肤与感知",
+    "title": "为什么汗水蒸发能让人凉快？",
+    "focus": "水分蒸发带走热量",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "body-022"
+    ]
+  },
+  {
+    "id": "body-022",
+    "group": "皮肤与感知",
+    "title": "为什么手指比手肘更能分清两个触点？",
+    "focus": "触觉感受野与空间分辨率",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "body-021",
+      "body-023"
+    ]
+  },
+  {
+    "id": "body-023",
+    "group": "皮肤与感知",
+    "title": "为什么冷的时候会起鸡皮疙瘩？",
+    "focus": "立毛肌与毛囊",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "body-022",
+      "body-024"
+    ]
+  },
+  {
+    "id": "body-024",
+    "group": "皮肤与感知",
+    "title": "为什么刚戴上手表感觉明显，过一会儿就忘了？",
+    "focus": "触觉适应与注意变化",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "body-023",
+      "body-025"
+    ]
+  },
+  {
+    "id": "body-025",
+    "group": "皮肤与感知",
+    "title": "为什么手掌和手背的皮肤纹路不同？",
+    "focus": "比较两种皮肤的表面结构",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "body-024"
+    ]
+  },
+  {
+    "id": "body-026",
+    "group": "食物的旅程",
+    "title": "为什么捏住鼻子吃东西会觉得味道变淡？",
+    "focus": "味觉与鼻后嗅觉",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "body-027"
+    ]
+  },
+  {
+    "id": "body-027",
+    "group": "食物的旅程",
+    "title": "为什么米饭嚼久了有点甜？",
+    "focus": "唾液淀粉酶与淀粉分解",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "body-026",
+      "body-028"
+    ]
+  },
+  {
+    "id": "body-028",
+    "group": "食物的旅程",
+    "title": "为什么吞下去的食物能一路走到胃里？",
+    "focus": "食管壁的蠕动",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "body-027",
+      "body-029"
+    ]
+  },
+  {
+    "id": "body-029",
+    "group": "食物的旅程",
+    "title": "为什么小肠内壁有那么多褶皱？",
+    "focus": "绒毛与吸收面积",
+    "level": 1,
+    "status": "候选",
+    "related": [
+      "body-028",
+      "body-030"
+    ]
+  },
+  {
+    "id": "body-030",
+    "group": "食物的旅程",
+    "title": "为什么吃辣会觉得嘴里发烫？",
+    "focus": "辣椒素与温度感受通路",
+    "level": 2,
+    "status": "候选",
+    "related": [
+      "body-029"
+    ]
+  }
+]
