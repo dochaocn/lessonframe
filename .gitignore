@@ -1,5 +1,8 @@
 /artifacts/
 
+# macOS 访达目录设置
+.DS_Store
+
 # Python 本地环境和缓存
 .venv/
 __pycache__/
