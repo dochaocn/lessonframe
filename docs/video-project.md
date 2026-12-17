@@ -24,6 +24,19 @@ uv run scripts/video_project.py export projects/my-lesson
 
 `check` 不修改文件。失败时返回非零退出码，指出出错字段或场景。`export` 先校验，再刷新 `storyboard.md` 和 `narration.md`。它只覆盖带有工具生成标记的稿件。请把人工修改写回 JSON，独立笔记留在 `review.md`。
 
+### 按稳定 ID 读取源稿
+
+```sh
+uv run scripts/video_project.py check projects/fractions --summary
+uv run scripts/video_project.py check projects/fractions --id scene_02
+uv run scripts/video_project.py check projects/fractions --id scene_01/think
+uv run scripts/video_project.py check projects/fractions --id scene_02/compare/explain
+```
+
+`--summary` 输出单个 JSON，包含全片幕、镜头、动作、旁白和字幕数量，时长、预算口径、时间基准及组件提示。`--id` 自动启用摘要，先校验整片，再附加指定幕或镜头的分镜与时间轴，或单个动作、旁白事件及其关联字幕。三级 ID 重名时用 `scene_02/compare/action/overlay` 或 `scene_02/compare/narration/explain` 区分。找不到或无法唯一定位时返回非零退出码。
+
+镜头和事件的 `playback_ms` 是按源时间轴和当前转场计算的全片起点。`start_ms` 仍相对于镜头起点。配音后按对应制作目录的时间轴编排动作，已交付版本按[质量报告](production.md#质量检查与证据帧)定位。仅筛选输出，原稿和生成稿都不会被修改。
+
 ## 2. 文件与职责
 
 | 相对工程根目录 | 维护方式 | 说明 |
@@ -32,7 +45,7 @@ uv run scripts/video_project.py export projects/my-lesson
 | [brief.md](../templates/video-project/brief.md)、[knowledge.md](../templates/video-project/knowledge.md) | 编辑 | 背景、设计取舍、知识依据、例题核算 |
 | [storyboard.json](../templates/video-project/storyboard.json) | 编辑 | 场景顺序、镜头构图、动作、解说原文 |
 | [timeline.json](../templates/video-project/timeline.json) | 编辑或按配音结果更新 | 每个镜头的时长、动作时间、配音、字幕 |
-| `storyboard.md`、`narration.md` | 自动导出 | 分镜审阅稿含全片时间范围，解说词按幕和镜头排列 |
+| `storyboard.md`、`narration.md` | 自动导出 | 两份稿件均列出正文与播放时间范围，按幕和镜头排列 |
 | `scenes/`、`assets/`、`audio/` | 制作阶段维护 | 各幕独立源码、本课素材、分段语音。建议按场景 ID 分组 |
 | `previews/`、`output/` | 制作阶段生成 | 预览、关键帧、分段视频、最终 MP4 与 SRT。默认不入 Git |
 | [review.md](../templates/video-project/review.md) | 编辑 | 问题位置、复核结果、版本及交付记录 |
@@ -44,8 +57,9 @@ uv run scripts/video_project.py export projects/my-lesson
 [project.schema.json](../schemas/project.schema.json) 定义字段类型。三个 JSON 都要求 `version` 为 `0.1.0`、`project_id` 完全一致。`version` 表示协议版本，课程修改记录写在 `review.md`。
 
 - `title`、`subject`、`audience`、`language` 描述课程。语言建议用 `zh-CN` 等语言标签。`objectives` 至少包含一个能检验的学习目标。
-- `renderer`、`style` 表达默认制作方式。渲染器名称为开放字符串，具体执行能力由后续工具提供。
-- `video.width`、`height` 为正整数像素，`fps` 为正数。横屏、竖屏和方形画幅均可。`target_duration_ms` 为目标时长，`tolerance_ms` 为允许的绝对偏差，可设为 0。模板中的 20 秒仅用于演示。
+- `renderer`、`style` 分别指定默认渲染器和主题。渲染器名称为开放字符串，制作时优先使用幕级覆盖，再按[注册表](../scripts/renderers/__init__.py)选择适配器。当前支持 `manimgx`，旧工程无需迁移。见[分幕渲染接口](production.md#分幕渲染接口)。
+- `video.width`、`height` 为正整数像素，`fps` 为正数。横屏、竖屏和方形画幅均可。`target_duration_ms` 为目标时长，`tolerance_ms` 为允许的绝对偏差，可设为 0。
+- `video.duration_basis` 决定目标和容差的口径。新模板使用 `playback`，含幕间转场。省略字段的 0.1.0 工程与显式 `content` 均按正文校验，无须迁移。若要把旧片改成固定播放时长，保留原件，在副本中显式设置 `playback`，按目标重新分配正文预算并复测配音。
 
 ## 4. 分镜协议
 
@@ -86,8 +100,8 @@ uv run scripts/video_project.py export projects/my-lesson
 
 - **估算阶段**用 `timing: "estimated"`。每幕镜头时长之和等于该幕预算。配音允许暂缺，时间可调整。
 - **实测阶段**用 `timing: "measured"`。完成配音测时后，为每句填写真实时长和工程内路径，如 `audio/scene_01/ask.wav`。原分镜预算留作比较，幕长按各镜头实际时长求和。若重新配音尚未测时，不要将旧值当作实测值交付。
-- **两种阶段**的全片时长均为全部镜头时长之和，必须落在目标时长加减容差以内。工具不会静默裁掉旁白或压缩停顿。
+- **两种阶段**都以镜头时长之和为正文，转场总时长为 `1300 × (幕数 − 1)` ms。播放时长为两者之和。按所选口径校验目标和容差。新课先从播放目标扣除转场，再为指定停顿和其余内容分配时间。工具不会静默裁掉旁白或压缩停顿。
 
-**局部修改示例。** 模板第一镜 7000 ms，第二镜思考 5000 ms，下一幕从 12000 ms 开始。若第一镜变长 500 ms，下一幕自动从 12500 ms 开始，其内部事件无须改写。全片变为 20500 ms，恰好落在示例容差上限。若仍在估算阶段，同步把第一幕预算改为 12500 ms。
+**局部修改示例。** 模板第一镜 7000 ms，第二镜思考 5000 ms，下一幕的正文位置从 12000 ms 开始。若第一镜变长 500 ms，下一幕自动从 12500 ms 开始，其内部事件无须改写。正文变为 20500 ms，含转场播放 21800 ms，恰好落在播放目标 21300 ± 500 ms 的上限。若仍在估算阶段，同步把第一幕预算改为 12500 ms。
 
-分镜中的事件起点等于前面全部镜头时长之和加上该事件的 `start_ms`。工程根目录的 `timeline.json` 用于编辑，Markdown 审阅稿按该文件导出。配音后另存制作时间轴到 `output/timeline.json` 或 `previews/timeline.json`。上述时间轴和工程目标时长均按内容计算。合成时每跨一幕另加 1300 ms，画面、旁白和 SRT 同步顺延。上例中第二幕在成片中从 13300 ms 开始播放，第一镜延长后从 13800 ms 开始。见[默认幕间转场](production.md#默认幕间转场)。
+正文中的事件起点等于前面全部镜头时长之和加上该事件的 `start_ms`。工程根目录的 `timeline.json` 用于编辑，Markdown 审阅稿按该文件导出。配音后另存制作时间轴到 `output/timeline.json` 或 `previews/timeline.json`。源时间轴和制作时间轴均不新增转场镜头。合成时每跨一幕另加 1300 ms，画面、旁白和 SRT 同步顺延。上例中第二幕在成片中从 13300 ms 开始播放，第一镜延长后从 13800 ms 开始。见[默认幕间转场](production.md#默认幕间转场)。

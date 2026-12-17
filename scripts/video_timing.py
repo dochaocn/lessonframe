@@ -6,11 +6,26 @@ FADE_MS = 300
 SCENE_GAP_MS = HOLD_MS + FADE_MS
 
 
-def playback_ms(timeline):
-    """分幕素材保持原长，成片只在相邻两幕间插入停留和淡化。"""
+def durations(timeline, gap_ms=SCENE_GAP_MS):
+    """镜头与幕预算只含正文。复验旧成片时使用该版本实际采用的幕间隔。"""
     scenes = timeline["scenes"]
     content = sum(shot["duration_ms"] for scene in scenes for shot in scene["shots"])
-    return content + (len(scenes) - 1) * SCENE_GAP_MS
+    transitions = (len(scenes) - 1) * gap_ms
+    return {"content_ms": content, "transition_ms": transitions, "playback_ms": content + transitions}
+
+
+def playback_ms(timeline):
+    return durations(timeline)["playback_ms"]
+
+
+def duration_summary(times):
+    return (f"正文 {times['content_ms']} ms，转场 {times['transition_ms']} ms，"
+            f"播放 {times['playback_ms']} ms")
+
+
+def frame_at(ms, fps):
+    """取整累计时刻，不能将逐段取整的帧数相加。"""
+    return round(ms * fps / 1000)
 
 
 def shots(timeline, gap_ms=SCENE_GAP_MS):

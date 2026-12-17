@@ -10,9 +10,13 @@
 
 **方案一 · Codex + 项目级 Skill + 本地视频工具**
 
-2026-12-15 · **V0.3 已完成**。项目级 [science-video-creator](.agents/skills/science-video-creator/SKILL.md) 负责教学设计和编写动画源码，本地工具负责配音、测时、分幕渲染、字幕合成和成片验证。横屏分数课和竖屏浮力课已共用主题系统、动画组件和课堂练习模板。
+**[长期架构原则](AGENTS.md#长期架构原则) · 本地程序优先、AI 按需介入**。本地工具执行可重复的计算、制作和校验。AI 负责理解需求、创作和判断，先看结果摘要，再按需查看证据。
 
-**[多引擎开发计划 · 分步任务与验收标准](docs/multi-engine-roadmap.md)**　下一步从 V0.4 开始，先区分正文、转场和最终播放时长。当前正式制作仍使用 ManimGX。
+2026-12-17 · **V0.5.1 已完成**。项目级 [science-video-creator](.agents/skills/science-video-creator/SKILL.md) 负责教学设计和编写动画源码，本地工具负责配音、测时、分幕渲染、字幕合成和成片验证。横屏分数课和竖屏浮力课已共用主题系统、动画组件和课堂练习模板。
+
+**[多引擎开发计划 · 分步任务与验收标准](docs/multi-engine-roadmap.md)**　ManimGX 已接入[分幕渲染接口](docs/production.md#分幕渲染接口)，旧工程沿用原命令，无需 Node.js。[V0.5.1 流程审计](docs/workflow-audit.md)已完成。下一步是 [V0.6 · 接入可选的 Remotion](docs/multi-engine-roadmap.md#v06--接入可选的-remotion)。
+
+**[质量检查与修复对照](docs/quality/README.md)**　新课默认按含转场的播放时长定预算，旧工程保留正文口径。[质量检查命令](docs/production.md#质量检查与证据帧)可按幕、镜头和播放时间定位问题，输出报告及证据帧。
 
 **查看样片与复核记录**　[浅色横屏 · 分数比较 20 秒](projects/fractions/review.md) · [深色竖屏 · 称重法求浮力 26 秒](projects/buoyancy-scale/review.md)
 
@@ -102,6 +106,7 @@ lessonframe/
 ├── schemas/                          三份 JSON Schema
 ├── scripts/video_project.py           初始化、校验与审阅稿导出
 ├── scripts/video_build.py             配音、渲染、合成和验证
+├── scripts/renderers/                 分幕渲染接口、注册表与引擎适配器
 ├── scripts/video_timing.py            实测时间轴与跨幕字幕
 ├── tests/                            协议和工具的回归测试
 ├── .agents/skills/science-video-creator/
@@ -167,12 +172,22 @@ lessonframe/
 
   2026-12-15 验证记录：[横屏分数课](projects/fractions/review.md)与[竖屏浮力课](projects/buoyancy-scale/review.md)完成短边 720 px、30 fps 预览和短边 1080 px、60 fps 正式输出，分别为 20 秒和 26 秒。已试听、抽查实帧并完整解码。重渲染浮力课第二幕后第一幕哈希未变。17 项回归测试通过，包含方形画幅 ManimGX 检查、读数跨位、箭长比例、练习停顿、公共源码变更后过期片段拒用。
 
+- [x] **V0.4 · 质量检查与时间轴完善**。区分正文、转场、播放与媒体实测时长。支持对文字边界、读数和字幕设置检查点。
+
+  2026-12-17 验证记录：[三个错误样例与修复对照](docs/quality/README.md)经过实际渲染、合成和抽帧。旧片复验、七幕累计取整、语音超时与字幕顺延均已验证。48 项回归测试通过。
+
+- [x] **V0.5 · 解耦 ManimGX**。通过[注册表](scripts/renderers/__init__.py)按工程默认值或幕级覆盖选择渲染器，兼容旧片段签名。
+
+  2026-12-17 验证记录：[横竖屏旧工程验收](docs/multi-engine-roadmap.md#v05--解耦-manimgx)通过。隔离 Node.js 后，两课副本均完成预览、正式构建、第二幕重渲染和重新合成，第一幕哈希未变。53 项回归测试通过。
+
+- [x] **V0.5.1 · 本地程序优先与 Token 消耗优化**。支持[按 ID 读取源稿](docs/video-project.md#按稳定-id-读取源稿)、[配音与制作摘要](docs/production.md#先看制作摘要)和[质量摘要](docs/production.md#质量检查与证据帧)。
+
+  2026-12-17 验证记录：[两课副本对照](docs/workflow-audit.md)中，送审文本从 14423 降到 8660 字节，减少约 40%。实际 Token 用量未测。对应预览、字幕、配音和质量报告逐字节一致。局部修改只重画第二幕，60 项回归测试通过。
+
 后续按[多引擎开发计划](docs/multi-engine-roadmap.md)逐项验证。下表只记录里程碑，子任务和证据保存在计划中。
 
 | 阶段 | 验收目标 |
 | --- | --- |
-| V0.4 | 定位并修复画面、读数和字幕问题，区分正文时长与含转场的播放时长 |
-| V0.5 | 解耦 ManimGX 渲染，保留原命令和旧工程 |
 | V0.6 | 接入可选的 Remotion，验证单幕渲染及统一视觉规范 |
 | V0.7 | 按幕混合渲染，验证依赖变更、局部重渲染与合成 |
 | V0.8 | 跨引擎复用科学模型、数据和视觉资产 |
@@ -181,7 +196,7 @@ lessonframe/
 
 ## 6. V1.0 验收用例
 
-首个计划用例为《为什么万吨轮船不会沉入海底？》，面向初二学生。下表是分镜预算，制作时按配音实测调整，保留最后的思考时间。
+首个计划用例为《为什么万吨轮船不会沉入海底？》，面向初二学生。下表是原始正文预算，合计 180 秒。现行六次转场另占 7.8 秒，要达到 180 秒播放目标，正文应重新分配为 172.2 秒。制作时按配音实测调整，保留最后的思考时间。
 
 | 幕 | 教学任务 | 预算 |
 | --- | --- | ---: |

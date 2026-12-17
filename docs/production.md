@@ -31,12 +31,24 @@ uv run scripts/video_build.py verify projects/fractions
 
 分镜预算和 `timeline.json` 只计算各幕内容。成片时长等于内容时长加上 `1.3 秒 × (幕数 − 1)`。有固定成片时长要求时，编排分镜前先扣除这段时间。已有成片保持原样，主动执行 `build` 或 `compose` 时才会按新规则合成并替换对应版本。
 
+新模板按 `video.duration_basis = playback` 校验目标。旧工程省略此字段或使用 `content` 时，目标只约束正文。旧片运行 `verify` 时优先读该声音版本自己的 `verify.json`，其次参考制作计划。无转场旧片的转场总时长为零。复验只更新报告，重新合成才加入现行转场。恢复旧片字幕时给 `subtitles` 指定相同的声音版本。
+
+`plan.json` 和 `verify.json` 的 `content_ms`、`transition_ms`、`playback_ms` 分别表示正文、转场总计和计划播放时间。验证报告另保留 `timeline_ms` 作为播放时间的兼容字段，`duration_ms` 是 FFprobe 实测视频流时长。成片帧数按累计播放毫秒换算取整，可能有不足一帧的量化差异。
+
 ## 环境
 
 - 这套流程在 Apple Silicon Mac 上验证。入口脚本通过 `uv` 声明 Python 3.11+、`jsonschema` 和 `ffmpeg-binaries`。首次运行需要下载，后续可复用本地缓存。无需额外启动服务。
 - 渲染使用 PATH 中的 `manimgx`。本机验证版本为 0.1.1。缺少时可用 `uv tool install --python 3.14 manimgx==0.1.1`。渲染会执行工程内 Python 代码，先检查外部导入的脚本。
 - 默认使用 macOS `say` 的 Tingting。使用 `say -v '?'` 查看语音，给 `voice` 或 `build` 加 `--voice Tingting` 和可选的 `--rate 180` 设置语速。命令行语速优先于各幕 `parameters.say_rate`（正整数），均未指定时跟随系统。中文以外的课程按语言选择合适语音。若旁白已有工程内的 `audio_path`，优先读取该录音，不合成替代品。
 - `doctor` 检查完整的本地合成环境。默认用脚本依赖所带 FFmpeg 和 FFprobe。也可分别通过环境变量 `FFMPEG`、`FFPROBE` 指向本机可执行文件，需支持 libx264、AAC、subtitles 滤镜及中文字体。
+
+## 分幕渲染接口
+
+正文按幕读取 `storyboard.json` 的 `scenes[].renderer`，省略时使用 `project.json` 的 `renderer`。当前[注册表](../scripts/renderers/__init__.py)只提供 `manimgx`，无需 Node.js。`build`、`render`、`compose` 遇到未注册的名称会报告幕 ID 和引擎名。`render --scene` 只选择指定幕。独立封面仍由 `--cover-source` 控制。
+
+- [主控](../scripts/video_build.py)按[接口](../scripts/renderers/base.py)传入工程路径、幕 ID 集合、本幕分镜和参数、制作时间轨及时间轴路径、宽高、帧率、主题和临时输出路径。适配器交付无声 MP4 和检查点。主控校验片段后替换文件，统一处理配音、音乐、转场、字幕与成片验证。
+- [ManimGX 适配器](../scripts/renderers/manimgx.py)负责本机检查、查找 `scenes/<幕 ID>.py`、收集签名所需的依赖和调用渲染命令。场景仍使用 `VIDEO_SCENE`、`VIDEO_PARAMETERS`、`VIDEO_TIMELINE`、`VIDEO_STYLE` 和 `VIDEO_CHECKS`。增加引擎时实现 `doctor`、`dependencies` 和 `render`，在注册表中显式登记，避免导入时启动外部工具。
+- `scenes/<幕 ID>.json` 位于制作输出目录，记录引擎和片段签名。没有 `renderer` 的旧记录按 ManimGX 处理，签名仍须匹配。`compose` 检查引擎、源码依赖、签名和媒体，无需启动渲染器。切换引擎或片段过期后应先重渲染相应幕。
 
 ## 制作独立封面
 
@@ -132,7 +144,18 @@ uv run --with piper-tts==1.9.1 scripts/video_build.py voice projects/black-hole-
 2. 按 `output/timeline.json` 编写场景。每幕一个 `scenes/<幕 ID>.py`，每个文件中定义一个可渲染的 ManimGX 场景。示例见 [分纸](../projects/fractions/scenes/scene_01.py)、[叠放](../projects/fractions/scenes/scene_02.py)、[共用画面](../projects/fractions/scenes/paper.py)和[镜头计时](../components/lesson.py)。
 3. 公共组件和练习模板见[使用说明](components.md)。通过环境变量 `VIDEO_TIMELINE` 取得本轮制作时间轴路径，`VIDEO_SCENE` 取得幕 ID。按 `scene_id` 选取本幕，再按 `shot_id`、`action_id` 关联动作。每个镜头都从零计算毫秒。动画结束后补足剩余停留时间。两幕接缝使用一致构图。
 4. 场景文件只绘制画面与教学标注，保留字幕区。合成阶段只取各幕视频流，统一使用全片的配音和字幕。需要修改正式录像的素材、配音或字幕时，请改工程源文件后重新制作。
-5. 先运行 `build --preview`，检查画面中间帧、音画节奏和镜头接缝，再执行正式 `build`。把实际核查结果记入 `review.md`。自动验证仅覆盖媒体技术指标。
+5. 先运行 `build --preview`，检查画面中间帧、音画节奏和镜头接缝，再执行正式 `build`。把实际核查结果记入 `review.md`。用下方的质量检查命令核对关键时刻，记录仍需人工判断的项目。
+
+### 先看制作摘要
+
+```sh
+uv run scripts/video_build.py voice projects/fractions --preview --summary
+uv run scripts/video_build.py build projects/fractions --preview --summary
+```
+
+`voice` 和 `build` 加 `--summary` 后，成功时标准输出为单个 JSON。按 `speech.generated`、`cached`、`provided` 区分新合成、缓存命中和源时间轴指定的录音。`speech.overruns` 列出超出单句预算的 ID、实测和预算毫秒。即使能利用空隙容纳超时句，也要核对后续动作和字幕。`build` 仍全量渲染，`rendered` 为重画幕数。
+
+`log` 指向本轮逐句、逐幕的主控输出，保存在对应目录的 `voice.log` 或 `build.log`，同名日志随下次成功的摘要命令刷新。按 `timeline` 或 `report` 查看制作时间轴或验证报告。失败时先查退出码和标准错误，旧结果可能仍在。省略 `--summary` 保留原有终端输出。
 
 ## 调整时间与修改单幕
 
@@ -148,7 +171,7 @@ uv run scripts/video_build.py render projects/fractions --scene scene_02
 uv run scripts/video_build.py compose projects/fractions
 ```
 
-`render` 省略 `--scene` 时渲染全部场景。`compose` 会比对本幕源码、同目录公共 Python 文件、静态绝对导入的公共组件与主题源码、分镜、风格、时间与输出尺寸，拒绝缺失或过期片段。只恢复字幕文件可单独执行 `uv run scripts/video_build.py subtitles projects/fractions`。分步制作预览时，所有命令均带 `--preview`。
+`render` 省略 `--scene` 时渲染全部场景。`compose` 会比对本幕源码、同目录公共 Python 文件、静态绝对导入的公共组件与主题源码、分镜、风格、时间与输出尺寸，列出缺失或签名过期的片段并拒绝合成。只恢复字幕文件可单独执行 `uv run scripts/video_build.py subtitles projects/fractions`。分步制作预览时，所有命令均带 `--preview`。
 
 ## 输出和验证
 
@@ -165,3 +188,33 @@ uv run scripts/video_build.py compose projects/fractions
 | `verify.json` | 媒体参数、解码检查结果与计划时长 |
 
 合成按累计镜头时长换算幕边界帧，保留 ManimGX 的静止尾帧。正式片先在临时目录完成编码、核对视频时长、尺寸、帧率、帧数、音轨和完整解码，再替换旧片。制作失败时旧片可能仍在，不能仅凭文件存在判断本轮成功。
+
+## 质量检查与证据帧
+
+按成片的画幅与声音版本运行 `quality`。例如已有分数课纯音乐版时，可执行以下命令。
+
+```sh
+uv run scripts/video_build.py quality projects/fractions --no-narration --music
+```
+
+制作预览时再加 `--preview`。该命令复验媒体、核对该版本独立 SRT 与制作时间轴，在 MP4 同目录生成 `quality.json` 和 `quality/frame-*.png`，保留原成片和 `verify.json`。异常返回非零退出码。报告给出幕、镜头、播放毫秒、从零开始的帧号、类型及相对证据路径。未设检查点的镜头抽取中间帧，标记为 `manual`。检查结果只代表本次运行，修改后需重新合成和复查。要保留修复前证据，先另存报告和对应图片目录。
+
+推荐用 `uv run scripts/video_build.py quality projects/fractions --preview --summary` 审查对应有声预览。正式版去掉 `--preview`，其他声音版本保留原声音参数。单行 JSON 中的 `counts.pass`、`counts.fail`、`counts.manual` 只计完整报告的 `checks`。独立 SRT 是否一致见 `srt_matches`，全片复查提示 `manual_review` 另列。无检查点的镜头只计待复核。
+
+按 `pending.fail` 和 `pending.manual` 读取幕、镜头、时间、帧号和证据。证据路径相对 `report` 所指的完整报告目录。未省略任何实际检查或证据帧。检查发现异常时仍输出 JSON 并返回 1。媒体或工程校验提前失败时可能没有 JSON，先检查标准错误。
+
+可在 ManimGX 场景中给稳定画面添加检查点。使用制作时间轴的镜头字典，时间相对该镜头。示例取自[测试卡](../tests/fixtures/quality_scene.py)，其中 `display` 由 `components.classroom.reading` 生成。
+
+```python
+from components.quality import check_caption, check_reading, check_text
+
+check_text(shot, 400, label, "测力计示数")
+check_reading(shot, 400, display[0], "force_n")
+check_caption(shot, 400, "示数是 4 牛。")
+```
+
+- `text_bounds` 比较调用时的对象边界与当前画幅的安全区。默认演示区，可用 `zone="title"` 或 `zone="captions"`。适用于固定正视相机。
+- `reading` 按 DecimalNumber 的显示小数位比较实际值与本幕 `parameters.force_n`。预期值应来自独立核算。
+- `caption_sync` 检查指定时刻的时间轴字幕，传 `None` 检查留白。`srt` 另查交付文件的条目、文本与起止时间。
+
+选择对象已完成排版或更新的时刻调用，确保该状态在给定时间可见。工具在渲染时记录对象，合成时把检查点和工程、时间轴、影片摘要保存在该版本的 `verify.json`。加入检查点后需要重渲染对应幕。工具不做 OCR，无法凭旧 MP4 推断对象值。即使没有自动异常，仍须检查实际字形、运动遮挡、水印、知识依据、烧录字幕及听感。见[三个错误与修复前后对照](quality/README.md)。

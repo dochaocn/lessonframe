@@ -204,9 +204,11 @@ def page(rows, topics):
     return "\n".join(lines) + "\n"
 
 
-def search(root, rows, topics, word):
+def search(root, rows, topics, word, catalog_only=False):
     word = word.casefold()
     for line in (root / "COMPONENTS.md").read_text(encoding="utf-8").splitlines():
+        if catalog_only and "](#" in line:
+            continue  # 跳过目录导航，保留章节标题和实际用例。
         if word in line.casefold():
             print("图鉴", line)
     for key, row in rows.items():
@@ -221,9 +223,14 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument("--find", metavar="关键词", help="检索公共图鉴、评分记录和各栏选题")
+    parser.add_argument("--catalog-only", action="store_true", help="配合 --find 只读公共图鉴，跳过导航行")
     mode.add_argument("--write", action="store_true", help="刷新根目录 CANDIDATES.md，默认只读校验")
     args = parser.parse_args()
     try:
+        if args.catalog_only:
+            if not args.find:
+                parser.error("--catalog-only 需要 --find 关键词")
+            return search(ROOT, {}, {}, args.find, catalog_only=True)
         topics = topic_index(ROOT)
         rows = evaluate(ROOT, topics)
         if args.find:

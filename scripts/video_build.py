@@ -4,12 +4,12 @@
 # ///
 """本地制作教学视频。默认从项目读取，写入 output/，预览单独写入 previews/。"""
 import argparse
-import ast
+import contextlib
 import hashlib
+import io
 import json
 import os
 import shutil
-import subprocess
 import sys
 import tempfile
 import wave
@@ -17,44 +17,26 @@ from fractions import Fraction
 from pathlib import Path
 
 if __package__:
-    from . import video_catalog, video_project as vp, video_timing as timing
+    from . import video_catalog, video_quality
+    from . import video_project as vp
+    from . import video_timing as timing
 else:
     import video_catalog
     import video_project as vp
     import video_timing as timing
     sys.path.insert(0, str(vp.ROOT))
+    import video_quality
 
+from scripts import renderers
+from scripts.video_tools import binary, digest, run
 from styles.classroom import layout_for, theme_for
+
+# 保留组件图鉴使用的原导入路径。
+library_sources = renderers.manimgx.library_sources
 
 RATE = 48000
 MUSIC_DIR = vp.ROOT / "music"
 MUSIC_FORMATS = {".mp3", ".wav", ".m4a", ".aac", ".flac", ".ogg", ".opus", ".aiff"}
-
-
-def binary(name):
-    if name in ("ffmpeg", "ffprobe"):
-        override = os.environ.get(name.upper())
-        if override:
-            return override
-        try:
-            import ffmpeg
-            bundled = getattr(ffmpeg, name.upper() + "_PATH", None)
-            if bundled:
-                return str(bundled)
-        except ImportError:
-            pass
-    path = shutil.which(name)
-    if not path:
-        raise ValueError(f"找不到 {name}，请参考 docs/production.md")
-    return path
-
-
-def run(command, **kwargs):
-    proc = subprocess.run(command, stdout=subprocess.PIPE, stderr=subprocess.PIPE, **kwargs)
-    if proc.returncode:
-        detail = (proc.stdout + proc.stderr).decode(errors="replace")[-1800:]
-        raise ValueError(f"{Path(command[0]).name} 失败 ({proc.returncode})\n{detail}")
-    return proc.stdout
 
 
 def ff(*args):
@@ -81,7 +63,11 @@ def default_music():
 
 def doctor(voice):
     problems = []
-    for name in ("manimgx", "ffmpeg", "ffprobe", "say"):
+    try:
+        print(renderers.doctor())
+    except (ValueError, OSError) as exc:
+        problems.append(str(exc))
+    for name in ("ffmpeg", "ffprobe", "say"):
         try:
             exe = binary(name)
             if name == "say":
@@ -90,8 +76,7 @@ def doctor(voice):
                     raise ValueError(f"未找到语音 {voice}")
                 version = voice
             else:
-                flag = "--version" if name == "manimgx" else "-version"
-                version = run([exe, flag]).decode().splitlines()[0]
+                version = run([exe, "-version"]).decode().splitlines()[0]
             print(f"{name} · {version} · {exe}")
         except (ValueError, OSError) as exc:
             problems.append(str(exc))
@@ -109,8 +94,9 @@ def save_json(path, data):
     path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
 
-def digest(data):
-    return hashlib.sha256(json.dumps(data, sort_keys=True).encode()).hexdigest()
+def file_digest(path):
+    with path.open("rb") as source:
+        return hashlib.file_digest(source, "sha256").hexdigest()
 
 
 class PiperSpeech:
@@ -122,8 +108,7 @@ class PiperSpeech:
         except ImportError as exc:
             raise ValueError("使用 --model 时请运行 uv run --with piper-tts==1.9.1 scripts/video_build.py …") from exc
         config = Path(str(model) + ".json")
-        with model.open("rb") as stream:
-            checksum = hashlib.file_digest(stream, "sha256").hexdigest()
+        checksum = file_digest(model)
         self.key = ["piper", version("piper-tts"), checksum, digest(vp.read_json(config)), length_scale]
         self.voice = PiperVoice.load(model, config_path=config)
         self.options = SynthesisConfig(length_scale=length_scale)
@@ -133,14 +118,15 @@ class PiperSpeech:
             self.voice.synthesize_wav(text, out, syn_config=self.options)
 
 
-def speech_file(folder, key, text, voice, rate, piper=None):
+def speech_file(folder, key, text, voice, rate, piper=None, stats=None):
     sid, shot, ref = key
     cache = folder / "audio" / "generated" / sid / shot
     identity = [text, piper.key] if piper else [text, voice, rate]
     path = cache / f"{ref}-{digest(identity)[:16]}.wav"
     if not path.resolve().is_relative_to(folder / "audio"):
         raise ValueError("语音缓存路径超出工程 audio/ 目录")
-    if not path.exists():
+    cached = path.exists()
+    if not cached:
         cache.mkdir(parents=True, exist_ok=True)
         with tempfile.TemporaryDirectory(dir=cache) as tmp:
             new = Path(tmp) / "speech.wav"
@@ -154,6 +140,8 @@ def speech_file(folder, key, text, voice, rate, piper=None):
             if not new.exists() or new.stat().st_size < 44:
                 raise ValueError(f"没有生成配音 {key}")
             new.replace(path)
+    if stats is not None:
+        stats["cached" if cached else "generated"] += 1
     return path
 
 
@@ -184,14 +172,15 @@ def write_audio(folder, destination, timeline, total):
 
 
 def write_tracks(folder, out, timeline, audio, inputs):
-    total = timing.playback_ms(timeline)
+    times = timing.durations(timeline)
+    total = times["playback_ms"]
     with tempfile.TemporaryDirectory(dir=out) as tmp:
         if audio:
             wav = Path(tmp) / "narration.wav"
             write_audio(folder, wav, timeline, total)
             wav.replace(out / wav.name)
         (out / "subtitles.srt").write_text(timing.srt(timeline), encoding="utf-8")
-        save_json(out / "plan.json", {"inputs": inputs, "audio": audio,
+        save_json(out / "plan.json", {**times, "inputs": inputs, "audio": audio,
                                      "timeline": digest(timeline), "gap_ms": timing.SCENE_GAP_MS})
     return total
 
@@ -203,9 +192,11 @@ def say_rate(scene, override):
     return rate
 
 
-def prepare(folder, out, docs, args):
+def prepare(folder, out, docs, args, stats=None):
     project, board, plan, _ = docs
     recordings = {}
+    if stats is not None:
+        stats.update(generated=0, cached=0, provided=0, overruns=[])
     piper = None
     if args.narration:
         for scene, track in zip(board["scenes"], plan["scenes"]):
@@ -214,17 +205,23 @@ def prepare(folder, out, docs, args):
                     key = (scene["id"], shot["id"], line["id"])
                     if "audio_path" in event:
                         path = folder / event["audio_path"]
+                        if stats is not None:
+                            stats["provided"] += 1
                     else:
                         if getattr(args, "model", None) and piper is None:
                             piper = PiperSpeech(args.model, args.length_scale)
                         rate = None if piper else say_rate(scene, args.rate)
-                        path = speech_file(folder, key, line["text"], args.voice, rate, piper)
+                        path = speech_file(folder, key, line["text"], args.voice, rate, piper, stats)
                     samples = pcm(path)
                     if not samples or not any(samples):
                         raise ValueError(f"空录音 {path}")
                     frames_per_ms = RATE // 1000
                     ms = (len(samples) // 2 + frames_per_ms - 1) // frames_per_ms
                     recordings[key] = (path.relative_to(folder).as_posix(), ms)
+                    if stats is not None and ms > event["duration_ms"]:
+                        stats["overruns"].append({
+                            "id": "/".join(key), "actual_ms": ms, "budget_ms": event["duration_ms"],
+                        })
                     print(f"{'/'.join(key)} · {ms} ms（预算 {event['duration_ms']} ms）")
     timeline = timing.retime(plan, recordings) if recordings else plan
     try:
@@ -352,15 +349,8 @@ def render_cover(folder, base, project, mode="manimgx"):
                 source = work / "full.png"
             elif mode == "manimgx":
                 source = work / "full.png"
-                scene = folder / "cover.py"
-                if not scene.is_file():
-                    scene = vp.ROOT / "components/cover.py"
-                env = dict(os.environ, VIDEO_PROJECT=str(folder / "project.json"),
-                           VIDEO_STYLE=project["style"], PYTHONDONTWRITEBYTECODE="1")
-                env["PYTHONPATH"] = os.pathsep.join(filter(None, [str(vp.ROOT), env.get("PYTHONPATH")]))
                 clip = work / f"{ratio}.mp4"
-                run([binary("manimgx"), "render", scene, "-o", clip, "-r", f"{width}x{height}",
-                     "--fps", "1", "--crf", "1"], env=env)
+                renderers.manimgx.render_cover_clip(vp.ROOT, folder, project["style"], width, height, clip)
                 ff("-i", clip, "-frames:v", "1", source)
             if preview:
                 width, height = width * 3 // 5, height * 3 // 5
@@ -386,11 +376,13 @@ def check_video(path, size, ms, final=False, audio=False):
         raise ValueError(f"{path.name} 分辨率与工程不符")
     fps = size[2]
     actual = round(float(video["duration"]) * 1000)
-    # ManimGX 的静止画面会合并成单帧，成片编码时再统一为恒定帧率。
+    if not final and any(s["codec_type"] == "audio" for s in tracks):
+        raise ValueError(f"{path.name} 分幕视频必须无声")
+    # 静止画面会合并成单帧，成片编码时再统一为恒定帧率。
     tolerance = 1000 / fps + 1 if final else max(100, 2000 / fps)
     if abs(actual - ms) > tolerance:
         raise ValueError(f"{path.name} 画面时长 {actual} ms，与时间轴 {ms} ms 不符")
-    report = dict(width=size[0], height=size[1], duration_ms=actual)
+    report = {"width": size[0], "height": size[1], "duration_ms": actual}
     if final:
         rate = float(Fraction(video["avg_frame_rate"]))
         if abs(rate - fps) > 0.001 or abs(float(Fraction(video["r_frame_rate"])) - fps) > 0.001:
@@ -400,7 +392,7 @@ def check_video(path, size, ms, final=False, audio=False):
             raise ValueError("成片音轨状态不符合预期")
         if sound and abs(float(sound["duration"]) * 1000 - ms) > 50:
             raise ValueError("音轨时长与时间轴偏差超过 50 ms")
-        if int(video.get("nb_frames", 0)) != round(ms * fps / 1000):
+        if int(video.get("nb_frames", 0)) != timing.frame_at(ms, fps):
             raise ValueError("实际帧数与时间轴不符")
         report.update(fps=rate, frames=int(video["nb_frames"]), video=video["codec_name"],
                       audio=sound["codec_name"] if sound else None,
@@ -409,77 +401,52 @@ def check_video(path, size, ms, final=False, audio=False):
     return report
 
 
-def library_sources(sources, root):
-    """沿场景和本课共用文件的绝对导入追踪公共 Python 源码。"""
-    found = {}
-    pending = list(sources)
-    while pending:
-        path = pending.pop()
-        for node in ast.walk(ast.parse(path.read_text(encoding="utf-8"), filename=str(path))):
-            if isinstance(node, ast.Import):
-                names = [alias.name for alias in node.names]
-            elif isinstance(node, ast.ImportFrom) and not node.level and node.module:
-                names = [node.module, *(f"{node.module}.{a.name}" for a in node.names)]
-            else:
-                continue
-            for name in names:
-                parts = name.split(".")
-                if parts[0] not in ("components", "styles"):
-                    continue
-                for i in range(1, len(parts) + 1):
-                    module = root.joinpath(*parts[:i])
-                    file = module / "__init__.py" if module.is_dir() else module.with_suffix(".py")
-                    key = file.relative_to(root).as_posix()
-                    if key not in found and file.is_file():
-                        found[key] = digest(file.read_text(encoding="utf-8"))
-                        pending.append(file)
-    return found
-
-
 def render(folder, out, docs, timeline, size, select=None, compose_only=False):
     project, board = docs[:2]
     clips = out / "scenes"
     clips.mkdir(parents=True, exist_ok=True)
-    scene_ids = {s["id"] for s in board["scenes"]}
-    shared = {p.name: digest(p.read_text(encoding="utf-8"))
-              for p in (folder / "scenes").glob("*.py") if p.stem not in scene_ids}
+    probes = {}
+    stale = []
+    scene_ids = frozenset(s["id"] for s in board["scenes"])
     if select and select not in scene_ids:
         raise ValueError(f"未找到场景 {select}")
     for scene, track in zip(board["scenes"], timeline["scenes"]):
         sid = scene["id"]
         if select and sid != select:
             continue
-        if scene.get("renderer", project["renderer"]) != "manimgx":
-            raise ValueError(f"{sid} 目前只能渲染 ManimGX 场景")
-        src = folder / "scenes" / f"{sid}.py"
-        if not src.is_file():
-            raise ValueError(f"缺少场景源码 {src}，请按分镜编写后再渲染")
+        name, engine = renderers.resolve(project, scene)
+        request = renderers.SceneRequest(
+            root=vp.ROOT, folder=folder, scene_ids=scene_ids, scene=scene, track=track,
+            timeline_path=out / "timeline.json", size=size, style=project["style"],
+        )
         clip = clips / f"{sid}.mp4"
         stamp = clips / f"{sid}.json"
         # 仅比较本幕的局部数据。全片时间偏移由后期合成处理。
-        library = library_sources([src, *(src.parent / name for name in shared)], vp.ROOT)
-        signature = digest([size, scene, track, project["style"], shared, src.read_text(encoding="utf-8"), library])
+        signature = digest([size, scene, track, request.style, *engine.dependencies(request)])
         if compose_only:
-            if not stamp.exists() or vp.read_json(stamp)["signature"] != signature:
-                raise ValueError(f"{sid} 片段缺失或已过期，请先 render --scene {sid}")
+            info = vp.read_json(stamp) if stamp.exists() else {}
+            if (not clip.is_file() or info.get("renderer", renderers.LEGACY_RENDERER) != name
+                    or info.get("signature") != signature):
+                stale.append(f"{sid} 片段缺失或已过期，请先 render --scene {sid}")
+                continue
             check_video(clip, size, duration(track))
+            if info.get("probes"):
+                probes[sid] = info["probes"]
             continue
-        w, h, fps = size
         with tempfile.TemporaryDirectory(dir=clips) as tmp:
             target = Path(tmp) / clip.name
-            env = dict(os.environ, VIDEO_TIMELINE=str(out / "timeline.json"),
-                       VIDEO_SCENE=sid, VIDEO_STYLE=project["style"],
-                       VIDEO_PARAMETERS=json.dumps(scene.get("parameters", {})),
-                       PYTHONDONTWRITEBYTECODE="1")
-            env["PYTHONPATH"] = os.pathsep.join(filter(None, [str(vp.ROOT), env.get("PYTHONPATH")]))
-            run([binary("manimgx"), "render", src, "-o", target, "-r", f"{w}x{h}",
-                 "--fps", str(round(fps)), "--preset", "veryfast", "--crf", "17"], env=env)
+            observations = engine.render(request, target)
             info = check_video(target, size, duration(track))
+            if observations:
+                probes[sid] = info["probes"] = observations
             for image in Path(tmp).glob("*.png"):
                 image.replace(clips / image.name)
             target.replace(clip)
-            save_json(stamp, dict(info, signature=signature))
+            save_json(stamp, dict(info, renderer=name, signature=signature))
             print(f"{sid} · {info['duration_ms']} ms · {clip}")
+    if stale:
+        raise ValueError("\n".join(stale))
+    return probes
 
 
 def compose(out, timeline, audio, size, target, style="light", music=None, music_volume=None):
@@ -491,18 +458,18 @@ def compose(out, timeline, audio, size, target, style="light", music=None, music
     for i, scene in enumerate(timeline["scenes"]):
         args.extend(["-i", out / "scenes" / f"{scene['scene_id']}.mp4"])
         # 对同一个累计时间取整，避免分幕取整使画面与字幕、旁白渐渐错位。
-        start = round(offset * fps / 1000)
-        fade_start = round((offset - timing.FADE_MS) * fps / 1000) if i else start
+        start = timing.frame_at(offset, fps)
+        fade_start = timing.frame_at(offset - timing.FADE_MS, fps) if i else start
         fade_frames = start - fade_start
         offset += duration(scene)
-        end = round(offset * fps / 1000)
+        end = timing.frame_at(offset, fps)
         frames = end - start
         if frames < 1:
             raise ValueError("场景时长不足一帧")
         if i < count - 1:
             offset += timing.SCENE_GAP_MS
-        tail = round(offset * fps / 1000) - end
-        # 先还原 ManimGX 的静止尾帧，再用前幕末帧和后幕首帧交叠，不占用正文。
+        tail = timing.frame_at(offset, fps) - end
+        # 先还原静止尾帧，再用前幕末帧和后幕首帧交叠，不占用正文。
         filters.append(f"[{i}:v]tpad=stop_mode=clone:stop=-1,fps={fps},"
                        f"trim=end_frame={frames},setpts=PTS-STARTPTS,"
                        f"tpad=start_mode=clone:start={fade_frames}:stop_mode=clone:stop={tail},"
@@ -545,6 +512,48 @@ def compose(out, timeline, audio, size, target, style="light", music=None, music
          "-crf", "17", "-movflags", "+faststart", target], cwd=out)
 
 
+def movie_gap(video, timeline, previous, plan):
+    """音乐版和基础版可能制作于不同日期，优先使用该成片自己的记录。"""
+    if video.get("duration_basis", "content") == "content":
+        recorded = previous.get("timeline_ms")
+        if recorded == timing.durations(timeline)["content_ms"]:
+            return 0
+        if recorded is None and not plan.get("gap_ms"):
+            return 0
+    return timing.SCENE_GAP_MS
+
+
+def quality(movie, board, timeline, gap, size, probes, summary=False):
+    dest = movie.parent
+    path = dest / "subtitles.srt"
+    subtitles = path.read_text(encoding="utf-8") if path.is_file() else None
+    report = video_quality.inspect_movie(board, timeline, gap, size, probes, subtitles)
+    report["file"] = movie.name
+    (dest / "quality").mkdir(exist_ok=True)
+    with tempfile.TemporaryDirectory(dir=dest) as tmp:
+        for item in report["checks"]:
+            path = dest / item["evidence"]
+            target = Path(tmp) / path.name
+            if not target.exists():
+                # 在相邻两帧之间寻址，取首个时间戳不早于该位置的完整帧。
+                seek = max(0, item["frame"] - .5) / size[2]
+                ff("-ss", f"{seek:.9f}", "-i", movie, "-frames:v", "1", target)
+                if not target.is_file():
+                    raise ValueError(f"无法提取证据帧 {item['frame']}")
+            if not summary and item["status"] == "fail":
+                print(f"{item['scene_id']}/{item['shot_id']} · {item['playback_ms']} ms "
+                      f"· {item['kind']} · {path}")
+        for image in Path(tmp).glob("*.png"):
+            image.replace(dest / "quality" / image.name)
+    save_json(dest / "quality.json", report)
+    if summary:
+        vp.print_summary(video_quality.summary(report, dest / "quality.json"))
+    else:
+        print(f"{timing.duration_summary(report)}\n质量检查 · {report['errors']} 项异常 · 仍需人工审片 · {dest / 'quality.json'}")
+    if report["errors"]:
+        raise ValueError("请根据质量报告修复并复查")
+
+
 def execute(args):
     if args.command == "catalog":
         return video_catalog.refresh(vp.ROOT, streams)
@@ -558,6 +567,11 @@ def execute(args):
         return render_cover(folder, base, project, args.cover_source or "manimgx")
     docs = vp.validate(folder)
     project = docs[0]
+    if args.command in ("build", "render", "compose"):
+        # 在制作封面、配音或载入旧计划之前，定位不支持的幕级配置。
+        for scene in docs[1]["scenes"]:
+            if args.command != "render" or not args.scene or args.scene == scene["id"]:
+                renderers.resolve(project, scene)
     size = dimensions(project, args.preview)
     out = base if args.narration else base / "silent"
     music = default_music() if args.music and args.command in ("build", "compose") else None
@@ -570,14 +584,14 @@ def execute(args):
             mode = "reuse" if existing else "manimgx"
         render_cover(folder, base, project, mode)
     if args.command in ("voice", "build"):
-        timeline, total, audio = prepare(folder, out, docs, args)
+        speech = {} if args.summary else None
+        timeline, total, audio = prepare(folder, out, docs, args, speech)
     else:
         timeline, total, audio = load_prepared(folder, out, docs)
     if args.command == "voice":
-        print(f"时间轴与字幕 · {total} ms · {out}")
-        return
-    if args.command == "subtitles":
-        (out / "subtitles.srt").write_text(timing.srt(timeline), encoding="utf-8")
+        print(f"时间轴与字幕 · {timing.duration_summary(timing.durations(timeline))} · {out}")
+        if args.summary:
+            return out, dict(speech=speech, **timing.durations(timeline), timeline=str(out / "timeline.json"))
         return
     if args.command == "render":
         return render(folder, out, docs, timeline, size, args.scene)
@@ -585,17 +599,29 @@ def execute(args):
     destination = base / ("narration-music" if audio else "music-only") if args.music else out
     movie = destination / f"{project['project_id']}.mp4"
     has_sound = audio or args.music
-    if args.command == "verify":
-        # 旧成片仍按制作时的无转场时长检查，单独验证不更新其音画素材。
-        report_path = destination / "verify.json"
-        content_ms = total - (len(timeline["scenes"]) - 1) * timing.SCENE_GAP_MS
-        if report_path.exists() and vp.read_json(report_path).get("timeline_ms") == content_ms:
-            total = content_ms
+    report_path = destination / "verify.json"
+    plan = vp.read_json(out / "plan.json")
+    gap = timing.SCENE_GAP_MS
+    if args.command in ("verify", "quality", "subtitles"):
+        previous = vp.read_json(report_path) if report_path.exists() else {}
+        gap = movie_gap(project["video"], timeline, previous, plan)
+        if args.command == "subtitles":
+            destination.mkdir(exist_ok=True)
+            (destination / "subtitles.srt").write_text(timing.srt(timeline, gap), encoding="utf-8")
+            return
+        total = timing.durations(timeline, gap)["playback_ms"]
         report = check_video(movie, size, total, True, has_sound)
+        probes = previous.get("probes", {})
+        if probes and (previous.get("movie_sha256") != file_digest(movie)
+                       or previous.get("timeline") != digest(timeline)
+                       or previous.get("inputs") != plan["inputs"]):
+            raise ValueError("成片或工程与检查点记录不符，请重新合成")
+        if args.command == "quality":
+            return quality(movie, docs[1], timeline, gap, size, probes, args.summary)
     else:
-        render(folder, out, docs, timeline, size, compose_only=args.command == "compose")
+        probes = render(folder, out, docs, timeline, size, compose_only=args.command == "compose")
         # 仅在显式重合成旧工程时，按新转场重新排布已有录音和字幕。
-        gap_ms = vp.read_json(out / "plan.json").get("gap_ms", 0)
+        gap_ms = plan.get("gap_ms", 0)
         subtitles = (out / "subtitles.srt").read_text(encoding="utf-8")
         if subtitles not in (timing.srt(timeline, gap_ms), timing.srt(timeline)):
             raise ValueError("SRT 与时间轴不一致，请重新生成字幕")
@@ -609,16 +635,26 @@ def execute(args):
                 destination.mkdir(exist_ok=True)
                 shutil.copyfile(out / "subtitles.srt", destination / "subtitles.srt")
             target.replace(movie)
-    report.update(file=movie.name, narration=audio, music=args.music,
+    if probes:
+        checksum = previous["movie_sha256"] if args.command == "verify" else file_digest(movie)
+        report.update(probes=probes, movie_sha256=checksum,
+                      timeline=digest(timeline), inputs=plan["inputs"])
+    report.update(timing.durations(timeline, gap), file=movie.name, narration=audio, music=args.music,
+                  duration_basis=project["video"].get("duration_basis", "content"),
                   scenes=len(timeline["scenes"]), timeline_ms=total,
                   captions=sum(len(shot["captions"]) for _, _, shot in timing.shots(timeline)))
-    save_json(destination / "verify.json", report)
-    print(f"全片解码及规格检查通过 · {movie}\n{report}")
+    save_json(report_path, report)
+    print(f"全片解码及规格检查通过 · {movie}\n{timing.duration_summary(report)} · 实测 {report['duration_ms']} ms · {report_path}")
     if not args.preview and args.command in ("build", "compose") and folder.parent == vp.ROOT / "projects":
         try:
             video_catalog.refresh(vp.ROOT, streams)
         except (OSError, ValueError) as exc:
             print(f"视频已保存，目录更新失败，请重试 catalog · {exc}", file=sys.stderr)
+    if args.command == "build" and args.summary:
+        return destination, {
+            "speech": speech, "rendered": report["scenes"], "playback_ms": total,
+            "file": movie.name, "report": str(report_path),
+        }
 
 
 def main():
@@ -630,6 +666,7 @@ def main():
         ("doctor", "检查工具、默认语音和编码器"), ("voice", "配音、测时、生成时间轴与 SRT"),
         ("render", "渲染画面，可用 --scene 指定一幕"), ("subtitles", "从制作时间轴重新导出字幕"),
         ("compose", "复用各幕画面合成并验证"), ("verify", "核对规格并完整解码"),
+        ("quality", "检查文字、读数和字幕，按成片时间导出证据帧"),
         ("build", "从场景源码和工程文件开始全量制作")
     ]:
         p = commands.add_parser(name, help=description)
@@ -653,6 +690,8 @@ def main():
             p.add_argument("--music-volume", type=float, help="配乐音量倍率 (0, 1]，有旁白默认 0.15，纯音乐 0.35")
         if name in ("build", "voice", "doctor"):
             p.add_argument("--voice", default="Tingting")
+        if name in ("quality", "voice", "build"):
+            p.add_argument("--summary", action="store_true", help="标准输出只显示 JSON 摘要，完整结果留在本地")
         if name in ("build", "voice"):
             p.add_argument("--rate", type=int, help="覆盖各幕 parameters.say_rate，均未设置时跟随系统")
             p.add_argument("--model", type=Path, help="可选 Piper ONNX 模型，旁边需有 .onnx.json")
@@ -665,16 +704,29 @@ def main():
             parser.error("--silent 不能开启音乐或旁白，纯音乐版请用 --no-narration --music")
         if args.narration is None:
             args.narration = not args.silent
-    if args.command in ("build", "compose") and args.music_volume is not None:
-        if not args.music or not 0 < args.music_volume <= 1:
-            parser.error("--music-volume 需与 --music 一起使用，且大于 0、不超过 1")
+    if (args.command in ("build", "compose") and args.music_volume is not None
+            and (not args.music or not 0 < args.music_volume <= 1)):
+        parser.error("--music-volume 需与 --music 一起使用，且大于 0、不超过 1")
     if args.command in ("build", "voice"):
         if args.model and (args.rate is not None or not args.narration):
             parser.error("--model 不能与 --rate、--no-narration 或 --silent 一起使用")
         if not 0 < args.length_scale < float("inf") or (not args.model and args.length_scale != 1.0):
             parser.error("--length-scale 仅适用于 Piper 模型，须为有限正数")
     try:
-        execute(args)
+        if args.command in ("voice", "build") and args.summary:
+            # 仅收集主控原有的逐句、逐幕输出。底层媒体进程的日志仍由 run 处理。
+            log = io.StringIO()
+            try:
+                with contextlib.redirect_stdout(log):
+                    destination, summary = execute(args)
+            except (OSError, ValueError, wave.Error):
+                print(log.getvalue()[-1800:], file=sys.stderr, end="")
+                raise
+            path = destination / f"{args.command}.log"
+            path.write_text(log.getvalue(), encoding="utf-8")
+            vp.print_summary(dict(summary, log=str(path)))
+        else:
+            execute(args)
     except (OSError, ValueError, wave.Error) as exc:
         parser.exit(1, f"制作失败：{exc}\n")
 

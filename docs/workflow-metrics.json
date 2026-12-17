@@ -1,0 +1,138 @@
+{
+  "old": {
+    "fractions": {
+      "bytes": {
+        "plan": 3534,
+        "find": 285,
+        "cold": 285,
+        "warm": 579,
+        "review": 915,
+        "edit": 326,
+        "recheck": 915
+      },
+      "total": 6839,
+      "first": [
+        "cc336ba238dba8dff2de9601cb89835df18f8164af7e208347d99fe800e0bbe9",
+        1797476641444661366
+      ],
+      "before": {
+        "fractions.mp4": "7f56bd4209d1876fc948b7b443b172c3348d8e0c2283ff5e6da6bd9e4a374281",
+        "subtitles.srt": "e8c75e53b65a30a83be4e6653c942fbca80b968e8f7dc78665f42aeb811ab209",
+        "narration.wav": "1b3c627d4ace264f0af41773af8d49a7d99d0168cb7e0bd90c47d363e6e6f5a0",
+        "quality.json": "1260a90cecd8f88746e0e9a5ed636b4017a577fc01739ee6b7d46ab4af1ee279"
+      },
+      "after": {
+        "fractions.mp4": "31ad03ce3e56975220a0ea35d3b92c909c17bd2f10f0c78dd8fb929bda7e395d",
+        "subtitles.srt": "e8c75e53b65a30a83be4e6653c942fbca80b968e8f7dc78665f42aeb811ab209",
+        "narration.wav": "1b3c627d4ace264f0af41773af8d49a7d99d0168cb7e0bd90c47d363e6e6f5a0",
+        "quality.json": "1260a90cecd8f88746e0e9a5ed636b4017a577fc01739ee6b7d46ab4af1ee279"
+      },
+      "wavs": 3,
+      "second": [
+        "39272a5432900acc72a55a551fe0d57271111c34bf71e9936d1868f61584096f",
+        "d690ce62087cbbbfc55e2be07ea4c71b72bde72c374939e0f909baef2e65753b"
+      ]
+    },
+    "buoyancy-scale": {
+      "bytes": {
+        "plan": 3648,
+        "find": 536,
+        "cold": 447,
+        "warm": 762,
+        "review": 922,
+        "edit": 347,
+        "recheck": 922
+      },
+      "total": 7584,
+      "first": [
+        "45392e045b5904826a0668ffe385d4ac1a1de09fffb8e9e7799e96c74f236f85",
+        1797476652941826035
+      ],
+      "before": {
+        "buoyancy-scale.mp4": "002d1a2492b97351a7ce448cc62fec03cb0d767662ea704989d6bcb72d2bd50b",
+        "subtitles.srt": "4e976a20a3451f26a87613a63c95ff1003dc35a8b3208975ca2e15b9d4a37618",
+        "narration.wav": "87cb459f776cee22ba32c23cbaf04b6515b79fa8ef43e104125557eb725de685",
+        "quality.json": "cf8e662fa0b1f831e6631f2105f7bf8d760f29b7b7b0045212f35f54495963ff"
+      },
+      "after": {
+        "buoyancy-scale.mp4": "c0e2e44965900e52357f66772d6c1e8f6952e14bd8910573b49435cf3c3fbf43",
+        "subtitles.srt": "4e976a20a3451f26a87613a63c95ff1003dc35a8b3208975ca2e15b9d4a37618",
+        "narration.wav": "87cb459f776cee22ba32c23cbaf04b6515b79fa8ef43e104125557eb725de685",
+        "quality.json": "cf8e662fa0b1f831e6631f2105f7bf8d760f29b7b7b0045212f35f54495963ff"
+      },
+      "wavs": 6,
+      "second": [
+        "37ed5a67143b696cd172b8a12709a543e56d369e30524720c252e8e2f79972fc",
+        "1bdb422f41151af981e83792be6d7c3cdc7a06e2e39808cd07f06f4e01277040"
+      ]
+    }
+  },
+  "new": {
+    "fractions": {
+      "bytes": {
+        "plan": 1584,
+        "find": 285,
+        "cold": 268,
+        "warm": 260,
+        "review": 755,
+        "edit": 326,
+        "recheck": 755
+      },
+      "total": 4233,
+      "first": [
+        "cc336ba238dba8dff2de9601cb89835df18f8164af7e208347d99fe800e0bbe9",
+        1797476951361267621
+      ],
+      "before": {
+        "fractions.mp4": "7f56bd4209d1876fc948b7b443b172c3348d8e0c2283ff5e6da6bd9e4a374281",
+        "subtitles.srt": "e8c75e53b65a30a83be4e6653c942fbca80b968e8f7dc78665f42aeb811ab209",
+        "narration.wav": "1b3c627d4ace264f0af41773af8d49a7d99d0168cb7e0bd90c47d363e6e6f5a0",
+        "quality.json": "1260a90cecd8f88746e0e9a5ed636b4017a577fc01739ee6b7d46ab4af1ee279"
+      },
+      "after": {
+        "fractions.mp4": "31ad03ce3e56975220a0ea35d3b92c909c17bd2f10f0c78dd8fb929bda7e395d",
+        "subtitles.srt": "e8c75e53b65a30a83be4e6653c942fbca80b968e8f7dc78665f42aeb811ab209",
+        "narration.wav": "1b3c627d4ace264f0af41773af8d49a7d99d0168cb7e0bd90c47d363e6e6f5a0",
+        "quality.json": "1260a90cecd8f88746e0e9a5ed636b4017a577fc01739ee6b7d46ab4af1ee279"
+      },
+      "wavs": 3,
+      "second": [
+        "39272a5432900acc72a55a551fe0d57271111c34bf71e9936d1868f61584096f",
+        "d690ce62087cbbbfc55e2be07ea4c71b72bde72c374939e0f909baef2e65753b"
+      ]
+    },
+    "buoyancy-scale": {
+      "bytes": {
+        "plan": 1885,
+        "find": 118,
+        "cold": 278,
+        "warm": 275,
+        "review": 762,
+        "edit": 347,
+        "recheck": 762
+      },
+      "total": 4427,
+      "first": [
+        "45392e045b5904826a0668ffe385d4ac1a1de09fffb8e9e7799e96c74f236f85",
+        1797476963029681108
+      ],
+      "before": {
+        "buoyancy-scale.mp4": "002d1a2492b97351a7ce448cc62fec03cb0d767662ea704989d6bcb72d2bd50b",
+        "subtitles.srt": "4e976a20a3451f26a87613a63c95ff1003dc35a8b3208975ca2e15b9d4a37618",
+        "narration.wav": "87cb459f776cee22ba32c23cbaf04b6515b79fa8ef43e104125557eb725de685",
+        "quality.json": "cf8e662fa0b1f831e6631f2105f7bf8d760f29b7b7b0045212f35f54495963ff"
+      },
+      "after": {
+        "buoyancy-scale.mp4": "c0e2e44965900e52357f66772d6c1e8f6952e14bd8910573b49435cf3c3fbf43",
+        "subtitles.srt": "4e976a20a3451f26a87613a63c95ff1003dc35a8b3208975ca2e15b9d4a37618",
+        "narration.wav": "87cb459f776cee22ba32c23cbaf04b6515b79fa8ef43e104125557eb725de685",
+        "quality.json": "cf8e662fa0b1f831e6631f2105f7bf8d760f29b7b7b0045212f35f54495963ff"
+      },
+      "wavs": 6,
+      "second": [
+        "37ed5a67143b696cd172b8a12709a543e56d369e30524720c252e8e2f79972fc",
+        "1bdb422f41151af981e83792be6d7c3cdc7a06e2e39808cd07f06f4e01277040"
+      ]
+    }
+  }
+}

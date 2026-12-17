@@ -13,7 +13,8 @@
     "width": 1920,
     "height": 1080,
     "fps": 60,
-    "target_duration_ms": 20000,
+    "duration_basis": "playback",
+    "target_duration_ms": 21300,
     "tolerance_ms": 500
   }
 }

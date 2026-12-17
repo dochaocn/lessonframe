@@ -11,9 +11,10 @@ from pathlib import Path
 from jsonschema import Draft202012Validator
 
 if __package__:
-    from . import component_reuse
+    from . import component_reuse, video_timing
 else:
     import component_reuse
+    import video_timing
 
 ROOT = Path(__file__).resolve().parents[1]
 TEMPLATE = ROOT / "templates/video-project"
@@ -105,7 +106,6 @@ def validate_documents(folder, project, board, timeline):
 
     measured = timeline["timing"] == "measured"
     match_ids("scenes", board["scenes"], timeline["scenes"], "scene_id")
-    total = 0
     for scene, track in zip(board["scenes"], timeline["scenes"]):
         sid = scene["id"]
         match_ids(sid, scene["shots"], track["shots"], "shot_id")
@@ -115,29 +115,101 @@ def validate_documents(folder, project, board, timeline):
             duration += timing["duration_ms"]
         if not measured and duration != scene["estimated_duration_ms"]:
             raise ValueError(f"{sid}: 镜头合计 {duration} ms 与分镜预算不一致")
-        total += duration
     video = project["video"]
-    if abs(total - video["target_duration_ms"]) > video["tolerance_ms"]:
-        raise ValueError(f"全片 {total} ms 超出目标 {video['target_duration_ms']} ± {video['tolerance_ms']} ms")
-    return project, board, timeline, total
+    times = video_timing.durations(timeline)
+    basis = video.get("duration_basis", "content")
+    if abs(times[basis + "_ms"] - video["target_duration_ms"]) > video["tolerance_ms"]:
+        raise ValueError(f"{video_timing.duration_summary(times)}。{budget(video)}，超出目标")
+    # 保留第四个返回值的正文语义，避免旧版 plan.json 的输入摘要失效。
+    return project, board, timeline, times["content_ms"]
+
+
+def budget(video):
+    playback = video.get("duration_basis") == "playback"
+    return f"{'播放' if playback else '正文'}目标 {video['target_duration_ms']} ± {video['tolerance_ms']} ms"
+
+
+def print_summary(data):
+    print(json.dumps(data, ensure_ascii=False, separators=(",", ":")))
+
+
+def selected_event(parts, shot, track, offset):
+    matches = []
+    for kind, items, events in (("action", shot["actions"], track["actions"]),
+                                ("narration", shot["narration"], track["speech"])):
+        if len(parts) == 4 and parts[2] != kind:
+            continue
+        for item, event in zip(items, events):
+            if item["id"] != parts[-1]:
+                continue
+            match = dict(item, kind=kind, scene_id=parts[0], shot_id=parts[1], timeline=event,
+                         shot_playback_ms=offset, playback_ms=offset + event["start_ms"])
+            if kind == "narration":
+                match["captions"] = [c for c in track["captions"] if c.get("narration_id") == item["id"]]
+            matches.append(match)
+    if len(matches) > 1:
+        raise ValueError(f"{'/'.join(parts)} 同时匹配动作和旁白，请指定 action 或 narration")
+    if not matches:
+        raise ValueError(f"未找到 ID {'/'.join(parts)}")
+    return matches[0]
+
+
+def project_summary(project, board, timeline, selector=None):
+    """全片统计始终基于已校验的源稿。只展开指定范围的分镜和时间。"""
+    video = project["video"]
+    positions = {(sid, t["shot_id"]): (ms, t) for ms, sid, t in video_timing.shots(timeline)}
+    counts = {
+        "scenes": len(board["scenes"]), "shots": len(positions),
+        "actions": sum(len(t["actions"]) for _, t in positions.values()),
+        "narration": sum(len(t["speech"]) for _, t in positions.values()),
+        "captions": sum(len(t["captions"]) for _, t in positions.values()),
+    }
+    result = dict(project_id=project["project_id"], timing=timeline["timing"], counts=counts,
+                  **video_timing.durations(timeline), duration_basis=video.get("duration_basis", "content"),
+                  target_duration_ms=video["target_duration_ms"], tolerance_ms=video["tolerance_ms"])
+    if selector is None:
+        return result
+    parts = selector.split("/")
+    if len(parts) > 4 or not all(parts) or (len(parts) == 4 and parts[2] not in ("action", "narration")):
+        raise ValueError("请用 幕/镜头/action/动作 或 幕/镜头/narration/旁白 定位")
+    for scene in board["scenes"]:
+        if parts[0] != scene["id"]:
+            continue
+        shots = []
+        for shot in scene["shots"]:
+            if len(parts) > 1 and parts[1] != shot["id"]:
+                continue
+            offset, track = positions[scene["id"], shot["id"]]
+            if len(parts) > 2:
+                return dict(result, event=selected_event(parts, shot, track, offset))
+            shots.append(dict(shot, playback_ms=offset, timeline=track))
+        if shots:
+            renderer = scene.get("renderer", project["renderer"])
+            return dict(result, scene=dict(scene, shots=shots, renderer=renderer))
+    raise ValueError(f"未找到 ID {selector}")
 
 
 def export(folder, project, board, timeline, total):
     title = project["title"]
-    plan = [MARKER, f"# {title} · 分镜", f"时间基准 `{timeline['timing']}`，全片 {total} ms。"]
-    script = [MARKER, f"# {title} · 解说词"]
+    summary = video_timing.duration_summary(video_timing.durations(timeline))
+    header = f"时间基准 `{timeline['timing']}`，{summary}。{budget(project['video'])}。"
+    plan = [MARKER, f"# {title} · 分镜", header]
+    script = [MARKER, f"# {title} · 解说词", header]
     offset = 0
-    for scene, track in zip(board["scenes"], timeline["scenes"]):
+    for index, (scene, track) in enumerate(zip(board["scenes"], timeline["scenes"])):
         heading = f"## {scene['id']} · {scene['title']}"
         plan.extend([heading, scene["objective"]])
         script.append(heading)
         for shot, timing in zip(scene["shots"], track["shots"]):
             end = offset + timing["duration_ms"]
-            plan.append(f"### {shot['id']} · {offset}–{end} ms")
+            gap = index * video_timing.SCENE_GAP_MS
+            label = (f"### {shot['id']} · {offset}–{end} ms（正文）"
+                     f" · {offset + gap}–{end + gap} ms（播放）")
+            plan.append(label)
             plan.append(shot["visual"])
             for action in shot["actions"]:
                 plan.append(f"- {action['text']}")
-            script.append(f"### {shot['id']}")
+            script.append(label)
             if not shot["narration"]:
                 script.append(f"（无旁白，{end - offset} ms）")
             for line in shot["narration"]:
@@ -172,17 +244,25 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     commands = parser.add_subparsers(dest="command", required=True)
     commands.add_parser("init", help="复制可替换的数学示例到 projects/").add_argument("project_id")
-    for name, help_text in [("check", "检查协议和跨文件约束"), ("export", "校验并导出分镜与旁白 Markdown")]:
-        commands.add_parser(name, help=help_text).add_argument("folder", type=Path)
+    check = commands.add_parser("check", help="检查协议和跨文件约束")
+    check.add_argument("folder", type=Path)
+    check.add_argument("--summary", action="store_true", help="输出全片统计 JSON")
+    check.add_argument("--id", metavar="幕[/镜头[/事件]]", help="在摘要中展开指定 ID 的源稿和时间")
+    commands.add_parser("export", help="校验并导出分镜与旁白 Markdown").add_argument("folder", type=Path)
     args = parser.parse_args()
     try:
         folder = init_project(args.project_id) if args.command == "init" else args.folder
         project, board, timeline, total = validate(folder)
-        for note in component_reuse.notices(ROOT, folder.name, board):
+        notices = list(component_reuse.notices(ROOT, folder.name, board))
+        if args.command == "check" and (args.summary or args.id is not None):
+            result = project_summary(project, board, timeline, args.id)
+            return print_summary(dict(result, notices=notices))
+        for note in notices:
             print(f"组件提示 · {note} · 见 CANDIDATES.md")
         if args.command != "check":
             export(folder, project, board, timeline, total)
-        print(f"校验通过 · {folder} · {len(board['scenes'])} 幕 · {total} ms · {timeline['timing']}")
+        summary = video_timing.duration_summary(video_timing.durations(timeline))
+        print(f"校验通过 · {folder} · {len(board['scenes'])} 幕 · {summary} · {budget(project['video'])} · {timeline['timing']}")
         if args.command == "init":
             print("已复制示例内容。请替换课程信息、分镜、时间轴和教学说明。")
     except (OSError, ValueError) as exc:

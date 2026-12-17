@@ -23,6 +23,7 @@
         "width": {"type": "integer", "minimum": 1},
         "height": {"type": "integer", "minimum": 1},
         "fps": {"type": "number", "exclusiveMinimum": 0},
+        "duration_basis": {"enum": ["content", "playback"], "description": "目标时长口径。旧工程省略时按正文，新模板按含转场的播放时间。"},
         "target_duration_ms": {"type": "integer", "minimum": 1},
         "tolerance_ms": {"type": "integer", "minimum": 0}
       }

@@ -6,7 +6,9 @@ from pathlib import Path
 from unittest.mock import Mock, call, patch
 
 from components.lesson import Shot, hold_question, shots
-from scripts import video_build as build, video_project as vp
+from scripts import video_build as build
+from scripts import video_project as vp
+from scripts.renderers import manimgx
 from styles.classroom import DARK, LIGHT, layout_for, theme_for
 
 
@@ -99,8 +101,8 @@ class LessonTests(unittest.TestCase):
                 Path(command[command.index("-o")+1]).touch()
 
             args = folder, out, docs, plan, (1280, 720, 30)
-            with (patch.object(vp, "ROOT", root), patch.object(build, "run", fake_render),
-                  patch.object(build, "binary", return_value="manimgx"),
+            with (patch.object(vp, "ROOT", root), patch.object(manimgx, "run", fake_render),
+                  patch.object(manimgx, "binary", return_value="manimgx"),
                   patch.object(build, "check_video", return_value=dict(duration_ms=1000))):
                 build.render(*args)
                 (root/"components/unused.py").write_text("x = 1")
