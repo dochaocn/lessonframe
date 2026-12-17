@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schemas/project.schema.json",
+  "version": "0.1.0",
+  "project_id": "birthday-paradox",
+  "title": "为什么二十三个人里就很可能有两人同一天生日？",
+  "subject": "数学",
+  "audience": "初中生和普通科普观众",
+  "language": "zh-CN",
+  "objectives": [
+    "在一组生日卡中辨认同月同日的任意两人，说明为什么有253对可比。",
+    "在前22人生日各不相同的条件下，算出第23人避开已有生日的概率。",
+    "用所有人生日都不同的概率，解释为什么到23人时至少一对同生日的概率首次过半。"
+  ],
+  "renderer": "manimgx",
+  "style": "dark",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "duration_basis": "playback",
+    "target_duration_ms": 103200,
+    "tolerance_ms": 0
+  }
+}

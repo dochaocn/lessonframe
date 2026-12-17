@@ -1,0 +1,472 @@
+{
+  "$schema": "../../schemas/timeline.schema.json",
+  "version": "0.1.0",
+  "project_id": "birthday-paradox",
+  "timing": "estimated",
+  "scenes": [
+    {
+      "scene_id": "scene_01",
+      "shots": [
+        {
+          "shot_id": "deal",
+          "duration_ms": 4900,
+          "actions": [
+            {
+              "action_id": "deal",
+              "start_ms": 100,
+              "duration_ms": 1350
+            },
+            {
+              "action_id": "ask",
+              "start_ms": 1650,
+              "duration_ms": 400
+            }
+          ],
+          "speech": [],
+          "captions": [
+            {
+              "start_ms": 200,
+              "duration_ms": 4400,
+              "text": "每人一张生日卡，哪两人的出生月日相同？"
+            }
+          ]
+        },
+        {
+          "shot_id": "search",
+          "duration_ms": 3200,
+          "actions": [],
+          "speech": [],
+          "captions": []
+        },
+        {
+          "shot_id": "twins",
+          "duration_ms": 4800,
+          "actions": [
+            {
+              "action_id": "spot",
+              "start_ms": 100,
+              "duration_ms": 700
+            },
+            {
+              "action_id": "answer",
+              "start_ms": 1100,
+              "duration_ms": 450
+            }
+          ],
+          "speech": [],
+          "captions": [
+            {
+              "start_ms": 200,
+              "duration_ms": 4400,
+              "text": "这组里，两个人都在 7 月 16 日过生日。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_02",
+      "shots": [
+        {
+          "shot_id": "one",
+          "duration_ms": 5100,
+          "actions": [
+            {
+              "action_id": "fan",
+              "start_ms": 650,
+              "duration_ms": 2000
+            },
+            {
+              "action_id": "count",
+              "start_ms": 2750,
+              "duration_ms": 550
+            }
+          ],
+          "speech": [],
+          "captions": [
+            {
+              "start_ms": 100,
+              "duration_ms": 4800,
+              "text": "如果只找和你同生日的人，你能和 22 人比。"
+            }
+          ]
+        },
+        {
+          "shot_id": "all",
+          "duration_ms": 7800,
+          "actions": [
+            {
+              "action_id": "rest",
+              "start_ms": 300,
+              "duration_ms": 3100
+            },
+            {
+              "action_id": "double",
+              "start_ms": 3550,
+              "duration_ms": 600
+            },
+            {
+              "action_id": "pairs",
+              "start_ms": 5800,
+              "duration_ms": 600
+            }
+          ],
+          "speech": [],
+          "captions": [
+            {
+              "start_ms": 100,
+              "duration_ms": 3420,
+              "text": "可另外 22 人之间，也能两两比较。"
+            },
+            {
+              "start_ms": 3550,
+              "duration_ms": 4100,
+              "text": "每对都数了两遍，所以要除以 2。"
+            }
+          ]
+        },
+        {
+          "shot_id": "overlap",
+          "duration_ms": 6200,
+          "actions": [
+            {
+              "action_id": "triangle",
+              "start_ms": 150,
+              "duration_ms": 750
+            },
+            {
+              "action_id": "warning",
+              "start_ms": 3100,
+              "duration_ms": 450
+            }
+          ],
+          "speech": [],
+          "captions": [
+            {
+              "start_ms": 100,
+              "duration_ms": 2900,
+              "text": "如果三人同生日，就同时有三对。"
+            },
+            {
+              "start_ms": 3100,
+              "duration_ms": 2950,
+              "text": "这些情况会重叠，不能直接把概率相加。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_03",
+      "shots": [
+        {
+          "shot_id": "model",
+          "duration_ms": 7000,
+          "actions": [
+            {
+              "action_id": "grid",
+              "start_ms": 200,
+              "duration_ms": 1200
+            },
+            {
+              "action_id": "model",
+              "start_ms": 1850,
+              "duration_ms": 600
+            }
+          ],
+          "speech": [],
+          "captions": [
+            {
+              "start_ms": 50,
+              "duration_ms": 3150,
+              "text": "换个问法，大家的生日都不同，有多难？"
+            },
+            {
+              "start_ms": 3300,
+              "duration_ms": 3500,
+              "text": "忽略 2 月 29 日，假设生日独立且均匀分布。"
+            }
+          ]
+        },
+        {
+          "shot_id": "second",
+          "duration_ms": 6700,
+          "actions": [
+            {
+              "action_id": "first",
+              "start_ms": 150,
+              "duration_ms": 500
+            },
+            {
+              "action_id": "available",
+              "start_ms": 2850,
+              "duration_ms": 600
+            }
+          ],
+          "speech": [],
+          "captions": [
+            {
+              "start_ms": 100,
+              "duration_ms": 2600,
+              "text": "第一个人，哪天过生日都行。"
+            },
+            {
+              "start_ms": 2850,
+              "duration_ms": 3650,
+              "text": "第二个人要避开这一天，还有 364 天可选。"
+            }
+          ]
+        },
+        {
+          "shot_id": "third",
+          "duration_ms": 5900,
+          "actions": [
+            {
+              "action_id": "second",
+              "start_ms": 150,
+              "duration_ms": 600
+            },
+            {
+              "action_id": "available",
+              "start_ms": 2500,
+              "duration_ms": 600
+            }
+          ],
+          "speech": [],
+          "captions": [
+            {
+              "start_ms": 100,
+              "duration_ms": 2350,
+              "text": "假如前两人的生日不同，"
+            },
+            {
+              "start_ms": 2500,
+              "duration_ms": 3200,
+              "text": "第三个人就得避开两天，还剩 363 天。"
+            }
+          ]
+        },
+        {
+          "shot_id": "question",
+          "duration_ms": 6000,
+          "actions": [
+            {
+              "action_id": "fill",
+              "start_ms": 100,
+              "duration_ms": 2400
+            },
+            {
+              "action_id": "ask",
+              "start_ms": 2700,
+              "duration_ms": 450
+            }
+          ],
+          "speech": [],
+          "captions": [
+            {
+              "start_ms": 100,
+              "duration_ms": 2500,
+              "text": "假如前 22 人的生日全都不同，"
+            },
+            {
+              "start_ms": 2700,
+              "duration_ms": 3150,
+              "text": "第 23 人要避开他们，还能选几天？"
+            }
+          ]
+        },
+        {
+          "shot_id": "think",
+          "duration_ms": 600,
+          "actions": [],
+          "speech": [],
+          "captions": []
+        },
+        {
+          "shot_id": "solve",
+          "duration_ms": 5700,
+          "actions": [
+            {
+              "action_id": "subtract",
+              "start_ms": 100,
+              "duration_ms": 600
+            },
+            {
+              "action_id": "ratio",
+              "start_ms": 2550,
+              "duration_ms": 600
+            }
+          ],
+          "speech": [],
+          "captions": [
+            {
+              "start_ms": 100,
+              "duration_ms": 2350,
+              "text": "减去这 22 天，还剩 343 天。"
+            },
+            {
+              "start_ms": 2550,
+              "duration_ms": 2950,
+              "text": "这只是第 23 个人避开前面所有人的概率。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_04",
+      "shots": [
+        {
+          "shot_id": "chain",
+          "duration_ms": 9300,
+          "actions": [
+            {
+              "action_id": "start",
+              "start_ms": 200,
+              "duration_ms": 800
+            },
+            {
+              "action_id": "last",
+              "start_ms": 2900,
+              "duration_ms": 700
+            },
+            {
+              "action_id": "multiply",
+              "start_ms": 4700,
+              "duration_ms": 600
+            },
+            {
+              "action_id": "product",
+              "start_ms": 6700,
+              "duration_ms": 700
+            }
+          ],
+          "speech": [],
+          "captions": [
+            {
+              "start_ms": 100,
+              "duration_ms": 4200,
+              "text": "每一步都要避开前面的人，才会全都不同。"
+            },
+            {
+              "start_ms": 4500,
+              "duration_ms": 4600,
+              "text": "把每一步的成功概率乘起来，结果约为 49.27%。"
+            }
+          ]
+        },
+        {
+          "shot_id": "complement",
+          "duration_ms": 9000,
+          "actions": [
+            {
+              "action_id": "whole",
+              "start_ms": 100,
+              "duration_ms": 650
+            },
+            {
+              "action_id": "reveal",
+              "start_ms": 3050,
+              "duration_ms": 850
+            },
+            {
+              "action_id": "minus",
+              "start_ms": 5500,
+              "duration_ms": 550
+            }
+          ],
+          "speech": [],
+          "captions": [
+            {
+              "start_ms": 50,
+              "duration_ms": 2850,
+              "text": "所有可能里，先去掉生日全不同的情况。"
+            },
+            {
+              "start_ms": 3050,
+              "duration_ms": 2200,
+              "text": "剩下的，都有至少一对同生日。"
+            },
+            {
+              "start_ms": 5500,
+              "duration_ms": 3250,
+              "text": "所以，撞上生日的概率约为 50.73%。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_05",
+      "shots": [
+        {
+          "shot_id": "before",
+          "duration_ms": 5200,
+          "actions": [
+            {
+              "action_id": "bar",
+              "start_ms": 250,
+              "duration_ms": 1500
+            },
+            {
+              "action_id": "number",
+              "start_ms": 1800,
+              "duration_ms": 400
+            }
+          ],
+          "speech": [],
+          "captions": [
+            {
+              "start_ms": 100,
+              "duration_ms": 4800,
+              "text": "只有 22 人时，至少一对同生日的概率还不到一半。"
+            }
+          ]
+        },
+        {
+          "shot_id": "after",
+          "duration_ms": 5200,
+          "actions": [
+            {
+              "action_id": "bar",
+              "start_ms": 300,
+              "duration_ms": 1800
+            },
+            {
+              "action_id": "number",
+              "start_ms": 2150,
+              "duration_ms": 450
+            }
+          ],
+          "speech": [],
+          "captions": [
+            {
+              "start_ms": 100,
+              "duration_ms": 4900,
+              "text": "再来一人，就多了 22 对，概率第一次超过一半。"
+            }
+          ]
+        },
+        {
+          "shot_id": "return_pair",
+          "duration_ms": 5400,
+          "actions": [
+            {
+              "action_id": "again",
+              "start_ms": 100,
+              "duration_ms": 750
+            }
+          ],
+          "speech": [],
+          "captions": [
+            {
+              "start_ms": 100,
+              "duration_ms": 5000,
+              "text": "253 对里，任意一对都算，机会略高于一半。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

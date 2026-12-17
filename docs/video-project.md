@@ -73,6 +73,8 @@ uv run scripts/video_project.py check projects/fractions --id scene_02/compare/e
 | 镜头动作 | `actions[]` 中的 `id`、`text` | 每项描述一次可定时的画面变化。按开始时间排列，允许同步发生 |
 | 镜头解说 | `narration[]` 中的 `id`、`text` | 每项是可独立配音的语句。按朗读顺序排列 |
 
+**组件引用。** 设计分镜前按[系列和栏目选库](components.md#按系列和栏目选库)，必要时跨库检索。分库只影响候选范围，无需给 ID 增加领域前缀或更改工程 JSON 结构。在 `assets` 中用完整 ID 记录主要公共组件，如 `["components.astronomy.earth", "components.astronomy.circle_arc", "assets/map.svg"]`。正式 `build` 和 `compose` 会核对以 `components.`、`styles.` 开头的 ID。普通素材名和工程内路径仍可使用。只做方案时将未实现的素材写进画面说明或 `brief.md`，实现入库后再补 ID。
+
 **稳定引用。** ID 以小写英文字母开头，可含小写字母、数字、下划线或连字符。幕 ID 在全片内唯一，镜头 ID 在所属幕内唯一，动作与旁白各自在所属镜头内唯一。定位一段旁白可用 `scene_01/divide/ask`。插入或移动镜头时保留已有 ID，同步调整两份文件的数组顺序。
 
 **跨学科复用。** 参数只承载该幕的输入数据，单位和推导写在知识核查稿。以下都是合法的 `parameters` 示例。

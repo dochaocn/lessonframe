@@ -1,0 +1,250 @@
+[
+  {
+    "id": "components.optics.sky",
+    "name": "天空背景",
+    "category": "天空与光路",
+    "aliases": [
+      "夜空",
+      "天幕"
+    ],
+    "tags": [
+      "背景",
+      "天空",
+      "地平线",
+      "彩虹"
+    ],
+    "description": "以中心为基准绘制带星点的天空面板",
+    "use_cases": [
+      "地面观测",
+      "高空观测"
+    ],
+    "limitations": [
+      "宽高用场景单位"
+    ],
+    "related": [
+      "components.optics.ground",
+      "components.optics.sun",
+      "components.optics.rainbow"
+    ],
+    "preview": "docs/components/sky.png",
+    "example": "projects/rainbow-circle/scenes/visuals.py",
+    "parameters": [
+      "x",
+      "y",
+      "w",
+      "h"
+    ]
+  },
+  {
+    "id": "components.optics.ground",
+    "name": "地面",
+    "category": "天空与光路",
+    "aliases": [
+      "地平线",
+      "地表"
+    ],
+    "tags": [
+      "天空",
+      "遮挡",
+      "彩虹"
+    ],
+    "description": "以上边缘为基准画地面",
+    "use_cases": [
+      "地平线遮挡"
+    ],
+    "limitations": [
+      "y 表示上缘，需按遮挡顺序叠放"
+    ],
+    "related": [
+      "components.optics.sky",
+      "components.optics.rainbow"
+    ],
+    "preview": "docs/components/sky.png",
+    "example": "projects/rainbow-circle/scenes/visuals.py",
+    "parameters": [
+      "x",
+      "y",
+      "w",
+      "h"
+    ]
+  },
+  {
+    "id": "components.optics.sun",
+    "name": "太阳",
+    "category": "天空与光路",
+    "aliases": [
+      "日光",
+      "光源"
+    ],
+    "tags": [
+      "光学",
+      "天体",
+      "阳光",
+      "天空",
+      "彩虹"
+    ],
+    "description": "带九条短射线的太阳图标",
+    "use_cases": [
+      "太阳位置",
+      "光源示意"
+    ],
+    "limitations": [
+      "射线长度超出圆盘半径"
+    ],
+    "related": [
+      "components.optics.sky",
+      "components.optics.eye"
+    ],
+    "preview": "docs/components/sky.png",
+    "example": "projects/rainbow-circle/scenes/visuals.py",
+    "parameters": [
+      "x",
+      "y",
+      "r"
+    ]
+  },
+  {
+    "id": "components.optics.eye",
+    "name": "观察者眼睛",
+    "category": "天空与光路",
+    "aliases": [
+      "人眼",
+      "视点"
+    ],
+    "tags": [
+      "光学",
+      "视线",
+      "观察者",
+      "彩虹"
+    ],
+    "description": "可缩放的眼睛符号",
+    "use_cases": [
+      "观察位置",
+      "视线方向"
+    ],
+    "limitations": [
+      "只标示视点，光路需另画"
+    ],
+    "related": [
+      "components.optics.sun",
+      "components.optics.ray"
+    ],
+    "preview": "docs/components/eye.png",
+    "example": "projects/rainbow-circle/scenes/visuals.py",
+    "parameters": [
+      "x",
+      "y",
+      "s"
+    ]
+  },
+  {
+    "id": "components.optics.arc",
+    "name": "光学圆弧",
+    "category": "天空与光路",
+    "aliases": [
+      "角度弧"
+    ],
+    "tags": [
+      "光学",
+      "视线",
+      "彩虹",
+      "几何"
+    ],
+    "description": "从水平向右为零角绘制指定角区间的圆弧",
+    "use_cases": [
+      "视角标记",
+      "色带绘制"
+    ],
+    "limitations": [
+      "角度用弧度，起点约定与绕地圆弧不同"
+    ],
+    "related": [
+      "components.optics.rainbow",
+      "components.astronomy.circle_arc"
+    ],
+    "preview": "docs/components/rainbow.png",
+    "example": "projects/rainbow-circle/scenes/visuals.py",
+    "parameters": [
+      "x",
+      "y",
+      "r",
+      "a0",
+      "a1",
+      "c",
+      "w"
+    ]
+  },
+  {
+    "id": "components.optics.rainbow",
+    "name": "七色彩虹",
+    "category": "天空与光路",
+    "aliases": [
+      "主虹",
+      "虹圈"
+    ],
+    "tags": [
+      "光学",
+      "天空",
+      "色带",
+      "地平线",
+      "遮挡"
+    ],
+    "description": "按地平线裁剪七条同心色带",
+    "use_cases": [
+      "为什么彩虹是弯的",
+      "完整彩虹"
+    ],
+    "limitations": [
+      "gap ≥ 0 且 r > 6 × gap"
+    ],
+    "related": [
+      "components.optics.sky",
+      "components.optics.ground",
+      "components.optics.ray"
+    ],
+    "preview": "docs/components/rainbow.png",
+    "example": "projects/rainbow-circle/scenes/visuals.py",
+    "parameters": [
+      "x",
+      "y",
+      "r",
+      "horizon",
+      "gap",
+      "width"
+    ]
+  },
+  {
+    "id": "components.optics.ray",
+    "name": "水滴主虹光路",
+    "category": "天空与光路",
+    "aliases": [
+      "雨滴光线",
+      "主虹光线"
+    ],
+    "tags": [
+      "光学",
+      "彩虹",
+      "折射",
+      "反射",
+      "水滴",
+      "色散"
+    ],
+    "description": "返回入射点、反射点、出射点和出射方向",
+    "use_cases": [
+      "雨滴中的光路",
+      "彩虹形成"
+    ],
+    "limitations": [
+      "单位球形水滴截面，1 < n < 2，仅适用主虹"
+    ],
+    "related": [
+      "components.optics.rainbow",
+      "components.drawing.polyline"
+    ],
+    "preview": "docs/components/ray.png",
+    "example": "projects/rainbow-circle/scenes/visuals.py",
+    "parameters": [
+      "n"
+    ]
+  }
+]

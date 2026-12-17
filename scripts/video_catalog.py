@@ -13,9 +13,9 @@ VERSIONS = {"": "旁白", "silent": "无声", "music-only": "纯音乐", "narrat
 SERIES = Path("series/hundred-thousand-whys")
 
 
-def series_index(root):
+def series_index(root, series=SERIES):
     """按系列配置确定栏目顺序。用工程名匹配所有声音版本，绝不从片名猜集号。"""
-    base = root / SERIES
+    base = root / series
     config = base / "categories.json"
     headings, projects = {}, {}
     if not config.exists():
@@ -26,7 +26,7 @@ def series_index(root):
             if not re.fullmatch("[a-z]+", key) or key in headings:
                 raise ValueError(f"栏目编号无效或重复 {key}")
             label = f"{category['name']}篇 · {category['title']}"
-            headings[key] = f"[{label}]({SERIES.as_posix()}/{key}/README.md)"
+            headings[key] = f"[{label}]({series.as_posix()}/{key}/README.md)"
             topics = json.loads((base / key / "topics.json").read_text(encoding="utf-8"))
             slots = set()
             for topic in topics:

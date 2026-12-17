@@ -31,7 +31,7 @@
       "expected_output": "方案明确复用可视化目录的地球、远景卫星和圆弧，说明起点、方向和终点。仅导出方案。",
       "files": [],
       "assertions": [
-        "检查 COMPONENTS.md、components/astronomy.py 和卫星课实例后选择组件。",
+        "用 component_catalog.py --category space --find 按太空篇范围检索组件，对照 COMPONENTS.md、components/astronomy.py 和卫星课实例后选择组件。",
         "分镜 assets 包含 components.astronomy.earth、components.astronomy.satellite 与 components.astronomy.circle_arc。",
         "按正上方起步、顺时针移动到右侧设计路径，地心和轨道半径固定。",
         "未复制旧课源码、未将图例 PNG 用作动画、未改动旧课或渲染成片。"

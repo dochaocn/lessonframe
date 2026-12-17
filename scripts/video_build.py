@@ -27,6 +27,7 @@ else:
     sys.path.insert(0, str(vp.ROOT))
     import video_quality
 
+from scripts import component_catalog
 from scripts import video_renderer as renderer
 from scripts.video_tools import binary, digest, run
 from styles.classroom import layout_for, theme_for
@@ -569,6 +570,12 @@ def execute(args):
         for scene in docs[1]["scenes"]:
             if args.command != "render" or not args.scene or args.scene == scene["id"]:
                 renderer.check_renderer(project, scene)
+    if args.command in ("build", "compose") and not args.preview:
+        # 在写入封面、语音和成片之前检查。预览阶段允许试画尚未登记的组件。
+        try:
+            component_catalog.check(docs[1])
+        except (OSError, SyntaxError, ValueError) as exc:
+            raise ValueError(f"组件库检查失败，请按 docs/components.md 修复：{exc}") from exc
     size = dimensions(project, args.preview)
     out = base if args.narration else base / "silent"
     music = default_music() if args.music and args.command in ("build", "compose") else None

@@ -1,7 +1,7 @@
 <!-- 由 video_build.py catalog 自动生成。 -->
 # 视频目录
 
-本机共 **9** 个正片版本，点击片名播放 MP4。
+本机共 **10** 个正片版本，点击片名播放 MP4。
 
 按[系列总目录](series/hundred-thousand-whys/README.md)分栏。点击栏目名查看选题和排期，独立作品不占集号。
 
@@ -37,4 +37,5 @@
 
 | 季集 | 片名 | 声音 | 时长 | 分辨率 | 更新时间 |
 | --- | --- | --- | ---: | --- | --- |
+| 第 1 季 EP01 | [为什么二十三个人里就很可能有两人同一天生日？](projects/birthday-paradox/output/music-only/birthday-paradox.mp4) | 纯音乐 | 01:43 | 1920×1080 | 2026-12-17 16:06 |
 | 独立作品 | [半张纸和四分之一张纸，哪块大？](projects/fractions/output/music-only/fractions.mp4) | 纯音乐 | 00:20 | 1920×1080 | 2026-12-16 10:08 |

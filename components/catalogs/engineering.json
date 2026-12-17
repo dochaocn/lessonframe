@@ -1,0 +1,72 @@
+[
+  {
+    "id": "components.buoyancy.cargo",
+    "name": "集装箱",
+    "category": "船与浮力",
+    "aliases": [
+      "货箱",
+      "货物"
+    ],
+    "tags": [
+      "轮船",
+      "装载",
+      "浮力"
+    ],
+    "description": "可变色和缩放的货箱",
+    "use_cases": [
+      "轮船装货",
+      "吃水变化"
+    ],
+    "limitations": [
+      "重量与吃水深度另算"
+    ],
+    "related": [
+      "components.buoyancy.ship",
+      "components.buoyancy.block"
+    ],
+    "preview": "docs/components/cargo.png",
+    "example": "projects/ship-buoyancy/scenes/visuals.py",
+    "parameters": [
+      "x",
+      "y",
+      "s",
+      "c"
+    ]
+  },
+  {
+    "id": "components.buoyancy.ship",
+    "name": "集装箱轮船",
+    "category": "船与浮力",
+    "aliases": [
+      "货船",
+      "轮船",
+      "货轮"
+    ],
+    "tags": [
+      "浮力",
+      "船体",
+      "漂浮",
+      "吃水"
+    ],
+    "description": "包含船身、驾驶台和货箱的侧视图",
+    "use_cases": [
+      "为什么铁船能浮起来",
+      "轮船装货"
+    ],
+    "limitations": [
+      "y 是甲板高度，水面另画"
+    ],
+    "related": [
+      "components.buoyancy.water",
+      "components.buoyancy.cargo",
+      "components.buoyancy.shell"
+    ],
+    "preview": "docs/components/ship.png",
+    "example": "projects/ship-buoyancy/scenes/visuals.py",
+    "parameters": [
+      "x",
+      "y",
+      "s"
+    ]
+  }
+]

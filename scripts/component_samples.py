@@ -76,8 +76,37 @@ def diagram():
     )
 
 
+def star_sample(field):
+    # 缩略图只放大星点，保留星位和留白范围。
+    for star in field:
+        star.scale(7)
+    return field
+
+
+def path_marker():
+    path = bh.orbit(0, 0, 2, 0.55, 0, math.tau, MINT, 4)
+    return m.VGroup(path, bh.path_piece(path, 0.35))
+
+
+def shapes():
+    return m.VGroup(
+        draw.plate(-2, 0, 1.6, 1.3, MINT, r=0.24, angle=0.18),
+        draw.poly([(-0.8, -0.65), (0, 0.75), (0.8, -0.65)], GOLD),
+        draw.rect(2, 0, 1.6, 1.3, WHITE, MINT, op=0.25, stroke=5),
+    )
+
+
 # 每个工厂返回一个可独立缩放的对象。复合组件在此演示如何解包和叠放。
 SAMPLES = {
+    "circle_arc": lambda: m.VGroup(
+        space.earth(0, 0, 1.1), space.circle_arc(0, 0, 1.8, math.pi / 2), space.satellite(1.8, 0)
+    ),
+    "blank_stars": lambda: star_sample(space.blank_stars()),
+    "rim_stars": lambda: star_sample(space.rim_stars()),
+    "path_piece": path_marker,
+    "eye": lambda: optics.eye(0, 0),
+    "shapes": shapes,
+    "watermark": ui.watermark,
     "earth": lambda: space.earth(0, 0, 1.8),
     "shaded_earth": lambda: space.shaded_earth(0, 0, 1.8),
     "stars": lambda: space.stars(cover=True, size=5),

@@ -1,0 +1,1220 @@
+[
+  {
+    "id": "components.black_hole.path_piece",
+    "name": "轨迹标记点",
+    "category": "基础图元",
+    "aliases": [
+      "沿线光点",
+      "路径点"
+    ],
+    "tags": [
+      "轨迹",
+      "路径",
+      "运动"
+    ],
+    "description": "在已有路径的指定进度处绘制亮点",
+    "use_cases": [
+      "沿曲线移动",
+      "标记路径进度"
+    ],
+    "limitations": [
+      "进度为 0 到 1，不代表物理时间"
+    ],
+    "related": [
+      "components.black_hole.orbit",
+      "components.curves.bezier"
+    ],
+    "preview": "docs/components/path_piece.png",
+    "example": "projects/black-hole-video/scenes/visuals.py",
+    "parameters": [
+      "path",
+      "t",
+      "c"
+    ]
+  },
+  {
+    "id": "components.black_hole.clock",
+    "name": "指针时钟",
+    "category": "时间与测量",
+    "aliases": [
+      "钟表",
+      "表盘",
+      "秒针"
+    ],
+    "tags": [
+      "时间",
+      "时刻",
+      "计时",
+      "指针旋转"
+    ],
+    "description": "返回表盘和独立指针",
+    "use_cases": [
+      "双钟比较",
+      "时间快慢"
+    ],
+    "limitations": [
+      "旋转指针时指定表心，速率另算"
+    ],
+    "related": [
+      "components.black_hole.hole"
+    ],
+    "preview": "docs/components/clock.png",
+    "example": "projects/black-hole-time-dilation/scenes/visuals.py",
+    "parameters": [
+      "x",
+      "y",
+      "c",
+      "r"
+    ]
+  },
+  {
+    "id": "components.drawing.p",
+    "name": "场景坐标",
+    "category": "基础图元",
+    "aliases": [
+      "坐标转换"
+    ],
+    "tags": [
+      "二维",
+      "三维",
+      "定位"
+    ],
+    "description": "把二维数对转为场景向量",
+    "use_cases": [
+      "图元定位"
+    ],
+    "limitations": [
+      "z 固定为零"
+    ],
+    "related": [
+      "components.drawing.dot",
+      "components.drawing.line"
+    ],
+    "preview": null,
+    "example": "scripts/component_samples.py",
+    "parameters": [
+      "x",
+      "y"
+    ]
+  },
+  {
+    "id": "components.drawing.line",
+    "name": "线段",
+    "category": "基础图元",
+    "aliases": [
+      "直线",
+      "实线"
+    ],
+    "tags": [
+      "连线",
+      "标注",
+      "几何"
+    ],
+    "description": "连接两个端点",
+    "use_cases": [
+      "辅助线",
+      "基准线"
+    ],
+    "limitations": [
+      "端点用二维数对"
+    ],
+    "related": [
+      "components.drawing.dash",
+      "components.drawing.polyline"
+    ],
+    "preview": "docs/components/bezier.png",
+    "example": "projects/satellite-orbit/scenes/visuals.py",
+    "parameters": [
+      "a",
+      "b",
+      "c",
+      "w"
+    ]
+  },
+  {
+    "id": "components.drawing.ring",
+    "name": "圆环",
+    "category": "基础图元",
+    "aliases": [
+      "空心圆",
+      "圆圈"
+    ],
+    "tags": [
+      "几何",
+      "轮廓",
+      "标注",
+      "圆形",
+      "半径",
+      "圆周",
+      "周长"
+    ],
+    "description": "按中心和半径画描边圆",
+    "use_cases": [
+      "标记范围",
+      "圆形边界"
+    ],
+    "limitations": [
+      "透明度只影响描边"
+    ],
+    "related": [
+      "components.drawing.disc"
+    ],
+    "preview": "docs/components/ray.png",
+    "example": "scripts/component_samples.py",
+    "parameters": [
+      "x",
+      "y",
+      "r",
+      "c",
+      "w",
+      "opacity"
+    ]
+  },
+  {
+    "id": "components.drawing.disc",
+    "name": "实心圆",
+    "category": "基础图元",
+    "aliases": [
+      "圆盘",
+      "色点"
+    ],
+    "tags": [
+      "几何",
+      "填充",
+      "圆形",
+      "半径",
+      "面积"
+    ],
+    "description": "绘制无描边圆盘",
+    "use_cases": [
+      "圆形截面",
+      "背景圆",
+      "圆的面积"
+    ],
+    "limitations": [
+      "颜色参数在半径之前"
+    ],
+    "related": [
+      "components.drawing.ring",
+      "components.drawing.dot"
+    ],
+    "preview": "docs/components/ray.png",
+    "example": "scripts/component_samples.py",
+    "parameters": [
+      "x",
+      "y",
+      "c",
+      "r"
+    ]
+  },
+  {
+    "id": "components.drawing.plate",
+    "name": "圆角板",
+    "category": "基础图元",
+    "aliases": [
+      "色板",
+      "色块"
+    ],
+    "tags": [
+      "几何",
+      "矩形",
+      "面板"
+    ],
+    "description": "可旋转的实心矩形，支持圆角",
+    "use_cases": [
+      "装饰板件"
+    ],
+    "limitations": [
+      "角度用弧度，圆角受短边限制"
+    ],
+    "related": [
+      "components.cabin.plate",
+      "components.drawing.rect"
+    ],
+    "preview": "docs/components/shapes.png",
+    "example": "projects/station-reboost/scenes/art.py",
+    "parameters": [
+      "x",
+      "y",
+      "w",
+      "h",
+      "c",
+      "r",
+      "angle"
+    ]
+  },
+  {
+    "id": "components.drawing.bracket",
+    "name": "间距括线",
+    "category": "基础图元",
+    "aliases": [
+      "距离标记",
+      "高度标记"
+    ],
+    "tags": [
+      "测量",
+      "标注",
+      "竖线"
+    ],
+    "description": "用竖线与两端短横线标记间距",
+    "use_cases": [
+      "对比高度",
+      "测量距离"
+    ],
+    "limitations": [
+      "仅支持竖直方向"
+    ],
+    "related": [
+      "components.drawing.dash"
+    ],
+    "preview": "docs/components/drawing.png",
+    "example": "scripts/component_samples.py",
+    "parameters": [
+      "x",
+      "lo",
+      "hi",
+      "c"
+    ]
+  },
+  {
+    "id": "components.drawing.arrow",
+    "name": "方向箭头",
+    "category": "基础图元",
+    "aliases": [
+      "矢量箭头"
+    ],
+    "tags": [
+      "标注",
+      "方向",
+      "位移",
+      "向量"
+    ],
+    "description": "连接指定起点与终点，无额外留白",
+    "use_cases": [
+      "运动方向",
+      "视线"
+    ],
+    "limitations": [
+      "端点为二维数对，力值比例需另算"
+    ],
+    "related": [
+      "components.physics.force_arrow",
+      "components.drawing.line"
+    ],
+    "preview": "docs/components/drawing.png",
+    "example": "scripts/component_samples.py",
+    "parameters": [
+      "a",
+      "b",
+      "c",
+      "w"
+    ]
+  },
+  {
+    "id": "components.drawing.dot",
+    "name": "标记点",
+    "category": "基础图元",
+    "aliases": [
+      "圆点",
+      "点位"
+    ],
+    "tags": [
+      "标注",
+      "坐标",
+      "几何"
+    ],
+    "description": "按位置和半径标点",
+    "use_cases": [
+      "控制点",
+      "交点"
+    ],
+    "limitations": [
+      "尺寸按场景单位给定"
+    ],
+    "related": [
+      "components.drawing.disc",
+      "components.drawing.p"
+    ],
+    "preview": "docs/components/drawing.png",
+    "example": "scripts/component_samples.py",
+    "parameters": [
+      "x",
+      "y",
+      "c",
+      "r"
+    ]
+  },
+  {
+    "id": "components.drawing.panel",
+    "name": "圆角面板",
+    "category": "基础图元",
+    "aliases": [
+      "卡片",
+      "底板"
+    ],
+    "tags": [
+      "背景",
+      "布局",
+      "标注"
+    ],
+    "description": "可调填充透明度、圆角和边框",
+    "use_cases": [
+      "对比区域",
+      "说明框"
+    ],
+    "limitations": [
+      "以中心定位，半径与描边宽度须用关键字传入"
+    ],
+    "related": [
+      "components.drawing.rect",
+      "components.drawing.plate"
+    ],
+    "preview": "docs/components/drawing.png",
+    "example": "scripts/component_samples.py",
+    "parameters": [
+      "x",
+      "y",
+      "w",
+      "h",
+      "fill",
+      "c",
+      "opacity",
+      "radius",
+      "stroke"
+    ]
+  },
+  {
+    "id": "components.drawing.dash",
+    "name": "直线虚线",
+    "category": "基础图元",
+    "aliases": [
+      "虚线",
+      "辅助线"
+    ],
+    "tags": [
+      "标注",
+      "几何",
+      "参照"
+    ],
+    "description": "画可调虚线长度的线段",
+    "use_cases": [
+      "延长线",
+      "参考线"
+    ],
+    "limitations": [
+      "端点为二维数对，曲线路径另选 dashed_path"
+    ],
+    "related": [
+      "components.drawing.line",
+      "components.curves.dashed_path"
+    ],
+    "preview": "docs/components/drawing.png",
+    "example": "scripts/component_samples.py",
+    "parameters": [
+      "a",
+      "b",
+      "c",
+      "w",
+      "length"
+    ]
+  },
+  {
+    "id": "components.drawing.polyline",
+    "name": "折线",
+    "category": "基础图元",
+    "aliases": [
+      "路径连线"
+    ],
+    "tags": [
+      "连线",
+      "轨迹",
+      "几何"
+    ],
+    "description": "顺次连接二维采样点",
+    "use_cases": [
+      "连接采样点",
+      "贝塞尔曲线"
+    ],
+    "limitations": [
+      "不自动闭合或平滑"
+    ],
+    "related": [
+      "components.drawing.poly",
+      "components.curves.bezier"
+    ],
+    "preview": "docs/components/bezier.png",
+    "example": "scripts/component_samples.py",
+    "parameters": [
+      "points",
+      "c",
+      "w"
+    ]
+  },
+  {
+    "id": "components.drawing.poly",
+    "name": "多边形",
+    "category": "基础图元",
+    "aliases": [
+      "填充多边形"
+    ],
+    "tags": [
+      "几何",
+      "轮廓",
+      "面积"
+    ],
+    "description": "依次连接顶点并填充",
+    "use_cases": [
+      "填充截面",
+      "不规则区域"
+    ],
+    "limitations": [
+      "顶点用二维数对，透明度控制填充"
+    ],
+    "related": [
+      "components.drawing.polyline",
+      "components.drawing.rect"
+    ],
+    "preview": "docs/components/shapes.png",
+    "example": "components/buoyancy.py",
+    "parameters": [
+      "points",
+      "c",
+      "fill",
+      "w",
+      "opacity"
+    ]
+  },
+  {
+    "id": "components.drawing.rect",
+    "name": "矩形",
+    "category": "基础图元",
+    "aliases": [
+      "长方形",
+      "方框"
+    ],
+    "tags": [
+      "几何",
+      "边框",
+      "面积"
+    ],
+    "description": "单独设置描边与填充的矩形",
+    "use_cases": [
+      "区域填充",
+      "方块正面"
+    ],
+    "limitations": [
+      "以中心定位，op 控制填充透明度"
+    ],
+    "related": [
+      "components.drawing.panel",
+      "components.drawing.bar"
+    ],
+    "preview": "docs/components/shapes.png",
+    "example": "components/buoyancy.py",
+    "parameters": [
+      "x",
+      "y",
+      "w",
+      "h",
+      "c",
+      "fill",
+      "op",
+      "stroke"
+    ]
+  },
+  {
+    "id": "components.drawing.bar",
+    "name": "实心条",
+    "category": "基础图元",
+    "aliases": [
+      "条形",
+      "色条"
+    ],
+    "tags": [
+      "几何",
+      "矩形",
+      "分数"
+    ],
+    "description": "无描边的实心矩形",
+    "use_cases": [
+      "等分纸带",
+      "条形图"
+    ],
+    "limitations": [
+      "以中心定位，长度由调用处计算"
+    ],
+    "related": [
+      "components.drawing.rect",
+      "components.fractions.strip"
+    ],
+    "preview": "docs/components/strip.png",
+    "example": "components/fractions.py",
+    "parameters": [
+      "x",
+      "y",
+      "w",
+      "h",
+      "c"
+    ]
+  },
+  {
+    "id": "components.classroom.text",
+    "name": "课堂文字",
+    "category": "课堂与封面",
+    "aliases": [
+      "文本",
+      "中文标签"
+    ],
+    "tags": [
+      "标注",
+      "字体",
+      "练习"
+    ],
+    "description": "按主题创建文字对象",
+    "use_cases": [
+      "课堂说明",
+      "对象标注"
+    ],
+    "limitations": [
+      "位置与边界需自行检查"
+    ],
+    "related": [
+      "components.classroom.title",
+      "components.classroom.formula"
+    ],
+    "preview": "docs/components/question.png",
+    "example": "projects/buoyancy-scale/scenes/scene_01.py",
+    "parameters": [
+      "value",
+      "size",
+      "color"
+    ]
+  },
+  {
+    "id": "components.classroom.title",
+    "name": "课堂标题",
+    "category": "课堂与封面",
+    "aliases": [
+      "幕标题",
+      "页眉"
+    ],
+    "tags": [
+      "文字",
+      "标题区",
+      "安全区"
+    ],
+    "description": "居中定位标题并检查宽高",
+    "use_cases": [
+      "每幕标题",
+      "题面切换"
+    ],
+    "limitations": [
+      "超出安全区会报错，需精简或手动断行"
+    ],
+    "related": [
+      "components.classroom.text",
+      "components.classroom.watermark"
+    ],
+    "preview": "docs/components/classroom.png",
+    "example": "projects/buoyancy-scale/scenes/scene_01.py",
+    "parameters": [
+      "value"
+    ]
+  },
+  {
+    "id": "components.classroom.watermark",
+    "name": "课堂水印",
+    "category": "课堂与封面",
+    "aliases": [
+      "LF实验室",
+      "DOCHAO"
+    ],
+    "tags": [
+      "署名",
+      "左上角",
+      "常驻"
+    ],
+    "description": "按画幅安全边距定位 LF实验室 / DOCHAO",
+    "use_cases": [
+      "每幕署名"
+    ],
+    "limitations": [
+      "每幕只添加一次，独立封面不用"
+    ],
+    "related": [
+      "components.classroom.title",
+      "styles.classroom.layout_for"
+    ],
+    "preview": "docs/components/watermark.png",
+    "example": "projects/buoyancy-scale/scenes/scene_01.py",
+    "parameters": []
+  },
+  {
+    "id": "components.classroom.formula",
+    "name": "数学公式",
+    "category": "课堂与封面",
+    "aliases": [
+      "算式",
+      "LaTeX",
+      "MathTex"
+    ],
+    "tags": [
+      "数学",
+      "标注",
+      "推导"
+    ],
+    "description": "按主题渲染数学表达式",
+    "use_cases": [
+      "公式排版",
+      "等式推导"
+    ],
+    "limitations": [
+      "输入用 TeX 语法，位置另设"
+    ],
+    "related": [
+      "components.classroom.text",
+      "components.fractions.strip"
+    ],
+    "preview": "docs/components/classroom.png",
+    "example": "projects/fractions/scenes/paper.py",
+    "parameters": [
+      "tex",
+      "size",
+      "color"
+    ]
+  },
+  {
+    "id": "components.classroom.reading",
+    "name": "数值与单位",
+    "category": "课堂与封面",
+    "aliases": [
+      "读数",
+      "数字显示"
+    ],
+    "tags": [
+      "测量",
+      "小数",
+      "单位"
+    ],
+    "description": "固定数值右缘并单独绘制单位",
+    "use_cases": [
+      "仪表示数",
+      "长度读数"
+    ],
+    "limitations": [
+      "第一个子对象为数值，原点在数值右缘"
+    ],
+    "related": [
+      "components.classroom.change_reading",
+      "components.physics.force_meter"
+    ],
+    "preview": "docs/components/reading.png",
+    "example": "components/physics.py",
+    "parameters": [
+      "value",
+      "unit",
+      "decimals",
+      "color",
+      "size"
+    ]
+  },
+  {
+    "id": "components.classroom.change_reading",
+    "name": "读数动画",
+    "category": "课堂与封面",
+    "aliases": [
+      "动态数值",
+      "变动示数"
+    ],
+    "tags": [
+      "测量",
+      "读数",
+      "动画"
+    ],
+    "description": "按进度更新读数组中的数值",
+    "use_cases": [
+      "仪表示数变化",
+      "数值递增"
+    ],
+    "limitations": [
+      "value_at 接收 0 到 1，单位保持固定"
+    ],
+    "related": [
+      "components.classroom.reading"
+    ],
+    "preview": "docs/components/reading.png",
+    "example": "projects/buoyancy-scale/scenes/scene_01.py",
+    "parameters": [
+      "display",
+      "value_at"
+    ]
+  },
+  {
+    "id": "components.classroom.ask_and_hold",
+    "name": "提问与停顿",
+    "category": "课堂与封面",
+    "aliases": [
+      "课堂练习",
+      "题面切换"
+    ],
+    "tags": [
+      "提问",
+      "停顿",
+      "思考",
+      "预测"
+    ],
+    "description": "替换标题、完成当前镜头并等待独立思考镜头",
+    "use_cases": [
+      "预测后验证"
+    ],
+    "limitations": [
+      "停顿镜头三轨须为空，时长按实际任务安排"
+    ],
+    "related": [
+      "components.lesson.hold_question",
+      "components.classroom.title"
+    ],
+    "preview": "docs/components/question.png",
+    "example": "projects/buoyancy-scale/scenes/scene_01.py",
+    "parameters": [
+      "shot",
+      "heading",
+      "question",
+      "pause",
+      "action_id"
+    ]
+  },
+  {
+    "id": "components.lesson.shots",
+    "name": "镜头时间表",
+    "category": "镜头计时",
+    "aliases": [
+      "镜头索引"
+    ],
+    "tags": [
+      "时间轴",
+      "动作",
+      "制作"
+    ],
+    "description": "按 ID 返回当前幕的镜头时间数据",
+    "use_cases": [
+      "定位制作时间"
+    ],
+    "limitations": [
+      "依赖 VIDEO_TIMELINE 和 VIDEO_SCENE"
+    ],
+    "related": [
+      "components.lesson.Shot"
+    ],
+    "preview": null,
+    "example": "projects/fractions/scenes/scene_01.py",
+    "parameters": []
+  },
+  {
+    "id": "components.lesson.Shot",
+    "name": "镜头计时器",
+    "category": "镜头计时",
+    "aliases": [
+      "串行动作"
+    ],
+    "tags": [
+      "时间轴",
+      "动画",
+      "同步"
+    ],
+    "description": "按动作 ID 播放并补齐空隙",
+    "use_cases": [
+      "动作与旁白同步"
+    ],
+    "limitations": [
+      "不同动作不可交错，同一动作的动画合并播放，最后调用 finish"
+    ],
+    "related": [
+      "components.lesson.shots",
+      "components.lesson.hold_question"
+    ],
+    "preview": null,
+    "example": "projects/fractions/scenes/scene_01.py",
+    "parameters": [
+      "scene",
+      "track"
+    ]
+  },
+  {
+    "id": "components.lesson.hold_question",
+    "name": "保留题面",
+    "category": "镜头计时",
+    "aliases": [
+      "等待作答",
+      "思考时间"
+    ],
+    "tags": [
+      "停顿",
+      "提问",
+      "练习"
+    ],
+    "description": "已有题面按独立镜头时长等待",
+    "use_cases": [
+      "独立思考"
+    ],
+    "limitations": [
+      "动作、旁白和字幕三轨须为空"
+    ],
+    "related": [
+      "components.classroom.ask_and_hold"
+    ],
+    "preview": null,
+    "example": "projects/satellite-orbit/scenes/scene_06.py",
+    "parameters": [
+      "scene",
+      "pause"
+    ]
+  },
+  {
+    "id": "components.cover.heading",
+    "name": "封面标题",
+    "category": "课堂与封面",
+    "aliases": [
+      "片名",
+      "标题字"
+    ],
+    "tags": [
+      "封面",
+      "文字",
+      "高亮"
+    ],
+    "description": "在指定宽高内缩放标题，可对词语着色",
+    "use_cases": [
+      "片名排版"
+    ],
+    "limitations": [
+      "输入断行需预先安排"
+    ],
+    "related": [
+      "components.cover.wrap_title",
+      "components.cover.frames"
+    ],
+    "preview": "docs/components/cover.png",
+    "example": "scripts/component_samples.py",
+    "parameters": [
+      "title",
+      "width",
+      "height",
+      "highlights"
+    ]
+  },
+  {
+    "id": "components.cover.frames",
+    "name": "封面画幅图标",
+    "category": "课堂与封面",
+    "aliases": [
+      "播放图标"
+    ],
+    "tags": [
+      "封面",
+      "图标"
+    ],
+    "description": "三张叠放的画幅和播放符号",
+    "use_cases": [
+      "通用封面"
+    ],
+    "limitations": [
+      "需按目标画幅缩放定位"
+    ],
+    "related": [
+      "components.cover.heading",
+      "components.cover.CourseCover"
+    ],
+    "preview": "docs/components/cover.png",
+    "example": "scripts/component_samples.py",
+    "parameters": []
+  },
+  {
+    "id": "components.cover.wrap_title",
+    "name": "片名断行",
+    "category": "课堂与封面",
+    "aliases": [
+      "标题换行"
+    ],
+    "tags": [
+      "封面",
+      "文字",
+      "排版"
+    ],
+    "description": "按标点或词间位置拆分长标题",
+    "use_cases": [
+      "双行片名"
+    ],
+    "limitations": [
+      "已有换行或短标题原样返回"
+    ],
+    "related": [
+      "components.cover.heading",
+      "components.cover.CourseCover"
+    ],
+    "preview": null,
+    "example": "components/cover.py",
+    "parameters": [
+      "title"
+    ]
+  },
+  {
+    "id": "components.cover.CourseCover",
+    "name": "课程封面场景",
+    "category": "课堂与封面",
+    "aliases": [
+      "封面基类"
+    ],
+    "tags": [
+      "封面",
+      "竖版",
+      "横版",
+      "片名"
+    ],
+    "description": "通过 draw_cover 定制构图，用 add_title 排片名",
+    "use_cases": [
+      "双画幅独立封面"
+    ],
+    "limitations": [
+      "从 VIDEO_PROJECT 读取项目，封面不加水印"
+    ],
+    "related": [
+      "components.cover.frames",
+      "components.cover.wrap_title"
+    ],
+    "preview": "docs/components/cover.png",
+    "example": "projects/station-reboost/cover.py",
+    "parameters": []
+  },
+  {
+    "id": "components.quality.check_text",
+    "name": "文字边界检查",
+    "category": "画面检查",
+    "aliases": [
+      "文字越界"
+    ],
+    "tags": [
+      "检查点",
+      "安全区",
+      "排版"
+    ],
+    "description": "记录已排版对象在画幅中的相对边界",
+    "use_cases": [
+      "复核文字区域"
+    ],
+    "limitations": [
+      "固定正视相机，在镜头有效毫秒内记录"
+    ],
+    "related": [
+      "components.quality.check_caption",
+      "styles.classroom.layout_for"
+    ],
+    "preview": null,
+    "example": "docs/production.md",
+    "parameters": [
+      "shot",
+      "at_ms",
+      "obj",
+      "label",
+      "zone"
+    ]
+  },
+  {
+    "id": "components.quality.check_caption",
+    "name": "字幕同步检查",
+    "category": "画面检查",
+    "aliases": [
+      "字幕核对"
+    ],
+    "tags": [
+      "检查点",
+      "字幕",
+      "同步"
+    ],
+    "description": "记录指定时刻应出现的字幕",
+    "use_cases": [
+      "动作对齐字幕"
+    ],
+    "limitations": [
+      "留白传 None，时间为镜头内毫秒"
+    ],
+    "related": [
+      "components.quality.check_text"
+    ],
+    "preview": null,
+    "example": "docs/production.md",
+    "parameters": [
+      "shot",
+      "at_ms",
+      "text"
+    ]
+  },
+  {
+    "id": "components.quality.check_reading",
+    "name": "读数检查",
+    "category": "画面检查",
+    "aliases": [
+      "示数核对"
+    ],
+    "tags": [
+      "检查点",
+      "测量",
+      "数值"
+    ],
+    "description": "记录实际数值并关联预期参数",
+    "use_cases": [
+      "复核仪表读数"
+    ],
+    "limitations": [
+      "传入 DecimalNumber 和参数名，时间为镜头内毫秒"
+    ],
+    "related": [
+      "components.classroom.reading"
+    ],
+    "preview": null,
+    "example": "docs/production.md",
+    "parameters": [
+      "shot",
+      "at_ms",
+      "number",
+      "parameter"
+    ]
+  },
+  {
+    "id": "styles.classroom.Theme",
+    "name": "课堂主题参数",
+    "category": "主题与布局",
+    "aliases": [
+      "主题配色"
+    ],
+    "tags": [
+      "主题",
+      "字体",
+      "颜色"
+    ],
+    "description": "保存配色、字体和字号",
+    "use_cases": [
+      "定义课堂主题"
+    ],
+    "limitations": [
+      "冻结的数据类，颜色用十六进制值"
+    ],
+    "related": [
+      "styles.classroom.theme_for"
+    ],
+    "preview": null,
+    "example": "styles/classroom.py",
+    "parameters": [
+      "background",
+      "ink",
+      "muted",
+      "primary",
+      "accent",
+      "surface",
+      "line",
+      "overlap",
+      "hatch",
+      "font",
+      "heading",
+      "body",
+      "label",
+      "math"
+    ]
+  },
+  {
+    "id": "styles.classroom.theme_for",
+    "name": "选择课堂主题",
+    "category": "主题与布局",
+    "aliases": [
+      "深色主题",
+      "浅色主题"
+    ],
+    "tags": [
+      "主题",
+      "配色",
+      "背景"
+    ],
+    "description": "按风格选择课堂配色和字体",
+    "use_cases": [
+      "深浅色切换"
+    ],
+    "limitations": [
+      "仅 dark 选深色，其他值采用浅色"
+    ],
+    "related": [
+      "styles.classroom.Theme",
+      "styles.classroom.layout_for"
+    ],
+    "preview": null,
+    "example": "projects/ship-buoyancy/scenes/visuals.py",
+    "parameters": [
+      "style"
+    ]
+  },
+  {
+    "id": "styles.classroom.Layout",
+    "name": "课堂布局参数",
+    "category": "主题与布局",
+    "aliases": [
+      "区域配置"
+    ],
+    "tags": [
+      "画幅",
+      "边距",
+      "字幕",
+      "安全区"
+    ],
+    "description": "保存各区间并生成字幕样式",
+    "use_cases": [
+      "字幕排版"
+    ],
+    "limitations": [
+      "横向边距按宽度比例，纵向从上缘计"
+    ],
+    "related": [
+      "styles.classroom.layout_for"
+    ],
+    "preview": null,
+    "example": "styles/classroom.py",
+    "parameters": [
+      "margin",
+      "title",
+      "demo",
+      "captions"
+    ]
+  },
+  {
+    "id": "styles.classroom.layout_for",
+    "name": "画幅安全区",
+    "category": "主题与布局",
+    "aliases": [
+      "横屏布局",
+      "竖屏布局",
+      "方形布局"
+    ],
+    "tags": [
+      "画幅",
+      "边距",
+      "标题",
+      "字幕",
+      "演示区"
+    ],
+    "description": "按宽高关系选择安全边距和三个纵向区间",
+    "use_cases": [
+      "适配横竖屏"
+    ],
+    "limitations": [
+      "返回相对比例，仍须检查实际画面"
+    ],
+    "related": [
+      "styles.classroom.Layout",
+      "styles.classroom.theme_for"
+    ],
+    "preview": null,
+    "example": "components/classroom.py",
+    "parameters": [
+      "width",
+      "height"
+    ]
+  }
+]

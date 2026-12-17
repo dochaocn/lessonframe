@@ -144,11 +144,16 @@
     "title": "为什么二十三个人里就很可能有两人同一天生日？",
     "focus": "均匀独立假设下的互补事件",
     "level": 2,
-    "status": "候选",
+    "status": "已成片",
     "related": [
       "math-012",
       "math-014"
-    ]
+    ],
+    "visual": "从23张生日卡连出253对，再数日历上还剩多少天",
+    "season": 1,
+    "episode": 1,
+    "project": "birthday-paradox",
+    "movie": "projects/birthday-paradox/output/music-only/birthday-paradox.mp4"
   },
   {
     "id": "math-014",

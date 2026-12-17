@@ -1,0 +1,31 @@
+{
+  "domains": {
+    "common": {"name": "通用", "file": "catalogs/common.json"},
+    "astronomy": {"name": "天文航天", "file": "catalogs/astronomy.json"},
+    "physics": {"name": "物理", "file": "catalogs/physics.json"},
+    "optics": {"name": "光学", "file": "catalogs/optics.json"},
+    "mathematics": {"name": "数学", "file": "catalogs/mathematics.json"},
+    "engineering": {"name": "工程", "file": "catalogs/engineering.json"},
+    "nature": {"name": "自然", "file": "catalogs/nature.json"},
+    "anatomy": {"name": "人体", "file": "catalogs/anatomy.json"},
+    "biology": {"name": "生物", "file": "catalogs/biology.json"},
+    "chemistry": {"name": "化学", "file": "catalogs/chemistry.json"},
+    "computing": {"name": "计算机", "file": "catalogs/computing.json"}
+  },
+  "series": {
+    "hundred-thousand-whys": {
+      "default": ["common"],
+      "categories": {
+        "space": ["astronomy", "physics", "optics"],
+        "nature": ["nature", "physics", "optics"],
+        "daily": ["physics", "engineering", "optics", "chemistry"],
+        "body": ["anatomy", "biology", "optics"],
+        "life": ["biology", "nature"],
+        "engineering": ["engineering", "physics"],
+        "physics": ["physics", "chemistry", "optics"],
+        "math": ["mathematics"],
+        "digital": ["computing", "engineering"]
+      }
+    }
+  }
+}

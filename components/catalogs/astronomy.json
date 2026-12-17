@@ -1,0 +1,783 @@
+[
+  {
+    "id": "components.astronomy.earth",
+    "name": "轮廓地球",
+    "category": "地球与轨道",
+    "aliases": [
+      "蓝星",
+      "地球模型",
+      "Earth"
+    ],
+    "tags": [
+      "天体",
+      "行星",
+      "地月系统",
+      "月球",
+      "月亮",
+      "卫星",
+      "轨道"
+    ],
+    "description": "按中心和半径绘制海洋与大陆轮廓",
+    "use_cases": [
+      "地月关系",
+      "卫星绕地运动",
+      "地球引力"
+    ],
+    "limitations": [
+      "陆地为示意，半径不含外晕"
+    ],
+    "related": [
+      "components.astronomy.shaded_earth",
+      "components.astronomy.circle_arc",
+      "components.astronomy.satellite"
+    ],
+    "preview": "docs/components/earth.png",
+    "example": "projects/satellite-orbit/scenes/visuals.py",
+    "parameters": [
+      "x",
+      "y",
+      "r"
+    ]
+  },
+  {
+    "id": "components.astronomy.shaded_earth",
+    "name": "云层地球",
+    "category": "地球与轨道",
+    "aliases": [
+      "分层地球",
+      "地球特写",
+      "globe"
+    ],
+    "tags": [
+      "天体",
+      "行星",
+      "地月系统",
+      "云层",
+      "太空",
+      "封面"
+    ],
+    "description": "带云层和明暗层次的地球近景",
+    "use_cases": [
+      "空间站抬轨",
+      "地球近景"
+    ],
+    "limitations": [
+      "大陆和光照为示意，不适合精确地理定位"
+    ],
+    "related": [
+      "components.astronomy.earth",
+      "components.astronomy.station"
+    ],
+    "preview": "docs/components/shaded_earth.png",
+    "example": "projects/station-reboost/scenes/art.py",
+    "parameters": [
+      "x",
+      "y",
+      "r"
+    ]
+  },
+  {
+    "id": "components.astronomy.blank_stars",
+    "name": "演示区星空",
+    "category": "地球与轨道",
+    "aliases": [
+      "星场",
+      "星空背景"
+    ],
+    "tags": [
+      "太空",
+      "宇宙",
+      "星星",
+      "背景"
+    ],
+    "description": "用固定随机种子铺满演示区",
+    "use_cases": [
+      "卫星发射",
+      "太空背景"
+    ],
+    "limitations": [
+      "按横屏演示区布点，换画幅检查边缘"
+    ],
+    "related": [
+      "components.astronomy.stars",
+      "components.astronomy.rim_stars"
+    ],
+    "preview": "docs/components/blank_stars.png",
+    "example": "projects/satellite-orbit/scenes/visuals.py",
+    "parameters": [
+      "seed"
+    ]
+  },
+  {
+    "id": "components.astronomy.stars",
+    "name": "留白星空",
+    "category": "地球与轨道",
+    "aliases": [
+      "星场",
+      "星际背景"
+    ],
+    "tags": [
+      "宇宙",
+      "太空",
+      "星星",
+      "背景",
+      "封面"
+    ],
+    "description": "为演示区或封面标题留白，可调星点大小",
+    "use_cases": [
+      "太空背景",
+      "地月系统",
+      "失重演示"
+    ],
+    "limitations": [
+      "按横屏布点，封面模式的留白偏左"
+    ],
+    "related": [
+      "components.astronomy.blank_stars",
+      "components.astronomy.rim_stars"
+    ],
+    "preview": "docs/components/stars.png",
+    "example": "projects/orbital-weightlessness/scenes/art.py",
+    "parameters": [
+      "cover",
+      "seed",
+      "size"
+    ]
+  },
+  {
+    "id": "components.astronomy.rim_stars",
+    "name": "边缘星空",
+    "category": "地球与轨道",
+    "aliases": [
+      "星场",
+      "边缘星点"
+    ],
+    "tags": [
+      "宇宙",
+      "太空",
+      "星星",
+      "背景",
+      "封面"
+    ],
+    "description": "将星点集中在横屏边缘或封面留白区外",
+    "use_cases": [
+      "太空背景",
+      "轨道对照"
+    ],
+    "limitations": [
+      "竖屏可能裁掉两侧星点"
+    ],
+    "related": [
+      "components.astronomy.stars",
+      "components.astronomy.blank_stars"
+    ],
+    "preview": "docs/components/rim_stars.png",
+    "example": "projects/station-reboost/scenes/art.py",
+    "parameters": [
+      "cover",
+      "seed"
+    ]
+  },
+  {
+    "id": "components.astronomy.satellite",
+    "name": "远景卫星",
+    "category": "地球与轨道",
+    "aliases": [
+      "人造卫星",
+      "卫星简图"
+    ],
+    "tags": [
+      "航天器",
+      "太阳能板",
+      "轨道",
+      "太空"
+    ],
+    "description": "可调大小和翼板描边颜色的小卫星",
+    "use_cases": [
+      "卫星为什么不会掉下来",
+      "环绕地球"
+    ],
+    "limitations": [
+      "翼板比例为示意"
+    ],
+    "related": [
+      "components.astronomy.detailed_satellite",
+      "components.astronomy.circle_arc",
+      "components.astronomy.launch"
+    ],
+    "preview": "docs/components/satellite.png",
+    "example": "projects/satellite-orbit/scenes/visuals.py",
+    "parameters": [
+      "x",
+      "y",
+      "s",
+      "c"
+    ]
+  },
+  {
+    "id": "components.astronomy.detailed_satellite",
+    "name": "特写卫星",
+    "category": "地球与轨道",
+    "aliases": [
+      "人造卫星",
+      "卫星近景"
+    ],
+    "tags": [
+      "航天器",
+      "太阳能板",
+      "封面"
+    ],
+    "description": "以机身为旋转基准的细节卫星",
+    "use_cases": [
+      "卫星构造",
+      "卫星封面"
+    ],
+    "limitations": [
+      "通过返回对象调整大小和位置"
+    ],
+    "related": [
+      "components.astronomy.satellite"
+    ],
+    "preview": "docs/components/detailed_satellite.png",
+    "example": "projects/satellite-orbit/cover.py",
+    "parameters": []
+  },
+  {
+    "id": "components.astronomy.circle_arc",
+    "name": "圆轨道弧",
+    "category": "地球与轨道",
+    "aliases": [
+      "圆弧",
+      "绕地轨迹",
+      "环绕"
+    ],
+    "tags": [
+      "轨道",
+      "月亮",
+      "月球",
+      "地月系统",
+      "引力",
+      "卫星",
+      "圆周运动"
+    ],
+    "description": "从正上方顺时针绘制圆弧",
+    "use_cases": [
+      "月球绕地运动",
+      "为什么月亮不会掉下来",
+      "卫星运行"
+    ],
+    "limitations": [
+      "角度用弧度，仅画圆轨迹，不推算时间"
+    ],
+    "related": [
+      "components.astronomy.earth",
+      "components.astronomy.satellite",
+      "components.astronomy.launch"
+    ],
+    "preview": "docs/components/circle_arc.png",
+    "example": "projects/satellite-orbit/scenes/visuals.py",
+    "parameters": [
+      "cx",
+      "cy",
+      "r",
+      "phi",
+      "c"
+    ]
+  },
+  {
+    "id": "components.astronomy.launch",
+    "name": "水平发射轨迹",
+    "category": "地球与轨道",
+    "aliases": [
+      "抛射轨迹",
+      "发射路径"
+    ],
+    "tags": [
+      "轨道",
+      "卫星",
+      "引力",
+      "初速度",
+      "平抛",
+      "自由落体"
+    ],
+    "description": "由地球半径、地心距和圆轨道速比生成路径与末点",
+    "use_cases": [
+      "同高度不同初速度",
+      "卫星为什么不会掉下来"
+    ],
+    "limitations": [
+      "无阻力，0 < R ≤ r0 且 0 < f ≤ 1",
+      "沿路径匀速播放不能表示真实速度"
+    ],
+    "related": [
+      "components.astronomy.earth",
+      "components.astronomy.satellite",
+      "components.astronomy.circle_arc"
+    ],
+    "preview": "docs/components/launch.png",
+    "example": "projects/satellite-orbit/scenes/visuals.py",
+    "parameters": [
+      "cx",
+      "cy",
+      "R",
+      "r0",
+      "f",
+      "c"
+    ]
+  },
+  {
+    "id": "components.astronomy.small_station",
+    "name": "远景空间站",
+    "category": "空间站与人物",
+    "aliases": [
+      "太空站",
+      "空间站简图"
+    ],
+    "tags": [
+      "航天器",
+      "太空",
+      "轨道"
+    ],
+    "description": "小比例空间站外观",
+    "use_cases": [
+      "轨道失重",
+      "空间站绕地"
+    ],
+    "limitations": [
+      "远景轮廓不展示舱内结构"
+    ],
+    "related": [
+      "components.astronomy.station",
+      "components.cabin.inside"
+    ],
+    "preview": "docs/components/small_station.png",
+    "example": "projects/orbital-weightlessness/scenes/art.py",
+    "parameters": [
+      "x",
+      "y"
+    ]
+  },
+  {
+    "id": "components.astronomy.station",
+    "name": "特写空间站",
+    "category": "空间站与人物",
+    "aliases": [
+      "太空站",
+      "空间站近景"
+    ],
+    "tags": [
+      "航天器",
+      "轨道",
+      "太阳翼",
+      "太空"
+    ],
+    "description": "可调缩放和倾角的空间站外观",
+    "use_cases": [
+      "空间站抬轨",
+      "航天器特写"
+    ],
+    "limitations": [
+      "倾角用弧度，外观为示意"
+    ],
+    "related": [
+      "components.astronomy.small_station",
+      "components.astronomy.shaded_earth"
+    ],
+    "preview": "docs/components/station.png",
+    "example": "projects/station-reboost/scenes/art.py",
+    "parameters": [
+      "x",
+      "y",
+      "k",
+      "tilt"
+    ]
+  },
+  {
+    "id": "components.cabin.inside",
+    "name": "舱内组合",
+    "category": "空间站与人物",
+    "aliases": [
+      "舱内场景",
+      "太空舱"
+    ],
+    "tags": [
+      "空间站",
+      "宇航员",
+      "松手",
+      "失重"
+    ],
+    "description": "返回舱体、身体、手臂、小球和肩关节坐标",
+    "use_cases": [
+      "舱内松手",
+      "相对运动"
+    ],
+    "limitations": [
+      "最后一项为坐标，只把前四项加入画面"
+    ],
+    "related": [
+      "components.cabin.cabin",
+      "components.cabin.astronaut",
+      "components.cabin.ball"
+    ],
+    "preview": "docs/components/inside.png",
+    "example": "projects/orbital-weightlessness/scenes/art.py",
+    "parameters": [
+      "released"
+    ]
+  },
+  {
+    "id": "components.cabin.cabin",
+    "name": "空间站舱体",
+    "category": "空间站与人物",
+    "aliases": [
+      "太空舱",
+      "舱室"
+    ],
+    "tags": [
+      "舱内",
+      "地板",
+      "失重"
+    ],
+    "description": "带地板和舱壁的空舱",
+    "use_cases": [
+      "舱内参照系",
+      "失重"
+    ],
+    "limitations": [
+      "舱底以 FLOOR 定位"
+    ],
+    "related": [
+      "components.cabin.inside",
+      "components.cabin.window"
+    ],
+    "preview": "docs/components/inside.png",
+    "example": "projects/orbital-weightlessness/scenes/art.py",
+    "parameters": []
+  },
+  {
+    "id": "components.cabin.window",
+    "name": "舷窗",
+    "category": "空间站与人物",
+    "aliases": [
+      "舱窗",
+      "窗户"
+    ],
+    "tags": [
+      "太空",
+      "舱内",
+      "空间站"
+    ],
+    "description": "带窗框的圆形舷窗",
+    "use_cases": [
+      "舱内视角"
+    ],
+    "limitations": [
+      "通过返回对象缩放"
+    ],
+    "related": [
+      "components.cabin.cabin"
+    ],
+    "preview": "docs/components/window.png",
+    "example": "components/cabin.py",
+    "parameters": [
+      "x",
+      "y"
+    ]
+  },
+  {
+    "id": "components.cabin.astronaut",
+    "name": "宇航员",
+    "category": "空间站与人物",
+    "aliases": [
+      "航天员",
+      "太空人"
+    ],
+    "tags": [
+      "人物",
+      "失重",
+      "漂浮",
+      "手臂",
+      "空间站"
+    ],
+    "description": "返回身体、可旋转右臂和肩关节坐标",
+    "use_cases": [
+      "宇航员为什么会失重",
+      "舱内松手"
+    ],
+    "limitations": [
+      "身体平移时同步更新肩关节坐标"
+    ],
+    "related": [
+      "components.cabin.inside",
+      "components.cabin.ball"
+    ],
+    "preview": "docs/components/astronaut.png",
+    "example": "projects/orbital-weightlessness/scenes/art.py",
+    "parameters": [
+      "standing"
+    ]
+  },
+  {
+    "id": "components.cabin.ball",
+    "name": "舱内小球",
+    "category": "空间站与人物",
+    "aliases": [
+      "球体",
+      "实验球"
+    ],
+    "tags": [
+      "失重",
+      "运动",
+      "自由落体"
+    ],
+    "description": "按中心和半径绘制小球",
+    "use_cases": [
+      "松手实验",
+      "相对运动"
+    ],
+    "limitations": [
+      "运动轨迹由场景安排"
+    ],
+    "related": [
+      "components.cabin.astronaut",
+      "components.cabin.inside"
+    ],
+    "preview": "docs/components/ball.png",
+    "example": "projects/orbital-weightlessness/scenes/art.py",
+    "parameters": [
+      "x",
+      "y",
+      "r"
+    ]
+  },
+  {
+    "id": "components.cabin.plate",
+    "name": "舱内面板",
+    "category": "空间站与人物",
+    "aliases": [
+      "舱板"
+    ],
+    "tags": [
+      "圆角矩形",
+      "舱壁"
+    ],
+    "description": "带默认圆角的舱内板件",
+    "use_cases": [
+      "舱体细节"
+    ],
+    "limitations": [
+      "默认圆角与通用板件不同"
+    ],
+    "related": [
+      "components.drawing.plate",
+      "components.cabin.cabin"
+    ],
+    "preview": "docs/components/inside.png",
+    "example": "projects/orbital-weightlessness/scenes/art.py",
+    "parameters": [
+      "x",
+      "y",
+      "w",
+      "h",
+      "c",
+      "r",
+      "angle"
+    ]
+  },
+  {
+    "id": "components.black_hole.hole",
+    "name": "黑洞图标",
+    "category": "黑洞与时钟",
+    "aliases": [
+      "黑洞示意",
+      "黑洞剪影"
+    ],
+    "tags": [
+      "天体",
+      "引力",
+      "相对论"
+    ],
+    "description": "带投影环和星点的黑洞图标",
+    "use_cases": [
+      "引力时间膨胀",
+      "双钟比较"
+    ],
+    "limitations": [
+      "投影环不代表实际物质分布或观测图"
+    ],
+    "related": [
+      "components.black_hole.disk",
+      "components.black_hole.clock"
+    ],
+    "preview": "docs/components/hole.png",
+    "example": "projects/black-hole-time-dilation/scenes/visuals.py",
+    "parameters": [
+      "x",
+      "y",
+      "scale"
+    ]
+  },
+  {
+    "id": "components.black_hole.disk",
+    "name": "吸积盘",
+    "category": "黑洞与时钟",
+    "aliases": [
+      "黑洞吸积盘",
+      "盘面"
+    ],
+    "tags": [
+      "黑洞",
+      "天体",
+      "多普勒效应",
+      "方向增亮"
+    ],
+    "description": "前后弧分层叠放，可开启非对称增亮",
+    "use_cases": [
+      "为什么黑洞照片一边亮",
+      "倾斜投影"
+    ],
+    "limitations": [
+      "投影高度系数不是角度，未模拟精确光线追踪"
+    ],
+    "related": [
+      "components.black_hole.orbit",
+      "components.black_hole.gain",
+      "components.black_hole.cyl"
+    ],
+    "preview": "docs/components/disk.png",
+    "example": "projects/black-hole-video/scenes/visuals.py",
+    "parameters": [
+      "tilt",
+      "asym"
+    ]
+  },
+  {
+    "id": "components.black_hole.cyl",
+    "name": "黑洞中心圆",
+    "category": "黑洞与时钟",
+    "aliases": [
+      "暗圆",
+      "阴影圆"
+    ],
+    "tags": [
+      "黑洞",
+      "遮挡",
+      "吸积盘"
+    ],
+    "description": "带边界描线的深色圆盘",
+    "use_cases": [
+      "盘面前后遮挡"
+    ],
+    "limitations": [
+      "圆半径仅用于示意"
+    ],
+    "related": [
+      "components.black_hole.disk"
+    ],
+    "preview": "docs/components/disk.png",
+    "example": "projects/black-hole-video/scenes/visuals.py",
+    "parameters": [
+      "x",
+      "y",
+      "r",
+      "boundary"
+    ]
+  },
+  {
+    "id": "components.black_hole.orbit",
+    "name": "倾斜投影弧",
+    "category": "黑洞与时钟",
+    "aliases": [
+      "椭圆弧",
+      "投影轨道"
+    ],
+    "tags": [
+      "黑洞",
+      "吸积盘",
+      "轨道"
+    ],
+    "description": "投影给定角度范围的圆弧，可作竖直偏移",
+    "use_cases": [
+      "吸积盘分层"
+    ],
+    "limitations": [
+      "角度用弧度，tilt 为高度系数"
+    ],
+    "related": [
+      "components.black_hole.disk_project",
+      "components.black_hole.disk"
+    ],
+    "preview": "docs/components/disk.png",
+    "example": "projects/black-hole-video/scenes/visuals.py",
+    "parameters": [
+      "x",
+      "y",
+      "r",
+      "tilt",
+      "start",
+      "end",
+      "c",
+      "w",
+      "offset"
+    ]
+  },
+  {
+    "id": "components.black_hole.disk_project",
+    "name": "盘面投影坐标",
+    "category": "黑洞与时钟",
+    "aliases": [
+      "圆周投影"
+    ],
+    "tags": [
+      "黑洞",
+      "吸积盘",
+      "几何"
+    ],
+    "description": "返回压缩纵坐标后的三维场景点",
+    "use_cases": [
+      "计算倾斜圆环坐标"
+    ],
+    "limitations": [
+      "第三维固定为零"
+    ],
+    "related": [
+      "components.black_hole.orbit"
+    ],
+    "preview": "docs/components/disk.png",
+    "example": "components/black_hole.py",
+    "parameters": [
+      "r",
+      "a",
+      "tilt"
+    ]
+  },
+  {
+    "id": "components.black_hole.gain",
+    "name": "方向增亮系数",
+    "category": "黑洞与时钟",
+    "aliases": [
+      "多普勒增亮"
+    ],
+    "tags": [
+      "黑洞",
+      "吸积盘",
+      "相对论"
+    ],
+    "description": "按方向和速比估计亮度变化",
+    "use_cases": [
+      "定性解释亮度差异"
+    ],
+    "limitations": [
+      "速比绝对值须小于 1，仅供定性演示"
+    ],
+    "related": [
+      "components.black_hole.disk"
+    ],
+    "preview": "docs/components/disk.png",
+    "example": "components/black_hole.py",
+    "parameters": [
+      "angle",
+      "beta"
+    ]
+  }
+]

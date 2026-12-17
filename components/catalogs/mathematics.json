@@ -1,0 +1,141 @@
+[
+  {
+    "id": "components.curves.bezier",
+    "name": "贝塞尔曲线采样",
+    "category": "数学与标注",
+    "aliases": [
+      "贝兹曲线",
+      "Bézier"
+    ],
+    "tags": [
+      "数学",
+      "轨迹",
+      "控制点"
+    ],
+    "description": "由控制点生成包含两端的采样点",
+    "use_cases": [
+      "控制曲率",
+      "平滑路径"
+    ],
+    "limitations": [
+      "至少两个控制点和两个采样点，结果须另行连线"
+    ],
+    "related": [
+      "components.drawing.polyline",
+      "components.curves.parametric"
+    ],
+    "preview": "docs/components/bezier.png",
+    "example": "projects/black-hole-video/scenes/paths.py",
+    "parameters": [
+      "points",
+      "n"
+    ]
+  },
+  {
+    "id": "components.curves.parametric",
+    "name": "参数曲线",
+    "category": "数学与标注",
+    "aliases": [
+      "函数曲线"
+    ],
+    "tags": [
+      "数学",
+      "轨迹",
+      "折线"
+    ],
+    "description": "等分参数区间并连接二维函数值",
+    "use_cases": [
+      "正弦曲线",
+      "曲线对照"
+    ],
+    "limitations": [
+      "fn 接收 0 到 1，分段数为正，参数不保证等弧长"
+    ],
+    "related": [
+      "components.curves.dashed_path",
+      "components.curves.bezier"
+    ],
+    "preview": "docs/components/parametric.png",
+    "example": "projects/station-reboost/scenes/art.py",
+    "parameters": [
+      "fn",
+      "c",
+      "w",
+      "n"
+    ]
+  },
+  {
+    "id": "components.curves.dashed_path",
+    "name": "虚线轨迹",
+    "category": "数学与标注",
+    "aliases": [
+      "虚线曲线"
+    ],
+    "tags": [
+      "数学",
+      "轨迹",
+      "路径",
+      "对比"
+    ],
+    "description": "按参数区间保留每段的可见部分",
+    "use_cases": [
+      "参考曲线",
+      "预测路径"
+    ],
+    "limitations": [
+      "段数为正，0 < fraction ≤ 1，不保证等弧长"
+    ],
+    "related": [
+      "components.curves.parametric",
+      "components.drawing.dash"
+    ],
+    "preview": "docs/components/dashed_path.png",
+    "example": "projects/station-reboost/scenes/art.py",
+    "parameters": [
+      "fn",
+      "n",
+      "c",
+      "w",
+      "fraction"
+    ]
+  },
+  {
+    "id": "components.fractions.strip",
+    "name": "等分纸带",
+    "category": "数学与标注",
+    "aliases": [
+      "分数条",
+      "纸条",
+      "分纸"
+    ],
+    "tags": [
+      "分数",
+      "数学",
+      "等分",
+      "涂色",
+      "一半"
+    ],
+    "description": "返回底条、分割线和左起的选中区域",
+    "use_cases": [
+      "分数大小比较",
+      "平均分"
+    ],
+    "limitations": [
+      "宽高为正，整数份数满足 1 ≤ selected ≤ parts"
+    ],
+    "related": [
+      "components.drawing.bar",
+      "components.classroom.formula"
+    ],
+    "preview": "docs/components/strip.png",
+    "example": "projects/fractions/scenes/paper.py",
+    "parameters": [
+      "x",
+      "y",
+      "parts",
+      "selected",
+      "width",
+      "height"
+    ]
+  }
+]

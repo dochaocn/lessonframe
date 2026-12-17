@@ -1,0 +1,249 @@
+[
+  {
+    "id": "components.buoyancy.water",
+    "name": "水面与水体",
+    "category": "船与浮力",
+    "aliases": [
+      "水线",
+      "水域"
+    ],
+    "tags": [
+      "浮力",
+      "轮船",
+      "水位"
+    ],
+    "description": "画水面和下方的水体",
+    "use_cases": [
+      "船只漂浮"
+    ],
+    "limitations": [
+      "y 为水面高度"
+    ],
+    "related": [
+      "components.buoyancy.ship",
+      "components.buoyancy.shell"
+    ],
+    "preview": "docs/components/ship.png",
+    "example": "projects/ship-buoyancy/scenes/visuals.py",
+    "parameters": [
+      "x",
+      "y",
+      "w",
+      "h"
+    ]
+  },
+  {
+    "id": "components.buoyancy.block",
+    "name": "实心铁块",
+    "category": "船与浮力",
+    "aliases": [
+      "金属块",
+      "方块",
+      "实心块"
+    ],
+    "tags": [
+      "浮力",
+      "重力",
+      "沉浮",
+      "铁",
+      "受力"
+    ],
+    "description": "带透视侧面的实心块",
+    "use_cases": [
+      "铁块沉底",
+      "浸入水槽"
+    ],
+    "limitations": [
+      "宽高对应正面，不含侧面"
+    ],
+    "related": [
+      "components.buoyancy.cargo",
+      "components.physics.tank"
+    ],
+    "preview": "docs/components/cargo.png",
+    "example": "projects/ship-buoyancy/scenes/visuals.py",
+    "parameters": [
+      "x",
+      "y",
+      "w",
+      "h"
+    ]
+  },
+  {
+    "id": "components.buoyancy.shell",
+    "name": "空心船壳",
+    "category": "船与浮力",
+    "aliases": [
+      "船舷",
+      "空心船体"
+    ],
+    "tags": [
+      "浮力",
+      "排水",
+      "船体",
+      "剖面"
+    ],
+    "description": "以船舷为基准画空心船体剖面",
+    "use_cases": [
+      "铁块和空心船比较"
+    ],
+    "limitations": [
+      "排水区域须共用 x、y、w、h"
+    ],
+    "related": [
+      "components.buoyancy.displacement",
+      "components.buoyancy.water"
+    ],
+    "preview": "docs/components/shell.png",
+    "example": "projects/ship-buoyancy/scenes/visuals.py",
+    "parameters": [
+      "x",
+      "y",
+      "w",
+      "h"
+    ]
+  },
+  {
+    "id": "components.buoyancy.displacement",
+    "name": "排水区域",
+    "category": "船与浮力",
+    "aliases": [
+      "排开水",
+      "排水量",
+      "浸没区"
+    ],
+    "tags": [
+      "阿基米德原理",
+      "浮力",
+      "船体",
+      "水线"
+    ],
+    "description": "用斜线标记船壳排开水的截面",
+    "use_cases": [
+      "排开水的体积",
+      "浮力来源"
+    ],
+    "limitations": [
+      "宽高为正，y − h < wl ≤ y，仅画截面"
+    ],
+    "related": [
+      "components.buoyancy.shell",
+      "components.buoyancy.water"
+    ],
+    "preview": "docs/components/shell.png",
+    "example": "projects/ship-buoyancy/scenes/visuals.py",
+    "parameters": [
+      "x",
+      "y",
+      "wl",
+      "w",
+      "h"
+    ]
+  },
+  {
+    "id": "components.physics.tank",
+    "name": "刻度水槽",
+    "category": "船与浮力",
+    "aliases": [
+      "水箱",
+      "水池"
+    ],
+    "tags": [
+      "浮力",
+      "液体",
+      "深度",
+      "测量"
+    ],
+    "description": "绘制带等距刻度的敞口水槽",
+    "use_cases": [
+      "浸没实验",
+      "水槽上移"
+    ],
+    "limitations": [
+      "原点位于初始水面中点"
+    ],
+    "related": [
+      "components.physics.force_meter",
+      "components.buoyancy.block"
+    ],
+    "preview": "docs/components/tank.png",
+    "example": "projects/buoyancy-scale/scenes/scene_01.py",
+    "parameters": [
+      "width",
+      "depth",
+      "water_color"
+    ]
+  },
+  {
+    "id": "components.physics.force_meter",
+    "name": "数字测力计",
+    "category": "船与浮力",
+    "aliases": [
+      "弹簧测力计",
+      "拉力计"
+    ],
+    "tags": [
+      "力学",
+      "浮力",
+      "读数",
+      "测量",
+      "牛顿"
+    ],
+    "description": "返回外壳和可更新的读数组",
+    "use_cases": [
+      "称重法测浮力"
+    ],
+    "limitations": [
+      "第二个子对象为读数，示数由外部给定"
+    ],
+    "related": [
+      "components.classroom.change_reading",
+      "components.physics.tank"
+    ],
+    "preview": "docs/components/force_meter.png",
+    "example": "projects/buoyancy-scale/scenes/scene_01.py",
+    "parameters": [
+      "newtons"
+    ]
+  },
+  {
+    "id": "components.physics.force_arrow",
+    "name": "受力箭头",
+    "category": "船与浮力",
+    "aliases": [
+      "力的示意图",
+      "力矢量"
+    ],
+    "tags": [
+      "力学",
+      "浮力",
+      "重力",
+      "引力",
+      "拉力",
+      "平衡",
+      "受力分析"
+    ],
+    "description": "按力值与比例尺确定长度并标记力名",
+    "use_cases": [
+      "三力平衡",
+      "引力方向"
+    ],
+    "limitations": [
+      "二维方向非零，力值和比例尺为正，同图共用比例尺"
+    ],
+    "related": [
+      "components.drawing.arrow",
+      "components.physics.force_meter"
+    ],
+    "preview": "docs/components/force_arrow.png",
+    "example": "projects/buoyancy-scale/scenes/scene_02.py",
+    "parameters": [
+      "origin",
+      "direction",
+      "newtons",
+      "scale",
+      "label",
+      "color"
+    ]
+  }
+]

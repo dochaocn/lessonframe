@@ -2,7 +2,7 @@
 
 用 Codex 和 ManimGX 制作教学动画。每集的分镜、时间轴、场景源码和成片都在 `projects/<项目名>/`。
 
-[播放正片](VIDEOS.md) · [系列选题与排期](series/hundred-thousand-whys/README.md) · [Codex 使用手册](docs/codex-manual.md) · [组件图鉴](COMPONENTS.md)
+[播放正片](VIDEOS.md) · [系列选题与排期](series/hundred-thousand-whys/README.md) · [Codex 使用手册](docs/codex-manual.md) · [组件图鉴](COMPONENTS.md) · [结构化索引](components/catalog.json) · [选材与入库](docs/components.md)
 
 ## 用 Codex 制作
 
@@ -11,6 +11,8 @@
 > 继续《十万个为什么》太空篇下一集，沿用系列规格，先做预览，确认后再出正片。
 
 > 只改 fractions 的第二幕，让纸片移动慢一点。保留总时长，先给我看纯音乐预览。
+
+设计画面前按[系列和栏目选库](docs/components.md#按系列和栏目选库)，例如 `uv run scripts/component_catalog.py --category space --find 航天员 失重`。已登记工程可改用 `--project 工程名`，跨领域用 `--domain 领域ID` 追加分库。新素材有复用价值就随首次制作入库。正式制作前自动校验组件库。
 
 ## 本地命令
 
