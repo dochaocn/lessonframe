@@ -10,7 +10,9 @@
 
 **方案一 · Codex + 项目级 Skill + 本地视频工具**
 
-2026-12-15 · **V0.3 已完成**。项目级 [science-video-creator](.agents/skills/science-video-creator/SKILL.md) 负责教学设计和编写动画源码，本地工具负责配音、测时、分幕渲染、字幕合成和成片验证。横屏分数课和竖屏浮力课已共用主题系统、动画组件和课堂练习模板。下一步为 V0.4 的检查和修复流程。
+2026-12-15 · **V0.3 已完成**。项目级 [science-video-creator](.agents/skills/science-video-creator/SKILL.md) 负责教学设计和编写动画源码，本地工具负责配音、测时、分幕渲染、字幕合成和成片验证。横屏分数课和竖屏浮力课已共用主题系统、动画组件和课堂练习模板。
+
+**[多引擎开发计划 · 分步任务与验收标准](docs/multi-engine-roadmap.md)**　下一步从 V0.4 开始，先区分正文、转场和最终播放时长。当前正式制作仍使用 ManimGX。
 
 **查看样片与复核记录**　[浅色横屏 · 分数比较 20 秒](projects/fractions/review.md) · [深色竖屏 · 称重法求浮力 26 秒](projects/buoyancy-scale/review.md)
 
@@ -44,7 +46,7 @@ uv run scripts/video_project.py check templates/video-project
 
 **下次继续开发时**，在这个目录打开 Codex，发送下面这段话即可。
 
-> 先读 README.md 和 AGENTS.md，按方案一从第一个未完成的子任务继续。先检查实际文件，再决定要补什么。完成后更新本文的进度和验证结果。
+> 按 docs/multi-engine-roadmap.md 继续 LF 开发。先读 README.md、AGENTS.md 和工程协议，核对实际文件。这次只做计划中第一个未完成的子任务，验证后记录结果和下一步。
 
 ## 1. 为什么选择方案一
 
@@ -164,8 +166,18 @@ lessonframe/
 - [x] **V0.3 · 复用画面和教学结构**。提供[标题、读数、公式与课堂练习](components/classroom.py)、[受力箭头、测力计和水槽](components/physics.py)、[镜头计时](components/lesson.py)、[深浅主题与安全区](styles/classroom.py)和[预测与解释模板](templates/predict-explain.md)。
 
   2026-12-15 验证记录：[横屏分数课](projects/fractions/review.md)与[竖屏浮力课](projects/buoyancy-scale/review.md)完成短边 720 px、30 fps 预览和短边 1080 px、60 fps 正式输出，分别为 20 秒和 26 秒。已试听、抽查实帧并完整解码。重渲染浮力课第二幕后第一幕哈希未变。17 项回归测试通过，包含方形画幅 ManimGX 检查、读数跨位、箭长比例、练习停顿、公共源码变更后过期片段拒用。
-- [ ] **V0.4 · 建立检查和修复流程**。用文字越界、读数不符和字幕错位等测试样例，验证能否定位到场景和时间点，修复后复查。
-- [ ] **V1.0 · 完成一次端到端验收**。从自然语言需求开始，交付完整教学视频，再执行一次局部修改，验证其余场景可以复用。
+
+后续按[多引擎开发计划](docs/multi-engine-roadmap.md)逐项验证。下表只记录里程碑，子任务和证据保存在计划中。
+
+| 阶段 | 验收目标 |
+| --- | --- |
+| V0.4 | 定位并修复画面、读数和字幕问题，区分正文时长与含转场的播放时长 |
+| V0.5 | 解耦 ManimGX 渲染，保留原命令和旧工程 |
+| V0.6 | 接入可选的 Remotion，验证单幕渲染及统一视觉规范 |
+| V0.7 | 按幕混合渲染，验证依赖变更、局部重渲染与合成 |
+| V0.8 | 跨引擎复用科学模型、数据和视觉资产 |
+| V0.9 | 由 Agent 完成引擎选择、预览、问题定位、修复与复查 |
+| V1.0 | 通过下方轮船课验收，另用一部混合渲染课程验证端到端制作和局部修改 |
 
 ## 6. V1.0 验收用例
 
