@@ -5,7 +5,7 @@ import unittest
 from pathlib import Path
 
 from scripts import component_catalog as catalog
-from scripts import video_build as build
+from scripts import video_build as build, video_renderer
 
 
 class ComponentTests(unittest.TestCase):
@@ -27,7 +27,7 @@ class ComponentTests(unittest.TestCase):
         ]:
             with self.subTest(project=project):
                 sources = (root / "projects" / project / "scenes").glob("*.py")
-                dependencies = build.library_sources(sources, root)
+                dependencies = video_renderer.library_sources(sources, root)
                 self.assertIn(f"components/{module}.py", dependencies)
                 self.assertIn("components/classroom.py", dependencies)
                 if project != "buoyancy-scale":

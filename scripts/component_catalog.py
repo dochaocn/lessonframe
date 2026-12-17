@@ -2,7 +2,7 @@
 # requires-python = ">=3.11"
 # dependencies = ["jsonschema==4.26.0", "ffmpeg-binaries==1.1.0"]
 # ///
-"""使用与课程封面相同的渲染工具，生成或只读校验组件图鉴。"""
+"""检索、校验或重新渲染组件图鉴。"""
 
 import argparse
 import ast
@@ -10,11 +10,6 @@ import os
 import re
 import tempfile
 from pathlib import Path
-
-if __package__:
-    from . import video_build as build
-else:
-    import video_build as build
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE = ROOT / "scripts/component_samples.py"
@@ -61,6 +56,11 @@ def validate(path):
 
 
 def render(keys):
+    if __package__:
+        from . import video_build as build
+    else:
+        import video_build as build
+
     IMAGES.mkdir(exist_ok=True)
     with tempfile.TemporaryDirectory(dir=IMAGES) as tmp:
         for key in keys:
@@ -100,12 +100,24 @@ def render(keys):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--write", action="store_true", help="重新渲染图例，默认只读检查")
-    parser.add_argument("--only", choices=names(), action="append", help="仅重绘指定图例，可重复")
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--find", metavar="关键词", help="在组件图鉴中检索名称和用法")
+    mode.add_argument("--write", action="store_true", help="重新渲染图例，默认只读检查")
+    parser.add_argument("--only", action="append", help="仅重绘指定图例，可重复")
     args = parser.parse_args()
     if args.only and not args.write:
         parser.error("--only 需配合 --write")
+    if args.find is not None:
+        word = args.find.casefold()
+        for line in (ROOT / "COMPONENTS.md").read_text(encoding="utf-8").splitlines():
+            if "](#" not in line and word in line.casefold():
+                print(line)
+        raise SystemExit(0)
     if args.write:
-        render(list(dict.fromkeys(args.only or names())))
+        keys = names()
+        for key in args.only or ():
+            if key not in keys:
+                parser.error(f"未知图例 {key}，可选值为 {', '.join(keys)}")
+        render(list(dict.fromkeys(args.only or keys)))
     check()
     print(f"图鉴检查通过 · {len(names())} 张图例")

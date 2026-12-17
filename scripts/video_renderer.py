@@ -2,11 +2,38 @@
 import ast
 import json
 import os
+from dataclasses import dataclass
 from pathlib import Path
 
 from scripts.video_tools import binary, digest, run
 
-from .base import SceneRequest
+NAME = "manimgx"
+
+
+def check_renderer(project, scene):
+    name = scene.get("renderer", project["renderer"])
+    if name != NAME:
+        raise ValueError(f"{scene['id']} 未知渲染引擎 {name!r}，请使用 {NAME}")
+
+
+@dataclass(frozen=True)
+class SceneRequest:
+    root: Path
+    folder: Path
+    scene_ids: frozenset[str]
+    scene: dict
+    track: dict
+    timeline_path: Path
+    size: tuple[int, int, float]
+    style: str
+
+    @property
+    def scene_id(self) -> str:
+        return self.scene["id"]
+
+    @property
+    def parameters(self) -> dict:
+        return self.scene.get("parameters", {})
 
 
 def doctor() -> str:

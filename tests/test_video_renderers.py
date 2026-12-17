@@ -2,9 +2,9 @@ import io
 import tempfile
 import unittest
 from pathlib import Path
-from unittest.mock import Mock, patch
+from unittest.mock import patch
 
-from scripts import renderers
+from scripts import video_renderer as renderer
 from scripts import video_build as build
 from scripts import video_project as vp
 
@@ -23,7 +23,7 @@ class RendererTests(unittest.TestCase):
                      {"scenes": [self.track]}, self.size)
         self.stamp = self.out / "scenes/meter.json"
 
-    def test_dispatch_without_python_sources_and_reuse_probes(self):
+    def test_render_and_reuse_probes(self):
         probes = [{"kind": "reading", "value": 4}]
 
         def draw(request, target):
@@ -38,22 +38,18 @@ class RendererTests(unittest.TestCase):
             target.write_bytes(b"clip")
             return probes
 
-        engine = Mock()
-        engine.dependencies.return_value = ("asset-v1",)
-        engine.render.side_effect = draw
-        self.scene["renderer"] = "test"
-        with (patch.dict(renderers.ENGINES, test=engine),
+        with (patch.object(renderer, "dependencies", return_value=("asset-v1",)) as deps,
+              patch.object(renderer, "render", side_effect=draw) as render,
               patch.object(build, "check_video", return_value={"duration_ms": 1200})):
             self.assertEqual(build.render(*self.args), {"meter": probes})
-            self.assertEqual(vp.read_json(self.stamp)["renderer"], "test")
+            self.assertEqual(vp.read_json(self.stamp)["renderer"], "manimgx")
             self.assertEqual(build.render(*self.args, compose_only=True), {"meter": probes})
-            engine.render.assert_called_once()
-            engine.doctor.assert_not_called()
-            engine.dependencies.return_value = ("asset-v2",)
+            render.assert_called_once()
+            deps.return_value = ("asset-v2",)
             with self.assertRaisesRegex(ValueError, "meter .*过期"):
                 build.render(*self.args, compose_only=True)
 
-    def test_legacy_signature_and_engine_switch(self):
+    def test_legacy_signature_and_foreign_clip(self):
         src = self.folder / "scenes/meter.py"
         src.parent.mkdir()
         src.write_text("# old scene")
@@ -62,16 +58,12 @@ class RendererTests(unittest.TestCase):
         # 独立重建旧格式，确认无 renderer 的记录只属于 ManimGX。
         legacy = [self.size, self.scene, self.track, "dark", {}, "# old scene", {}]
         build.save_json(self.stamp, {"signature": build.digest(legacy)})
-        other = Mock()
-        other.dependencies.return_value = tuple(legacy[-3:])
-        with (patch.dict(renderers.ENGINES, other=other), patch.object(build, "check_video"),
-              patch.object(renderers.manimgx, "binary", side_effect=AssertionError)):
+        with (patch.object(build, "check_video"),
+              patch.object(renderer, "binary", side_effect=AssertionError)):
             build.render(*self.args, compose_only=True)
-            self.project["renderer"] = "other"
+            build.save_json(self.stamp, {"signature": build.digest(legacy), "renderer": "other"})
             with self.assertRaisesRegex(ValueError, "meter .*过期"):
                 build.render(*self.args, compose_only=True)
-            other.dependencies.assert_called_once()
-            other.render.assert_not_called()
 
     def test_unknown_engine_identifies_scene_before_side_effects(self):
         project, board, timeline, _ = vp.validate(vp.TEMPLATE)

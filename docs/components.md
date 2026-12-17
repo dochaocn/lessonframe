@@ -2,19 +2,9 @@
 
 先打开[可视化组件目录](../COMPONENTS.md)，按图挑选现有对象、核对参数和使用实例。目录覆盖天文航天、舱内人物、黑洞、光学、浮力、分数和通用绘图。图例与源码一起维护，课程专用的讲解顺序、画面布局和推导仍留在各工程。
 
-跨课复用使用静态绝对导入。在分镜的 `assets` 中可写 `components.astronomy.earth` 等全名。原有课程的 `art.py`、`visuals.py` 和 `paper.py` 保留原入口，内部调用公共组件。首次迁移后，已改源码的工程下次合成前须重渲染受影响的幕，现有正片仍可播放。
-
-### 2026-12-16 迁移复核
-
-8 个工程改用提取后的组件，称重法浮力课沿用已有公共物理组件。分镜、时间轴、配音与正片保持原样。迁移前后在临时目录使用相同的无声时间轴和 ManimGX 0.1.1，以 640 × 360、3 fps 渲染 9 个工程的 48 幕及 3 个定制封面场景。首次对比发现远景空间站的圆角差异，修复后 51 份对照文件逐字节相同。此项检查覆盖低帧率画面，未重新制作或试听正式版本。
-
-30 张图例通过目录检查，逐图查看缩略图后调整了星点大小和公式间距。全套 31 项测试通过，包括组件几何与共享依赖检查。5 项旧测试已按既有 1.3 秒幕间转场修正预期，合成器未改动。
+运行 `uv run scripts/component_catalog.py --find 关键词` 检索图鉴。使用静态绝对导入，分镜的 `assets` 可写组件全名，如 `components.astronomy.earth`。多门课共用时再提取公共组件，修改后重新渲染受影响的幕。
 
 [制作流程](production.md) · [预测与解释模板](../templates/predict-explain.md) · [分数课](../projects/fractions/scenes/) · [浮力课](../projects/buoyancy-scale/scenes/)
-
-## 评估新增组件
-
-先查[候选与复核记录](../CANDIDATES.md)，按[五项评分](component-reuse.md)判断复用价值。运行 `uv run scripts/component_reuse.py --find 关键词` 同时查图鉴、登记和选题。新增登记、跨课申请或关联选题状态变化后运行 `uv run scripts/component_reuse.py --write`。
 
 ## 在新工程中使用
 

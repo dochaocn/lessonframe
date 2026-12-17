@@ -27,12 +27,9 @@ else:
     sys.path.insert(0, str(vp.ROOT))
     import video_quality
 
-from scripts import renderers
+from scripts import video_renderer as renderer
 from scripts.video_tools import binary, digest, run
 from styles.classroom import layout_for, theme_for
-
-# 保留组件图鉴使用的原导入路径。
-library_sources = renderers.manimgx.library_sources
 
 RATE = 48000
 MUSIC_DIR = vp.ROOT / "music"
@@ -64,7 +61,7 @@ def default_music():
 def doctor(voice):
     problems = []
     try:
-        print(renderers.doctor())
+        print(f"{renderer.NAME} · {renderer.doctor()}")
     except (ValueError, OSError) as exc:
         problems.append(str(exc))
     for name in ("ffmpeg", "ffprobe", "say"):
@@ -350,7 +347,7 @@ def render_cover(folder, base, project, mode="manimgx"):
             elif mode == "manimgx":
                 source = work / "full.png"
                 clip = work / f"{ratio}.mp4"
-                renderers.manimgx.render_cover_clip(vp.ROOT, folder, project["style"], width, height, clip)
+                renderer.render_cover_clip(vp.ROOT, folder, project["style"], width, height, clip)
                 ff("-i", clip, "-frames:v", "1", source)
             if preview:
                 width, height = width * 3 // 5, height * 3 // 5
@@ -414,18 +411,18 @@ def render(folder, out, docs, timeline, size, select=None, compose_only=False):
         sid = scene["id"]
         if select and sid != select:
             continue
-        name, engine = renderers.resolve(project, scene)
-        request = renderers.SceneRequest(
+        renderer.check_renderer(project, scene)
+        request = renderer.SceneRequest(
             root=vp.ROOT, folder=folder, scene_ids=scene_ids, scene=scene, track=track,
             timeline_path=out / "timeline.json", size=size, style=project["style"],
         )
         clip = clips / f"{sid}.mp4"
         stamp = clips / f"{sid}.json"
         # 仅比较本幕的局部数据。全片时间偏移由后期合成处理。
-        signature = digest([size, scene, track, request.style, *engine.dependencies(request)])
+        signature = digest([size, scene, track, request.style, *renderer.dependencies(request)])
         if compose_only:
             info = vp.read_json(stamp) if stamp.exists() else {}
-            if (not clip.is_file() or info.get("renderer", renderers.LEGACY_RENDERER) != name
+            if (not clip.is_file() or info.get("renderer", renderer.NAME) != renderer.NAME
                     or info.get("signature") != signature):
                 stale.append(f"{sid} 片段缺失或已过期，请先 render --scene {sid}")
                 continue
@@ -435,14 +432,14 @@ def render(folder, out, docs, timeline, size, select=None, compose_only=False):
             continue
         with tempfile.TemporaryDirectory(dir=clips) as tmp:
             target = Path(tmp) / clip.name
-            observations = engine.render(request, target)
+            observations = renderer.render(request, target)
             info = check_video(target, size, duration(track))
             if observations:
                 probes[sid] = info["probes"] = observations
             for image in Path(tmp).glob("*.png"):
                 image.replace(clips / image.name)
             target.replace(clip)
-            save_json(stamp, dict(info, renderer=name, signature=signature))
+            save_json(stamp, dict(info, renderer=renderer.NAME, signature=signature))
             print(f"{sid} · {info['duration_ms']} ms · {clip}")
     if stale:
         raise ValueError("\n".join(stale))
@@ -571,7 +568,7 @@ def execute(args):
         # 在制作封面、配音或载入旧计划之前，定位不支持的幕级配置。
         for scene in docs[1]["scenes"]:
             if args.command != "render" or not args.scene or args.scene == scene["id"]:
-                renderers.resolve(project, scene)
+                renderer.check_renderer(project, scene)
     size = dimensions(project, args.preview)
     out = base if args.narration else base / "silent"
     music = default_music() if args.music and args.command in ("build", "compose") else None

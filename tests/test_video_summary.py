@@ -8,7 +8,7 @@ from contextlib import redirect_stdout
 from pathlib import Path
 from unittest.mock import patch
 
-from scripts import component_reuse, video_quality
+from scripts import video_quality
 from scripts import video_build as build
 from scripts import video_project as vp
 
@@ -75,12 +75,6 @@ class SummaryTests(unittest.TestCase):
             self.run_cli(vp, "check", str(self.folder), "--id", "scene_02")
         self.assertEqual(failed.exception.code, 1)
 
-    def test_catalog_only_skips_project_scan(self):
-        with patch.object(component_reuse, "evaluate", side_effect=AssertionError):
-            text = self.run_cli(component_reuse, "--find", "浮力", "--catalog-only")
-        self.assertIn("force_arrow", text)
-        self.assertNotIn("](#", text)
-
     def test_voice_summary_cache_provided_and_overrun(self):
         def record(path, ms):
             with wave.open(str(path), "wb") as wav:
@@ -142,7 +136,7 @@ class SummaryTests(unittest.TestCase):
 
     def test_saved_quality_reports_match_summaries(self):
         for name in ("text_bounds", "reading", "caption_sync", "fixed"):
-            path = vp.ROOT / "docs/quality" / name / "quality.json"
+            path = vp.ROOT / "tests/fixtures/quality" / name / "quality.json"
             report = vp.read_json(path)
             result = video_quality.summary(report, path)
             with self.subTest(name=name):

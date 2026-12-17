@@ -182,5 +182,5 @@ class QualityTests(unittest.TestCase):
 
 if __name__ == "__main__":
     with tempfile.TemporaryDirectory() as tmp:
-        for name, result in render_cases(Path(tmp), vp.ROOT / "docs/quality"):
+        for name, result in render_cases(Path(tmp), vp.ROOT / "tests/fixtures/quality"):
             print(name, result["errors"])

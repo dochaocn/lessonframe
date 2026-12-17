@@ -8,7 +8,7 @@ from unittest.mock import Mock, call, patch
 from components.lesson import Shot, hold_question, shots
 from scripts import video_build as build
 from scripts import video_project as vp
-from scripts.renderers import manimgx
+from scripts import video_renderer as manimgx
 from styles.classroom import DARK, LIGHT, layout_for, theme_for
 
 

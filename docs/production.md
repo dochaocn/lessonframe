@@ -1,6 +1,6 @@
 # 本地配音、渲染与合成
 
-[返回进度](../README.md) · [可视化组件目录](../COMPONENTS.md) · [公共组件与主题](components.md) · [工程协议](video-project.md) · [两幕样片工程](../projects/fractions/) · [制作脚本](../scripts/video_build.py)
+[项目首页](../README.md) · [可视化组件目录](../COMPONENTS.md) · [公共组件与主题](components.md) · [工程协议](video-project.md) · [两幕样片工程](../projects/fractions/) · [制作脚本](../scripts/video_build.py)
 
 ## 打开视频目录
 
@@ -42,13 +42,11 @@ uv run scripts/video_build.py verify projects/fractions
 - 默认使用 macOS `say` 的 Tingting。使用 `say -v '?'` 查看语音，给 `voice` 或 `build` 加 `--voice Tingting` 和可选的 `--rate 180` 设置语速。命令行语速优先于各幕 `parameters.say_rate`（正整数），均未指定时跟随系统。中文以外的课程按语言选择合适语音。若旁白已有工程内的 `audio_path`，优先读取该录音，不合成替代品。
 - `doctor` 检查完整的本地合成环境。默认用脚本依赖所带 FFmpeg 和 FFprobe。也可分别通过环境变量 `FFMPEG`、`FFPROBE` 指向本机可执行文件，需支持 libx264、AAC、subtitles 滤镜及中文字体。
 
-## 分幕渲染接口
+## 分幕渲染
 
-正文按幕读取 `storyboard.json` 的 `scenes[].renderer`，省略时使用 `project.json` 的 `renderer`。当前[注册表](../scripts/renderers/__init__.py)只提供 `manimgx`，无需 Node.js。`build`、`render`、`compose` 遇到未注册的名称会报告幕 ID 和引擎名。`render --scene` 只选择指定幕。独立封面仍由 `--cover-source` 控制。
+[ManimGX 渲染脚本](../scripts/video_renderer.py)读取 `scenes/<幕 ID>.py`，跟踪场景和公共组件的源码依赖。每幕输出无声 MP4 和检查点，合成时统一加入声音、字幕与转场。
 
-- [主控](../scripts/video_build.py)按[接口](../scripts/renderers/base.py)传入工程路径、幕 ID 集合、本幕分镜和参数、制作时间轨及时间轴路径、宽高、帧率、主题和临时输出路径。适配器交付无声 MP4 和检查点。主控校验片段后替换文件，统一处理配音、音乐、转场、字幕与成片验证。
-- [ManimGX 适配器](../scripts/renderers/manimgx.py)负责本机检查、查找 `scenes/<幕 ID>.py`、收集签名所需的依赖和调用渲染命令。场景仍使用 `VIDEO_SCENE`、`VIDEO_PARAMETERS`、`VIDEO_TIMELINE`、`VIDEO_STYLE` 和 `VIDEO_CHECKS`。增加引擎时实现 `doctor`、`dependencies` 和 `render`，在注册表中显式登记，避免导入时启动外部工具。
-- `scenes/<幕 ID>.json` 位于制作输出目录，记录引擎和片段签名。没有 `renderer` 的旧记录按 ManimGX 处理，签名仍须匹配。`compose` 检查引擎、源码依赖、签名和媒体，无需启动渲染器。切换引擎或片段过期后应先重渲染相应幕。
+制作目录的 `scenes/<幕 ID>.json` 记录片段签名。`compose` 检查源码依赖、签名和媒体，片段过期时先用 `render --scene` 重新制作相应幕。
 
 ## 制作独立封面
 
@@ -91,7 +89,7 @@ uv run scripts/video_build.py cover projects/<项目名> --cover-source ai
 
 ## 组合旁白和背景音乐
 
-把一首音频放进工作空间根目录的 [music/](../music/)，文件名不限。所有课程打开 `--music` 时都用这首曲子。支持 MP3、WAV、M4A、AAC、FLAC、OGG、Opus 和 AIFF。只读取目录第一层的非隐藏文件。文件缺失或有多首时会提示处理，关闭音乐时无需提供文件。曲目保留在本机，不进入 Git。
+把一首音频放进工作空间根目录的 [music/](../music/)，文件名不限。所有课程打开 `--music` 时都用这首曲子。支持 MP3、WAV、M4A、AAC、FLAC、OGG、Opus 和 AIFF。只读取目录第一层的非隐藏文件。文件缺失或有多首时会提示处理，关闭音乐时无需提供文件。
 
 旁白默认开启，按分镜实际内容制作，背景音乐默认关闭。四种组合均保留已有字幕。以下命令以含旁白的分数课为例。
 
@@ -142,7 +140,7 @@ uv run --with piper-tts==1.9.1 scripts/video_build.py voice projects/black-hole-
 
 1. 使用 [Skill](../.agents/skills/science-video-creator/SKILL.md) 创建并校验工程。先运行 `uv run scripts/video_build.py voice projects/<项目名>`。查看每句话的预算和实测用时，定位超时句。
 2. 按 `output/timeline.json` 编写场景。每幕一个 `scenes/<幕 ID>.py`，每个文件中定义一个可渲染的 ManimGX 场景。示例见 [分纸](../projects/fractions/scenes/scene_01.py)、[叠放](../projects/fractions/scenes/scene_02.py)、[共用画面](../projects/fractions/scenes/paper.py)和[镜头计时](../components/lesson.py)。
-3. 公共组件和练习模板见[使用说明](components.md)。通过环境变量 `VIDEO_TIMELINE` 取得本轮制作时间轴路径，`VIDEO_SCENE` 取得幕 ID。按 `scene_id` 选取本幕，再按 `shot_id`、`action_id` 关联动作。每个镜头都从零计算毫秒。动画结束后补足剩余停留时间。两幕接缝使用一致构图。
+3. ManimGX 公共组件和练习模板见[使用说明](components.md)。通过环境变量 `VIDEO_TIMELINE` 取得本轮制作时间轴路径，`VIDEO_SCENE` 取得幕 ID。按 `scene_id` 选取本幕，再按 `shot_id`、`action_id` 关联动作。每个镜头都从零计算毫秒。动画结束后补足剩余停留时间。两幕接缝使用一致构图。
 4. 场景文件只绘制画面与教学标注，保留字幕区。合成阶段只取各幕视频流，统一使用全片的配音和字幕。需要修改正式录像的素材、配音或字幕时，请改工程源文件后重新制作。
 5. 先运行 `build --preview`，检查画面中间帧、音画节奏和镜头接缝，再执行正式 `build`。把实际核查结果记入 `review.md`。用下方的质量检查命令核对关键时刻，记录仍需人工判断的项目。
 
@@ -217,4 +215,4 @@ check_caption(shot, 400, "示数是 4 牛。")
 - `reading` 按 DecimalNumber 的显示小数位比较实际值与本幕 `parameters.force_n`。预期值应来自独立核算。
 - `caption_sync` 检查指定时刻的时间轴字幕，传 `None` 检查留白。`srt` 另查交付文件的条目、文本与起止时间。
 
-选择对象已完成排版或更新的时刻调用，确保该状态在给定时间可见。工具在渲染时记录对象，合成时把检查点和工程、时间轴、影片摘要保存在该版本的 `verify.json`。加入检查点后需要重渲染对应幕。工具不做 OCR，无法凭旧 MP4 推断对象值。即使没有自动异常，仍须检查实际字形、运动遮挡、水印、知识依据、烧录字幕及听感。见[三个错误与修复前后对照](quality/README.md)。
+选择对象已完成排版或更新的时刻调用，确保该状态在给定时间可见。工具在渲染时记录对象，合成时把检查点和工程、时间轴、影片摘要保存在该版本的 `verify.json`。加入检查点后需要重渲染对应幕。工具不做 OCR，无法凭旧 MP4 推断对象值。即使没有自动异常，仍须检查实际字形、运动遮挡、水印、知识依据、烧录字幕及听感。

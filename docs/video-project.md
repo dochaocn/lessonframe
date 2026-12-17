@@ -1,6 +1,6 @@
 # 教学视频工程协议 0.1.0
 
-[返回方案与进度](../README.md) · [工程模板](../templates/video-project/) · [分镜稿示例](../templates/video-project/storyboard.md) · [解说词示例](../templates/video-project/narration.md)
+[项目首页](../README.md) · [工程模板](../templates/video-project/) · [分镜稿示例](../templates/video-project/storyboard.md) · [解说词示例](../templates/video-project/narration.md)
 
 一部课程对应一个目录。三个 JSON 文件分别回答“做什么课”“每个镜头讲什么”“各项内容何时出现”。它们以 UTF-8 保存，使用 JSON Schema Draft 2020-12。模板已配置相对路径，支持编辑器提示。工具按文件名加载本地 Schema，无需联网获取协议。
 
@@ -33,7 +33,7 @@ uv run scripts/video_project.py check projects/fractions --id scene_01/think
 uv run scripts/video_project.py check projects/fractions --id scene_02/compare/explain
 ```
 
-`--summary` 输出单个 JSON，包含全片幕、镜头、动作、旁白和字幕数量，时长、预算口径、时间基准及组件提示。`--id` 自动启用摘要，先校验整片，再附加指定幕或镜头的分镜与时间轴，或单个动作、旁白事件及其关联字幕。三级 ID 重名时用 `scene_02/compare/action/overlay` 或 `scene_02/compare/narration/explain` 区分。找不到或无法唯一定位时返回非零退出码。
+`--summary` 输出单个 JSON，包含全片幕、镜头、动作、旁白和字幕数量，时长、预算口径、时间基准。`--id` 自动启用摘要，先校验整片，再附加指定幕或镜头的分镜与时间轴，或单个动作、旁白事件及其关联字幕。三级 ID 重名时用 `scene_02/compare/action/overlay` 或 `scene_02/compare/narration/explain` 区分。找不到或无法唯一定位时返回非零退出码。
 
 镜头和事件的 `playback_ms` 是按源时间轴和当前转场计算的全片起点。`start_ms` 仍相对于镜头起点。配音后按对应制作目录的时间轴编排动作，已交付版本按[质量报告](production.md#质量检查与证据帧)定位。仅筛选输出，原稿和生成稿都不会被修改。
 
@@ -48,16 +48,16 @@ uv run scripts/video_project.py check projects/fractions --id scene_02/compare/e
 | `storyboard.md`、`narration.md` | 自动导出 | 两份稿件均列出正文与播放时间范围，按幕和镜头排列 |
 | `scenes/`、`assets/`、`audio/` | 制作阶段维护 | 各幕独立源码、本课素材、分段语音。建议按场景 ID 分组 |
 | `previews/`、`output/` | 制作阶段生成 | 预览、关键帧、分段视频、最终 MP4 与 SRT。默认不入 Git |
-| [review.md](../templates/video-project/review.md) | 编辑 | 问题位置、复核结果、版本及交付记录 |
+| [review.md](../templates/video-project/review.md) | 编辑 | 当前版本的复核结论与待确认项 |
 
 校验器读取三份 JSON，并在实测模式检查旁白音频路径和文件是否存在。文稿质量、知识正确性、媒体解码和真实音视频同步需要另行检查。
 
 ## 3. 项目配置
 
-[project.schema.json](../schemas/project.schema.json) 定义字段类型。三个 JSON 都要求 `version` 为 `0.1.0`、`project_id` 完全一致。`version` 表示协议版本，课程修改记录写在 `review.md`。
+[project.schema.json](../schemas/project.schema.json) 定义字段类型。三个 JSON 都要求 `version` 为 `0.1.0`、`project_id` 完全一致。`version` 表示协议版本。
 
 - `title`、`subject`、`audience`、`language` 描述课程。语言建议用 `zh-CN` 等语言标签。`objectives` 至少包含一个能检验的学习目标。
-- `renderer`、`style` 分别指定默认渲染器和主题。渲染器名称为开放字符串，制作时优先使用幕级覆盖，再按[注册表](../scripts/renderers/__init__.py)选择适配器。当前支持 `manimgx`，旧工程无需迁移。见[分幕渲染接口](production.md#分幕渲染接口)。
+- `renderer` 设为 `manimgx`，每幕使用 `scenes/<幕 ID>.py`。如分镜显式指定渲染器，也应使用 `manimgx`。`style` 指定[课堂主题](components.md)。
 - `video.width`、`height` 为正整数像素，`fps` 为正数。横屏、竖屏和方形画幅均可。`target_duration_ms` 为目标时长，`tolerance_ms` 为允许的绝对偏差，可设为 0。
 - `video.duration_basis` 决定目标和容差的口径。新模板使用 `playback`，含幕间转场。省略字段的 0.1.0 工程与显式 `content` 均按正文校验，无须迁移。若要把旧片改成固定播放时长，保留原件，在副本中显式设置 `playback`，按目标重新分配正文预算并复测配音。
 

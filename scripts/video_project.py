@@ -11,9 +11,8 @@ from pathlib import Path
 from jsonschema import Draft202012Validator
 
 if __package__:
-    from . import component_reuse, video_timing
+    from . import video_timing
 else:
-    import component_reuse
     import video_timing
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -253,12 +252,8 @@ def main():
     try:
         folder = init_project(args.project_id) if args.command == "init" else args.folder
         project, board, timeline, total = validate(folder)
-        notices = list(component_reuse.notices(ROOT, folder.name, board))
         if args.command == "check" and (args.summary or args.id is not None):
-            result = project_summary(project, board, timeline, args.id)
-            return print_summary(dict(result, notices=notices))
-        for note in notices:
-            print(f"组件提示 · {note} · 见 CANDIDATES.md")
+            return print_summary(project_summary(project, board, timeline, args.id))
         if args.command != "check":
             export(folder, project, board, timeline, total)
         summary = video_timing.duration_summary(video_timing.durations(timeline))
