@@ -52,9 +52,11 @@ uv run scripts/video_project.py export projects/<项目名>
 
 ## 独立封面
 
-默认随成片交付一张独立 PNG，不给视频增加片头。新课优先在工程根目录编写 `cover.py`，从目录选取有辨识度的主体并沿用本课主题。封面文字只显示课程标题，按语义断行，省略“数学”“物理”等学科标签，避免提前透露练习答案。没有专用源码时使用通用封面。参见[制作独立封面](../../../docs/production.md#制作独立封面)。
+按[独立封面出图标准](references/visual-design.md#6-独立封面出图标准)和[本地制作说明](../../../docs/production.md#制作独立封面)执行。每集只交付 3:4 和 4:3 两张 PNG，标题和文件名使用完整片名，保留标点。
 
-`build` 自动生成封面。只补图或改图时用 `uv run scripts/video_build.py cover projects/<项目名>`，预览加 `--preview`，无需声音参数。检查 `previews/cover.png` 和 `output/cover.png` 的原图及缩略图，交付时链接正式封面。用户要求跳过时给 `build` 加 `--no-cover`。
+1. 新制或重做默认编写工程 `cover.py`，用 Python + ManimGX 分别绘制两种画幅的主体和标题。缺少定制源码时脚本可用通用场景。只做封面用 `uv run scripts/video_build.py cover projects/<项目名>`。先加 `--preview` 检查，正式制作去掉该参数。
+2. 只有用户表示不满意或明确要求大模型直接出图时，才用生图工具分别制作无字底图，按制作说明保存到 `assets/cover/`，准备片名断行文件。预览和正式命令都加 `--cover-source ai`。脚本只排字和导出，不调用生图模型。不能因存在旧插画或渲染失败自行切换。
+3. `build` 默认保留已有双版定稿，新工程默认用 ManimGX。需要随正片重画时明确加 `--cover-source manimgx`，要求跳过封面时加 `--no-cover`。只要求预览时止于 `previews/`。检查两版原图和缩略图，记录制作方式与检查结果，分别链接 `output/3x4/<片名>.png` 和 `output/4x3/<片名>.png`。
 
 ## 渲染与交付
 

@@ -10,6 +10,7 @@
 ## 新建与修改课程
 
 - 所有课程视频每一幕都要在左上角常驻显示 `LF实验室 / DOCHAO`。统一调用 [components.classroom.watermark()](components/classroom.py)，不另加课程专属栏目名。横屏、竖屏、方形及所有声音版本均适用。
+- 独立封面按[出图标准](.agents/skills/science-video-creator/references/visual-design.md#6-独立封面出图标准)和[制作说明](docs/production.md#制作独立封面)执行。默认用 Python + ManimGX 直接绘制。仅当用户表示封面不满意或明确要求大模型直接出图时才改用大模型插画。每集只交付 3:4 和 4:3 两张 PNG，画面文字和文件名均用完整片名。视频水印不加到封面。
 - 编写课程大纲、旁白或练习前，应用[教学设计规范](.agents/skills/science-video-creator/references/teaching-design.md)，把学习目标、支撑镜头、学生任务和判断依据对应起来。
 - 设计分镜、修改画幅或审片时，应用[动画视觉规范](.agents/skills/science-video-creator/references/visual-design.md)。按实际画幅选择布局，并检查动作路径、字幕和关键证据。记录分镜审阅与实帧检查的不同结果。
 

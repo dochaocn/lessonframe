@@ -16,7 +16,7 @@
 
 **制作与复用**　[可视化组件目录](COMPONENTS.md) · [候选与复核](CANDIDATES.md) · [评分规则](docs/component-reuse.md) · [公共组件与主题](docs/components.md) · [预测与解释模板](templates/predict-explain.md) · [本地制作与局部重渲染](docs/production.md)
 
-**[独立封面](docs/production.md#制作独立封面)**　完整制作默认另存 `output/cover.png`，不改变视频时长。只生成[卫星课封面](projects/satellite-orbit/review.md#独立封面)可运行 `uv run scripts/video_build.py cover projects/satellite-orbit`。
+**[独立封面](docs/production.md#制作独立封面)**　默认用 Python + ManimGX 直接绘制。仅在用户不满意或明确要求时改用大模型生图。两种方式按[出图标准](.agents/skills/science-video-creator/references/visual-design.md#6-独立封面出图标准)交付 `output/3x4/<片名>.png` 和 `output/4x3/<片名>.png`。运行 `uv run scripts/video_build.py cover projects/satellite-orbit --preview` 可预览卫星课的双版代码绘图。
 
 **[旁白和背景音乐](docs/production.md#组合旁白和背景音乐)**　把一首音频放入 [music/](music/)。制作时加 `--music` 给旁白配乐，加 `--no-narration --music` 只保留音乐和字幕。默认按原分镜配音、不加音乐，`--silent` 输出无声版。
 

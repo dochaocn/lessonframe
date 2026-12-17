@@ -2,7 +2,7 @@
 
 《十万个为什么》太空篇 · 第一季 EP04 · space-004
 
-[播放正片](output/music-only/orbital-weightlessness.mp4) · [封面](output/cover.png) · [字幕](output/music-only/subtitles.srt) · [分镜](storyboard.md) · [核查](knowledge.md) · [复核](review.md)
+[播放正片](output/music-only/orbital-weightlessness.mp4) · [3:4 竖版](output/3x4/为什么空间站里的宇航员会失重？.png) · [4:3 横版](output/4x3/为什么空间站里的宇航员会失重？.png) · [字幕](output/music-only/subtitles.srt) · [分镜](storyboard.md) · [核查](knowledge.md) · [复核](review.md)
 
 委托要求按排期只做下一集，沿用默认规格，先审预览再交付正片。面向初中生和普通观众，假定看过地上松手落球，知道地球会吸引物体。容易把漂浮理解成地球引力消失。
 

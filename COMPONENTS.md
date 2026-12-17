@@ -113,7 +113,7 @@ self.add(watermark(), earth(0, 0, 1.35), circle_arc(0, 0, 2, 1.57), satellite(0,
 | ![标题与公式](docs/components/classroom.png) | ![题面](docs/components/question.png) | ![封面元素](docs/components/cover.png) |
 | `formula("F = G - T")` | `text("哪一块更大？")` | `heading("轨道", 4, 1.6)` |
 
-用 `title` 检查标题边界，`watermark()` 固定左上角。主题由 `theme_for` 选择，`layout_for` 提供横、竖、方形安全区。`CourseCover` 支持自定义封面，`wrap_title`、`heading`、`frames` 负责断行、缩放和图标。
+用 `title` 检查标题边界，`watermark()` 固定左上角。主题由 `theme_for` 选择，`layout_for` 提供横、竖、方形安全区。`CourseCover` 支持自定义双画幅封面，用 `self.add_title(project["title"], w, h)` 自动按画幅排片名。`wrap_title`、`heading`、`frames` 负责断行、缩放和图标。
 
 计时和停顿参见[可运行的分纸练习](projects/fractions/scenes/scene_01.py)。用 `Shot(self, shots()[镜头ID])` 创建计时器，按动作 ID 调用 `play`，最后 `finish()`。提问可用 `ask_and_hold`，已有题面时直接用 `hold_question`。静态图例只示意构图，停顿时长和运动路径需看预览视频。
 

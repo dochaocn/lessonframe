@@ -113,48 +113,138 @@ class SpeechTests(unittest.TestCase):
 
 
 class CoverTests(unittest.TestCase):
-    @unittest.skipUnless(shutil.which("manimgx"), "未安装 ManimGX")
-    def test_cover_only_needs_project_and_preserves_movie(self):
+    def test_build_cover_source_selection(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            folder = Path(tmp)
+            for name in vp.FILES:
+                shutil.copy(vp.TEMPLATE / f"{name}.json", folder)
+            title = vp.read_json(folder / "project.json")["title"]
+            (folder / "assets/cover").mkdir(parents=True)
+
+            def selected(*flags):
+                argv = ["video_build.py", "build", tmp, "--silent", *flags]
+                with patch("sys.argv", argv), patch.object(build, "render_cover") as cover, \
+                        patch.object(build, "prepare", side_effect=StopIteration):
+                    with self.assertRaises(StopIteration):
+                        build.main()
+                    return cover.call_args.args[-1] if cover.called else None
+
+            self.assertEqual(selected(), "manimgx")
+            for ratio in build.COVER_SIZES:
+                dest = folder / "output" / ratio
+                dest.mkdir(parents=True)
+                (dest / (title + ".png")).touch()
+            self.assertEqual(selected("--preview"), "reuse")
+            self.assertEqual(selected(), "reuse")
+            self.assertEqual(selected("--cover-source", "manimgx"), "manimgx")
+            self.assertEqual(selected("--cover-source", "ai"), "ai")
+            self.assertIsNone(selected("--no-cover"))
+
+    def test_landscape_can_wrap_beside_subject(self):
+        lines = ["为什么", "黑洞的照片", "长这样？"]
+        title = "".join(lines)
+        ass = build.cover_text(title, lines, 1600, 1200)
+        self.assertEqual([s.split("}")[-1] for s in ass.splitlines() if s.startswith("Dialogue:")], lines)
+        colors = [s.split(",")[3] for s in ass.splitlines() if s.startswith("Style:")]
+        self.assertEqual(colors, ["&H00F0FAFF", "&H00F0FAFF", "&H004CBCFF"])
+        with self.assertRaisesRegex(ValueError, "两行"):
+            build.cover_text(title, lines, 1200, 1600)
+
+    def test_cover_pair_and_reuse_do_not_change_movie(self):
         with tempfile.TemporaryDirectory() as tmp:
             folder = Path(tmp)
             project = vp.read_json(vp.TEMPLATE / "project.json")
             project["video"].update(width=1080, height=1920)
             build.save_json(folder / "project.json", project)
+            art = folder / "assets/cover"
+            art.mkdir(parents=True)
+            name = project["title"] + ".png"
+            title = art / "title.txt"
+            title.write_text(project["title"].replace("，", "，\n"), encoding="utf-8")
+            for ratio, dims in [("3x4", "300x400"), ("4x3", "400x300")]:
+                build.ff("-f", "lavfi", "-i", f"color=s={dims}", "-frames:v", "1", art / f"{ratio}.png")
             out = folder / "output"
             out.mkdir()
             movie = out / "video-project.mp4"
             movie.write_bytes(b"original")
-            argv = ["video_build.py", "cover", tmp]
+            argv = ["video_build.py", "cover", tmp, "--cover-source", "ai"]
             with patch("sys.argv", [*argv, "--preview"]):
                 build.main()
-            preview = folder / "previews/cover.png"
             self.assertEqual(list(out.iterdir()), [movie])
-            self.assertEqual(build.streams(preview)[0]["width"], 720)
-
-            # 学科是课程元数据，改变它不应影响封面。
-            before = preview.read_bytes()
-            project["subject"] = "物理 · 运动与万有引力"
-            build.save_json(folder / "project.json", project)
-            with patch("sys.argv", [*argv, "--preview"]):
-                build.main()
-            self.assertEqual(preview.read_bytes(), before)
-
-            # 工程根目录的专用封面优先，失败后保留已有封面。
-            source = folder / "cover.py"
-            source.write_text("import manimgx as m\nclass Cover(m.Scene):\n"
-                              "    def construct(self): self.add(m.Circle())\n")
             with patch("sys.argv", argv):
                 build.main()
-            cover = out / "cover.png"
-            info = build.streams(cover)[0]
-            self.assertEqual((info["codec_name"], info["width"], info["height"]), ("png", 1080, 1920))
-            original = cover.read_bytes()
-            source.write_text("raise ValueError('broken cover')")
-            with patch("sys.argv", argv), patch("sys.stderr"), self.assertRaises(SystemExit):
-                build.main()
-            self.assertEqual(cover.read_bytes(), original)
+            for base, dims in [(out, (1200, 1600)), (folder / "previews", (720, 960))]:
+                for ratio, size in (("3x4", dims), ("4x3", dims[::-1])):
+                    build.check_cover(base / ratio / name, size)
+                self.assertFalse((base / "cover.png").exists())
+            originals = {f: f.read_bytes() for f in out.glob("*/*.png")}
+            self.assertEqual(len(originals), 2)
+            wide_title = art / "title-4x3.txt"
+            wide_title.write_text("半张纸和\n四分之一张纸，\n哪块大？", encoding="utf-8")
+            build.render_cover(folder, out, project, "ai")
+            self.assertEqual((out / "3x4" / name).read_bytes(), originals[out / "3x4" / name])
+            self.assertNotEqual((out / "4x3" / name).read_bytes(), originals[out / "4x3" / name])
+            originals = {f: f.read_bytes() for f in originals}
+            wide_title.write_text("半张纸和\n四分之一张纸\n哪块大？", encoding="utf-8")
+            with self.assertRaisesRegex(ValueError, "片名"):
+                build.render_cover(folder, out, project, "ai")
+            wide_title.unlink()
+            (art / "4x3.png").write_bytes((art / "3x4.png").read_bytes())
+            with self.assertRaisesRegex(ValueError, "画幅"):
+                build.render_cover(folder, out, project, "ai")
+            title.write_text("半张纸\n哪块大？", encoding="utf-8")
+            with self.assertRaisesRegex(ValueError, "片名"):
+                build.render_cover(folder, out, project, "ai")
+            art.rename(folder / "old-art")
+            build.render_cover(folder, out, project, "reuse")
+            self.assertEqual({f: f.read_bytes() for f in originals}, originals)
             self.assertEqual(movie.read_bytes(), b"original")
-            self.assertEqual(set(out.iterdir()), {cover, movie})
+            (out / "4x3" / name).unlink()
+            with self.assertRaisesRegex(ValueError, "缺少"):
+                build.render_cover(folder, out, project, "reuse")
+            self.assertEqual((out / "3x4" / name).read_bytes(), originals[out / "3x4" / name])
+
+    @unittest.skipUnless(shutil.which("manimgx"), "未安装 ManimGX")
+    def test_manimgx_default_with_or_without_ai_assets(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            folder = Path(tmp)
+            project = vp.read_json(vp.TEMPLATE / "project.json")
+            build.save_json(folder / "project.json", project)
+            argv = ["video_build.py", "cover", tmp]
+            name = project["title"] + ".png"
+            with patch("sys.argv", [*argv, "--preview"]):
+                build.main()
+            self.assertFalse((folder / "output").exists())
+            for ratio, (w, h) in build.COVER_SIZES.items():
+                build.check_cover(folder / "previews" / ratio / name, (w * 3 // 5, h * 3 // 5))
+
+            # 即使有遗留的插画目录，默认也要从工程源码生成正式双版。
+            (folder / "assets/cover").mkdir(parents=True)
+            scene = folder / "cover.py"
+            scene.write_text("from components.cover import CourseCover\n"
+                             "class Cover(CourseCover):\n"
+                             "    def draw_cover(self, project, w, h):\n"
+                             "        self.add_title(project['title'], w, h, split_after='，')\n")
+            with patch("sys.argv", argv):
+                build.main()
+            out = folder / "output"
+            for ratio, size in build.COVER_SIZES.items():
+                build.check_cover(out / ratio / name, size)
+            images = {p: p.read_bytes() for p in out.rglob("*.png")}
+            self.assertEqual(len(images), 2)
+            self.assertFalse((out / "cover.png").exists())
+            with self.assertRaisesRegex(ValueError, "缺少插画"):
+                build.render_cover(folder, out, project, "ai")
+
+            # 单独重做要执行源码，第二幅失败时不得覆盖第一幅或自动切到插画。
+            scene.write_text("from components.cover import CourseCover\n"
+                             "class Cover(CourseCover):\n"
+                             "    def draw_cover(self, project, w, h):\n"
+                             "        if w > h: raise ValueError('broken cover')\n"
+                             "        super().draw_cover(project, w, h)\n")
+            with self.assertRaises(ValueError):
+                build.render_cover(folder, out, project)
+            self.assertEqual({p: p.read_bytes() for p in images}, images)
 
 
 class EncodingTests(unittest.TestCase):
@@ -303,7 +393,7 @@ class EncodingTests(unittest.TestCase):
                             patch.object(build, "render_cover") as cover, \
                             patch.object(build, "speech_file") as speech:
                         build.main()
-                        cover.assert_called_once_with(folder.resolve(), parent.resolve(), project, expected)
+                        cover.assert_called_once_with(folder.resolve(), parent.resolve(), project, "manimgx")
                         speech.assert_not_called()
                     out = parent / "silent"
                     report = vp.read_json(out / "verify.json")

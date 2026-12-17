@@ -18,8 +18,9 @@
 
 ## 画面与声音
 
-- 每幕用 `components.classroom.watermark()` 常驻左上角 `LF实验室 / DOCHAO`。栏目名、季号和 EP 编号放入目录和发布信息。独立封面只放片名和主体图形，不增加片头。
-- 字体、字号和安全区沿用[公共主题](../../docs/components.md)及[视觉规范](../../.agents/skills/science-video-creator/references/visual-design.md)。[栏目色](categories.json)用于封面图形与局部点缀。太空篇以深色背景配浅紫，青色跟踪运动，金色提醒关键变化。配合文字、箭头或线型，保持静音和灰度下可读。
+- 每幕用 `components.classroom.watermark()` 常驻左上角 `LF实验室 / DOCHAO`。栏目名、季号和 EP 编号放入目录和发布信息。独立封面不增加片头。
+- 默认用 Python + ManimGX 绘制封面，只有用户不满意或明确要求大模型出图时才改用大模型插画。按[独立封面出图标准](../../.agents/skills/science-video-creator/references/visual-design.md#6-独立封面出图标准)制作，每集只做 3:4 和 4:3 两张，分别构图，暖白引题、金黄突出问题，文字仅保留完整片名。
+- 字体、字号和安全区沿用[公共主题](../../docs/components.md)及[视觉规范](../../.agents/skills/science-video-creator/references/visual-design.md)。[栏目色](categories.json)用于片内图形与局部点缀。太空篇以深色背景配浅紫，青色跟踪运动，金色提醒关键变化。配合文字、箭头或线型，保持静音和灰度下可读。
 - 示意图标明非等比、压缩时间或局部放大。视角切换前后保留同一物体作参照。字幕一次只讲一个变化，避免关键运动与长句同时出现。
 - 按[教学设计规范](../../.agents/skills/science-video-creator/references/teaching-design.md)在单集 brief.md 对齐目标、证据镜头、任务和判断依据。知识依据写入 knowledge.md，区分模拟与观测。用单集工程维护三份 JSON，分镜审阅、实帧检查和试听分开写入 review.md。
 - 默认音乐版在预览和正式构建中均加 `--no-narration --music`。检查首尾、循环接缝和字幕阅读时间。变更声音或画幅时在单集说明里记录。

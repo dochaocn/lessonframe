@@ -17,7 +17,7 @@
 
 ## 正式成片验收
 
-[播放正片](output/music-only/station-reboost.mp4) · [封面](output/cover.png) · [字幕](output/music-only/subtitles.srt) · [媒体报告](output/music-only/verify.json) · [正片抽帧](previews/final-check.png) · [逐帧检测](previews/final-audit.log)
+[播放正片](output/music-only/station-reboost.mp4) · [3:4 竖版](output/3x4/为什么空间站需要定期抬高轨道？.png) · [4:3 横版](output/4x3/为什么空间站需要定期抬高轨道？.png) · [字幕](output/music-only/subtitles.srt) · [媒体报告](output/music-only/verify.json) · [正片抽帧](previews/final-check.png) · [逐帧检测](previews/final-audit.log)
 
 - 本轮正式 build 成功，整片解码通过。FFprobe 复测 H.264、yuv420p、1920 × 1080、60 fps、6210 帧，音视频各 103.500 秒。文件 6,504,671 字节，SHA-256 为 `fd783b50c08c73d94a9560621304c3a70b0e6283c700a9668b2ee5a0d952499d`。封面原图 1920 × 1080，已核对原图及 320 像素宽缩略图，只有片名和主体插图。
 - 抽查正片 34 帧，含首尾、各幕及接缝。逐帧缩至 640 × 360 检测，全部 6210 帧水印区域有字形亮度信号，抽帧核对 LF实验室 / DOCHAO。字幕亮字位于第 317–332 行。23 条 SRT 与源时间轴加转场后逐项相同，与预览 SRT 逐字节一致，字幕可见区间差异为 0 帧，46 个首尾样本均匹配。72.2–77.2 秒题面保留，300 帧无字幕或答案，77.2 秒后两线才出现。
@@ -42,3 +42,15 @@ uv run scripts/video_build.py build "$P" --no-narration --music
 ## 登记与链接
 
 已将 space-005 登记为已成片。[太空篇目录](../../series/hundred-thousand-whys/space/README.md)与[全部视频目录](../../VIDEOS.md)均已刷新，目录按整秒显示 01:44。校验通过 9 栏、300 题。与原排期逐项对比，太空篇 40 条中仅 space-005 改变，季号及集号保持不变。两份目录、单集说明和本记录各有一个本集正片链接。分别沿链接解析本机文件，从 58.9 秒起解码一秒，均取得 60 个视频帧和 48 个音频帧。
+
+## 2026-12-16 · 双画幅封面
+
+[3:4 竖版](output/3x4/为什么空间站需要定期抬高轨道？.png) · [4:3 横版](output/4x3/为什么空间站需要定期抬高轨道？.png)
+
+使用独立太空插画，按片名排版。已核对标题、标点及 PNG 尺寸（竖版 1200 × 1600，横版 1600 × 1200），缩略图中标题和主体均可辨认。已移除旧版封面，正片未改动。
+
+## 2026-12-17 · ManimGX 双画幅预览
+
+[3:4 竖版预览](previews/3x4/为什么空间站需要定期抬高轨道？.png) · [4:3 横版预览](previews/4x3/为什么空间站需要定期抬高轨道？.png)
+
+用 [cover.py](cover.py) 和公共 `CourseCover.add_title` 分别绘制两版。调整空间站比例与位置，确认横版问号与太阳翼分开，竖版桁架与翼板完整。已核对片名、标点和缩略图。临时工程的正式尺寸为 1200 × 1600、1600 × 1200，本工程只生成 720 × 960、960 × 720 预览，原两张正式插画的 SHA-256 均未变化。

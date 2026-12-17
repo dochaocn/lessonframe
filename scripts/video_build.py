@@ -259,28 +259,120 @@ def dimensions(project, preview):
     return w, h, v["fps"]
 
 
-def render_cover(folder, base, project, size):
-    """各声音版本共用一张独立封面，单独制作时不读取或准备正片时间轴。"""
-    width, height, _ = size
-    source = folder / "cover.py"
-    if not source.is_file():
-        source = vp.ROOT / "components/cover.py"
-    env = dict(os.environ, VIDEO_PROJECT=str(folder / "project.json"),
-               VIDEO_STYLE=project["style"], PYTHONDONTWRITEBYTECODE="1")
-    env["PYTHONPATH"] = os.pathsep.join(filter(None, [str(vp.ROOT), env.get("PYTHONPATH")]))
+COVER_SIZES = {"3x4": (1200, 1600), "4x3": (1600, 1200)}
+
+
+def check_cover(path, size):
+    tracks = streams(path)
+    if len(tracks) != 1 or (tracks[0].get("codec_name"), tracks[0].get("width"),
+                            tracks[0].get("height")) != ("png", *size):
+        raise ValueError(f"{path} 应为 {size[0]}×{size[1]} PNG")
+    ff("-i", path, "-f", "null", "-")
+
+
+def cover_text(title, lines, width, height):
+    """竖版两行，横版可用三行给右侧主体留出空间。"""
+    wide = width > height
+    valid_counts = (2, 3) if wide else (2,)
+    if len(lines) not in valid_counts or not all(s.strip() for s in lines) or "".join(lines) != title:
+        raise ValueError("封面标题竖版两行、横版两或三行，拼接后须与片名及标点完全一致")
+    if any(c in title for c in "{}\\"):
+        raise ValueError("片名含排版控制字符，请用定制封面")
+    x, ys = (100, (167, 352)) if wide else (600, (210, 408))
+    # Hiragino Sans GB 的全角字宽约为 ASS 字号的 0.82 倍。
+    sizes, line_width = (160, 260 if len(lines[-1]) <= 4 else 205), 1080
+    if len(lines) == 3:
+        # 太空篇 EP01 横版，标题占左半幅，末行突出问题。
+        ys, sizes, line_width = (292, 450, 620), (136, 160, 210), 680
+    align = 4 if wide else 5
+    header = f"""[Script Info]
+PlayResX: {width}
+PlayResY: {height}
+WrapStyle: 2
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+"""
+    styles, events = [], []
+    for i, (line, y, limit) in enumerate(zip(lines, ys, sizes, strict=True)):
+        color = "&H004CBCFF" if i == len(lines) - 1 else "&H00F0FAFF"
+        # 按全角字符估算行宽，短句限制最大字高。
+        size = min(limit, int(line_width / (len(line) * .82)))
+        styles.append(f"Style: L{i},Hiragino Sans GB,{size},{color},{color},{color},&H90000000,"
+                      f"-1,0,0,0,100,100,1,0,1,{size * .017:.1f},5,{align},0,0,0,1")
+        events.append(f"Dialogue: 0,0:00:00.00,0:00:02.00,L{i},,0,0,0,,"
+                      f"{{\\pos({x},{y})}}{line}")
+    return header.replace("[Events]", "\n".join(styles) + "\n[Events]") + "\n".join(events) + "\n"
+
+
+def render_cover(folder, base, project, mode="manimgx"):
+    """默认用 ManimGX。插画排版和复用定稿均不启动生图服务。"""
+    title = project["title"]
+    if not title.strip() or any(c in title for c in "/\\\0\r\n"):
+        raise ValueError("片名不能包含路径分隔符或换行")
+    name = title + ".png"
+    preview = base.name == "previews"
+    art = folder / "assets/cover"
+    published = folder / "output"
+    if mode == "reuse":
+        for ratio, size in COVER_SIZES.items():
+            path = published / ratio / name
+            if not path.is_file():
+                raise ValueError(f"缺少 {path}，可用 cover 重新制作两张封面")
+            check_cover(path, size)
+            print(f"复用已校验的封面 · {path}")
+        if not preview:
+            return
+    elif mode == "ai":
+        for filename in ("3x4.png", "4x3.png", "title.txt"):
+            if not (art / filename).is_file():
+                raise ValueError(f"缺少插画封面素材 {art / filename}，请按 docs/production.md 准备")
+    elif mode != "manimgx":
+        raise ValueError(f"未知封面来源 {mode}")
     base.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory(dir=base) as tmp:
-        # inspect 的图带检查标记。只取独立静态场景的首帧，不把它接入成片。
-        clip = Path(tmp) / "still.mp4"
-        image = Path(tmp) / "cover.png"
-        run([binary("manimgx"), "render", source, "-o", clip, "-r", f"{width}x{height}",
-             "--fps", "1", "--crf", "1"], env=env)
-        ff("-i", clip, "-frames:v", "1", image)
-        info = streams(image)[0]
-        if (info["codec_name"], info["width"], info["height"]) != ("png", width, height):
-            raise ValueError("封面格式或尺寸与工程不符")
-        path = image.replace(base / image.name)
-    print(f"独立封面 · {width}×{height} · {path}")
+        work = Path(tmp)
+        for ratio, (width, height) in COVER_SIZES.items():
+            dest = work / f"{ratio}.png"
+            source = published / ratio / name
+            if mode == "ai":
+                source = art / f"{ratio}.png"
+                title_file = art / "title.txt"
+                if ratio == "4x3" and (art / "title-4x3.txt").is_file():
+                    title_file = art / "title-4x3.txt"
+                lines = title_file.read_text(encoding="utf-8").splitlines()
+                (work / "title.ass").write_text(cover_text(title, lines, width, height), encoding="utf-8")
+                info = streams(source)[0]
+                if info["width"] * height != info["height"] * width:
+                    raise ValueError(f"{source} 画幅应为 {ratio}，请重新构图")
+                run([binary("ffmpeg"), "-nostdin", "-v", "error", "-xerror", "-y", "-i", source,
+                     "-vf", f"scale={width}:{height}:flags=lanczos,ass=title.ass",
+                     "-frames:v", "1", "full.png"], cwd=work)
+                source = work / "full.png"
+            elif mode == "manimgx":
+                source = work / "full.png"
+                scene = folder / "cover.py"
+                if not scene.is_file():
+                    scene = vp.ROOT / "components/cover.py"
+                env = dict(os.environ, VIDEO_PROJECT=str(folder / "project.json"),
+                           VIDEO_STYLE=project["style"], PYTHONDONTWRITEBYTECODE="1")
+                env["PYTHONPATH"] = os.pathsep.join(filter(None, [str(vp.ROOT), env.get("PYTHONPATH")]))
+                clip = work / f"{ratio}.mp4"
+                run([binary("manimgx"), "render", scene, "-o", clip, "-r", f"{width}x{height}",
+                     "--fps", "1", "--crf", "1"], env=env)
+                ff("-i", clip, "-frames:v", "1", source)
+            if preview:
+                width, height = width * 3 // 5, height * 3 // 5
+                ff("-i", source, "-vf", f"scale={width}:{height}:flags=lanczos", "-frames:v", "1", dest)
+            else:
+                shutil.copyfile(source, dest)
+            check_cover(dest, (width, height))
+            (base / ratio).mkdir(exist_ok=True)
+        # 任一画幅排版或解码失败，两份原图均不替换。
+        for ratio in COVER_SIZES:
+            path = (work / f"{ratio}.png").replace(base / ratio / name)
+            print(f"独立封面 · {path}")
 
 
 def duration(scene):
@@ -463,14 +555,20 @@ def execute(args):
     if args.command == "cover":
         project = vp.read_json(folder / "project.json")
         vp.check_schema("project", project)
-        return render_cover(folder, base, project, dimensions(project, args.preview))
+        return render_cover(folder, base, project, args.cover_source or "manimgx")
     docs = vp.validate(folder)
     project = docs[0]
     size = dimensions(project, args.preview)
     out = base if args.narration else base / "silent"
     music = default_music() if args.music and args.command in ("build", "compose") else None
     if args.command == "build" and args.cover:
-        render_cover(folder, base, project, size)
+        # 重做正片时保留已选定的封面。单独运行 cover 则按源码重新出图。
+        mode = args.cover_source
+        if mode is None:
+            name = project["title"] + ".png"
+            existing = any((folder / "output" / ratio / name).exists() for ratio in COVER_SIZES)
+            mode = "reuse" if existing else "manimgx"
+        render_cover(folder, base, project, mode)
     if args.command in ("voice", "build"):
         timeline, total, audio = prepare(folder, out, docs, args)
     else:
@@ -528,7 +626,7 @@ def main():
     commands = parser.add_subparsers(dest="command", required=True)
     commands.add_parser("catalog", help="重新扫描本机正片，更新 VIDEOS.md")
     for name, description in [
-        ("cover", "仅生成独立封面 PNG"),
+        ("cover", "制作 3:4 和 4:3 两张独立封面 PNG"),
         ("doctor", "检查工具、默认语音和编码器"), ("voice", "配音、测时、生成时间轴与 SRT"),
         ("render", "渲染画面，可用 --scene 指定一幕"), ("subtitles", "从制作时间轴重新导出字幕"),
         ("compose", "复用各幕画面合成并验证"), ("verify", "核对规格并完整解码"),
@@ -537,9 +635,14 @@ def main():
         p = commands.add_parser(name, help=description)
         if name != "doctor":
             p.add_argument("folder", type=Path)
-            p.add_argument("--preview", action="store_true", help="短边最多 720 px，30 fps")
-        if name == "build":
-            p.add_argument("--no-cover", action="store_false", dest="cover", help="跳过独立封面，保留已有图片")
+            preview_help = "仅输出 720×960 和 960×720 两张预览 PNG" if name == "cover" else "短边最多 720 px，30 fps"
+            p.add_argument("--preview", action="store_true", help=preview_help)
+        if name in ("cover", "build"):
+            group = p.add_mutually_exclusive_group()
+            group.add_argument("--cover-source", choices=("manimgx", "ai", "reuse"),
+                               help="新制默认 ManimGX，ai 使用已准备的插画，reuse 复用双版定稿。build 默认保留已有定稿")
+            if name == "build":
+                group.add_argument("--no-cover", action="store_false", dest="cover", help="跳过独立封面，保留已有图片")
         if name not in ("doctor", "cover"):
             p.add_argument("--narration", action=argparse.BooleanOptionalAction,
                            help="按分镜配音（默认开启），关闭时沿用源时间轴与字幕")

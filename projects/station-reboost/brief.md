@@ -2,7 +2,7 @@
 
 《十万个为什么》太空篇 · 第 1 季 EP05 · space-005
 
-[正片](output/music-only/station-reboost.mp4) · [封面](output/cover.png) · [字幕](output/music-only/subtitles.srt) · [分镜](storyboard.md) · [知识依据](knowledge.md) · [复核](review.md)
+[正片](output/music-only/station-reboost.mp4) · [3:4 竖版](output/3x4/为什么空间站需要定期抬高轨道？.png) · [4:3 横版](output/4x3/为什么空间站需要定期抬高轨道？.png) · [字幕](output/music-only/subtitles.srt) · [分镜](storyboard.md) · [知识依据](knowledge.md) · [复核](review.md)
 
 按排期只做这一集，沿用横屏 1920 × 1080、60 fps、简体中文烧录字幕、本地配乐、无旁白。假定观众能看懂折线图，知道空间站受引力绕地球飞行。容易误以为太空完全没有空气，或点火会把空间站直接向上推。选国际空间站的一次记录开场，最后回到同一数字。正文 97 秒，五次转场另计 6.5 秒。
 

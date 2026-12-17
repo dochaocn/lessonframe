@@ -1,17 +1,19 @@
+"""空间站抬轨封面。两版均以地心为参照，展示不同高度的轨道。"""
 import manimgx as m
-from components.cover import CourseCover, heading
-from scenes.art import stars, earth, station, ring, dot, p, curve, V, G, A, B
+
+from components.cover import CourseCover
+from scenes.art import A, earth, ring, stars, station
+
 
 class ReboostCover(CourseCover):
-    def draw_cover(self,project,w,h):
-        self.add(stars(True))
-        for r,c,sw in [(4.87,"#1C3155",5),(4.29,"#314E79",5),(3.61,"#4873A5",6),(3.23,A,9)]:
-            self.add(ring(5.94,-3.68,r,c,sw))
-        self.add(earth(5.94,-3.68,3.08))
-        self.add(curve(lambda t:(.45+7.2*t,-4.4+15.3*t-7.28*t*t),A,6))
-        self.add(station(3.68,1.02,.94,.4))
-        for x,y in [(1.34,2.78),(5.98,2.8),(2.18,-2.41)]:
-            self.add(dot(x,y,.056,G),ring(x,y,.128,G,2))
-        s=project["title"].replace("为什么","为什么\n").replace("需要","需要\n")
-        words=heading(s,6.69,5.05,{"空间站需要":V,"定期抬高轨道？":G})
-        self.add(words.shift((-6.1-words.get_left()[0])*m.RIGHT))
+    def draw_cover(self, project, w, h):
+        self.add(stars(True).shift(m.DOWN * h * .33))
+        unit = min(w, h)
+        sx, sy = (w * .125, -h * .15) if w > h else (0, -h * .065)
+        # 两条轨道共用地心，空间站居于外圈。
+        x, y = sx + .30 * unit, sy - .72 * unit
+        for r, color, width in [(.78, A, 4), (.665, "#496EAB", 4), (.58, "#284878", 12)]:
+            self.add(ring(x, y, r * unit, color, width))
+        self.add(earth(x, y, unit * .56))
+        self.add(station(sx, sy, unit * (.119 if w > h else .137), .395))
+        self.add_title(project["title"], w, h, split_after="需要")

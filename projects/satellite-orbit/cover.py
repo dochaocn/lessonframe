@@ -5,8 +5,8 @@ import random
 import manimgx as m
 
 from components.astronomy import detailed_satellite as satellite
-from components.cover import CourseCover, THEME, heading
-from scenes.visuals import earth, ring, dot, line, p
+from components.cover import CourseCover, THEME
+from scenes.visuals import earth, ring, dot, p
 
 
 def sky():
@@ -25,20 +25,20 @@ def sky():
 
 class OrbitCover(CourseCover):
     def draw_cover(self, project, w, h):
-        if not 1.7 < w/h < 1.85:
-            return super().draw_cover(project, w, h)
-        x, y, r = 6.5, -3.55, 5.75
-        angle = math.radians(32)
-        self.add(sky())
+        unit = min(w, h)
+        angle = math.radians(24)
+        r = unit * .83
+        # 以卫星位置反推地心，保持机翼沿轨道切线。
+        sx, sy = (w * .11, -h * .105) if w > h else (0, -h * .025)
+        x, y = sx + r * math.sin(angle), sy - r * math.cos(angle)
+        radius = unit * .555
+        self.add(sky().shift(m.DOWN * h * .34))
         for i in range(18):
-            self.add(ring(x, y, 3.8 + .045*i, "#499DFF", 19, .12*(1-i/18)**2))
-        self.add(earth(x, y, 3.8))
+            self.add(ring(x, y, radius + .035*i, "#499DFF", 19, .12*(1-i/18)**2))
+        self.add(earth(x, y, radius))
         self.add(ring(x, y, r, THEME.primary, 4),
                  ring(x, y, r+.13, THEME.primary, 1.5, .27))
-        for a in [.10, 1.21]:
-            self.add(dot(x-r*math.sin(a), y+r*math.cos(a), THEME.primary, .075))
-        self.add(satellite().rotate(angle, about_point=m.ORIGIN)
-                 .shift(p(x-r*math.sin(angle), y+r*math.cos(angle))))
-        title = project["title"].replace("卫星", "卫星\n").replace("，", "，\n")
-        words = heading(title, 6.38, 5.7, {"却掉不下来？": THEME.primary})
-        self.add(words.shift((-w*.43 - words.get_left()[0])*m.RIGHT))
+        craft = satellite()
+        craft.scale(unit * .66 / craft.width, about_point=m.ORIGIN)
+        self.add(craft.rotate(angle, about_point=m.ORIGIN).shift(p(sx, sy)))
+        self.add_title(project["title"], w, h, split_after="，")

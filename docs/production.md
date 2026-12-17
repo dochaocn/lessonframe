@@ -40,18 +40,42 @@ uv run scripts/video_build.py verify projects/fractions
 
 ## 制作独立封面
 
-`build` 默认生成与本次视频同尺寸的 PNG。正式封面存入工程的 `output/cover.png`，预览存入 `previews/cover.png`。各声音版本共用同一张图。封面不加入 MP4、分镜或时间轴。加 `--no-cover` 可以跳过生成并保留已有封面。`compose` 只重合成正片。
+按[独立封面出图标准](../.agents/skills/science-video-creator/references/visual-design.md#6-独立封面出图标准)制作。每集只交付两张独立 PNG，所有声音版本共用，与正片画幅无关。文件名用 `project.json` 的完整片名加 `.png`，包括标点。
 
-用 `cover` 可在配音前预览，也可给已完成的课程补图。它只校验 `project.json`，无需正片、分幕片段或录音。新图通过格式和尺寸检查后才替换同名文件。
+| 比例 | 正式文件 | 预览文件 |
+|---|---|---|
+| 3:4 | `output/3x4/<片名>.png` · 1200 × 1600 | `previews/3x4/<片名>.png` · 720 × 960 |
+| 4:3 | `output/4x3/<片名>.png` · 1600 × 1200 | `previews/4x3/<片名>.png` · 960 × 720 |
+
+### 默认用 Python + ManimGX
+
+新制或单独重做封面时，优先在工程根目录编写 `cover.py`，参考[卫星课](../projects/satellite-orbit/cover.py)。继承 `CourseCover`，在 `draw_cover(self, project, w, h)` 中按实际画幅构图，用 `self.add_title(project["title"], w, h, split_after="，")` 指定断行位置，省略 `split_after` 时自动断行。缺少专用源码时使用[通用场景](../components/cover.py)。两版均由 ManimGX 绘制图形和文字，FFmpeg 分别取静态场景首帧。无需插画、配音或正片。
 
 ```sh
-uv run scripts/video_build.py cover projects/satellite-orbit --preview
-uv run scripts/video_build.py cover projects/satellite-orbit
+# 单独出图。预览只写入 previews，正式命令会替换两张同名封面
+uv run scripts/video_build.py cover projects/<项目名> --preview
+uv run scripts/video_build.py cover projects/<项目名>
 ```
 
-[通用封面](../components/cover.py)按课程主题和画幅排版，文字只显示课程标题，省略学科标签。宽屏将文字和图形左右排列，竖屏和方形上下排列。需要课程插图或精确断行时，在工程根目录编写独立的 `cover.py`，参考[卫星课](../projects/satellite-orbit/cover.py)。该文件优先于通用封面，放在 `scenes/` 之外，避免改图导致分幕缓存失效。
+### 用户不满意或明确要求大模型直接出图时
 
-封面源码只定义一个静态 ManimGX 场景。可继承 `CourseCover` 并实现 `draw_cover(self, project, w, h)`，其中宽高为场景单位。把标题和插图直接添加到首帧。渲染时提供 `VIDEO_PROJECT` 配置路径和 `VIDEO_STYLE` 主题。导出后查看原图和缩略图，核对标题、断行和插图，不提前揭示练习答案。
+仅在这两种情况下，由 Codex 使用生图工具分别制作两版无字插画。在工程的 `assets/cover/` 准备以下文件。
+
+- `3x4.png` 和 `4x3.png` 为对应比例的无字底图。竖版上方、横版左上方留出标题空间。
+- `title.txt` 为 UTF-8 纯文本，按语义写两行，两版默认共用。横版需要独立断行时另写 `title-4x3.txt`，允许两或三行。各文件去掉换行后必须完全等于片名。
+
+```sh
+uv run scripts/video_build.py cover projects/<项目名> --cover-source ai --preview
+uv run scripts/video_build.py cover projects/<项目名> --cover-source ai
+```
+
+`--cover-source ai` 只用本地底图和 FFmpeg 排字导出，不联网生图。使用 macOS 的 Hiragino Sans GB 粗体。换机后如发生字体替换，复查字宽与断行。缺少素材时报错，两种制作方式不会因旧素材存在或渲染失败而自动切换。
+
+### 复用与交付
+
+- `build` 默认用 ManimGX 新制封面。已有同名定稿时先校验并复用，预览从定稿缩小。只有一版或文件损坏时提示修复。单独校验复用可运行 `uv run scripts/video_build.py cover projects/satellite-orbit --cover-source reuse`。
+- 随正片重新出图时，给 `build` 加 `--cover-source manimgx`，或按上述条件加 `--cover-source ai`。只重做正片且跳过封面检查时用 `--no-cover`。`compose` 只重合成正片。
+- 两张 PNG 均通过尺寸和解码检查后才替换同名文件。执行 `cover` 不改 MP4、分镜、配音或字幕。原图和缩略图均需目视检查，结果记入 `review.md`。
 
 ## 组合旁白和背景音乐
 

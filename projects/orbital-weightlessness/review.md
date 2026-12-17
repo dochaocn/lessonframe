@@ -21,7 +21,7 @@
 
 ## 正片实帧与技术验收
 
-[播放 MP4](output/music-only/orbital-weightlessness.mp4) · [独立封面](output/cover.png) · [独立字幕](output/music-only/subtitles.srt) · [媒体报告](output/music-only/verify.json) · [关键帧抽查](previews/final-check.png) · [逐帧检测结果](previews/audit.log)
+[播放 MP4](output/music-only/orbital-weightlessness.mp4) · [3:4 竖版](output/3x4/为什么空间站里的宇航员会失重？.png) · [4:3 横版](output/4x3/为什么空间站里的宇航员会失重？.png) · [独立字幕](output/music-only/subtitles.srt) · [媒体报告](output/music-only/verify.json) · [关键帧抽查](previews/final-check.png) · [逐帧检测结果](previews/audit.log)
 
 - 重建时公共计时工具在工作区发生变化，中间版本的 SRT 尾点为 106.3 秒，超出 100 秒画面。未改动共享脚本。取与已审预览相同的 065f4ba 版本制作工具，在本集 previews 下独立运行，重新生成字幕并合成。最终两版 SRT 逐字节相同，末条 96.0–99.8 秒。
 - 最终构建和完整解码成功。FFprobe 复测 H.264、yuv420p、1920 × 1080、60 fps、6000 帧、100.000 秒。独立封面 1920 × 1080，已查原尺寸和 320 像素宽缩略图。正片 SHA-256 为 `e58c3b1bb821f00fefbda38ef2cf88ffffc836bce72005be1d3a1a473e56c7e5`。
@@ -46,3 +46,15 @@ git show 065f4ba:scripts/video_timing.py > "$T/video_timing.py"
 PYTHONPATH="$PWD/scripts" uv run "$T/video_build.py" voice "$P" --no-narration --music
 PYTHONPATH="$PWD/scripts" uv run "$T/video_build.py" compose "$P" --no-narration --music
 ```
+
+## 2026-12-16 · 双画幅封面
+
+[3:4 竖版](output/3x4/为什么空间站里的宇航员会失重？.png) · [4:3 横版](output/4x3/为什么空间站里的宇航员会失重？.png)
+
+使用独立太空插画，按片名排版。已核对标题、标点及 PNG 尺寸（竖版 1200 × 1600，横版 1600 × 1200），缩略图中标题和主体均可辨认。已移除旧版封面，正片未改动。
+
+## 2026-12-17 · ManimGX 双画幅预览
+
+[3:4 竖版预览](previews/3x4/为什么空间站里的宇航员会失重？.png) · [4:3 横版预览](previews/4x3/为什么空间站里的宇航员会失重？.png)
+
+用 [cover.py](cover.py) 和公共 `CourseCover.add_title` 分别绘制两版。按画幅调整宇航员和小球的大小与位置，确认头盔与标题分开，手套与小球留有空隙。已核对片名、标点和缩略图。临时工程的正式尺寸为 1200 × 1600、1600 × 1200，本工程只生成 720 × 960、960 × 720 预览，原两张正式插画的 SHA-256 均未变化。

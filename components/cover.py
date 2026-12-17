@@ -7,7 +7,7 @@ from pathlib import Path
 import manimgx as m
 
 from components.classroom import THEME
-from styles.classroom import layout_for
+from styles.classroom import DARK
 
 
 def wrap_title(title):
@@ -54,19 +54,28 @@ class CourseCover(m.Scene):
         project = json.loads(Path(os.environ["VIDEO_PROJECT"]).read_text(encoding="utf-8"))
         self.draw_cover(project, m.config.frame_width, m.config.frame_height)
 
-    def draw_cover(self, project, w, h):
-        content = w * (1 - 2 * layout_for(w, h).margin)
-        wide = w / h >= 1.3
-        graphic = frames()
-        graphic.scale(min(content * (.36 if wide else .56) / graphic.width,
-                          h * (.65 if wide else .35) / graphic.height))
-        title = wrap_title(project["title"].strip())
-        highlight = {title.splitlines()[-1]: THEME.primary} if "\n" in title else {}
-        words = heading(title, content * (.59 if wide else 1),
-                        h * (.74 if wide else .39), highlight)
-        if wide:
-            words.shift((-content / 2 - words.get_left()[0]) * m.RIGHT)
-            graphic.shift((content / 2 - graphic.width / 2) * m.RIGHT)
-            self.add(words, graphic)
+    def add_title(self, title, w, h, *, split_after=None):
+        """横版左上对齐、竖版上方居中。断行只改变位置，保留原片名和标点。"""
+        if split_after and split_after in title and not title.endswith(split_after):
+            pos = title.index(split_after) + len(split_after)
+            lines = [title[:pos], title[pos:]]
         else:
-            self.add(m.VGroup(graphic, words).arrange(m.DOWN, buff=h * .085))
+            lines = wrap_title(title).splitlines()
+        wide = w > h
+        width = w * (.77 if wide else .88)
+        colors = ("#FFFAF0", "#FFBC4C") if THEME == DARK else (THEME.ink, THEME.primary)
+        y = h * .418
+        for i, line in enumerate(lines):
+            text = m.Text(line, font=THEME.font, font_size=96, weight=m.BOLD,
+                          color=colors[1] if i == len(lines) - 1 else colors[0])
+            height = min(w, h) * (.098 if i == 0 and len(lines) > 1 else .132)
+            text.scale(min(width / text.width, height / text.height))
+            x = -w * .44 + text.width / 2 if wide else 0
+            self.add(text.move_to([x, y - text.height / 2, 0]))
+            y -= text.height + h * .03
+
+    def draw_cover(self, project, w, h):
+        self.add_title(project["title"], w, h)
+        graphic = frames()
+        graphic.scale(min(w * .68 / graphic.width, h * .48 / graphic.height))
+        self.add(graphic.move_to([w * .10 if w > h else 0, -h * .16, 0]))
