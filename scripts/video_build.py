@@ -24,12 +24,14 @@ else:
     import video_catalog
     import video_project as vp
     import video_timing as timing
-    sys.path.insert(0, str(vp.ROOT))
+    if str(vp.ROOT) not in sys.path:
+        sys.path.insert(0, str(vp.ROOT))
     import video_quality
 
 from scripts import component_catalog
 from scripts import video_renderer as renderer
 from scripts.video_tools import binary, digest, run
+from styles.art import LOCAL, art_style
 from styles.classroom import layout_for, theme_for
 
 RATE = 48000
@@ -348,7 +350,7 @@ def render_cover(folder, base, project, mode="manimgx"):
             elif mode == "manimgx":
                 source = work / "full.png"
                 clip = work / f"{ratio}.mp4"
-                renderer.render_cover_clip(vp.ROOT, folder, project["style"], width, height, clip)
+                renderer.render_cover_clip(vp.ROOT, folder, project, width, height, clip)
                 ff("-i", clip, "-frames:v", "1", source)
             if preview:
                 width, height = width * 3 // 5, height * 3 // 5
@@ -415,12 +417,16 @@ def render(folder, out, docs, timeline, size, select=None, compose_only=False):
         renderer.check_renderer(project, scene)
         request = renderer.SceneRequest(
             root=vp.ROOT, folder=folder, scene_ids=scene_ids, scene=scene, track=track,
-            timeline_path=out / "timeline.json", size=size, style=project["style"],
+            timeline_path=out / "timeline.json", size=size, style=project["style"], art_style=art_style(project),
         )
         clip = clips / f"{sid}.mp4"
         stamp = clips / f"{sid}.json"
         # 仅比较本幕的局部数据。全片时间偏移由后期合成处理。
-        signature = digest([size, scene, track, request.style, *renderer.dependencies(request)])
+        # 本地风格保留原签名，切换画风时禁止混用片段。
+        inputs = [size, scene, track, request.style, *renderer.dependencies(request)]
+        if request.art_style != LOCAL:
+            inputs.append(request.art_style)
+        signature = digest(inputs)
         if compose_only:
             info = vp.read_json(stamp) if stamp.exists() else {}
             if (not clip.is_file() or info.get("renderer", renderer.NAME) != renderer.NAME
@@ -440,7 +446,7 @@ def render(folder, out, docs, timeline, size, select=None, compose_only=False):
             for image in Path(tmp).glob("*.png"):
                 image.replace(clips / image.name)
             target.replace(clip)
-            save_json(stamp, dict(info, renderer=renderer.NAME, signature=signature))
+            save_json(stamp, dict(info, renderer=renderer.NAME, art_style=request.art_style, signature=signature))
             print(f"{sid} · {info['duration_ms']} ms · {clip}")
     if stale:
         raise ValueError("\n".join(stale))

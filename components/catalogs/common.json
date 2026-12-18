@@ -1216,5 +1216,118 @@
       "width",
       "height"
     ]
+  },
+  {
+    "id": "styles.art.art_style",
+    "name": "工程画风",
+    "category": "主题与布局",
+    "aliases": [
+      "本地风格",
+      "立体插画"
+    ],
+    "tags": [
+      "画风",
+      "选材"
+    ],
+    "description": "从工程字典或本次渲染环境读取画风",
+    "use_cases": [
+      "场景与封面共用画风选择"
+    ],
+    "limitations": [
+      "深浅主题另由 style 控制"
+    ],
+    "related": [
+      "styles.classroom.theme_for"
+    ],
+    "example": "projects/orbit-motion-study/cabin-release/scenes/scene_01.py",
+    "preview": null,
+    "parameters": [
+      "project"
+    ]
+  },
+  {
+    "id": "styles.art.material_fill",
+    "name": "按画风填色",
+    "category": "主题与布局",
+    "aliases": [
+      "渐变",
+      "材质"
+    ],
+    "tags": [
+      "画风",
+      "明暗"
+    ],
+    "description": "复用同一轮廓，可为立体插画指定沿光向分布的色阶",
+    "use_cases": [
+      "封面主体",
+      "矢量物体明暗层次"
+    ],
+    "limitations": [
+      "仅用于支持填色的图形，方向按场景坐标传入"
+    ],
+    "related": [
+      "styles.art.art_style"
+    ],
+    "example": "components/cover.py",
+    "preview": null,
+    "parameters": [
+      "shape",
+      "color",
+      "shades",
+      "opacity",
+      "direction"
+    ]
+  },
+  {
+    "id": "components.motion.Motion",
+    "name": "连续镜头计时",
+    "category": "动作与计时",
+    "aliases": [],
+    "tags": [
+      "连续动作",
+      "时间轴"
+    ],
+    "description": "按镜头 ID 读取秒数，并按动作 ID 和当前秒数计算 0 到 1 的进度",
+    "use_cases": [
+      "连续运动",
+      "同步多组动作"
+    ],
+    "limitations": [
+      "按镜头内相对秒数调用 phase，可处理并行动作"
+    ],
+    "related": [
+      "components.lesson.shots"
+    ],
+    "example": "projects/orbit-motion-study/scenes/scene_01.py",
+    "preview": null,
+    "parameters": [
+      "shot_id"
+    ]
+  },
+  {
+    "id": "components.motion.smooth",
+    "name": "五次缓动",
+    "category": "动作与计时",
+    "aliases": [],
+    "tags": [
+      "连续动作",
+      "时间轴"
+    ],
+    "description": "将归一化进度平滑映射到相同区间，端点的速度和加速度归零",
+    "use_cases": [
+      "连续运动",
+      "同步多组动作"
+    ],
+    "limitations": [
+      "匀速运动直接使用线性进度"
+    ],
+    "related": [
+      "components.lesson.shots"
+    ],
+    "example": "projects/orbit-motion-study/scenes/scene_01.py",
+    "preview": null,
+    "parameters": [
+      "x"
+    ]
   }
 ]

@@ -6,6 +6,7 @@ from dataclasses import dataclass
 from pathlib import Path
 
 from scripts.video_tools import binary, digest, run
+from styles.art import LOCAL, art_style
 
 NAME = "manimgx"
 
@@ -26,6 +27,7 @@ class SceneRequest:
     timeline_path: Path
     size: tuple[int, int, float]
     style: str
+    art_style: str = LOCAL
 
     @property
     def scene_id(self) -> str:
@@ -87,8 +89,9 @@ def dependencies(request: SceneRequest) -> tuple:
     return shared, src.read_text(encoding="utf-8"), library
 
 
-def environment(root, style, **variables):
-    env = dict(os.environ, VIDEO_STYLE=style, PYTHONDONTWRITEBYTECODE="1", **variables)
+def environment(root, style, selected_style=LOCAL, **variables):
+    env = dict(os.environ, VIDEO_STYLE=style, VIDEO_ART_STYLE=selected_style,
+               PYTHONDONTWRITEBYTECODE="1", **variables)
     env["PYTHONPATH"] = os.pathsep.join(filter(None, [str(root), env.get("PYTHONPATH")]))
     return env
 
@@ -96,7 +99,8 @@ def environment(root, style, **variables):
 def render(request: SceneRequest, target: Path) -> list[dict]:
     w, h, fps = request.size
     checks = target.parent / "checks.jsonl"
-    env = environment(request.root, request.style, VIDEO_TIMELINE=str(request.timeline_path),
+    env = environment(request.root, request.style, request.art_style,
+                      VIDEO_TIMELINE=str(request.timeline_path),
                       VIDEO_CHECKS=str(checks), VIDEO_SCENE=request.scene_id,
                       VIDEO_PARAMETERS=json.dumps(request.parameters))
     run([binary("manimgx"), "render", source(request), "-o", target, "-r", f"{w}x{h}",
@@ -106,10 +110,10 @@ def render(request: SceneRequest, target: Path) -> list[dict]:
     return [json.loads(line) for line in checks.read_text(encoding="utf-8").splitlines()]
 
 
-def render_cover_clip(root, folder, style, width, height, clip):
+def render_cover_clip(root, folder, project, width, height, clip):
     scene = folder / "cover.py"
     if not scene.is_file():
         scene = root / "components/cover.py"
-    env = environment(root, style, VIDEO_PROJECT=str(folder / "project.json"))
+    env = environment(root, project["style"], art_style(project), VIDEO_PROJECT=str(folder / "project.json"))
     run([binary("manimgx"), "render", scene, "-o", clip, "-r", f"{width}x{height}",
          "--fps", "1", "--crf", "1"], env=env)

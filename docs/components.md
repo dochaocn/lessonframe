@@ -1,39 +1,37 @@
 # 教学动画组件
 
-[图鉴与调用示例](../COMPONENTS.md) · [结构化索引](../components/catalog.json) · [制作流程](production.md) · [预测与解释模板](../templates/predict-explain.md)
+[按栏目选库](#按系列和栏目选库) · [检索与选材](#从选题找到素材) · [编写场景](#在新工程中使用) · [适配画风](#按画风组织场景) · [组件入库](#首次制作就入库) · [预览与复查](#画幅与复查)
+
+在[组件图鉴](../COMPONENTS.md)中查看造型和调用示例。本文命令都在仓库根目录运行。只做方案时，完成选材并记录缺口即可，无需改动组件库。
 
 ## 按系列和栏目选库
 
-[总索引](../components/catalog.json) 登记领域文件和各系列的检索范围。[分库](../components/catalogs/) 各自维护素材记录。检索只读取选中的分库，每个接口在全库只保存一次。系列、栏目决定先去哪查，素材归属取决于它能画什么。例如，黑洞课用过的时钟归通用库，吸积盘归天文航天库。
+设计分镜和封面前，先确定检索范围。用 `--scope` 查看实际选中的分库和画风，换成 `--find 关键词` 即可检索。
 
 ```sh
-# 已登记工程沿用视频目录的归类，可传目录名或路径
+# 已登记工程，可传工程名或目录路径
 uv run scripts/component_catalog.py --project projects/fractions --scope
 uv run scripts/component_catalog.py --project satellite-orbit --find 航天员 失重 --limit 5
 
-# 新课用系列与栏目 ID。在所有系列中唯一的栏目 ID 可以省略系列参数
+# 系列新课，栏目 ID 在所有系列中唯一时可省略 --series
 uv run scripts/component_catalog.py --series hundred-thousand-whys --category math --find 分数
-uv run scripts/component_catalog.py --category space --find "为什么月亮不会掉下来？"
+uv run scripts/component_catalog.py --category space --art-style 立体插画 --find "为什么月亮不会掉下来？"
+uv run scripts/component_catalog.py --category space --find 月亮
 
-# 数学篇需要卫星时，主动加查天文库，或仅在零命中时回退到其余库
-uv run scripts/component_catalog.py --category math --domain astronomy --find 人造卫星
-uv run scripts/component_catalog.py --category math --find 人造卫星 --fallback --json
-
-# 未归类的独立作品可以按领域查询。新建前可全库查重
+# 独立选题，按领域查通用库和专业库
 uv run scripts/component_catalog.py --domain optics --find 光路
-uv run scripts/component_catalog.py --all --find components.astronomy.earth --json --limit 1
 ```
 
-- `--scope` 显示实际选择的库。只给 `--series` 时使用该系列的 `default`。有栏目时再加上 `categories` 下的指定列表。`--project` 根据系列排期中制作中、已成片的工程和 `standalone_projects` 归类。遇到重名可加 `--series`，未登记时改用 `--category` 或 `--domain`。
-- `--domain` 可重复，合并后去重。单独指定时包含通用库。默认不跨范围。加 `--fallback` 仅在原范围零命中时检索其余库，返回项带 `expanded: true`。若已有命中但不适用，主动追加领域或用 `--all`。兼容旧命令，无范围参数的 `--find` 仍查全部库。
-- 关联 ID 可跨库，不会自动加载被引用库。选用跨库组件时按原完整 ID 引用，不复制源码或索引记录。
+**工程归类**沿用视频目录的规则。`--project` 按目录名匹配系列排期中“制作中”“已成片”的工程，以及栏目中的 `standalone_projects`。跨系列重名时加 `--series`。尚未登记时，改用栏目或领域检索。
+
+**画风筛选**由 `--art-style` 控制，可选 `本地风格` 或 `立体插画`，两者都保留画风通用的组件。`--project` 默认读取工程画风，可显式指定另一画风临时查看。只选栏目或领域时，默认展示全部画风。
 
 ### 《十万个为什么》的默认范围
 
-所有栏目均含通用库。下表列出[各栏目](../series/hundred-thousand-whys/categories.json)追加的专业库。当前空库为未来新增素材预留，数量见[按领域查找](../COMPONENTS.md#按领域查找)。
+[总索引](../components/catalog.json) 的 `series` 定义检索范围。只给系列时查 `default`，指定栏目后再加入 `categories` 中对应的分库。这个系列的默认库是通用库（`common`），下表只列[各栏目](../series/hundred-thousand-whys/categories.json)追加的专业库。各库的接口数量见[按领域查找](../COMPONENTS.md#按领域查找)。
 
-| 栏目 | ID | 追加的专业库 |
-|---|---|---|
+| 栏目 | 栏目 ID | 追加的专业库 |
+| --- | --- | --- |
 | 太空篇 | `space` | 天文航天、物理、光学 |
 | 自然篇 | `nature` | 自然、物理、光学 |
 | 生活篇 | `daily` | 物理、工程、光学、化学 |
@@ -44,94 +42,161 @@ uv run scripts/component_catalog.py --all --find components.astronomy.earth --js
 | 数学篇 | `math` | 数学 |
 | 科技篇 | `digital` | 计算机、工程 |
 
-新增领域时，在总索引 `domains` 登记中文名 `name` 和 `file` 路径 `catalogs/<领域ID>.json`，创建对应 JSON 数组。新增系列时按目录名在 `series` 下登记 `default` 与 `categories`，默认列表必须包含 `common`。栏目键与该系列 `categories.json` 中的 ID 一致，没有附加库的栏目填 `[]`。调整范围后核对 `--scope` 并运行全库校验。
-
 ## 从选题找到素材
 
-先按选题查一遍，再把镜头拆成主体、环境、运动、标注与封面需求分别查。
+先查完整题目，再按主体、环境、动作、标注和封面需求分别检索。结果中会列出命中原因、适用限制、源码、图例和实例路径。
 
-本地检索按完整 ID、接口名、中文名、别名、标签、用途、分类和说明匹配，忽略英文大小写。空格或逗号分隔的多个词分别计分，命中越多通常越靠前。长题目可以命中其中已登记的中文词。结果显示匹配依据、适用条件、源码、预览和实例路径。`--json` 返回按分数排序的数组，包含所属领域 `domain`、回退标记 `expanded`、参数名、关联项和命中原因，无结果时返回 `[]`。不联网，也不自动推断未登记的同义词。
+以上面的太空篇为例。用立体插画查完整题目能找到圆轨道弧。不限画风查“月亮”还能找到轮廓地球。两者都能表现地月关系，要画月球本身还需单独选材。
 
-例如查月亮能找到地球和绕地圆弧。它们适合画地月关系，月球本身仍需单独选材。判断时先确认模型和观察视角，再看画幅、风格、缩放、可独立运动的部件与改动成本。
+### 结果不合适时如何扩大范围
 
-| 决定 | 条件与做法 |
-|---|---|
-| 直接复用 | 对象和运动能力都合适。用静态绝对导入，按镜头设置参数 |
-| 兼容扩展 | 主体相同，仅缺可选能力。保留现有调用及默认效果，复查原有实例 |
-| 新建 | 旧模型不适用或结构差异很大。先按别名和用途排除重复，再决定哪些部分独立入库 |
+| 情况 | 做法 |
+| --- | --- |
+| 已知需要其他领域，或已有结果但不适用 | 追加 `--domain 领域ID`，可重复指定，合并后去重 |
+| 希望仅在零命中时扩大范围 | 加 `--fallback` 查其余库，保留画风筛选。跨库结果的 `expanded` 为 `true` |
+| 新建前跨领域、跨画风查重 | 用 `--all` 并省略 `--art-style`。此时也不会自动套用工程画风 |
 
-在分镜 `assets` 中写主要组件的完整 ID，如 `components.astronomy.earth`。图例 PNG 只供挑选，场景调用源码。不要跨项目导入。只交方案时记录选型与待创作项，无需提前实现组件。
+```sh
+# 数学篇讲人造卫星，分别演示主动追加和零命中回退
+uv run scripts/component_catalog.py --category math --domain astronomy --find 人造卫星
+uv run scripts/component_catalog.py --category math --find 人造卫星 --fallback --json
+
+# 全库核对接口
+uv run scripts/component_catalog.py --all --find components.astronomy.earth --json --limit 1
+```
+
+`--all` 不能与 `--domain` 或 `--fallback` 同用。未指定范围的 `--find` 也会查全部库。关联项 `related` 可跨库，检索时不会自动加载关联库。
+
+### 匹配规则与 JSON 输出
+
+本地检索忽略英文大小写。匹配字段包括完整 ID、接口名、名称、别名、标签、用途、分类、模块名、说明、限制和参数名。用空格或逗号分隔的不同词分别计分，长题目也能命中已登记的中文词。程序不联网，不推断未登记的同义词。
+
+`--find` 配合 `--json` 返回按得分降序排列的数组，同分按完整 ID 排序，无结果时返回 `[]`。每项包含分库 `domain`、回退标记 `expanded`、得分 `score`、命中依据 `matches`、模块 `module`、接口名 `function`、源码路径 `source` 和[索引字段](#索引字段)。`--limit` 限制返回条数。
+
+### 决定复用、扩展还是新建
+
+对照图鉴、源码和使用限制，先确认模型与观察视角，再检查画幅、画风、缩放和可独立运动的部件。
+
+| 选择 | 判断依据 | 下一步 |
+| --- | --- | --- |
+| 直接复用 | 对象和动作能力都合适 | 在场景中导入公共接口，按镜头设置参数 |
+| 兼容扩展 | 主体相同，仅缺少可选能力 | 保留原调用方式和默认效果，复查已有场景与封面 |
+| 新建 | 模型不适用或结构差异很大 | 用别名和用途全库查重，再按[入库流程](#首次制作就入库)提取可复用部分 |
+
+在 [`storyboard.json` 的镜头 `assets`](video-project.md#4-分镜协议) 中写主要组件的完整 ID，如 `components.astronomy.earth`。跨库使用原 ID。待创作项先写入画面说明或 `brief.md`，实现并登记后再补 ID。
+
+## 在新工程中使用
+
+### 配置主题和画风
+
+在 [`project.json`](video-project.md#3-项目配置) 中分别设置主题和画风。题材、构图等说明写入 `brief.md`。
+
+| 字段 | 控制内容 | 取值与兼容规则 |
+| --- | --- | --- |
+| `style` | 课堂组件配色、背景和合成字幕 | `light` 浅底，`dark` 深底。旧工程的其他描述按浅色主题处理。自绘场景可另设背景，字幕仍按主题配色 |
+| `art_style` | 物体造型和材质 | `本地风格` 或 `立体插画`，省略时采用本地风格。选择依据见[画风规范](../.agents/skills/science-video-creator/references/art-direction.md#选择画风) |
+
+在场景模块顶层导入 [`components.classroom`](../components/classroom.py) 设置背景，在 `construct` 中按实际画幅计算布局。使用静态绝对导入调用公共源码，不要跨项目导入。图鉴 PNG 仅供挑选。
+
+[渲染器](../scripts/video_renderer.py) 自动设置工作空间导入路径，并提供主题 `VIDEO_STYLE`、画风 `VIDEO_ART_STYLE`、幕 ID `VIDEO_SCENE`、本幕参数 JSON `VIDEO_PARAMETERS` 和制作时间轴路径 `VIDEO_TIMELINE`。
+
+### 组件选择
+
+每幕首次播放动画前调用 `self.add(watermark())`，或在[共用页眉](../projects/satellite-orbit/scenes/visuals.py)中添加一次。左上角常驻 `LF实验室 / DOCHAO`，颜色跟随主题。独立封面不加视频水印。
+
+| 需要 | 接口与约定 | 示例 |
+| --- | --- | --- |
+| 标题和标注 | `title(value)` 在标题区居中，超宽或过高会报错。`text(value, size=..., color=...)` 用于说明和标注 | [等分纸带](../projects/fractions/scenes/scene_01.py) |
+| 公式 | `formula(tex, size=..., color=...)` 返回 `MathTex`。分步推导时每步对应单独动作 | [平衡与代入](../projects/buoyancy-scale/scenes/scene_02.py) |
+| 数值变化 | `reading(value, unit, decimals=1)` 固定数值右缘和单位。`change_reading(display, value_at)` 随进度更新，与物体同一次播放 | [水槽上移](../projects/buoyancy-scale/scenes/scene_01.py) |
+| 测力计与水槽 | [物理组件](../components/physics.py)的 `force_meter(newtons)` 返回包含外壳和读数的 `VGroup`。`tank(width, depth)` 以初始水面中点为原点 | [浸没演示](../projects/buoyancy-scale/scenes/scene_01.py) |
+| 受力箭头 | `force_arrow(origin, direction, newtons, scale, label)` 将非零方向在二维平面内归一化，箭长为力值乘比例尺。同图共用正比例尺，零力省略箭头 | [三力比较](../projects/buoyancy-scale/scenes/scene_02.py) |
+| 课堂练习 | `ask_and_hold(shot, heading, question, pause)` 切换题面并结束当前镜头，再按动作、旁白、字幕三轨皆空的思考镜头时长保留题面 | [预测与解释](../templates/predict-explain.md) |
+
+### 按时间轴播放动作
+
+- **串行动作**用 [`Shot`](../components/lesson.py)。以 `shot = Shot(self, shots()["镜头ID"])` 取得镜头。`shot.play("动作ID", *animations)` 自动补齐前面的空隙并采用动作时长。同步动画放在同一次调用中。最后用 `shot.finish()` 补齐镜头，在计时器外不要另加等待。动作重叠或结束时还有未播放的动作都会报错。
+- **连续或交错动作**用 [`Motion`](../components/motion.py)。创建 `motion = Motion("镜头ID")`，在同一帧分别调用 `motion.phase("动作ID", 镜头内秒数)`，取得各动作从 0 到 1 的进度。场景负责按这些进度更新对象。
+
+## 按画风组织场景
+
+双画风镜头共用分镜、动作 ID、时间轴、讲解、字幕、测量和水印。场景与封面调用 [`art_style()`](../styles/art.py) 读取本轮画风，制作工具调用 `art_style(project)` 读取工程字典。镜头 `assets` 列出两个分支使用的主要组件。
+
+- **轮廓相同**时共用造型。用 `material_fill(shape, color, shades=[亮色, 固有色, 暗色])` 设置材质。本地风格使用原色，立体插画使用指定色阶，方向按场景坐标传入。见[通用封面](../components/cover.py)。
+- **结构不同**时分别构造，向镜头提供一致的锚点和动作进度接口。[舱外轨道](../projects/orbit-motion-study/scenes/scene_01.py)共用轨迹、朝向和动作时间，分别处理角色关节。[舱内松手](../projects/orbit-motion-study/cabin-release/scenes/scene_01.py)从两套造型取得球底和舱底坐标，共用测距线和结论动画。
+
+固定造型的旧场景和自定义封面不会随配置自动换造型。需要切换时先适配相应组件，再重新构建。保留原画面时无需修改。
 
 ## 首次制作就入库
 
-能在别的镜头独立使用，或只需改变参数就能服务另一选题的物体、背景、路径、标注、动画与主题，首次制作就收录。比如可旋转的宇航员手臂属于人物组件，本集第几秒松手、题面、坐标编排与专用推导留在工程内。交付前检查本次新增的场景辅助函数和封面素材，判断是否漏收。
+可独立使用或调整参数后能服务其他选题的物体、背景、路径、标注、动画与主题，首次制作就收录。例如，宇航员可旋转的手臂属于人物组件，本集第几秒松手、题面、坐标编排和专用推导留在课程工程内。
 
-1. 在 `components/` 合适的模块实现组件，公共主题放入 `styles/`。内部辅助函数使用下划线前缀。在本课导入公共接口，更新相应镜头的 `assets`。若修改了共享实现，检查受影响的场景和封面。
-2. 先用 `--all` 查重，再在[对应的一个分库](../components/catalogs/)数组中增加记录。通用图元、课件和辅助工具归 `common`。可复制相近记录后改写。以 `components.astronomy.earth` 为例，名称和别名描述物体本身，月球只作为相关标签，避免误认。每个公开接口只登记一次。
-3. 对可视对象，在 [SAMPLES](../scripts/component_samples.py) 登记返回可缩放对象的工厂，键使用小写字母开头的英文标识符。组合图可以被多个接口引用。渲染器使用 `SAMPLE_NAME` 选择工厂。只改文字或新增无图工具时无需渲染。
-4. 运行对应命令，同步后打开新图核对形状、文字和用途。提交时一并保留源码、索引、图鉴和图例。动作路径、时间和实际画幅另看课程预览。
+### 登记组件和图例
+
+1. 用 `--all` 查重后，将**公共组件放在 `components/`，公共主题放在 `styles/`**。内部辅助函数以下划线开头。在本课导入公共接口并更新镜头 `assets`。
+2. 按素材用途选择[一个分库](../components/catalogs/)，在 JSON 数组中增加记录。**每个公开接口全库只登记一次**。通用图元、课件和工具归 `common`。例如黑洞课的时钟归通用库，吸积盘归天文航天库。
+3. 为可视对象在 [`SAMPLES`](../scripts/component_samples.py) 中登记返回可缩放对象的工厂。样例键以英文小写字母开头，后续可用小写字母、数字和下划线。渲染器用 `SAMPLE_NAME` 选择工厂。多个接口可共用一张组合图。
+4. 完成[同步与校验](#同步与校验)后，打开新增或重绘的图，核对形状、文字和用途。提交时一并保留源码、分库记录、图鉴和图例。
+
+### 索引字段
+
+可参照[天文航天库](../components/catalogs/astronomy.json)的 `components.astronomy.earth`。名称和别名描述地球本身，“月球”只作为相关标签。下表中的路径均相对仓库根目录。
+
+| 字段 | 填写规则 |
+| --- | --- |
+| `id` | 唯一的 Python 完整名，以 `components.` 或 `styles.` 开头 |
+| `name`、`category`、`description` | 中文名称、素材分类、返回对象或可调能力。`category` 表示画面类别，与系列栏目 ID 分开维护 |
+| `aliases`、`tags`、`use_cases`、`limitations` | 依次为别名、关联概念、典型选题和限制。各数组内字符串非空且不重复，只有 `aliases` 可为 `[]` |
+| `art_styles` | 可选。画风通用时省略，专用时填适用画风数组，如 `["立体插画"]`。`[]` 留给试验素材，按画风筛选时排除 |
+| `related` | 其他接口的完整 ID 数组，可跨库，不重复、不含自身，可为 `[]` |
+| `preview` | `docs/components/<样例键>.png`。没有静态画面的工具填 `null` |
+| `example` | 实际存在的工程用例或参考实现文件路径 |
+| `parameters` | 新增时可省略，同步时从源码提取参数名。默认值、关键字传参和返回顺序以源码为准 |
+
+### 同步与校验
+
+只选符合本次改动的同步命令，最后运行只读检查。`--write` 已包含同步，不必再执行 `--sync`。
 
 ```sh
-# 按样例键重绘并同步，可重复指定 --only。省略 --only 重绘全部。
+# 新增或改动画面，按样例键重绘。--only 可重复，省略时重绘全部
 uv run scripts/component_catalog.py --write --only earth --only shaded_earth
 
-# 仅更新参数名和 Markdown 索引，保留手写导览与 PNG
+# 只改文字、参数名或新增无图工具，保留现有 PNG
 uv run scripts/component_catalog.py --sync
 
 # 只读检查，发现不一致时返回非零退出码
 uv run scripts/component_catalog.py
 ```
 
-| 索引字段 | 维护方式 |
-|---|---|
-| `id` | 唯一的 Python 完整名。模块与函数或类名由它拆分，检索结果另提供 `module`、`function` 和 `source` |
-| `name`、`category`、`description` | 中文名称、素材分类、返回对象或可调能力。`category` 描述画面类别，与系列栏目 ID 分开维护 |
-| `aliases`、`tags`、`use_cases`、`limitations` | 字符串数组，分别写同义词、关联概念、典型选题和限制。别名可以为空数组 |
-| `related` | 相关组件的完整 ID 数组，允许为空 |
-| `preview`、`example` | 图例路径 `docs/components/<样例键>.png` 和实际工程用例或参考实现路径，均相对仓库根目录。没有静态画面的工具将 `preview` 设为 `null` |
-| `parameters` | 同步时从源码提取的参数名数组，新增时可以省略。默认值、关键字传参和返回顺序以源码为准 |
+两种同步命令都会更新各分库的参数名，并替换[图鉴索引](../COMPONENTS.md#组件索引)中两条 `component-index` 标记之间的内容。手写导览保持原样，尚未展示的图自动加入补充图例。
 
-`--sync` 和 `--write` 会更新各分库的参数名。在图鉴中只替换 [COMPONENTS.md](../COMPONENTS.md#组件索引) 中两条 `component-index` 标记之间的内容。手写导览中还没有展示的图会自动加入补充图例。
+只读检查覆盖总索引、分库、系列栏目、公共模块的顶层公开函数与类、参数名、重复 ID、关联项、图例、图鉴和实例路径。正式 `build` 和 `compose` 还会核对当前分镜 `assets` 中以 `components.` 或 `styles.` 开头的 ID。预览不触发这项全库检查，单独交付预览或封面时也要手动检查。详见[制作流程](production.md#组件检查)。
 
-正式 `build` 和 `compose` 会检查总索引、分库文件、各系列栏目和所有公共模块顶层公开函数、类及参数名，核对跨库重复 ID、关联项、图例、实例路径和分镜中的公共 ID。检查失败时先修复再制作。预览允许试画。工具无法判断项目私有素材的复用价值，也不能仅凭静态检查确认图例画面和实际教学含义一致，这两项由制作者复核。
+### 新增领域或系列
 
-## 在新工程中使用
+向已有分库添加组件时无需改动[总索引](../components/catalog.json)。新增领域或系列时按以下规则更新总索引。
 
-在 `project.json` 将 `style` 写成 `light`（浅底）或 `dark`（深底），把题材、构图等文字说明留在 `brief.md`。原协议仍接受自由描述，公共组件对其他值采用浅色主题。自绘场景可自行选择背景，合成字幕沿用所选主题。改主题后重新执行完整构建。
+- **新增领域**时，在 `domains` 登记中文名 `name` 和 `file` 路径 `catalogs/<领域ID>.json`，在 `components/catalogs/` 创建对应的 JSON 数组。
+- **新增系列**时，在 `series` 下以系列目录名为键，配置 `default` 和 `categories`。默认列表必须包含 `common`。栏目键与该系列 `categories.json` 中的 ID 一一对应，无附加库的栏目填 `[]`。
 
-在场景模块顶层导入 [classroom](../components/classroom.py)，它按本轮主题设置背景。布局计算放在 `construct` 里，这时才能取得实际画幅。由 `video_build.py` 调用 ManimGX 时自动提供工作空间导入路径、`VIDEO_STYLE`、本幕 JSON 参数 `VIDEO_PARAMETERS`、`VIDEO_SCENE` 和制作时间轴路径 `VIDEO_TIMELINE`。用完整工程试跑时，从根目录执行以下命令。
+调整后用 `--scope` 核对范围，再运行全库只读检查。
+
+## 画幅与复查
+
+[`layout_for(width, height)`](../styles/classroom.py) 返回左右边距和标题、演示、字幕区间。纵向比例从上向下量，场景坐标为 `(.5 - 比例) * m.config.frame_height`。标题和合成字幕会随画幅调整，演示区由场景作者排版。
+
+以下命令分别构建横屏和竖屏样片，刷新对应工程的 `previews/` 目录。
 
 ```sh
 uv run scripts/video_build.py build projects/fractions --preview
 uv run scripts/video_build.py build projects/buoyancy-scale --preview
 ```
 
-## 组件选择
+交付前按[视觉规范](../.agents/skills/science-video-creator/references/visual-design.md)复查实际画面，静态图例只能帮助选材。
 
-| 需要 | 接口与约定 | 使用位置 |
-| --- | --- | --- |
-| 固定水印 | 每幕在首次播放动画前调用 `self.add(watermark())`，或在共用页眉里添加一次。左上角固定显示 `LF实验室 / DOCHAO`，颜色跟随主题 | [公共组件](../components/classroom.py) · [卫星课页眉](../projects/satellite-orbit/scenes/visuals.py) |
-| 标题和说明 | `title(value)` 在标题区居中，超宽或过高会报错。`text(value, size=..., color=...)` 用于说明和标注 | [等分纸带](../projects/fractions/scenes/scene_01.py) |
-| 公式 | `formula(tex, size=..., color=...)` 返回 MathTex。分步推导时每一步对应单独动作 | [平衡与代入](../projects/buoyancy-scale/scenes/scene_02.py) |
-| 数值变化 | `reading(value, unit, decimals=1)` 将数值右缘与单位固定。`change_reading(display, value_at)` 使用进度函数更新读数，和对应物体同一次播放 | [水槽上移](../projects/buoyancy-scale/scenes/scene_01.py) |
-| 物理演示 | [physics](../components/physics.py) 的 `force_meter(newtons)` 返回外壳与读数，`tank(width, depth)` 原点为初始水面中心，移动时按位移量平移 | [测力计](../projects/buoyancy-scale/scenes/scene_01.py) |
-| 受力箭头 | `force_arrow(origin, direction, newtons, scale, label)` 在二维平面内归一化方向，长度为力值乘比例尺。同图共用比例尺，零力省略箭头 | [三力比较](../projects/buoyancy-scale/scenes/scene_02.py) |
-| 课堂练习 | `ask_and_hold(shot, heading, question, pause)` 播放题面切换，等待当前镜头结束，再按空轨镜头时长保留题面 | [预测与解释](../templates/predict-explain.md) |
+- 按目标画幅预览，核对**水印、标题、图形和两行字幕**的实际边缘。长字幕按语义拆分。
+- 制作**方形画幅**时，将 `video.width` 与 `video.height` 设为相同值。检查演示区（画高的 21%–74%）与字幕区（77%–93%）是否留足间隔。
+- 检查**动作与读数**是否同步，核对运动路径、受力箭头的方向和长度，以及读数从一位整数变为两位时单位的位置。
+- 复核新增的场景辅助函数和封面素材是否需要入库。修改**共享实现**后，复查受影响的场景和封面。
 
-[镜头计时](../components/lesson.py) 使用 `shot = Shot(self, shots()["镜头ID"])`。每次 `shot.play("动作ID", *animations)` 自动补齐前面的空隙并采用对应时长，最后 `shot.finish()` 补齐镜头。同步动画可放在同一次调用。此辅助类适合串行动作，遇到未播放或重叠动作会拒绝继续。不同 ID 需要交错时按协议在场景中自行编排。不要在计时器之外另加等待。
-
-## 画幅与复查
-
-[主题与布局](../styles/classroom.py) 的 `layout_for(width, height)` 给出左右边距和标题、演示、字幕各区间，取值见[视觉规范](../.agents/skills/science-video-creator/references/visual-design.md)。纵向比例从上向下量，换算到场景坐标为 `(.5 - 比例) * m.config.frame_height`。文字和图形要检查实际边缘。标题与合成字幕会随画幅调整，演示区仍由场景作者排版。长字幕按语义拆分，检查两行字幕的真实边界。
-
-`compose` 跟踪场景及同目录共用文件的静态绝对导入，包括间接引用的 `components.*` 和 `styles.*`。公共模块之间也使用绝对导入。动态加载、相对导入和外部素材没有自动追踪，修改后请完整重建。局部更新步骤见[本地制作](production.md)。
-
-在项目根目录运行以下命令，检查方形画幅。预览图写入系统分配的临时目录，最后一行打印图片位置。
-
-```sh
-preview_dir="$(mktemp -d)" &&
-  PYTHONPATH=. VIDEO_STYLE=dark manimgx inspect tests/fixtures/classroom_probe.py -o "$preview_dir/classroom-probe.png" &&
-  printf '%s\n' "$preview_dir/classroom-probe.png"
-```
-
-该样例覆盖超宽标题拒绝、方向与箭长、读数从一位整数跨到两位时的单位位置。它不包含字幕合成。
+`compose` 会跟踪场景和同目录共用 Python 文件中的静态绝对导入，包括间接引用的 `components.*` 和 `styles.*`。公共模块之间也使用绝对导入。动态加载、相对导入和外部素材无法自动追踪。修改这些依赖或切换主题、画风后，重新执行完整 `build`。局部更新见[调整时间与修改单幕](production.md#调整时间与修改单幕)。

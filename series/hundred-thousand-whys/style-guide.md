@@ -18,7 +18,7 @@
 
 ## 画面与声音
 
-- 按[栏目 ID](categories.json)和[组件选库说明](../../docs/components.md#按系列和栏目选库)检索。新选题用 `uv run scripts/component_catalog.py --series hundred-thousand-whys --category space --find 航天员`，把 `space` 换成本栏 ID。已有工程可用 `--project 工程名`。跨学科镜头追加 `--domain`，新建前用 `--all` 查重。首次制作有复用价值的素材就登记到所属分库。
+- 每集按[选择画风](../../.agents/skills/science-video-creator/references/art-direction.md#选择画风)确定 `art_style`，再按[栏目 ID](categories.json)和[组件选库说明](../../docs/components.md#按系列和栏目选库)检索。新选题用 `uv run scripts/component_catalog.py --series hundred-thousand-whys --category space --art-style 立体插画 --find 航天员`，把 `space` 换成本栏 ID。已有工程可用 `--project 工程名`。跨学科镜头追加 `--domain`，新建前用 `--all` 查重。首次制作有复用价值的素材就登记到所属分库。
 - 每幕用 `components.classroom.watermark()` 常驻左上角 `LF实验室 / DOCHAO`。栏目名、季号和 EP 编号放入目录和发布信息。独立封面不增加片头。
 - 默认用 Python + ManimGX 绘制封面，只有用户不满意或明确要求大模型出图时才改用大模型插画。按[独立封面出图标准](../../.agents/skills/science-video-creator/references/visual-design.md#6-独立封面出图标准)制作，每集只做 3:4 和 4:3 两张，分别构图，暖白引题、金黄突出问题，文字仅保留完整片名。
 - 字体、字号和安全区沿用[公共主题](../../docs/components.md)及[视觉规范](../../.agents/skills/science-video-creator/references/visual-design.md)。[栏目色](categories.json)用于片内图形与局部点缀。太空篇以深色背景配浅紫，青色跟踪运动，金色提醒关键变化。配合文字、箭头或线型，保持静音和灰度下可读。

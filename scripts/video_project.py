@@ -6,16 +6,21 @@
 import argparse
 import json
 import shutil
+import sys
 from pathlib import Path
 
 from jsonschema import Draft202012Validator
+
+ROOT = Path(__file__).resolve().parents[1]
 
 if __package__:
     from . import video_timing
 else:
     import video_timing
+    sys.path.insert(0, str(ROOT))
 
-ROOT = Path(__file__).resolve().parents[1]
+from styles.art import CHOICES, LOCAL, art_style
+
 TEMPLATE = ROOT / "templates/video-project"
 FILES = ("project", "storyboard", "timeline")
 MARKER = "<!-- 由 video_project.py 生成。请修改 JSON 后重新导出。 -->"
@@ -163,7 +168,7 @@ def project_summary(project, board, timeline, selector=None):
         "narration": sum(len(t["speech"]) for _, t in positions.values()),
         "captions": sum(len(t["captions"]) for _, t in positions.values()),
     }
-    result = dict(project_id=project["project_id"], timing=timeline["timing"], counts=counts,
+    result = dict(project_id=project["project_id"], art_style=art_style(project), timing=timeline["timing"], counts=counts,
                   **video_timing.durations(timeline), duration_basis=video.get("duration_basis", "content"),
                   target_duration_ms=video["target_duration_ms"], tolerance_ms=video["tolerance_ms"])
     if selector is None:
@@ -223,9 +228,10 @@ def export(folder, project, board, timeline, total):
         path.write_text("\n\n".join(lines) + "\n", encoding="utf-8")
 
 
-def init_project(project_id):
+def init_project(project_id, selected_style=LOCAL):
     # 在创建目录前检查 ID，阻止路径穿越或覆盖已有工程。
     docs = validate(TEMPLATE)[:3]
+    docs[0]["art_style"] = selected_style
     for name, data in zip(FILES, docs):
         data["project_id"] = project_id
         check_schema(name, data)
@@ -242,7 +248,9 @@ def init_project(project_id):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     commands = parser.add_subparsers(dest="command", required=True)
-    commands.add_parser("init", help="复制可替换的数学示例到 projects/").add_argument("project_id")
+    init = commands.add_parser("init", help="复制可替换的数学示例到 projects/")
+    init.add_argument("project_id")
+    init.add_argument("--art-style", choices=CHOICES, default=LOCAL, help=f"画风，默认{LOCAL}")
     check = commands.add_parser("check", help="检查协议和跨文件约束")
     check.add_argument("folder", type=Path)
     check.add_argument("--summary", action="store_true", help="输出全片统计 JSON")
@@ -250,7 +258,7 @@ def main():
     commands.add_parser("export", help="校验并导出分镜与旁白 Markdown").add_argument("folder", type=Path)
     args = parser.parse_args()
     try:
-        folder = init_project(args.project_id) if args.command == "init" else args.folder
+        folder = init_project(args.project_id, args.art_style) if args.command == "init" else args.folder
         project, board, timeline, total = validate(folder)
         if args.command == "check" and (args.summary or args.id is not None):
             return print_summary(project_summary(project, board, timeline, args.id))

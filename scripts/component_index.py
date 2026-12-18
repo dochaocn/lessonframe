@@ -3,9 +3,15 @@
 import ast
 import json
 import re
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+if not __package__:
+    sys.path.insert(0, str(ROOT))
+
+from styles.art import CHOICES, art_style
+
 INDEX = ROOT / "components/catalog.json"
 
 
@@ -149,11 +155,27 @@ def read():
     return flatten(libraries(config, config["domains"]))
 
 
-def lookup(config, selected, query, *, fallback=False):
+def project_style(project):
+    path = ROOT / "projects" / Path(project).name / "project.json"
+    data = json.loads(path.read_text(encoding="utf-8"), object_pairs_hook=_unique_keys)
+    if not isinstance(data, dict):
+        raise ValueError(f"工程配置应为对象 {path}")
+    return art_style(data)
+
+
+def style_label(row):
+    if "art_styles" not in row:
+        return "通用"
+    return "、".join(row["art_styles"]) or "试验样片"
+
+
+def lookup(config, selected, query, *, fallback=False, selected_style=None):
     """先查所选分库，只有显式请求且未命中时才读剩余文件。"""
     def find(keys, expanded):
         groups = libraries(config, keys)
         results = search(flatten(groups), query)
+        if selected_style:
+            results = [row for row in results if selected_style in row.get("art_styles", CHOICES)]
         owner = {row["id"]: key for key, rows in groups.items() for row in rows}
         for hit in results:
             hit.update(domain=owner[hit["id"]], expanded=expanded)
@@ -180,6 +202,11 @@ def validate_fields(rows):
         seen.add(key)
         if not re.fullmatch(r"(components|styles)(?:\.[a-zA-Z]\w*){2,}", key):
             raise ValueError(f"组件 ID 无效 {key}")
+        if "art_styles" in row:
+            styles = row["art_styles"]
+            if (not isinstance(styles, list) or any(style not in CHOICES for style in styles)
+                    or len(styles) != len(set(styles))):
+                raise ValueError(f"{key} 的 art_styles 需为无重复的已知画风列表")
         if "preview" not in row or (row["preview"] is not None and not isinstance(row["preview"], str)):
             raise ValueError(f"{key} 图例路径无效")
         for field in ("aliases", "tags", "use_cases", "limitations", "related"):

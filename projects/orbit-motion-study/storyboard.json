@@ -1,0 +1,53 @@
+{
+  "$schema": "../../schemas/storyboard.schema.json",
+  "version": "0.1.0",
+  "project_id": "orbit-motion-study",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "title": "沿轨道靠近",
+      "objective": "跟踪空间站的对接口，指出它沿青色轨道飞向画面右上方。",
+      "estimated_duration_ms": 15000,
+      "shots": [
+        {
+          "id": "passage",
+          "visual": "深蓝星空，浮雕地球固定在左侧，浅经纬线叠在海陆上。右侧宇航员看向沿轨道靠近的空间站。比例和速度为示意。",
+          "assets": [
+            "components.astronomy.shaded_earth",
+            "components.astronomy.station",
+            "components.astronomy.stars",
+            "components.cabin.astronaut",
+            "components.orbital_art.relief_earth",
+            "components.orbital_art.cloud_bands",
+            "components.orbital_art.winged_lab",
+            "components.orbital_art.eva_suit",
+            "components.classroom.watermark"
+          ],
+          "actions": [
+            {
+              "id": "fly",
+              "text": "沿前侧弧线飞行。空间站的对接口始终落在轨道上，太阳翼随姿态转动。"
+            },
+            {
+              "id": "float",
+              "text": "云带缓移。宇航员漂浮，膝、踝和放松的手臂分开摆动。"
+            },
+            {
+              "id": "follow",
+              "text": "宇航员转动头盔，视线从左下方移向空间站。"
+            },
+            {
+              "id": "reach",
+              "text": "肩、肘依次展开，手腕放松后抬起，指尖与太阳翼留出间隔。"
+            },
+            {
+              "id": "glint",
+              "text": "太阳翼边缘掠过一束反光，手腕轻微回收。"
+            }
+          ],
+          "narration": []
+        }
+      ]
+    }
+  ]
+}

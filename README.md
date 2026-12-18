@@ -12,6 +12,8 @@
 
 > 只改 fractions 的第二幕，让纸片移动慢一点。保留总时长，先给我看纯音乐预览。
 
+每集可选[本地风格或立体插画](.agents/skills/science-video-creator/references/art-direction.md#选择画风)。例如“这集用立体插画，沿用太空篇深色主题”。已有工程缺省沿用本地风格。[工程配置](docs/video-project.md#3-项目配置)与[双风格场景示例](docs/components.md#按画风组织场景)可供手动制作时参考。
+
 设计画面前按[系列和栏目选库](docs/components.md#按系列和栏目选库)，例如 `uv run scripts/component_catalog.py --category space --find 航天员 失重`。已登记工程可改用 `--project 工程名`，跨领域用 `--domain 领域ID` 追加分库。新素材有复用价值就随首次制作入库。正式制作前自动校验组件库。
 
 ## 本地命令

@@ -57,7 +57,8 @@ uv run scripts/video_project.py check projects/fractions --id scene_02/compare/e
 [project.schema.json](../schemas/project.schema.json) 定义字段类型。三个 JSON 都要求 `version` 为 `0.1.0`、`project_id` 完全一致。`version` 表示协议版本。
 
 - `title`、`subject`、`audience`、`language` 描述课程。语言建议用 `zh-CN` 等语言标签。`objectives` 至少包含一个能检验的学习目标。
-- `renderer` 设为 `manimgx`，每幕使用 `scenes/<幕 ID>.py`。如分镜显式指定渲染器，也应使用 `manimgx`。`style` 指定[课堂主题](components.md)。
+- `renderer` 设为 `manimgx`，每幕使用 `scenes/<幕 ID>.py`。如分镜显式指定渲染器，也应使用 `manimgx`。`style` 指定[课堂主题](components.md)，常用 `light` 或 `dark`，保留旧描述的解析方式。
+- 可选字段 `art_style` 只接受 `本地风格` 和 `立体插画`。缺省为本地风格，旧工程无需补写。按[选题与观察任务](../.agents/skills/science-video-creator/references/art-direction.md#选择画风)确定。新建可运行 `uv run scripts/video_project.py init my-lesson --art-style 立体插画`。已有工程直接编辑 `project.json`，`check --summary` 显示实际采用的画风。
 - `video.width`、`height` 为正整数像素，`fps` 为正数。横屏、竖屏和方形画幅均可。`target_duration_ms` 为目标时长，`tolerance_ms` 为允许的绝对偏差，可设为 0。
 - `video.duration_basis` 决定目标和容差的口径。新模板使用 `playback`，含幕间转场。省略字段的 0.1.0 工程与显式 `content` 均按正文校验，无须迁移。若要把旧片改成固定播放时长，保留原件，在副本中显式设置 `playback`，按目标重新分配正文预算并复测配音。
 

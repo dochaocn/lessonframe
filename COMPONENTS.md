@@ -125,8 +125,8 @@ self.add(watermark(), earth(0, 0, 1.35), circle_arc(0, 0, 2, 1.57), satellite(0,
 
 | 分库 | 接口数 | 检索参数 |
 |---|---:|---|
-| [通用](components/catalogs/common.json) | 37 | `--domain common` |
-| [天文航天](components/catalogs/astronomy.json) | 23 | `--domain astronomy` |
+| [通用](components/catalogs/common.json) | 41 | `--domain common` |
+| [天文航天](components/catalogs/astronomy.json) | 34 | `--domain astronomy` |
 | [物理](components/catalogs/physics.json) | 7 | `--domain physics` |
 | [光学](components/catalogs/optics.json) | 7 | `--domain optics` |
 | [数学](components/catalogs/mathematics.json) | 4 | `--domain mathematics` |
@@ -147,13 +147,25 @@ self.add(watermark(), earth(0, 0, 1.35), circle_arc(0, 0, 2, 1.57), satellite(0,
 |:---:|:---:|:---:|
 | ![演示区星空](docs/components/blank_stars.png) | ![边缘星空](docs/components/rim_stars.png) | ![圆轨道弧](docs/components/circle_arc.png) |
 
+| 浮雕地球、分层云带 | 渐变太阳翼空间站 | 舱外宇航员 |
+|:---:|:---:|:---:|
+| ![浮雕地球、分层云带](docs/components/relief_earth.png) | ![渐变太阳翼空间站](docs/components/winged_lab.png) | ![舱外宇航员](docs/components/eva_suit.png) |
+
+| 渐变实验舱 | 高光金球 | 朝上托球手套 |
+|:---:|:---:|:---:|
+| ![渐变实验舱](docs/components/lab_shell.png) | ![高光金球](docs/components/gold_ball.png) | ![朝上托球手套](docs/components/open_glove.png) |
+
+| 扁平矢量实验舱 | 双色金球 | 扁平矢量托球手套 |
+|:---:|:---:|:---:|
+| ![扁平矢量实验舱](docs/components/flat_capsule.png) | ![双色金球](docs/components/flat_amber_ball.png) | ![扁平矢量托球手套](docs/components/flat_palm.png) |
+
 | 观察者眼睛 |
 |:---:|
 | ![观察者眼睛](docs/components/eye.png) |
 
 ### 公开接口
 
-共 80 个接口。点名称看图例，点模块名查默认值和调用方式。
+共 95 个接口。点名称看图例，点模块名查默认值和调用方式。
 
 #### 通用 · [components.black_hole](components/black_hole.py)
 
@@ -227,69 +239,109 @@ self.add(watermark(), earth(0, 0, 1.35), circle_arc(0, 0, 2, 1.57), satellite(0,
 | 课堂布局参数 | `Layout` | 字幕排版 | 横向边距按宽度比例，纵向从上缘计 | [实例](styles/classroom.py) |
 | 画幅安全区 | `layout_for` | 适配横竖屏 | 返回相对比例，仍须检查实际画面 | [实例](components/classroom.py) |
 
+#### 通用 · [styles.art](styles/art.py)
+
+| 名称 | 接口 | 用途 | 使用条件 | 参考 |
+|---|---|---|---|---|
+| 工程画风 | `art_style` | 场景与封面共用画风选择 | 深浅主题另由 style 控制 | [实例](projects/orbit-motion-study/cabin-release/scenes/scene_01.py) |
+| 按画风填色 | `material_fill` | 封面主体、矢量物体明暗层次 | 仅用于支持填色的图形，方向按场景坐标传入 | [实例](components/cover.py) |
+
+#### 通用 · [components.motion](components/motion.py)
+
+| 名称 | 接口 | 用途 | 使用条件 | 参考 |
+|---|---|---|---|---|
+| 连续镜头计时 | `Motion` | 连续运动、同步多组动作 | 按镜头内相对秒数调用 phase，可处理并行动作 | [实例](projects/orbit-motion-study/scenes/scene_01.py) |
+| 五次缓动 | `smooth` | 连续运动、同步多组动作 | 匀速运动直接使用线性进度 | [实例](projects/orbit-motion-study/scenes/scene_01.py) |
+
 #### 天文航天 · [components.astronomy](components/astronomy.py)
 
 | 名称 | 接口 | 用途 | 使用条件 | 参考 |
 |---|---|---|---|---|
-| [轮廓地球](docs/components/earth.png) | `earth` | 地月关系、卫星绕地运动、地球引力 | 陆地为示意，半径不含外晕 | [实例](projects/satellite-orbit/scenes/visuals.py) |
-| [云层地球](docs/components/shaded_earth.png) | `shaded_earth` | 空间站抬轨、地球近景 | 大陆和光照为示意，不适合精确地理定位 | [实例](projects/station-reboost/scenes/art.py) |
+| [轮廓地球（本地风格）](docs/components/earth.png) | `earth` | 地月关系、卫星绕地运动、地球引力 | 陆地为示意，半径不含外晕 | [实例](projects/satellite-orbit/scenes/visuals.py) |
+| [云层地球（本地风格）](docs/components/shaded_earth.png) | `shaded_earth` | 空间站抬轨、地球近景 | 大陆和光照为示意，不适合精确地理定位 | [实例](projects/station-reboost/scenes/art.py) |
 | [演示区星空](docs/components/blank_stars.png) | `blank_stars` | 卫星发射、太空背景 | 按横屏演示区布点，换画幅检查边缘 | [实例](projects/satellite-orbit/scenes/visuals.py) |
 | [留白星空](docs/components/stars.png) | `stars` | 太空背景、地月系统、失重演示 | 按横屏布点，封面模式的留白偏左 | [实例](projects/orbital-weightlessness/scenes/art.py) |
 | [边缘星空](docs/components/rim_stars.png) | `rim_stars` | 太空背景、轨道对照 | 竖屏可能裁掉两侧星点 | [实例](projects/station-reboost/scenes/art.py) |
-| [远景卫星](docs/components/satellite.png) | `satellite` | 卫星为什么不会掉下来、环绕地球 | 翼板比例为示意 | [实例](projects/satellite-orbit/scenes/visuals.py) |
-| [特写卫星](docs/components/detailed_satellite.png) | `detailed_satellite` | 卫星构造、卫星封面 | 通过返回对象调整大小和位置 | [实例](projects/satellite-orbit/cover.py) |
+| [远景卫星（本地风格）](docs/components/satellite.png) | `satellite` | 卫星为什么不会掉下来、环绕地球 | 翼板比例为示意 | [实例](projects/satellite-orbit/scenes/visuals.py) |
+| [特写卫星（本地风格）](docs/components/detailed_satellite.png) | `detailed_satellite` | 卫星构造、卫星封面 | 通过返回对象调整大小和位置 | [实例](projects/satellite-orbit/cover.py) |
 | [圆轨道弧](docs/components/circle_arc.png) | `circle_arc` | 月球绕地运动、为什么月亮不会掉下来、卫星运行 | 角度用弧度，仅画圆轨迹，不推算时间 | [实例](projects/satellite-orbit/scenes/visuals.py) |
 | [水平发射轨迹](docs/components/launch.png) | `launch` | 同高度不同初速度、卫星为什么不会掉下来 | 无阻力，0 < R ≤ r0 且 0 < f ≤ 1。沿路径匀速播放不能表示真实速度 | [实例](projects/satellite-orbit/scenes/visuals.py) |
-| [远景空间站](docs/components/small_station.png) | `small_station` | 轨道失重、空间站绕地 | 远景轮廓不展示舱内结构 | [实例](projects/orbital-weightlessness/scenes/art.py) |
-| [特写空间站](docs/components/station.png) | `station` | 空间站抬轨、航天器特写 | 倾角用弧度，外观为示意 | [实例](projects/station-reboost/scenes/art.py) |
+| [远景空间站（本地风格）](docs/components/small_station.png) | `small_station` | 轨道失重、空间站绕地 | 远景轮廓不展示舱内结构 | [实例](projects/orbital-weightlessness/scenes/art.py) |
+| [特写空间站（本地风格）](docs/components/station.png) | `station` | 空间站抬轨、航天器特写 | 倾角用弧度，外观为示意 | [实例](projects/station-reboost/scenes/art.py) |
 
 #### 天文航天 · [components.cabin](components/cabin.py)
 
 | 名称 | 接口 | 用途 | 使用条件 | 参考 |
 |---|---|---|---|---|
-| [舱内组合](docs/components/inside.png) | `inside` | 舱内松手、相对运动 | 最后一项为坐标，只把前四项加入画面 | [实例](projects/orbital-weightlessness/scenes/art.py) |
-| [空间站舱体](docs/components/inside.png) | `cabin` | 舱内参照系、失重 | 舱底以 FLOOR 定位 | [实例](projects/orbital-weightlessness/scenes/art.py) |
-| [舷窗](docs/components/window.png) | `window` | 舱内视角 | 通过返回对象缩放 | [实例](components/cabin.py) |
-| [宇航员](docs/components/astronaut.png) | `astronaut` | 宇航员为什么会失重、舱内松手 | 身体平移时同步更新肩关节坐标 | [实例](projects/orbital-weightlessness/scenes/art.py) |
-| [舱内小球](docs/components/ball.png) | `ball` | 松手实验、相对运动 | 运动轨迹由场景安排 | [实例](projects/orbital-weightlessness/scenes/art.py) |
+| [舱内组合（本地风格）](docs/components/inside.png) | `inside` | 舱内松手、相对运动 | 最后一项为坐标，只把前四项加入画面 | [实例](projects/orbital-weightlessness/scenes/art.py) |
+| [空间站舱体（本地风格）](docs/components/inside.png) | `cabin` | 舱内参照系、失重 | 舱底以 FLOOR 定位 | [实例](projects/orbital-weightlessness/scenes/art.py) |
+| [舷窗（本地风格）](docs/components/window.png) | `window` | 舱内视角 | 通过返回对象缩放 | [实例](components/cabin.py) |
+| [宇航员（本地风格）](docs/components/astronaut.png) | `astronaut` | 宇航员为什么会失重、舱内松手 | 身体平移时同步更新肩关节坐标 | [实例](projects/orbital-weightlessness/scenes/art.py) |
+| [舱内小球（本地风格）](docs/components/ball.png) | `ball` | 松手实验、相对运动 | 运动轨迹由场景安排 | [实例](projects/orbital-weightlessness/scenes/art.py) |
 | [舱内面板](docs/components/inside.png) | `plate` | 舱体细节 | 默认圆角与通用板件不同 | [实例](projects/orbital-weightlessness/scenes/art.py) |
 
 #### 天文航天 · [components.black_hole](components/black_hole.py)
 
 | 名称 | 接口 | 用途 | 使用条件 | 参考 |
 |---|---|---|---|---|
-| [黑洞图标](docs/components/hole.png) | `hole` | 引力时间膨胀、双钟比较 | 投影环不代表实际物质分布或观测图 | [实例](projects/black-hole-time-dilation/scenes/visuals.py) |
-| [吸积盘](docs/components/disk.png) | `disk` | 为什么黑洞照片一边亮、倾斜投影 | 投影高度系数不是角度，未模拟精确光线追踪 | [实例](projects/black-hole-video/scenes/visuals.py) |
-| [黑洞中心圆](docs/components/disk.png) | `cyl` | 盘面前后遮挡 | 圆半径仅用于示意 | [实例](projects/black-hole-video/scenes/visuals.py) |
+| [黑洞图标（本地风格）](docs/components/hole.png) | `hole` | 引力时间膨胀、双钟比较 | 投影环不代表实际物质分布或观测图 | [实例](projects/black-hole-time-dilation/scenes/visuals.py) |
+| [吸积盘（本地风格）](docs/components/disk.png) | `disk` | 为什么黑洞照片一边亮、倾斜投影 | 投影高度系数不是角度，未模拟精确光线追踪 | [实例](projects/black-hole-video/scenes/visuals.py) |
+| [黑洞中心圆（本地风格）](docs/components/disk.png) | `cyl` | 盘面前后遮挡 | 圆半径仅用于示意 | [实例](projects/black-hole-video/scenes/visuals.py) |
 | [倾斜投影弧](docs/components/disk.png) | `orbit` | 吸积盘分层 | 角度用弧度，tilt 为高度系数 | [实例](projects/black-hole-video/scenes/visuals.py) |
 | [盘面投影坐标](docs/components/disk.png) | `disk_project` | 计算倾斜圆环坐标 | 第三维固定为零 | [实例](components/black_hole.py) |
 | [方向增亮系数](docs/components/disk.png) | `gain` | 定性解释亮度差异 | 速比绝对值须小于 1，仅供定性演示 | [实例](components/black_hole.py) |
+
+#### 天文航天 · [components.orbital_art](components/orbital_art.py)
+
+| 名称 | 接口 | 用途 | 使用条件 | 参考 |
+|---|---|---|---|---|
+| [浮雕地球（立体插画）](docs/components/relief_earth.png) | `relief_earth` | 舱外观察、轨道演示 | 海岸为手绘近似，固定视角，参数 n 为纹理边长 | [实例](projects/orbit-motion-study/scenes/scene_01.py) |
+| [分层云带（立体插画）](docs/components/relief_earth.png) | `cloud_bands` | 舱外观察、轨道演示 | 初始位置配合浮雕地球，移动时注意球面边缘 | [实例](projects/orbit-motion-study/scenes/scene_01.py) |
+| [渐变太阳翼空间站（立体插画）](docs/components/winged_lab.png) | `winged_lab` | 舱外观察、轨道演示 | 太阳翼为正面示意，不表示真实结构尺寸 | [实例](projects/orbit-motion-study/scenes/scene_01.py) |
+| [舱外宇航员（立体插画）](docs/components/eva_suit.png) | `eva_suit` | 舱外观察、轨道演示 | 局部坐标以躯干为原点，转动关节须同步移动下游部件 | [实例](projects/orbit-motion-study/scenes/scene_01.py) |
+
+#### 天文航天 · [components.cabin_art](components/cabin_art.py)
+
+| 名称 | 接口 | 用途 | 使用条件 | 参考 |
+|---|---|---|---|---|
+| [渐变实验舱（立体插画）](docs/components/lab_shell.png) | `lab_shell` | 舱内放球、间距比较 | 舷窗未填入地球，非真实空间站构型 | [实例](projects/orbit-motion-study/cabin-release/scenes/scene_01.py) |
+| [高光金球（立体插画）](docs/components/gold_ball.png) | `gold_ball` | 舱内放球、间距比较 | 设计坐标每 112.5 格为 1 场景单位 | [实例](projects/orbit-motion-study/cabin-release/scenes/scene_01.py) |
+| [朝上托球手套（立体插画）](docs/components/open_glove.png) | `open_glove` | 舱内放球、间距比较 | 按朝右侧视设计，旋转时需同步更新腕关节 | [实例](projects/orbit-motion-study/cabin-release/scenes/scene_01.py) |
+| 航天员松手动作（立体插画） | `release_rig` | 无推力释放小球 | 需配合 eva_suit 的部件顺序，接触点按 1600 × 900 设计坐标传入 | [实例](projects/orbit-motion-study/cabin-release/scenes/scene_01.py) |
+
+#### 天文航天 · [components.cabin_flat](components/cabin_flat.py)
+
+| 名称 | 接口 | 用途 | 使用条件 | 参考 |
+|---|---|---|---|---|
+| [扁平矢量实验舱（试验样片）](docs/components/flat_capsule.png) | `capsule` | 舱内放球、间距比较 | 左窗中心 (-449,-14)，舱底 y=194，需另加窗外景 | [实例](projects/orbit-motion-study/cabin-flat/scenes/scene_01.py) |
+| [双色金球（试验样片）](docs/components/flat_amber_ball.png) | `amber_ball` | 舱内放球、间距比较 | 设计坐标每 112.5 格为 1 场景单位 | [实例](projects/orbit-motion-study/cabin-flat/scenes/scene_01.py) |
+| [扁平矢量托球手套（试验样片）](docs/components/flat_palm.png) | `palm_up` | 舱内放球、间距比较 | 侧视，转动时与腕关节对齐 | [实例](projects/orbit-motion-study/cabin-flat/scenes/scene_01.py) |
 
 #### 物理 · [components.buoyancy](components/buoyancy.py)
 
 | 名称 | 接口 | 用途 | 使用条件 | 参考 |
 |---|---|---|---|---|
-| [水面与水体](docs/components/ship.png) | `water` | 船只漂浮 | y 为水面高度 | [实例](projects/ship-buoyancy/scenes/visuals.py) |
-| [实心铁块](docs/components/cargo.png) | `block` | 铁块沉底、浸入水槽 | 宽高对应正面，不含侧面 | [实例](projects/ship-buoyancy/scenes/visuals.py) |
-| [空心船壳](docs/components/shell.png) | `shell` | 铁块和空心船比较 | 排水区域须共用 x、y、w、h | [实例](projects/ship-buoyancy/scenes/visuals.py) |
+| [水面与水体（本地风格）](docs/components/ship.png) | `water` | 船只漂浮 | y 为水面高度 | [实例](projects/ship-buoyancy/scenes/visuals.py) |
+| [实心铁块（本地风格）](docs/components/cargo.png) | `block` | 铁块沉底、浸入水槽 | 宽高对应正面，不含侧面 | [实例](projects/ship-buoyancy/scenes/visuals.py) |
+| [空心船壳（本地风格）](docs/components/shell.png) | `shell` | 铁块和空心船比较 | 排水区域须共用 x、y、w、h | [实例](projects/ship-buoyancy/scenes/visuals.py) |
 | [排水区域](docs/components/shell.png) | `displacement` | 排开水的体积、浮力来源 | 宽高为正，y − h < wl ≤ y，仅画截面 | [实例](projects/ship-buoyancy/scenes/visuals.py) |
 
 #### 物理 · [components.physics](components/physics.py)
 
 | 名称 | 接口 | 用途 | 使用条件 | 参考 |
 |---|---|---|---|---|
-| [刻度水槽](docs/components/tank.png) | `tank` | 浸没实验、水槽上移 | 原点位于初始水面中点 | [实例](projects/buoyancy-scale/scenes/scene_01.py) |
-| [数字测力计](docs/components/force_meter.png) | `force_meter` | 称重法测浮力 | 第二个子对象为读数，示数由外部给定 | [实例](projects/buoyancy-scale/scenes/scene_01.py) |
+| [刻度水槽（本地风格）](docs/components/tank.png) | `tank` | 浸没实验、水槽上移 | 原点位于初始水面中点 | [实例](projects/buoyancy-scale/scenes/scene_01.py) |
+| [数字测力计（本地风格）](docs/components/force_meter.png) | `force_meter` | 称重法测浮力 | 第二个子对象为读数，示数由外部给定 | [实例](projects/buoyancy-scale/scenes/scene_01.py) |
 | [受力箭头](docs/components/force_arrow.png) | `force_arrow` | 三力平衡、引力方向 | 二维方向非零，力值和比例尺为正，同图共用比例尺 | [实例](projects/buoyancy-scale/scenes/scene_02.py) |
 
 #### 光学 · [components.optics](components/optics.py)
 
 | 名称 | 接口 | 用途 | 使用条件 | 参考 |
 |---|---|---|---|---|
-| [天空背景](docs/components/sky.png) | `sky` | 地面观测、高空观测 | 宽高用场景单位 | [实例](projects/rainbow-circle/scenes/visuals.py) |
-| [地面](docs/components/sky.png) | `ground` | 地平线遮挡 | y 表示上缘，需按遮挡顺序叠放 | [实例](projects/rainbow-circle/scenes/visuals.py) |
-| [太阳](docs/components/sky.png) | `sun` | 太阳位置、光源示意 | 射线长度超出圆盘半径 | [实例](projects/rainbow-circle/scenes/visuals.py) |
-| [观察者眼睛](docs/components/eye.png) | `eye` | 观察位置、视线方向 | 只标示视点，光路需另画 | [实例](projects/rainbow-circle/scenes/visuals.py) |
+| [天空背景（本地风格）](docs/components/sky.png) | `sky` | 地面观测、高空观测 | 宽高用场景单位 | [实例](projects/rainbow-circle/scenes/visuals.py) |
+| [地面（本地风格）](docs/components/sky.png) | `ground` | 地平线遮挡 | y 表示上缘，需按遮挡顺序叠放 | [实例](projects/rainbow-circle/scenes/visuals.py) |
+| [太阳（本地风格）](docs/components/sky.png) | `sun` | 太阳位置、光源示意 | 射线长度超出圆盘半径 | [实例](projects/rainbow-circle/scenes/visuals.py) |
+| [观察者眼睛（本地风格）](docs/components/eye.png) | `eye` | 观察位置、视线方向 | 只标示视点，光路需另画 | [实例](projects/rainbow-circle/scenes/visuals.py) |
 | [光学圆弧](docs/components/rainbow.png) | `arc` | 视角标记、色带绘制 | 角度用弧度，起点约定与绕地圆弧不同 | [实例](projects/rainbow-circle/scenes/visuals.py) |
 | [七色彩虹](docs/components/rainbow.png) | `rainbow` | 为什么彩虹是弯的、完整彩虹 | gap ≥ 0 且 r > 6 × gap | [实例](projects/rainbow-circle/scenes/visuals.py) |
 | [水滴主虹光路](docs/components/ray.png) | `ray` | 雨滴中的光路、彩虹形成 | 单位球形水滴截面，1 < n < 2，仅适用主虹 | [实例](projects/rainbow-circle/scenes/visuals.py) |
@@ -312,8 +364,8 @@ self.add(watermark(), earth(0, 0, 1.35), circle_arc(0, 0, 2, 1.57), satellite(0,
 
 | 名称 | 接口 | 用途 | 使用条件 | 参考 |
 |---|---|---|---|---|
-| [集装箱](docs/components/cargo.png) | `cargo` | 轮船装货、吃水变化 | 重量与吃水深度另算 | [实例](projects/ship-buoyancy/scenes/visuals.py) |
-| [集装箱轮船](docs/components/ship.png) | `ship` | 为什么铁船能浮起来、轮船装货 | y 是甲板高度，水面另画 | [实例](projects/ship-buoyancy/scenes/visuals.py) |
+| [集装箱（本地风格）](docs/components/cargo.png) | `cargo` | 轮船装货、吃水变化 | 重量与吃水深度另算 | [实例](projects/ship-buoyancy/scenes/visuals.py) |
+| [集装箱轮船（本地风格）](docs/components/ship.png) | `ship` | 为什么铁船能浮起来、轮船装货 | y 是甲板高度，水面另画 | [实例](projects/ship-buoyancy/scenes/visuals.py) |
 
 <!-- component-index:end -->
 

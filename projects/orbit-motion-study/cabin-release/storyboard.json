@@ -1,0 +1,53 @@
+{
+  "$schema": "../../../schemas/storyboard.schema.json",
+  "version": "0.1.0",
+  "project_id": "cabin-release",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "title": "松手的瞬间",
+      "objective": "找出小球和舱底这两个参照。",
+      "parameters": {
+        "relative_speed": 0
+      },
+      "estimated_duration_ms": 14000,
+      "shots": [
+        {
+          "id": "release",
+          "visual": "舱内正视，宇航员手套贴着球下缘。以舱底的亮线为参照，观察松手后的间距。保留原幕文字。左侧舷窗可见地球，右侧设备架，金球下方留空。",
+          "actions": [
+            {
+              "id": "let_go",
+              "text": "手臂绕肩向下收回，球留在原位。"
+            },
+            {
+              "id": "gap",
+              "text": "沿球底到舱底展开距离标记。"
+            },
+            {
+              "id": "mark",
+              "text": "在标记旁写明短时观察结果。"
+            },
+            {
+              "id": "focus",
+              "text": "收起标注，保留原景。"
+            }
+          ],
+          "narration": [],
+          "assets": [
+            "components.classroom.watermark",
+            "components.cabin.inside",
+            "components.astronomy.stars",
+            "components.orbital_art.eva_suit",
+            "components.cabin_art.release_rig",
+            "components.orbital_art.relief_earth",
+            "components.orbital_art.cloud_bands",
+            "components.cabin_art.lab_shell",
+            "components.cabin_art.gold_ball",
+            "components.cabin_art.open_glove"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -30,6 +30,9 @@
       "y",
       "w",
       "h"
+    ],
+    "art_styles": [
+      "本地风格"
     ]
   },
   {
@@ -67,6 +70,9 @@
       "y",
       "w",
       "h"
+    ],
+    "art_styles": [
+      "本地风格"
     ]
   },
   {
@@ -101,6 +107,9 @@
       "y",
       "w",
       "h"
+    ],
+    "art_styles": [
+      "本地风格"
     ]
   },
   {
@@ -172,6 +181,9 @@
       "width",
       "depth",
       "water_color"
+    ],
+    "art_styles": [
+      "本地风格"
     ]
   },
   {
@@ -204,6 +216,9 @@
     "example": "projects/buoyancy-scale/scenes/scene_01.py",
     "parameters": [
       "newtons"
+    ],
+    "art_styles": [
+      "本地风格"
     ]
   },
   {

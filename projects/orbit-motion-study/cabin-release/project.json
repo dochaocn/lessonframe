@@ -1,0 +1,23 @@
+{
+  "$schema": "../../../schemas/project.schema.json",
+  "version": "0.1.0",
+  "project_id": "cabin-release",
+  "title": "为什么空间站里的宇航员会失重？",
+  "subject": "物理与天文",
+  "audience": "初中生与普通科普观众",
+  "language": "zh-CN",
+  "objectives": [
+    "跟踪松手后小球下缘和舱底的距离，观察短时间内的相对位置。"
+  ],
+  "renderer": "manimgx",
+  "art_style": "立体插画",
+  "style": "dark",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "target_duration_ms": 14000,
+    "tolerance_ms": 0,
+    "duration_basis": "playback"
+  }
+}

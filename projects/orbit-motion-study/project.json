@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schemas/project.schema.json",
+  "version": "0.1.0",
+  "project_id": "orbit-motion-study",
+  "title": "近地轨道 · 舱外动效样片",
+  "subject": "科普动画试样",
+  "audience": "太空篇风格评审",
+  "language": "zh-CN",
+  "objectives": [
+    "跟踪空间站的对接口，指出它沿青色轨道飞向画面右上方。"
+  ],
+  "renderer": "manimgx",
+  "art_style": "立体插画",
+  "style": "dark",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "duration_basis": "playback",
+    "target_duration_ms": 15000,
+    "tolerance_ms": 0
+  }
+}

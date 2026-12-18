@@ -7,6 +7,7 @@ from pathlib import Path
 import manimgx as m
 
 from components.classroom import THEME
+from styles.art import material_fill
 from styles.classroom import DARK
 
 
@@ -41,8 +42,8 @@ def frames():
     group = m.VGroup()
     for angle, fill in [(24, THEME.line), (12, THEME.surface), (0, THEME.primary)]:
         page = m.RoundedRectangle(width=3.8, height=2.75, corner_radius=.28,
-                                  fill_color=fill, fill_opacity=1,
                                   color=THEME.background, stroke_width=3)
+        material_fill(page, fill, shades=["#EAF6FF", fill, "#284775", fill])
         group.add(page.rotate(angle * m.DEGREES, about_point=page.get_corner(m.DL)))
     group.add(m.Polygon([-.38, .67, 0], [-.38, -.67, 0], [.74, 0, 0],
                         fill_color=THEME.background, fill_opacity=1, stroke_width=0))

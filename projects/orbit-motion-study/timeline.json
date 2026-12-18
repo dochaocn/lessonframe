@@ -1,0 +1,46 @@
+{
+  "$schema": "../../schemas/timeline.schema.json",
+  "version": "0.1.0",
+  "project_id": "orbit-motion-study",
+  "timing": "estimated",
+  "scenes": [
+    {
+      "scene_id": "scene_01",
+      "shots": [
+        {
+          "shot_id": "passage",
+          "duration_ms": 15000,
+          "actions": [
+            {
+              "action_id": "fly",
+              "start_ms": 0,
+              "duration_ms": 15000
+            },
+            {
+              "action_id": "float",
+              "start_ms": 0,
+              "duration_ms": 15000
+            },
+            {
+              "action_id": "follow",
+              "start_ms": 2500,
+              "duration_ms": 9200
+            },
+            {
+              "action_id": "reach",
+              "start_ms": 5300,
+              "duration_ms": 8200
+            },
+            {
+              "action_id": "glint",
+              "start_ms": 11400,
+              "duration_ms": 3100
+            }
+          ],
+          "speech": [],
+          "captions": []
+        }
+      ]
+    }
+  ]
+}

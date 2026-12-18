@@ -52,6 +52,8 @@ uv run scripts/video_build.py verify projects/fractions
 
 [ManimGX 渲染脚本](../scripts/video_renderer.py)读取 `scenes/<幕 ID>.py`，跟踪场景和公共组件的源码依赖。每幕输出无声 MP4 和检查点，合成时统一加入声音、字幕与转场。
 
+分幕与 ManimGX 封面共同读取[工程画风](video-project.md#3-项目配置)，由渲染器传入 `VIDEO_ART_STYLE`。切换画风时按[场景组织说明](components.md#按画风组织场景)核对造型和依赖，重新 `build`。分幕签名区分画风，`compose` 会拒绝混用旧片段。预览和正片仍使用原工程路径，切换画风后同一输出位置会被更新。
+
 制作目录的 `scenes/<幕 ID>.json` 记录片段签名。`compose` 检查源码依赖、签名和媒体，片段过期时先用 `render --scene` 重新制作相应幕。
 
 ## 制作独立封面

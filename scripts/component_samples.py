@@ -5,6 +5,7 @@ import os
 
 import manimgx as m
 
+from components import orbital_art, cabin_art, cabin_flat
 from components import astronomy as space
 from components import black_hole as bh
 from components import buoyancy as boat
@@ -98,6 +99,15 @@ def shapes():
 
 # 每个工厂返回一个可独立缩放的对象。复合组件在此演示如何解包和叠放。
 SAMPLES = {
+    "flat_capsule": cabin_flat.capsule,
+    "flat_amber_ball": cabin_flat.amber_ball,
+    "flat_palm": cabin_flat.palm_up,
+    "lab_shell": cabin_art.lab_shell,
+    "gold_ball": cabin_art.gold_ball,
+    "open_glove": cabin_art.open_glove,
+    "relief_earth": lambda: m.Group(orbital_art.relief_earth(620), orbital_art.cloud_bands()),
+    "winged_lab": lambda: orbital_art.winged_lab().rotate(.245),
+    "eva_suit": lambda: orbital_art.eva_suit().rotate(.31),
     "circle_arc": lambda: m.VGroup(
         space.earth(0, 0, 1.1), space.circle_arc(0, 0, 1.8, math.pi / 2), space.satellite(1.8, 0)
     ),

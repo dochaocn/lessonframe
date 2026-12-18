@@ -8,7 +8,8 @@
   "language": "zh-CN",
   "objectives": ["用同样大小的纸解释为什么二分之一大于四分之一"],
   "renderer": "manimgx",
-  "style": "纸片演示，浅色背景，同色标出要比较的部分",
+  "art_style": "本地风格",
+  "style": "light",
   "video": {
     "width": 1920,
     "height": 1080,

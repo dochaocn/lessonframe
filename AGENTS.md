@@ -4,7 +4,7 @@
 
 - 使用中文和用户沟通，课程内容按用户指定的语言编写。先读 [README.md](README.md) 和 [工程协议](docs/video-project.md)，检查磁盘中的实际文件。
 - 课程设计、制作、修改和审阅使用项目级 [science-video-creator](.agents/skills/science-video-creator/SKILL.md)。在本工作空间按[本地制作说明](docs/production.md)调用配音、渲染和合成工具。
-- 区分维护系统和制作课程。用户只要求改协议、模板或文档时，限定修改范围。已有归档在 `artifacts/`，除非明确要求，跳过该目录，不读写、不纳入 Git。
+- 区分维护系统和制作课程。用户只要求改协议、模板或文档时，限定修改范围。
 - `projects/<项目名>/` 保存课程工程。课程专用数据、讲解顺序、布局和编排留在工程内。新素材只要有复用价值，首次制作就提取到 `components/`，可复用主题放入 `styles/`，无需等另一门课使用。
 
 ## 长期架构原则

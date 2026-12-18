@@ -80,6 +80,8 @@ def generated(config, groups, manual):
                       "| 名称 | 接口 | 用途 | 使用条件 | 参考 |", "|---|---|---|---|---|"])
         for row in entries:
             name = row["name"]
+            if "art_styles" in row:
+                name += f"（{index.style_label(row)}）"
             if row["preview"]:
                 name = f"[{name}]({row['preview']})"
             fn = row["id"].split(".")[-1]
@@ -192,6 +194,7 @@ def main():
     selection = parser.add_mutually_exclusive_group()
     selection.add_argument("--category", help="栏目 ID，例如 math、space")
     selection.add_argument("--project", help="按工程名或目录匹配已登记的栏目")
+    parser.add_argument("--art-style", choices=index.CHOICES, help="筛选指定画风和通用组件")
     parser.add_argument("--domain", action="append", default=[], help="追加指定专业库，可重复")
     expand = parser.add_mutually_exclusive_group()
     expand.add_argument("--all", action="store_true", help="直接搜索所有领域")
@@ -202,7 +205,7 @@ def main():
     if args.only and not args.write:
         parser.error("--only 需配合 --write")
     if not (args.find or args.scope) and any((args.series, args.category, args.project,
-                                             args.domain, args.all, args.json)):
+                                             args.domain, args.all, args.art_style, args.json)):
         parser.error("检索范围和 --json 需配合 --find 或 --scope")
     if not args.find and (args.limit is not None or args.fallback):
         parser.error("--limit 和 --fallback 需配合 --find")
@@ -215,15 +218,19 @@ def main():
             config = index.manifest()
             scope = index.scope(config, series=args.series, category=args.category, project=args.project,
                                 extra=args.domain, all_domains=args.all)
+            selected_style = args.art_style
+            if args.project and not args.all and selected_style is None:
+                selected_style = index.project_style(args.project)
+            scope["art_style"] = selected_style
             if not args.json:
                 context = "/".join(x for x in (scope["series"], scope["category"]) if x)
-                print(f"{context or '检索范围'} · {', '.join(scope['domains'])}")
+                print(f"{context or '检索范围'} · {selected_style or '全部画风'} · {', '.join(scope['domains'])}")
             if args.scope:
                 if args.json:
                     print(json.dumps(scope, ensure_ascii=False))
                 return
             results = index.lookup(config, scope["domains"], " ".join(args.find),
-                                   fallback=args.fallback)[:args.limit]
+                                   fallback=args.fallback, selected_style=selected_style)[:args.limit]
             if args.json:
                 print(json.dumps(results, ensure_ascii=False, indent=2))
                 return
@@ -231,7 +238,7 @@ def main():
                 print("没有匹配组件，请拆分对象、动作或同义词检索，必要时加 --domain 或 --all。")
             for row in results:
                 label = "跨库命中" if row["expanded"] else "命中"
-                print(f"{label} {row['domain']} · {row['name']} · {row['id']} · {'，'.join(row['matches'])}")
+                print(f"{label} {row['domain']} · {index.style_label(row)} · {row['name']} · {row['id']} · {'，'.join(row['matches'])}")
                 print(f"  {row['description']}。{'。'.join(row['limitations'])}")
                 print(f"  {row['source']} · {row['preview'] or '无静态图'} · {row['example']}")
             return

@@ -37,6 +37,9 @@
       "x",
       "y",
       "r"
+    ],
+    "art_styles": [
+      "本地风格"
     ]
   },
   {
@@ -74,6 +77,9 @@
       "x",
       "y",
       "r"
+    ],
+    "art_styles": [
+      "本地风格"
     ]
   },
   {
@@ -212,6 +218,9 @@
       "y",
       "s",
       "c"
+    ],
+    "art_styles": [
+      "本地风格"
     ]
   },
   {
@@ -240,7 +249,10 @@
     ],
     "preview": "docs/components/detailed_satellite.png",
     "example": "projects/satellite-orbit/cover.py",
-    "parameters": []
+    "parameters": [],
+    "art_styles": [
+      "本地风格"
+    ]
   },
   {
     "id": "components.astronomy.circle_arc",
@@ -355,6 +367,9 @@
     "parameters": [
       "x",
       "y"
+    ],
+    "art_styles": [
+      "本地风格"
     ]
   },
   {
@@ -390,6 +405,9 @@
       "y",
       "k",
       "tilt"
+    ],
+    "art_styles": [
+      "本地风格"
     ]
   },
   {
@@ -423,6 +441,9 @@
     "example": "projects/orbital-weightlessness/scenes/art.py",
     "parameters": [
       "released"
+    ],
+    "art_styles": [
+      "本地风格"
     ]
   },
   {
@@ -452,7 +473,10 @@
     ],
     "preview": "docs/components/inside.png",
     "example": "projects/orbital-weightlessness/scenes/art.py",
-    "parameters": []
+    "parameters": [],
+    "art_styles": [
+      "本地风格"
+    ]
   },
   {
     "id": "components.cabin.window",
@@ -482,6 +506,9 @@
     "parameters": [
       "x",
       "y"
+    ],
+    "art_styles": [
+      "本地风格"
     ]
   },
   {
@@ -515,6 +542,9 @@
     "example": "projects/orbital-weightlessness/scenes/art.py",
     "parameters": [
       "standing"
+    ],
+    "art_styles": [
+      "本地风格"
     ]
   },
   {
@@ -548,6 +578,9 @@
       "x",
       "y",
       "r"
+    ],
+    "art_styles": [
+      "本地风格"
     ]
   },
   {
@@ -615,6 +648,9 @@
       "x",
       "y",
       "scale"
+    ],
+    "art_styles": [
+      "本地风格"
     ]
   },
   {
@@ -649,6 +685,9 @@
     "parameters": [
       "tilt",
       "asym"
+    ],
+    "art_styles": [
+      "本地风格"
     ]
   },
   {
@@ -681,6 +720,9 @@
       "y",
       "r",
       "boundary"
+    ],
+    "art_styles": [
+      "本地风格"
     ]
   },
   {
@@ -779,5 +821,351 @@
       "angle",
       "beta"
     ]
+  },
+  {
+    "id": "components.orbital_art.relief_earth",
+    "name": "浮雕地球",
+    "category": "地球与轨道",
+    "aliases": [
+      "球面投影",
+      "经纬网"
+    ],
+    "tags": [
+      "太空",
+      "近地轨道"
+    ],
+    "description": "以程序生成带投影的海陆、经纬网和大气边缘光",
+    "use_cases": [
+      "舱外观察",
+      "轨道演示"
+    ],
+    "limitations": [
+      "海岸为手绘近似，固定视角，参数 n 为纹理边长"
+    ],
+    "related": [
+      "components.astronomy.shaded_earth"
+    ],
+    "preview": "docs/components/relief_earth.png",
+    "example": "projects/orbit-motion-study/scenes/scene_01.py",
+    "parameters": [
+      "n"
+    ],
+    "art_styles": [
+      "立体插画"
+    ]
+  },
+  {
+    "id": "components.orbital_art.cloud_bands",
+    "name": "分层云带",
+    "category": "地球与轨道",
+    "aliases": [
+      "气旋",
+      "云系"
+    ],
+    "tags": [
+      "太空",
+      "近地轨道"
+    ],
+    "description": "返回六个可独立漂移的云带组，中心与浮雕地球对齐，可选 flat=True 使用扁平色块",
+    "use_cases": [
+      "舱外观察",
+      "轨道演示"
+    ],
+    "limitations": [
+      "初始位置配合浮雕地球，移动时注意球面边缘"
+    ],
+    "related": [
+      "components.orbital_art.relief_earth"
+    ],
+    "preview": "docs/components/relief_earth.png",
+    "example": "projects/orbit-motion-study/scenes/scene_01.py",
+    "parameters": [
+      "flat"
+    ],
+    "art_styles": [
+      "立体插画"
+    ]
+  },
+  {
+    "id": "components.orbital_art.winged_lab",
+    "name": "渐变太阳翼空间站",
+    "category": "空间站与人物",
+    "aliases": [
+      "轨道实验室",
+      "空间站"
+    ],
+    "tags": [
+      "太空",
+      "近地轨道"
+    ],
+    "description": "以对接口为原点绘制太阳翼、桁架和舱段，适合对准轨迹",
+    "use_cases": [
+      "舱外观察",
+      "轨道演示"
+    ],
+    "limitations": [
+      "太阳翼为正面示意，不表示真实结构尺寸"
+    ],
+    "related": [
+      "components.astronomy.station"
+    ],
+    "preview": "docs/components/winged_lab.png",
+    "example": "projects/orbit-motion-study/scenes/scene_01.py",
+    "parameters": [],
+    "art_styles": [
+      "立体插画"
+    ]
+  },
+  {
+    "id": "components.orbital_art.eva_suit",
+    "name": "舱外宇航员",
+    "category": "空间站与人物",
+    "aliases": [
+      "航天服",
+      "太空行走"
+    ],
+    "tags": [
+      "太空",
+      "近地轨道"
+    ],
+    "description": "可独立驱动肩、肘、腕、膝、踝和头盔，面罩反射单独分组，可选 flat=True 使用扁平色块",
+    "use_cases": [
+      "舱外观察",
+      "轨道演示"
+    ],
+    "limitations": [
+      "局部坐标以躯干为原点，转动关节须同步移动下游部件"
+    ],
+    "related": [
+      "components.cabin.astronaut"
+    ],
+    "preview": "docs/components/eva_suit.png",
+    "example": "projects/orbit-motion-study/scenes/scene_01.py",
+    "parameters": [
+      "flat"
+    ],
+    "art_styles": [
+      "立体插画"
+    ]
+  },
+  {
+    "id": "components.cabin_art.lab_shell",
+    "name": "渐变实验舱",
+    "category": "空间站与人物",
+    "aliases": [
+      "空间站内壁",
+      "舱内仪表"
+    ],
+    "tags": [
+      "太空",
+      "失重",
+      "舱内"
+    ],
+    "description": "带分层金属边框、舷窗、仪表与青色舱底基线的固定侧视舱体",
+    "use_cases": [
+      "舱内放球",
+      "间距比较"
+    ],
+    "limitations": [
+      "舷窗未填入地球，非真实空间站构型"
+    ],
+    "related": [
+      "components.cabin.cabin"
+    ],
+    "preview": "docs/components/lab_shell.png",
+    "example": "projects/orbit-motion-study/cabin-release/scenes/scene_01.py",
+    "parameters": [],
+    "art_styles": [
+      "立体插画"
+    ]
+  },
+  {
+    "id": "components.cabin_art.gold_ball",
+    "name": "高光金球",
+    "category": "空间站与人物",
+    "aliases": [
+      "小球",
+      "实验球"
+    ],
+    "tags": [
+      "太空",
+      "失重",
+      "舱内"
+    ],
+    "description": "叠加渐变、高光和轮廓光，按指定半径绘制",
+    "use_cases": [
+      "舱内放球",
+      "间距比较"
+    ],
+    "limitations": [
+      "设计坐标每 112.5 格为 1 场景单位"
+    ],
+    "related": [
+      "components.cabin.ball"
+    ],
+    "preview": "docs/components/gold_ball.png",
+    "example": "projects/orbit-motion-study/cabin-release/scenes/scene_01.py",
+    "parameters": [
+      "radius"
+    ],
+    "art_styles": [
+      "立体插画"
+    ]
+  },
+  {
+    "id": "components.cabin_art.open_glove",
+    "name": "朝上托球手套",
+    "category": "空间站与人物",
+    "aliases": [
+      "手掌",
+      "宇航服手套"
+    ],
+    "tags": [
+      "太空",
+      "失重",
+      "舱内"
+    ],
+    "description": "腕部局部原点，平展姿态托球，配合分关节航天服",
+    "use_cases": [
+      "舱内放球",
+      "间距比较"
+    ],
+    "limitations": [
+      "按朝右侧视设计，旋转时需同步更新腕关节"
+    ],
+    "related": [
+      "components.orbital_art.eva_suit"
+    ],
+    "preview": "docs/components/open_glove.png",
+    "example": "projects/orbit-motion-study/cabin-release/scenes/scene_01.py",
+    "parameters": [],
+    "art_styles": [
+      "立体插画"
+    ]
+  },
+  {
+    "id": "components.cabin_art.release_rig",
+    "name": "航天员松手动作",
+    "category": "空间站舱内",
+    "aliases": [
+      "宇航员",
+      "手套托球"
+    ],
+    "tags": [
+      "关节",
+      "松手",
+      "漂浮"
+    ],
+    "description": "将分层航天服与托球手套绑定到接触点，返回人物与按时间和松手进度更新姿态的函数",
+    "use_cases": [
+      "无推力释放小球"
+    ],
+    "limitations": [
+      "需配合 eva_suit 的部件顺序，接触点按 1600 × 900 设计坐标传入"
+    ],
+    "related": [
+      "components.orbital_art.eva_suit",
+      "components.cabin_art.open_glove"
+    ],
+    "example": "projects/orbit-motion-study/cabin-release/scenes/scene_01.py",
+    "preview": null,
+    "art_styles": [
+      "立体插画"
+    ],
+    "parameters": [
+      "suit",
+      "palm",
+      "contact",
+      "scale"
+    ]
+  },
+  {
+    "id": "components.cabin_flat.capsule",
+    "name": "扁平矢量实验舱",
+    "category": "空间站与人物",
+    "aliases": [
+      "舱内壁",
+      "太空舱"
+    ],
+    "tags": [
+      "扁平",
+      "失重",
+      "舱内"
+    ],
+    "description": "带圆窗、简化设备架、青色基线的正视实验舱",
+    "use_cases": [
+      "舱内放球",
+      "间距比较"
+    ],
+    "limitations": [
+      "左窗中心 (-449,-14)，舱底 y=194，需另加窗外景"
+    ],
+    "related": [
+      "components.cabin_art.lab_shell"
+    ],
+    "preview": "docs/components/flat_capsule.png",
+    "example": "projects/orbit-motion-study/cabin-flat/scenes/scene_01.py",
+    "parameters": [],
+    "art_styles": []
+  },
+  {
+    "id": "components.cabin_flat.amber_ball",
+    "name": "双色金球",
+    "category": "空间站与人物",
+    "aliases": [
+      "小球",
+      "实验球"
+    ],
+    "tags": [
+      "扁平",
+      "失重",
+      "舱内"
+    ],
+    "description": "硬边高光与橙色阴影，球心为局部原点",
+    "use_cases": [
+      "舱内放球",
+      "间距比较"
+    ],
+    "limitations": [
+      "设计坐标每 112.5 格为 1 场景单位"
+    ],
+    "related": [
+      "components.cabin_art.gold_ball"
+    ],
+    "preview": "docs/components/flat_amber_ball.png",
+    "example": "projects/orbit-motion-study/cabin-flat/scenes/scene_01.py",
+    "parameters": [
+      "radius"
+    ],
+    "art_styles": []
+  },
+  {
+    "id": "components.cabin_flat.palm_up",
+    "name": "扁平矢量托球手套",
+    "category": "空间站与人物",
+    "aliases": [
+      "朝上手掌",
+      "宇航服手套"
+    ],
+    "tags": [
+      "扁平",
+      "失重",
+      "舱内"
+    ],
+    "description": "朝右平托，接触点与渐变版手套一致",
+    "use_cases": [
+      "舱内放球",
+      "间距比较"
+    ],
+    "limitations": [
+      "侧视，转动时与腕关节对齐"
+    ],
+    "related": [
+      "components.cabin_art.open_glove"
+    ],
+    "preview": "docs/components/flat_palm.png",
+    "example": "projects/orbit-motion-study/cabin-flat/scenes/scene_01.py",
+    "parameters": [],
+    "art_styles": []
   }
 ]
