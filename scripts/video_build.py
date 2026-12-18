@@ -1,6 +1,6 @@
 # /// script
 # requires-python = ">=3.11"
-# dependencies = ["jsonschema==4.26.0", "ffmpeg-binaries==1.1.0"]
+# dependencies = ["jsonschema==4.26.0", "ffmpeg-binaries==1.1.0", "edge-tts==7.4.2"]
 # ///
 """本地制作教学视频。默认从项目读取，写入 output/，预览单独写入 previews/。"""
 import argparse
@@ -9,12 +9,16 @@ import hashlib
 import io
 import json
 import os
+import re
 import shutil
 import sys
 import tempfile
 import wave
 from fractions import Fraction
 from pathlib import Path
+
+import edge_tts
+from aiohttp import ClientError
 
 if __package__:
     from . import video_catalog, video_quality
@@ -35,7 +39,10 @@ from styles.art import LOCAL, art_style
 from styles.classroom import layout_for, theme_for
 
 RATE = 48000
-MUSIC_DIR = vp.ROOT / "music"
+DEFAULT_VOICE = "zh-CN-YunjianNeural"
+VOICE_GAIN_DB = 1
+DEFAULT_MUSIC = vp.ROOT / "music" / "periodic.mp3"
+DEFAULT_MUSIC_VOLUME = 0.40
 MUSIC_FORMATS = {".mp3", ".wav", ".m4a", ".aac", ".flac", ".ogg", ".opus", ".aiff"}
 
 
@@ -48,35 +55,27 @@ def streams(path):
                            "-of", "json", path]))["streams"]
 
 
-def default_music():
-    files = [p for p in MUSIC_DIR.glob("*") if not p.name.startswith(".")
-             and p.suffix.lower() in MUSIC_FORMATS and p.is_file()]
-    if not files:
-        raise ValueError(f"请将一首背景音乐（如 MP3、WAV、M4A）放入 {MUSIC_DIR}")
-    if len(files) > 1:
-        raise ValueError(f"{MUSIC_DIR} 中有多首背景音乐，请只保留一首")
-    path = files[0]
+def default_music(override=None):
+    path = override.resolve() if override is not None else DEFAULT_MUSIC
+    if not path.is_file():
+        raise ValueError(f"找不到配乐 {path}，请用 --music-file 指定文件或用 --no-music 关闭配乐")
+    if path.suffix.lower() not in MUSIC_FORMATS:
+        raise ValueError(f"不支持的配乐格式：{path}")
     if not any(s["codec_type"] == "audio" for s in streams(path)):
         raise ValueError(f"背景音乐没有音轨：{path}")
     return path
 
 
-def doctor(voice):
+def doctor(voice, check_voice):
     problems = []
     try:
         print(f"{renderer.NAME} · {renderer.doctor()}")
     except (ValueError, OSError) as exc:
         problems.append(str(exc))
-    for name in ("ffmpeg", "ffprobe", "say"):
+    for name in ("ffmpeg", "ffprobe"):
         try:
             exe = binary(name)
-            if name == "say":
-                lines = run([exe, "-v", "?"]).decode().splitlines()
-                if not any(line.startswith(voice + " ") for line in lines):
-                    raise ValueError(f"未找到语音 {voice}")
-                version = voice
-            else:
-                version = run([exe, "-version"]).decode().splitlines()[0]
+            version = run([exe, "-version"]).decode().splitlines()[0]
             print(f"{name} · {version} · {exe}")
         except (ValueError, OSError) as exc:
             problems.append(str(exc))
@@ -88,6 +87,15 @@ def doctor(voice):
             raise ValueError(f"FFmpeg 缺少编码器 {codec}")
     if " subtitles " not in ff("-filters").decode():
         raise ValueError("FFmpeg 缺少字幕滤镜 subtitles")
+    status = "未联网试读"
+    if check_voice:
+        with tempfile.TemporaryDirectory() as tmp:
+            sample = Path(tmp) / "test.wav"
+            EdgeSpeech(voice, "+0%").write("语音测试。", sample)
+            if not any(pcm(sample)):
+                raise ValueError("Edge TTS 试读返回空录音")
+        status = "联网试读通过"
+    print(f"edge-tts · {edge_tts.__version__} · {voice} · {status}")
 
 
 def save_json(path, data):
@@ -97,6 +105,27 @@ def save_json(path, data):
 def file_digest(path):
     with path.open("rb") as source:
         return hashlib.file_digest(source, "sha256").hexdigest()
+
+
+class EdgeSpeech:
+    def __init__(self, voice, rate):
+        if not isinstance(rate, str) or not re.fullmatch(r"[+-][0-9]+%", rate):
+            raise ValueError("Edge TTS 语速需使用带正负号的百分比，如 +10% 或 -5%")
+        self.voice = voice
+        self.rate = rate
+        self.key = ["edge-tts", edge_tts.__version__, voice, rate, "trim-zero-ends"]
+
+    def write(self, text, path):
+        mp3 = path.with_suffix(".mp3")
+        try:
+            edge_tts.Communicate(text, self.voice, rate=self.rate).save_sync(str(mp3))
+        except (ClientError, TimeoutError, edge_tts.exceptions.EdgeTTSException) as exc:
+            raise ValueError(f"Edge TTS 合成失败（{self.voice}，{type(exc).__name__}），"
+                             "请检查网络和音色后重试") from exc
+        # 逐句合成会附带首尾静音。只从两端移除零采样，保留句中停顿和轻声。
+        trim = "silenceremove=start_periods=1:start_threshold=0"
+        ff("-i", mp3, "-af", f"aformat=sample_fmts=s16,{trim},areverse,{trim},areverse",
+           "-ac", "1", "-ar", str(RATE), "-c:a", "pcm_s16le", path)
 
 
 class PiperSpeech:
@@ -118,10 +147,10 @@ class PiperSpeech:
             self.voice.synthesize_wav(text, out, syn_config=self.options)
 
 
-def speech_file(folder, key, text, voice, rate, piper=None, stats=None):
+def speech_file(folder, key, text, engine, stats=None):
     sid, shot, ref = key
     cache = folder / "audio" / "generated" / sid / shot
-    identity = [text, piper.key] if piper else [text, voice, rate]
+    identity = [text, engine.key]
     path = cache / f"{ref}-{digest(identity)[:16]}.wav"
     if not path.resolve().is_relative_to(folder / "audio"):
         raise ValueError("语音缓存路径超出工程 audio/ 目录")
@@ -130,14 +159,11 @@ def speech_file(folder, key, text, voice, rate, piper=None, stats=None):
         cache.mkdir(parents=True, exist_ok=True)
         with tempfile.TemporaryDirectory(dir=cache) as tmp:
             new = Path(tmp) / "speech.wav"
-            if piper:
-                piper.write(text, new)
-            else:
-                cmd = [binary("say"), "-v", voice, "-o", new, "--data-format=LEI16@48000"]
-                if rate:
-                    cmd.extend(["-r", str(rate)])
-                run(cmd, input=text.encode("utf-8"))
-            if not new.exists() or new.stat().st_size < 44:
+            try:
+                engine.write(text, new)
+            except (ValueError, OSError) as exc:
+                raise ValueError(f"{'/'.join(key)} 配音失败：{exc}") from exc
+            if not new.exists() or not any(pcm(new)):
                 raise ValueError(f"没有生成配音 {key}")
             new.replace(path)
     if stats is not None:
@@ -185,13 +211,6 @@ def write_tracks(folder, out, timeline, audio, inputs):
     return total
 
 
-def say_rate(scene, override):
-    rate = override if override is not None else scene.get("parameters", {}).get("say_rate")
-    if rate is not None and (type(rate) is not int or rate <= 0):
-        raise ValueError(f"{scene['id']} 的 say_rate 必须是正整数")
-    return rate
-
-
 def prepare(folder, out, docs, args, stats=None):
     project, board, plan, _ = docs
     recordings = {}
@@ -200,6 +219,7 @@ def prepare(folder, out, docs, args, stats=None):
     piper = None
     if args.narration:
         for scene, track in zip(board["scenes"], plan["scenes"]):
+            rate = args.rate if args.rate is not None else scene.get("parameters", {}).get("edge_rate", "+0%")
             for shot, item in zip(scene["shots"], track["shots"]):
                 for line, event in zip(shot["narration"], item["speech"]):
                     key = (scene["id"], shot["id"], line["id"])
@@ -208,10 +228,10 @@ def prepare(folder, out, docs, args, stats=None):
                         if stats is not None:
                             stats["provided"] += 1
                     else:
-                        if getattr(args, "model", None) and piper is None:
+                        if args.model and piper is None:
                             piper = PiperSpeech(args.model, args.length_scale)
-                        rate = None if piper else say_rate(scene, args.rate)
-                        path = speech_file(folder, key, line["text"], args.voice, rate, piper, stats)
+                        engine = piper or EdgeSpeech(args.voice, rate)
+                        path = speech_file(folder, key, line["text"], engine, stats)
                     samples = pcm(path)
                     if not samples or not any(samples):
                         raise ValueError(f"空录音 {path}")
@@ -486,22 +506,28 @@ def compose(out, timeline, audio, size, target, style="light", music=None, music
                      f"duration={fade_frames / fps:.9f}:offset={fade_start / fps:.9f}")
             if i < count - 1:
                 filters.append(chain + f"[mix{i}]")
+    sound = None
     if audio:
         args.extend(["-i", out / "narration.wav"])
-    sound = f"{count}:a:0" if audio else None
+        # 只在合成时加一次增益，保留原录音和缓存的电平。
+        filters.append(f"[{count}:a:0]volume={VOICE_GAIN_DB}dB[voice]")
+        sound = "[voice]"
     if music:
         args.extend(["-i", music])
-        gain = music_volume if music_volume is not None else (0.15 if audio else 0.35)
+        gain = music_volume if music_volume is not None else DEFAULT_MUSIC_VOLUME
         # 循环已解码的采样，按全片时长裁剪，保留原曲的音量变化。
         samples = offset * (RATE // 1000)
         filters.append(
             f"[{count + int(audio)}:a:0]aresample={RATE},aloop=loop=-1:size={samples},"
             f"atrim=end_sample={samples},asetpts=N/SR/TB,aformat=channel_layouts=stereo,volume={gain}[bgm]")
+        sound = "[bgm]"
         if audio:
-            filters.append(f"[{sound}]pan=stereo|c0=c0|c1=c0[voice]")
-            filters.append("[voice][bgm]amix=inputs=2:duration=first:normalize=0,"
-                           "alimiter=limit=0.95:level=0:latency=1[mix]")
-        sound = "[mix]" if audio else "[bgm]"
+            filters.append("[voice]pan=stereo|c0=c0|c1=c0[stereo]")
+            filters.append("[stereo][bgm]amix=inputs=2:duration=first:normalize=0[mix]")
+            sound = "[mix]"
+    if audio:
+        filters.append(f"{sound}alimiter=limit=0.95:level=0:latency=1[limited]")
+        sound = "[limited]"
     # 在输出目录内使用固定相对文件名，避免转义用户路径中的空格、冒号和引号。
     if timing.srt(timeline):
         layout = layout_for(*size[:2])
@@ -562,7 +588,7 @@ def execute(args):
     if args.command == "catalog":
         return video_catalog.refresh(vp.ROOT, streams)
     if args.command == "doctor":
-        return doctor(args.voice)
+        return doctor(args.voice, args.check_voice)
     folder = args.folder.resolve()
     base = folder / ("previews" if args.preview else "output")
     if args.command == "cover":
@@ -584,7 +610,7 @@ def execute(args):
             raise ValueError(f"组件库检查失败，请按 docs/components.md 修复：{exc}") from exc
     size = dimensions(project, args.preview)
     out = base if args.narration else base / "silent"
-    music = default_music() if args.music and args.command in ("build", "compose") else None
+    music = default_music(args.music_file) if args.music and args.command in ("build", "compose") else None
     if args.command == "build" and args.cover:
         # 重做正片时保留已选定的封面。单独运行 cover 则按源码重新出图。
         mode = args.cover_source
@@ -692,18 +718,21 @@ def main():
                 group.add_argument("--no-cover", action="store_false", dest="cover", help="跳过独立封面，保留已有图片")
         if name not in ("doctor", "cover"):
             p.add_argument("--narration", action=argparse.BooleanOptionalAction,
-                           help="按分镜配音（默认开启），关闭时沿用源时间轴与字幕")
-            p.add_argument("--music", action=argparse.BooleanOptionalAction, default=False,
-                           help="合成时加入 music/ 下唯一的背景音乐（默认关闭）")
+                           help="默认按分镜配音，合成时人声 +1 dB，关闭时沿用源时间轴与字幕")
+            p.add_argument("--music", action=argparse.BooleanOptionalAction,
+                           help="默认开启配乐，使用 music/periodic.mp3")
             p.add_argument("--silent", action="store_true", help="无声版，等同 --no-narration --no-music")
         if name in ("build", "compose"):
-            p.add_argument("--music-volume", type=float, help="配乐音量倍率 (0, 1]，有旁白默认 0.15，纯音乐 0.35")
+            p.add_argument("--music-file", type=Path, help="本次合成指定其他配乐路径")
+            p.add_argument("--music-volume", type=float, help="配乐音量倍率 (0, 1]，默认 0.40")
         if name in ("build", "voice", "doctor"):
-            p.add_argument("--voice", default="Tingting")
+            p.add_argument("--voice", default=DEFAULT_VOICE, help="Edge TTS 音色，默认 %(default)s")
+        if name == "doctor":
+            p.add_argument("--check-voice", action="store_true", help="联网试读固定短句，验证 Edge TTS")
         if name in ("quality", "voice", "build"):
             p.add_argument("--summary", action="store_true", help="标准输出只显示 JSON 摘要，完整结果留在本地")
         if name in ("build", "voice"):
-            p.add_argument("--rate", type=int, help="覆盖各幕 parameters.say_rate，均未设置时跟随系统")
+            p.add_argument("--rate", help="Edge TTS 语速，如 --rate=+10%% 或 --rate=-5%%，覆盖各幕 parameters.edge_rate，默认 +0%%")
             p.add_argument("--model", type=Path, help="可选 Piper ONNX 模型，旁边需有 .onnx.json")
             p.add_argument("--length-scale", type=float, default=1.0, help="Piper 全片发音时长系数")
         if name == "render":
@@ -714,9 +743,13 @@ def main():
             parser.error("--silent 不能开启音乐或旁白，纯音乐版请用 --no-narration --music")
         if args.narration is None:
             args.narration = not args.silent
-    if (args.command in ("build", "compose") and args.music_volume is not None
-            and (not args.music or not 0 < args.music_volume <= 1)):
-        parser.error("--music-volume 需与 --music 一起使用，且大于 0、不超过 1")
+        if args.music is None:
+            args.music = not args.silent
+    if args.command in ("build", "compose"):
+        if not args.music and (args.music_file is not None or args.music_volume is not None):
+            parser.error("关闭配乐时不能指定 --music-file 或 --music-volume")
+        if args.music_volume is not None and not 0 < args.music_volume <= 1:
+            parser.error("--music-volume 需大于 0、不超过 1")
     if args.command in ("build", "voice"):
         if args.model and (args.rate is not None or not args.narration):
             parser.error("--model 不能与 --rate、--no-narration 或 --silent 一起使用")

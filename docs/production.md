@@ -1,4 +1,4 @@
-# 本地配音、渲染与合成
+# 配音、渲染与合成
 
 [项目首页](../README.md) · [可视化组件目录](../COMPONENTS.md) · [公共组件与主题](components.md) · [工程协议](video-project.md) · [两幕样片工程](../projects/fractions/) · [制作脚本](../scripts/video_build.py)
 
@@ -43,10 +43,11 @@ uv run scripts/video_build.py verify projects/fractions
 
 ## 环境
 
-- 这套流程在 Apple Silicon Mac 上验证。入口脚本通过 `uv` 声明 Python 3.11+、`jsonschema` 和 `ffmpeg-binaries`。首次运行需要下载，后续可复用本地缓存。无需额外启动服务。
+- 这套流程在 Apple Silicon Mac 上验证。入口脚本通过 `uv` 声明 Python 3.11+、`jsonschema`、`ffmpeg-binaries` 和 `edge-tts`。首次运行需要下载，后续可复用本地缓存。无需额外启动服务。
 - 渲染使用 PATH 中的 `manimgx`。本机验证版本为 0.1.1。缺少时可用 `uv tool install --python 3.14 manimgx==0.1.1`。渲染会执行工程内 Python 代码，先检查外部导入的脚本。
-- 默认使用 macOS `say` 的 Tingting。使用 `say -v '?'` 查看语音，给 `voice` 或 `build` 加 `--voice Tingting` 和可选的 `--rate 180` 设置语速。命令行语速优先于各幕 `parameters.say_rate`（正整数），均未指定时跟随系统。中文以外的课程按语言选择合适语音。若旁白已有工程内的 `audio_path`，优先读取该录音，不合成替代品。
-- `doctor` 检查完整的本地合成环境。默认用脚本依赖所带 FFmpeg 和 FFprobe。也可分别通过环境变量 `FFMPEG`、`FFPROBE` 指向本机可执行文件，需支持 libx264、AAC、subtitles 滤镜及中文字体。
+- 默认用 Edge TTS 的 `zh-CN-YunjianNeural`（云健）。`voice` 和 `build` 优先使用源时间轴的 `audio_path`，再查本地缓存。只有需要新合成的旁白才逐句发送到微软语音服务。离线制作可指定下文的 Piper 模型。无声版和纯音乐版跳过配音。
+- 用 `--voice` 选择其他音色。语速默认 `+0%`，可在分镜中按幕设置 `parameters.edge_rate`（如 `"+5%"`），或用 `--rate=+10%`、`--rate=-5%` 覆盖全片。更换音色或语速后用相同选项执行 `voice` 和 `build`，按实测时间检查超时句。
+- `doctor` 检查本地工具并显示默认音色。加 `--check-voice` 会联网合成固定短句“语音测试。”并检查转码结果，无需提供课程。默认用脚本依赖所带 FFmpeg 和 FFprobe。也可分别通过环境变量 `FFMPEG`、`FFPROBE` 指向本机可执行文件，需支持 libx264、AAC、subtitles 滤镜及中文字体。
 
 ## 分幕渲染
 
@@ -97,25 +98,27 @@ uv run scripts/video_build.py cover projects/<项目名> --cover-source ai
 
 ## 组合旁白和背景音乐
 
-把一首音频放进工作空间根目录的 [music/](../music/)，文件名不限。所有课程打开 `--music` 时都用这首曲子。支持 MP3、WAV、M4A、AAC、FLAC、OGG、Opus 和 AIFF。只读取目录第一层的非隐藏文件。文件缺失或有多首时会提示处理，关闭音乐时无需提供文件。
+预览和正式制作默认使用 Edge TTS 云健（`zh-CN-YunjianNeural`）配音，合成时人声增加 **1 dB**，背景音乐使用 [music/periodic.mp3](../music/periodic.mp3)，音量为原曲的 **40%**。增益只在合成时施加一次，保留分句录音与 `narration.wav` 的原始电平。
 
-旁白默认开启，按分镜实际内容制作，背景音乐默认关闭。四种组合均保留已有字幕。以下命令以含旁白的分数课为例。
+音乐目录可以保留多首曲子和同名 WAV。默认只读取 `periodic.mp3`，文件缺失时会提示。按需在 `build` 或 `compose` 中用 `--music-file music/science.mp3` 指定其他曲目。支持 MP3、WAV、M4A、AAC、FLAC、OGG、Opus 和 AIFF。关闭配乐时无需提供文件。
+
+旁白和配乐默认同时开启，四种组合均保留已有字幕。以下命令以含旁白的分数课为例。
 
 | 声音 | 追加到 `uv run scripts/video_build.py build projects/fractions` 的参数 | 正式成片目录 |
 | --- | --- | --- |
 | 无声 | `--no-narration --no-music` 或 `--silent` | `output/silent/` |
 | 仅音乐 | `--no-narration --music` | `output/music-only/` |
-| 仅旁白 | `--narration --no-music` 或省略参数 | `output/` |
-| 旁白与音乐 | `--narration --music` 或 `--music` | `output/narration-music/` |
+| 仅旁白 | `--no-music` | `output/` |
+| 旁白与音乐 | 省略声音参数或用 `--narration --music` | `output/narration-music/` |
 
 加 `--preview` 时把表中的 `output/` 换成 `previews/`。分镜本来没有旁白时，`--narration` 不会新增解说，开启音乐的成片仍存入 `music-only/`。`--silent` 表示完全无声，不能搭配 `--music`。
 
-配乐从片头开始，短曲循环，长曲裁至全片时长。保留原曲的音量变化，不额外添加淡入淡出。含旁白时音乐音量倍率默认 0.15，仅音乐时默认 0.35。`build` 和 `compose` 可用 `--music-volume` 调整，取值大于 0 且不超过 1。倍率作用于原曲，换曲后需试听旁白与配乐的相对音量。
+配乐从片头开始，短曲循环，长曲裁至全片时长。保留原曲的音量变化，不额外添加淡入淡出。含旁白版和纯音乐版的配乐音量倍率均默认 0.40。`build` 和 `compose` 可用 `--music-volume` 调整，取值大于 0 且不超过 1。倍率作用于原曲，换曲后需试听旁白与配乐的相对音量。
 
 音乐只在合成时加入。分步制作时保持旁白开关一致，打开旁白从常规目录读取制作时间轴和画面，关闭旁白从 `silent/` 读取。若已有对应的有效分幕片段，只改音乐或音量可直接执行以下命令，无需重做配音或渲染场景。
 
 ```sh
-uv run scripts/video_build.py compose projects/fractions --music --music-volume 0.12
+uv run scripts/video_build.py compose projects/fractions --music-file music/periodic.mp3 --music-volume 0.40
 uv run scripts/video_build.py verify projects/fractions --music
 ```
 
@@ -123,7 +126,7 @@ uv run scripts/video_build.py verify projects/fractions --music
 
 ## 制作无声视频
 
-没有旁白的课程可以直接构建。已有旁白的课程加 `--silent` 可另存无声版。工具按工程根目录的 `timeline.json` 渲染并烧录已有字幕，跳过语音合成和混音。MP4 不含音轨，独立 SRT 与视频放在同一目录。字幕时间跟随源时间轴，可能与配音测时后的版本不同。
+无论分镜中是否有旁白，制作无声版都用 `--silent`。工具按工程根目录的 `timeline.json` 渲染并烧录已有字幕，跳过语音合成和混音。MP4 不含音轨，独立 SRT 与视频放在同一目录。字幕时间跟随源时间轴，可能与配音测时后的版本不同。
 
 ```sh
 uv run scripts/video_build.py build projects/black-hole-video --preview --silent
@@ -135,7 +138,7 @@ uv run scripts/video_build.py verify projects/black-hole-video --silent
 
 ## 可选的 Piper 语音
 
-给 `voice` 或 `build` 传入 `--model`，使用本地 ONNX 模型和相邻的同名 `.onnx.json`。模型只在需要合成新语句时加载。可用 `--length-scale` 指定全片统一的发音时长系数，默认 1.0。Piper 不使用 macOS 语速，不能与 `--rate` 或 `--silent` 同用。已有录音仍然优先。分段缓存区分文本、Piper 版本、模型、配置和发音时长系数。测时、分幕渲染与合成步骤相同。
+给 `voice` 或 `build` 传入 `--model`，使用本地 ONNX 模型和相邻的同名 `.onnx.json`。模型只在需要合成新语句时加载。可用 `--length-scale` 指定全片统一的发音时长系数，默认 1.0。Piper 忽略 Edge 音色和分幕语速，不能与 `--rate`、`--no-narration` 或 `--silent` 同用。已有录音仍然优先。分段缓存区分文本、Piper 版本、模型、配置和发音时长系数。测时、分幕渲染与合成步骤相同。
 
 以下使用[黑洞课](../projects/black-hole-video/README.md)的华妍模型。其他课程可按需选择不同模型。
 
@@ -165,7 +168,7 @@ uv run scripts/video_build.py build projects/fractions --preview --summary
 
 ## 调整时间与修改单幕
 
-源 `timeline.json` 保留可编辑预算。制作时间轴另存为 `output/timeline.json`，引用的音频路径仍相对于工程根目录。逐句音频按 48 kHz 单声道 PCM 测量，向上取整到毫秒。缓存按语音、语速和原文区分，放在 `audio/generated/` 下。
+源 `timeline.json` 保留可编辑预算。制作时间轴另存为 `output/timeline.json`，引用的音频路径仍相对于工程根目录。逐句音频按 48 kHz 单声道 PCM 测量，向上取整到毫秒。Edge TTS 返回的 MP3 先去掉首尾连续的零采样，再转为 48 kHz 单声道 PCM WAV，保留句中停顿。缓存按引擎、版本、音色、语速和原文区分，放在 `audio/generated/` 下。网络失败时重试原命令即可复用已合成的语句。
 
 - 旁白较短时保持下一句原定起点。较长时先用剩余空隙，必要时顺延后续语句和镜头结束位置。独立思考镜头不缩短。超过全片容差时制作失败，需精简超时语句或重新分配预算。
 - 关联字幕按原句内的相对时间缩放。独立字幕、动作仍沿用原定的镜头内时间。语音测时只有整句精度，调整解说后要复核关键词和动作是否对齐。成片字幕和旁白起点累加此前所有镜头的实际时长和幕间转场时长。
@@ -181,7 +184,7 @@ uv run scripts/video_build.py compose projects/fractions
 
 ## 输出和验证
 
-预览位于 `previews/`，短边最多 720 px、30 fps。正式输出位于 `output/`，沿用工程尺寸和帧率。H.264 输出要求宽高均为偶数。制作目录由 Git 忽略，重新制作会刷新同名输出，需要保留的版本请另存。
+预览位于 `previews/`，短边最多 720 px、30 fps。正式输出位于 `output/`，沿用工程尺寸和帧率。默认旁白配乐版的 MP4、SRT 和验证报告位于 `output/narration-music/`，分幕画面、制作时间轴和旁白音频保留在 `output/` 下。H.264 输出要求宽高均为偶数。制作目录由 Git 忽略，重新制作会刷新同名输出，需要保留的版本请另存。
 
 | 文件 | 内容 |
 | --- | --- |

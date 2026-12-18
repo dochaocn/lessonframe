@@ -62,9 +62,9 @@ uv run scripts/video_project.py export projects/<项目名>
 
 只需方案时链接分镜稿、解说词和工程目录，标明估算或实测。制作成片时阅读[本地制作说明](../../../docs/production.md)，使用 `uv run scripts/video_build.py` 执行下列子命令。全部从工作空间根目录运行。
 
-旁白和背景音乐独立控制，保留已有字幕。下列命令除 `doctor` 外保持同一组声音参数，预览再加 `--preview`。默认按分镜配音、不加音乐。只要音乐用 `--no-narration --music`，旁白加音乐用 `--music`。无声版用 `--silent`，检查成片没有音轨。关闭旁白时从 `previews/silent/` 或 `output/silent/` 读取源时间轴对应的制作文件。用户要求配音但临时缺配音时，仍按第 3 步交付无配音预览。
+旁白和背景音乐独立控制，保留已有字幕。下列命令除 `doctor` 外保持同一组声音参数，预览再加 `--preview`。默认制作云健旁白加背景音乐版。新课在分镜中编写旁白并关联字幕，使用 Edge TTS `zh-CN-YunjianNeural`，合成时人声 +1 dB。纯音乐用 `--no-narration --music`，仅旁白用 `--no-music`。无声版用 `--silent`，检查成片没有音轨。关闭旁白时从 `previews/silent/` 或 `output/silent/` 读取源时间轴对应的制作文件。用户要求配音但临时缺配音时，仍按第 3 步交付无配音预览。
 
-配乐使用根目录 `music/` 下唯一的本地音频。未提供时说明缺口，不擅自选曲。音乐版成片、字幕和检查报告在 `previews/` 或 `output/` 的 `music-only/`（只有音乐）或 `narration-music/`（含旁白）下。只换曲或调音量时复用对应的分幕画面，执行 `compose`，按需加 `--music-volume`。保留原曲的音量变化，不额外添加淡入淡出。试听首尾、循环接缝和旁白清晰度，详见[声音组合](../../../docs/production.md#组合旁白和背景音乐)。
+配乐默认用 `music/periodic.mp3`，含旁白版和纯音乐版均按原曲音量的 40% 合成。允许目录中存在其他音频。用户指定其他曲目时用 `--music-file` 传入路径。缺少指定文件时说明缺口，不擅自选曲。音乐版成片、字幕和检查报告在 `previews/` 或 `output/` 的 `music-only/`（只有音乐）或 `narration-music/`（含旁白）下。只换曲或调音量时复用对应的分幕画面，执行 `compose`，按需加 `--music-volume`。保留原曲的音量变化，不额外添加淡入淡出。试听首尾、循环接缝和旁白清晰度，详见[声音组合](../../../docs/production.md#组合旁白和背景音乐)。
 
 1. 用 `doctor` 检查本机工具。用 `voice projects/<项目名> --summary` 测时，先查 `speech.overruns` 和缓存数量。按 ID 查看日志和 `output/timeline.json` 中对应的实际起点、时长及相邻事件。保留工程根目录的原预算。超时先精简解说，再复核动作与旁白。已有录音优先，无声课程跳过语音合成。
 2. 由 Codex 为每幕编写 `scenes/<幕 ID>.py`，每个文件一个 ManimGX 场景。按环境变量 `VIDEO_TIMELINE`、`VIDEO_SCENE` 读取本幕制作时间，画面包含教学标注，配音与字幕留给合成。先查[公共组件与主题](../../../docs/components.md)，需要独立思考时可复用[预测与解释模板](../../../templates/predict-explain.md)。参考[横屏分数课](../../../projects/fractions/scenes/)和[竖屏浮力课](../../../projects/buoyancy-scale/scenes/)。命令行只执行已经写好的场景。

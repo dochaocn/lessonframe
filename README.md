@@ -26,7 +26,9 @@ uv run scripts/video_project.py check projects/fractions --summary
 uv run scripts/video_build.py build projects/fractions --preview --no-narration --music
 ```
 
-预览写入 `previews/`。去掉 `--preview` 可正式制作，会替换 `output/` 下对应版本并刷新[视频目录](VIDEOS.md)。默认按分镜配音，`--music` 添加配乐，`--no-narration --music` 只用音乐，`--silent` 保留字幕并去掉音轨。
+预览写入 `previews/`。去掉 `--preview` 可正式制作，会替换 `output/` 下对应版本并刷新[视频目录](VIDEOS.md)。默认用 Edge TTS 的 `zh-CN-YunjianNeural`（云健）按分镜配音，合成时人声 +1 dB，配乐为 `music/periodic.mp3`，音量 40%。新合成的旁白会发送到微软语音服务，已有录音和缓存可直接复用。运行 `uv run scripts/video_build.py doctor --check-voice` 可联网试读。
+
+默认旁白加配乐版输出到 `output/narration-music/`。用 `--no-music` 只保留旁白，`--no-narration --music` 只用音乐，`--silent` 保留字幕并去掉音轨。
 
 **修改旧片前**先看原版的 `verify.json`。当前合成每次换幕增加 1.3 秒，早期无转场的正片重制后会变长。纯音乐版成片位于 `output/music-only/`，其时间轴和分幕画面在 `output/silent/`，请一起保留。
 
