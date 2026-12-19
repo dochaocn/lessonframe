@@ -1,0 +1,428 @@
+{
+  "$schema": "../../schemas/storyboard.schema.json",
+  "version": "0.1.0",
+  "project_id": "baryon-acoustic-ruler-illustrated",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "title": "为什么从今天的星系分布里，还能量出早期宇宙声波传播的尺度？",
+      "objective": "结合“星系的位置”与“星系对的距离”解释“有个间距略受偏爱”",
+      "parameters": {
+        "cues": [
+          "先画一张立体地图",
+          "找出相距相同的星系对",
+          "有个间距略受偏爱"
+        ],
+        "section": "给星系两两配对"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为星系的位置，右侧为星系对的距离。左侧定位星系，右侧沿曲线跟踪白色标记。观察“先画一张立体地图”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“先画一张立体地图”"
+            },
+            {
+              "id": "show",
+              "text": "左侧定位星系，右侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "把许多星系在天空中的方向和红移放在一起，借助宇宙模型，估计它们在三维空间里的位置。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为星系的位置，右侧为星系对的距离。左侧圈出范围，右侧沿曲线跟踪白色标记。观察“找出相距相同的星系对”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.drawing.ring",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“找出相距相同的星系对”"
+            },
+            {
+              "id": "show",
+              "text": "左侧圈出范围，右侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "任选一座星系做起点，量到其他星系的距离。再换起点，把差不多远的星系对放进同一组。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为星系的位置，右侧为星系对的距离。右侧标注“约 5 亿光年”。观察“有个间距略受偏爱”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.drawing.ring",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“有个间距略受偏爱”"
+            },
+            {
+              "id": "show",
+              "text": "右侧标注“约 5 亿光年”。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "扣掉随机分布的影响，有个间距附近，星系对比平滑的趋势多了一点点。这个距离从哪儿来？"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 25051
+    },
+    {
+      "id": "scene_02",
+      "title": "追踪一处早期的密度起伏",
+      "objective": "结合“中心的密度峰”与“声波球壳”解释“传播留下尺度”",
+      "parameters": {
+        "cues": [
+          "从一个小小的密集区出发",
+          "声波向外扩展",
+          "传播留下尺度"
+        ],
+        "section": "追踪一处早期的密度起伏"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为中心的密度峰，右侧为声波球壳。左侧定位星系，右侧标记位置、圈出范围。观察“从一个小小的密集区出发”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dot",
+            "components.drawing.ring",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“从一个小小的密集区出发”"
+            },
+            {
+              "id": "show",
+              "text": "左侧定位星系，右侧标记位置、圈出范围。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "早期宇宙里，有一处物质比周围多一点。光和普通物质紧紧耦合，压强让扰动向四面传开。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为中心的密度峰，右侧为声波球壳。左侧圈出范围，右侧圈出范围。观察“声波向外扩展”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dot",
+            "components.drawing.ring",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“声波向外扩展”"
+            },
+            {
+              "id": "show",
+              "text": "左侧圈出范围，右侧圈出范围。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "在三维空间里，它像一层不断扩大的球壳。暗物质不受同样的光压推动，中心仍保留着密度增强的痕迹。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为中心的密度峰，右侧为声波球壳。右侧圈出范围。观察“传播留下尺度”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dot",
+            "components.drawing.ring",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“传播留下尺度”"
+            },
+            {
+              "id": "show",
+              "text": "右侧圈出范围。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "后来，光子不再有效地拖着普通物质一起走。声波传播的这段距离，就在物质分布中留下了一把尺。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 27995
+    },
+    {
+      "id": "scene_03",
+      "title": "许多球壳叠在一起",
+      "objective": "结合“重叠的扰动”与“大量星系对的统计”解释“统计上找回那把尺”",
+      "parameters": {
+        "cues": [
+          "从高密度区长出星系",
+          "为什么看不到整齐的环",
+          "统计上找回那把尺"
+        ],
+        "section": "许多球壳叠在一起"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为重叠的扰动，右侧为大量星系对的统计。左侧定位星系，右侧沿曲线跟踪白色标记。观察“从高密度区长出星系”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“从高密度区长出星系”"
+            },
+            {
+              "id": "show",
+              "text": "左侧定位星系，右侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "引力让物质继续聚集。原先密度稍高的位置，后来更容易形成星系。中心和远处那层球壳都留下了影响。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为重叠的扰动，右侧为大量星系对的统计。左侧圈出范围，右侧沿曲线跟踪白色标记。观察“为什么看不到整齐的环”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.drawing.ring",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“为什么看不到整齐的环”"
+            },
+            {
+              "id": "show",
+              "text": "左侧圈出范围，右侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "声波只从一处出发吗？当然没有。无数个地方同时产生扰动，球壳互相重叠，单独的轮廓早就看不清了。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为重叠的扰动，右侧为大量星系对的统计。右侧标注“约 5 亿光年”。观察“统计上找回那把尺”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.drawing.ring",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“统计上找回那把尺”"
+            },
+            {
+              "id": "show",
+              "text": "右侧标注“约 5 亿光年”。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "但大量配对以后，某个间距附近就会多出一点概率。今天按共动距离计算，这个尺度大约是五亿光年。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 29905
+    },
+    {
+      "id": "scene_04",
+      "title": "怎样排除巧合",
+      "objective": "结合“同体积的随机目录”与“相对配对超额”解释“重子声学振荡”",
+      "parameters": {
+        "cues": [
+          "先做一份随机目录",
+          "比较相同间距的配对数",
+          "重子声学振荡"
+        ],
+        "section": "怎样排除巧合"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为同体积的随机目录，右侧为相对配对超额。左侧定位星系，右侧沿曲线跟踪白色标记。观察“先做一份随机目录”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“先做一份随机目录”"
+            },
+            {
+              "id": "show",
+              "text": "左侧定位星系，右侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "距离越大，球壳能装下的星系本来就越多。我们得在同样的观测范围内，做一份随机分布的目录。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为同体积的随机目录，右侧为相对配对超额。左侧圈出范围，右侧沿曲线跟踪白色标记。观察“比较相同间距的配对数”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.drawing.ring",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“比较相同间距的配对数”"
+            },
+            {
+              "id": "show",
+              "text": "左侧圈出范围，右侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "假设某一组随机预期是一百对，实际有一百零二对。多出来的百分之二，就是要统计的这类小差别。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为同体积的随机目录，右侧为相对配对超额。右侧标注“102 对比 100”。观察“重子声学振荡”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.drawing.ring",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“重子声学振荡”"
+            },
+            {
+              "id": "show",
+              "text": "右侧标注“102 对比 100”。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "在海量星系里找到这道微弱的峰，就找到了重子声学振荡的遗迹。用它当标尺，还能测量宇宙的膨胀。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 26781
+    }
+  ]
+}

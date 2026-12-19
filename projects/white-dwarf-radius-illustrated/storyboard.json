@@ -1,0 +1,424 @@
+{
+  "$schema": "../../schemas/storyboard.schema.json",
+  "version": "0.1.0",
+  "project_id": "white-dwarf-radius-illustrated",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "title": "为什么白矮星越重，个头反而越小？",
+      "objective": "结合“低温白矮星”与“同成分，同一尺度”解释“内部靠什么支撑”",
+      "parameters": {
+        "cues": [
+          "用同一把尺",
+          "恒星留下的核心",
+          "内部靠什么支撑"
+        ],
+        "section": "质量更大，半径更小"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为低温白矮星，右侧为同成分，同一尺度。左侧圈出范围。观察“用同一把尺”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.drawing.ring",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“用同一把尺”"
+            },
+            {
+              "id": "show",
+              "text": "左侧圈出范围。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "把两颗成分相同、已经冷却的白矮星放在同一把尺子旁。你猜，更重的那颗会更大吗？"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为低温白矮星，右侧为同成分，同一尺度。左侧标注“M”、标注“2M”，右侧沿曲线跟踪白色标记。观察“恒星留下的核心”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.drawing.ring",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“恒星留下的核心”"
+            },
+            {
+              "id": "show",
+              "text": "左侧标注“M”、标注“2M”，右侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "像太阳这样的恒星，晚年会抛掉外层，留下一个很致密的核心。它就是白矮星。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为低温白矮星，右侧为同成分，同一尺度。右侧标注“质量增加 →”。观察“内部靠什么支撑”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.drawing.ring",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“内部靠什么支撑”"
+            },
+            {
+              "id": "show",
+              "text": "右侧标注“质量增加 →”。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "它已经没有持续的核心聚变。可在强大的自身引力下，为什么还能够撑住？"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 22809
+    },
+    {
+      "id": "scene_02",
+      "title": "电子的位置越来越挤",
+      "objective": "结合“电子可占据的状态”与“高动量状态”解释“压缩会增大压力”",
+      "parameters": {
+        "cues": [
+          "先看一小块物质",
+          "低能状态会占满",
+          "压缩会增大压力"
+        ],
+        "section": "电子的位置越来越挤"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为电子可占据的状态，右侧为高动量状态。左侧标记位置，右侧标记位置。观察“先看一小块物质”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“先看一小块物质”"
+            },
+            {
+              "id": "show",
+              "text": "左侧标记位置，右侧标记位置。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "把画面放大。这里的大量电子可以自由运动，但它们能占据的量子状态受到限制。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为电子可占据的状态，右侧为高动量状态。左侧标记位置，右侧标记位置。观察“低能状态会占满”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“低能状态会占满”"
+            },
+            {
+              "id": "show",
+              "text": "左侧标记位置，右侧标记位置。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "同一种量子状态，不能让两个完全相同的电子同时占据。低能的状态很快就会被填满。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为电子可占据的状态，右侧为高动量状态。右侧标记位置。观察“压缩会增大压力”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“压缩会增大压力”"
+            },
+            {
+              "id": "show",
+              "text": "右侧标记位置。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "把同样多的电子挤进更小的空间，就得让更多电子占据高动量状态。这样产生的压力叫简并压。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 26296
+    },
+    {
+      "id": "scene_03",
+      "title": "增加质量会怎样",
+      "objective": "结合“质量增加”与“需要更高的支撑压强”解释“收缩到新的平衡”",
+      "parameters": {
+        "cues": [
+          "先把半径固定",
+          "引力的要求增长更快",
+          "收缩到新的平衡"
+        ],
+        "section": "增加质量会怎样"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为质量增加，右侧为需要更高的支撑压强。左侧圈出范围。观察“先把半径固定”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.drawing.ring",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“先把半径固定”"
+            },
+            {
+              "id": "show",
+              "text": "左侧圈出范围。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "试着给模型增加一些物质，暂时不许半径改变。电子变多，简并压确实会升高。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为质量增加，右侧为需要更高的支撑压强。左侧标注“M”、标注“2M”，右侧沿曲线跟踪白色标记。观察“引力的要求增长更快”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.drawing.ring",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“引力的要求增长更快”"
+            },
+            {
+              "id": "show",
+              "text": "左侧标注“M”、标注“2M”，右侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "可在相同半径下，支撑自身引力所需要的压强，增长得比简并压更快。原来的大小就撑不住了。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为质量增加，右侧为需要更高的支撑压强。右侧标注“质量增加 →”。观察“收缩到新的平衡”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.drawing.ring",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“收缩到新的平衡”"
+            },
+            {
+              "id": "show",
+              "text": "右侧标注“质量增加 →”。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "白矮星开始收缩，密度上升。收缩过程中简并压增长得足够快，最终能在更小的半径重新平衡。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 25593
+    },
+    {
+      "id": "scene_04",
+      "title": "这个规律有边界",
+      "objective": "结合“质量与半径”与“质量与平均密度”解释“不能无限增加质量”",
+      "parameters": {
+        "cues": [
+          "让质量增加到两倍",
+          "体积缩小，密度更高",
+          "不能无限增加质量"
+        ],
+        "section": "这个规律有边界"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为质量与半径，右侧为质量与平均密度。左侧圈出范围。观察“让质量增加到两倍”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.drawing.ring",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“让质量增加到两倍”"
+            },
+            {
+              "id": "show",
+              "text": "左侧圈出范围。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "用低质量白矮星的简化关系算一算。质量增加到两倍，半径大约变成原来的八成。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为质量与半径，右侧为质量与平均密度。左侧标注“M”、标注“2M”，右侧比较柱高。观察“体积缩小，密度更高”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.plate",
+            "components.drawing.polyline",
+            "components.drawing.ring",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“体积缩小，密度更高”"
+            },
+            {
+              "id": "show",
+              "text": "左侧标注“M”、标注“2M”，右侧比较柱高。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "半径只有八成，体积就只剩大约一半。再加上质量翻倍，平均密度就接近原来的四倍。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为质量与半径，右侧为质量与平均密度。右侧比较柱高、标注“约 4 倍”。观察“不能无限增加质量”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.plate",
+            "components.drawing.polyline",
+            "components.drawing.ring",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“不能无限增加质量”"
+            },
+            {
+              "id": "show",
+              "text": "右侧比较柱高、标注“约 4 倍”。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "如果继续加重，电子的运动越来越接近光速，这个估算就不再适用。白矮星能承受的质量也有上限。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 24131
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/project.schema.json",
+  "version": "0.1.0",
+  "project_id": "horizon-tides-illustrated",
+  "title": "为什么黑洞质量越大，视界处的潮汐力反而越弱？",
+  "subject": "天文",
+  "audience": "初中生和普通科普观众",
+  "language": "zh-CN",
+  "objectives": [
+    "结合“小黑洞的视界”与“大黑洞的视界”解释“看球间距离”",
+    "结合“比较前后两球”与“加速度差”解释“这就是潮汐效应”",
+    "结合“质量扩大十倍”与“半径也扩大十倍”解释“半径的三次方”",
+    "结合“相同初始间距”与“潮汐差缩到百分之一”解释“视界以内仍然危险”"
+  ],
+  "renderer": "manimgx",
+  "style": "dark",
+  "art_style": "立体插画",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "duration_basis": "playback",
+    "target_duration_ms": 101515,
+    "tolerance_ms": 500
+  }
+}

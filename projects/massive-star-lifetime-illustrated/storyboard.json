@@ -1,0 +1,419 @@
+{
+  "$schema": "../../schemas/storyboard.schema.json",
+  "version": "0.1.0",
+  "project_id": "massive-star-lifetime-illustrated",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "title": "为什么大质量恒星的燃料更多，寿命反而更短？",
+      "objective": "结合“同龄的主序星”与“燃料储量”解释“还要看每秒用了多少”",
+      "parameters": {
+        "cues": [
+          "两颗星同时诞生",
+          "只数燃料容易猜错",
+          "还要看每秒用了多少"
+        ],
+        "section": "大油箱和大油门"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为同龄的主序星，右侧为燃料储量。左侧显出恒星，右侧沿曲线跟踪白色标记。观察“两颗星同时诞生”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“两颗星同时诞生”"
+            },
+            {
+              "id": "show",
+              "text": "左侧显出恒星，右侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "一团气体里诞生了两颗恒星。一颗质量大，另一颗质量小。哪一颗会先用完核心里的氢？"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为同龄的主序星，右侧为燃料储量。左侧圈出范围，右侧沿曲线跟踪白色标记。观察“只数燃料容易猜错”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.drawing.ring",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“只数燃料容易猜错”"
+            },
+            {
+              "id": "show",
+              "text": "左侧圈出范围，右侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "大质量恒星拥有更多的氢。只看燃料储量，当然会觉得它更耐烧。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为同龄的主序星，右侧为燃料储量。右侧标注“可用燃料”。观察“还要看每秒用了多少”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.drawing.ring",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“还要看每秒用了多少”"
+            },
+            {
+              "id": "show",
+              "text": "右侧标注“可用燃料”。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "可把两颗星放在同样远的地方，大质量恒星通常亮得多。维持这样的亮度，每秒得释放多少能量？"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 25320
+    },
+    {
+      "id": "scene_02",
+      "title": "更重的外层",
+      "objective": "结合“不同的核心温度”与“光度增长更快”解释“光度增长更快”",
+      "parameters": {
+        "cues": [
+          "想象核心上方的重量",
+          "核心温度更高",
+          "光度增长更快"
+        ],
+        "section": "更重的外层"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为不同的核心温度，右侧为光度增长更快。左侧显出恒星，右侧沿曲线跟踪白色标记。观察“想象核心上方的重量”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“想象核心上方的重量”"
+            },
+            {
+              "id": "show",
+              "text": "左侧显出恒星，右侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "恒星内部一层压着一层。要支撑更重的外层，大质量主序星需要更高的核心压强。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为不同的核心温度，右侧为光度增长更快。左侧圈出范围，右侧沿曲线跟踪白色标记。观察“核心温度更高”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.drawing.ring",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“核心温度更高”"
+            },
+            {
+              "id": "show",
+              "text": "左侧圈出范围，右侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "它的核心通常也更热。温度改变一点，某些聚变反应的速率就会改变很多。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为不同的核心温度，右侧为光度增长更快。右侧标注“光度”。观察“光度增长更快”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.drawing.ring",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“光度增长更快”"
+            },
+            {
+              "id": "show",
+              "text": "右侧标注“光度”。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "所以沿着主序往大质量一端走，恒星的光度往往比可用燃料增长得快得多。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 22143
+    },
+    {
+      "id": "scene_03",
+      "title": "用两个比值估算",
+      "objective": "结合“燃料与消耗速率”与“剩余燃料随时间变化”解释“十除以一千”",
+      "parameters": {
+        "cues": [
+          "燃料增加十倍",
+          "消耗速率增加千倍",
+          "十除以一千"
+        ],
+        "section": "用两个比值估算"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为燃料与消耗速率，右侧为剩余燃料随时间变化。左侧显出恒星、标注“1 份”、标注“10 份”，右侧沿曲线跟踪白色标记。观察“燃料增加十倍”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“燃料增加十倍”"
+            },
+            {
+              "id": "show",
+              "text": "左侧显出恒星、标注“1 份”、标注“10 份”，右侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "看一组便于计算的数。小星能用来聚变的燃料算一份，大星有十份。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为燃料与消耗速率，右侧为剩余燃料随时间变化。右侧沿曲线跟踪白色标记。观察“消耗速率增加千倍”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“消耗速率增加千倍”"
+            },
+            {
+              "id": "show",
+              "text": "右侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "如果大星平均每秒释放的能量是小星的一千倍，同样靠氢聚变，就要更快地消耗燃料。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为燃料与消耗速率，右侧为剩余燃料随时间变化。右侧标注“寿命比约 1 ∶ 100”。观察“十除以一千”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“十除以一千”"
+            },
+            {
+              "id": "show",
+              "text": "右侧标注“寿命比约 1 ∶ 100”。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "把燃料的倍数除以消耗速率的倍数。十除以一千，大星这段寿命只剩小星的百分之一。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 22556
+    },
+    {
+      "id": "scene_04",
+      "title": "同龄星团的线索",
+      "objective": "结合“同一时间起点”与“核心氢耗尽”解释“寿命取决于消耗速度”",
+      "parameters": {
+        "cues": [
+          "让同一只钟往前走",
+          "先离开主序",
+          "寿命取决于消耗速度"
+        ],
+        "section": "同龄星团的线索"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为同一时间起点，右侧为核心氢耗尽。左侧显出恒星、标注“1 份”、标注“10 份”，右侧沿曲线跟踪白色标记。观察“让同一只钟往前走”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“让同一只钟往前走”"
+            },
+            {
+              "id": "show",
+              "text": "左侧显出恒星、标注“1 份”、标注“10 份”，右侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "现在让时间流逝。小星的燃料才用去一小部分，大星核心里的氢已经快耗尽了。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为同一时间起点，右侧为核心氢耗尽。右侧沿曲线跟踪白色标记。观察“先离开主序”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“先离开主序”"
+            },
+            {
+              "id": "show",
+              "text": "右侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "接下来，大星的结构和发光方式发生变化，离开了靠核心氢聚变维持的主序阶段。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为同一时间起点，右侧为核心氢耗尽。右侧标注“寿命比约 1 ∶ 100”。观察“寿命取决于消耗速度”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“寿命取决于消耗速度”"
+            },
+            {
+              "id": "show",
+              "text": "右侧标注“寿命比约 1 ∶ 100”。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "这里的数字只是例子。真正决定这段寿命的，是可用的燃料相对于消耗速度有多少。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 22369
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/project.schema.json",
+  "version": "0.1.0",
+  "project_id": "particle-horizon-illustrated",
+  "title": "为什么宇宙才约 138 亿岁，可观测宇宙的半径却约有 460 亿光年？",
+  "subject": "天文",
+  "audience": "初中生和普通科普观众",
+  "language": "zh-CN",
+  "objectives": [
+    "结合“光行时间乘光速”与“今天的距离”解释“题目问的是今天”",
+    "结合“光经过时的刻度”与“今天的刻度”解释“同一段路，今天更长”",
+    "结合“不同年代的路段”与“换算到同一时刻”解释“得到今天的粒子视界”",
+    "结合“过去光锥”与“今天的粒子视界”解释“可观测范围并非实体边缘”"
+  ],
+  "renderer": "manimgx",
+  "style": "dark",
+  "art_style": "立体插画",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "duration_basis": "playback",
+    "target_duration_ms": 113202,
+    "tolerance_ms": 500
+  }
+}

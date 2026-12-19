@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/project.schema.json",
+  "version": "0.1.0",
+  "project_id": "cosmological-redshift-illustrated",
+  "title": "为什么宇宙膨胀会让远方星系的光发生红移？",
+  "subject": "天文",
+  "audience": "初中生和普通科普观众",
+  "language": "zh-CN",
+  "objectives": [
+    "结合“实验室与远方星系”与“谱线位置”解释“把局部运动暂时拿掉”",
+    "结合“发光时的格点”与“接收时的格点”解释“传播中间距增长”",
+    "结合“尺度增加四分之一”与“波长从 500 到 625 纳米”解释“五百变成六百二十五”",
+    "结合“较短的波长”与“较低的频率”解释“红移记录了膨胀”"
+  ],
+  "renderer": "manimgx",
+  "style": "dark",
+  "art_style": "立体插画",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "duration_basis": "playback",
+    "target_duration_ms": 102618,
+    "tolerance_ms": 500
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/project.schema.json",
+  "version": "0.1.0",
+  "project_id": "s2-central-mass-illustrated",
+  "title": "为什么追踪一颗恒星，就能给银河系中心的黑洞称重？",
+  "subject": "天文",
+  "audience": "初中生和普通科普观众",
+  "language": "zh-CN",
+  "objectives": [
+    "结合“S2 的天球投影”与“连续多年的位置”解释“约十六年一圈”",
+    "结合“压扁的投影”与“还原轨道平面”解释“角度换成长度”",
+    "结合“长半轴保持不变”与“周期与中心质量”解释“约四百万个太阳”",
+    "结合“同一处引力中心”与“不同恒星的轨道”解释“多条轨道交叉验证”"
+  ],
+  "renderer": "manimgx",
+  "style": "dark",
+  "art_style": "立体插画",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "duration_basis": "playback",
+    "target_duration_ms": 109719,
+    "tolerance_ms": 500
+  }
+}

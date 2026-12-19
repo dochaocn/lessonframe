@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/project.schema.json",
+  "version": "0.1.0",
+  "project_id": "iron-core-energy-illustrated",
+  "title": "为什么大质量恒星的核心聚变到铁，供能就遇到了难关？",
+  "subject": "天文",
+  "audience": "初中生和普通科普观众",
+  "language": "zh-CN",
+  "objectives": [
+    "结合“晚年恒星分层”与“每个核子的结合能”解释“先问能量从哪来”",
+    "结合“分开与结合”与“越高越难拆开”解释“越高代表结合越紧”",
+    "结合“三个氦核合成碳”与“结合更紧释放能量”解释“再走向铁族”",
+    "结合“铁族接近峰顶”与“继续融合的能量成本”解释“失去持续的聚变供能”"
+  ],
+  "renderer": "manimgx",
+  "style": "dark",
+  "art_style": "立体插画",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "duration_basis": "playback",
+    "target_duration_ms": 104497,
+    "tolerance_ms": 500
+  }
+}

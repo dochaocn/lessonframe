@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/project.schema.json",
+  "version": "0.1.0",
+  "project_id": "io-tidal-heating-illustrated",
+  "title": "为什么木卫一离太阳那么远，火山却那么活跃？",
+  "subject": "天文",
+  "audience": "初中生和普通科普观众",
+  "language": "zh-CN",
+  "objectives": [
+    "结合“木星和木卫一”与“两侧的引力差”解释“近侧和远侧受力不同”",
+    "结合“相同半球朝向木星”与“放大潮汐形变”解释“反复发生形变”",
+    "结合“形变与回弹”与“拉力和响应的相位差”解释“潮汐加热”",
+    "结合“三颗卫星”与“公转圈数”解释“共振维持偏心”"
+  ],
+  "renderer": "manimgx",
+  "style": "dark",
+  "art_style": "立体插画",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "duration_basis": "playback",
+    "target_duration_ms": 100949,
+    "tolerance_ms": 500
+  }
+}

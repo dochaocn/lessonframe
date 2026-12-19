@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/project.schema.json",
+  "version": "0.1.0",
+  "project_id": "transit-density-illustrated",
+  "title": "为什么把凌日和恒星摆动放在一起看，就能估算行星的密度？",
+  "subject": "天文",
+  "audience": "初中生和普通科普观众",
+  "language": "zh-CN",
+  "objectives": [
+    "结合“相同大小的恒星”与“相同的凌日深度”解释“半径是恒星的十分之一”",
+    "结合“横穿与擦边”与“进出所用时间”解释“轨道接近侧视”",
+    "结合“同周期的两颗行星”与“两组视向速度”解释“相同半径，不同质量”",
+    "结合“相同体积”与“质量与平均密度之比”解释“密度限制内部组成”"
+  ],
+  "renderer": "manimgx",
+  "style": "dark",
+  "art_style": "立体插画",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "duration_basis": "playback",
+    "target_duration_ms": 93084,
+    "tolerance_ms": 500
+  }
+}

@@ -1,0 +1,419 @@
+{
+  "$schema": "../../schemas/storyboard.schema.json",
+  "version": "0.1.0",
+  "project_id": "transit-density-illustrated",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "title": "为什么把凌日和恒星摆动放在一起看，就能估算行星的密度？",
+      "objective": "结合“相同大小的恒星”与“相同的凌日深度”解释“半径是恒星的十分之一”",
+      "parameters": {
+        "cues": [
+          "比较两次凌日",
+          "亮度记录遮光面积",
+          "半径是恒星的十分之一"
+        ],
+        "section": "两颗行星一样大吗"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为相同大小的恒星，右侧为相同的凌日深度。左侧沿曲线跟踪白色标记、标记位置。观察“比较两次凌日”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“比较两次凌日”"
+            },
+            {
+              "id": "show",
+              "text": "左侧沿曲线跟踪白色标记、标记位置。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "两颗行星分别经过两颗一样大的恒星。两次亮度都下降了百分之一，能说明它们一样重吗？"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为相同大小的恒星，右侧为相同的凌日深度。左侧沿曲线跟踪白色标记、标记位置，右侧沿曲线跟踪白色标记。观察“亮度记录遮光面积”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“亮度记录遮光面积”"
+            },
+            {
+              "id": "show",
+              "text": "左侧沿曲线跟踪白色标记、标记位置，右侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "把恒星表面想成亮度均匀的圆盘。行星完全走进圆盘时，挡住了百分之一的面积。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为相同大小的恒星，右侧为相同的凌日深度。右侧沿曲线跟踪白色标记。观察“半径是恒星的十分之一”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“半径是恒星的十分之一”"
+            },
+            {
+              "id": "show",
+              "text": "右侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "圆的面积跟半径的平方成正比。面积比是百分之一，半径比就是十分之一。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 23351
+    },
+    {
+      "id": "scene_02",
+      "title": "找出轨道朝向",
+      "objective": "结合“横穿与擦边”与“进出所用时间”解释“轨道接近侧视”",
+      "parameters": {
+        "cues": [
+          "擦边与穿过中心",
+          "量进出所用的时间",
+          "轨道接近侧视"
+        ],
+        "section": "找出轨道朝向"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为横穿与擦边，右侧为进出所用时间。左侧沿曲线跟踪白色标记、标记位置。观察“擦边与穿过中心”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“擦边与穿过中心”"
+            },
+            {
+              "id": "show",
+              "text": "左侧沿曲线跟踪白色标记、标记位置。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "从我们这边看，有的行星横穿恒星中央，有的只从边缘擦过去。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为横穿与擦边，右侧为进出所用时间。左侧沿曲线跟踪白色标记、标记位置，右侧沿曲线跟踪白色标记。观察“量进出所用的时间”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“量进出所用的时间”"
+            },
+            {
+              "id": "show",
+              "text": "左侧沿曲线跟踪白色标记、标记位置，右侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "结合周期和恒星大小，再看亮度下降的过程与整次凌日的时长，就能约束这条路线。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为横穿与擦边，右侧为进出所用时间。右侧沿曲线跟踪白色标记。观察“轨道接近侧视”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“轨道接近侧视”"
+            },
+            {
+              "id": "show",
+              "text": "右侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "能发生凌日，说明我们看轨道的角度通常接近侧面。恒星速度的投影损失就小了。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 21257
+    },
+    {
+      "id": "scene_03",
+      "title": "再看恒星的摆动",
+      "objective": "结合“同周期的两颗行星”与“两组视向速度”解释“相同半径，不同质量”",
+      "parameters": {
+        "cues": [
+          "固定周期和恒星质量",
+          "速度起伏差一倍",
+          "相同半径，不同质量"
+        ],
+        "section": "再看恒星的摆动"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为同周期的两颗行星，右侧为两组视向速度。左侧沿曲线跟踪白色标记、标记位置。观察“固定周期和恒星质量”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“固定周期和恒星质量”"
+            },
+            {
+              "id": "show",
+              "text": "左侧沿曲线跟踪白色标记、标记位置。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "现在让两颗行星都沿圆轨道运行，周期相同，恒星质量也相同，而且都从正中经过。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为同周期的两颗行星，右侧为两组视向速度。左侧沿曲线跟踪白色标记、标记位置，右侧沿曲线跟踪白色标记。观察“速度起伏差一倍”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“速度起伏差一倍”"
+            },
+            {
+              "id": "show",
+              "text": "左侧沿曲线跟踪白色标记、标记位置，右侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "甲引起的速度起伏只有乙的一半。两颗行星都远轻于恒星，质量也就大约差了一倍。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为同周期的两颗行星，右侧为两组视向速度。右侧沿曲线跟踪白色标记。观察“相同半径，不同质量”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“相同半径，不同质量”"
+            },
+            {
+              "id": "show",
+              "text": "右侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "所以，凌日曲线一样深，行星却可能一个轻，一个重。哪颗行星的平均密度更大？"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 24063
+    },
+    {
+      "id": "scene_04",
+      "title": "用质量除以体积",
+      "objective": "结合“相同体积”与“质量与平均密度之比”解释“密度限制内部组成”",
+      "parameters": {
+        "cues": [
+          "先算相同的体积",
+          "乙的密度约为甲的两倍",
+          "密度限制内部组成"
+        ],
+        "section": "用质量除以体积"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为相同体积，右侧为质量与平均密度之比。左侧标注“甲”、定位行星、标注“乙”，右侧比较柱高。观察“先算相同的体积”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.plate",
+            "components.guided.guided_steps",
+            "components.planet_art.planet_surface",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“先算相同的体积”"
+            },
+            {
+              "id": "show",
+              "text": "左侧标注“甲”、定位行星、标注“乙”，右侧比较柱高。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "两个球的半径相同，体积也相同。把各自的质量除以体积，就得到了平均密度。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为相同体积，右侧为质量与平均密度之比。右侧比较柱高。观察“乙的密度约为甲的两倍”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.plate",
+            "components.guided.guided_steps",
+            "components.planet_art.planet_surface",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“乙的密度约为甲的两倍”"
+            },
+            {
+              "id": "show",
+              "text": "右侧比较柱高。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "乙的质量约是甲的两倍，平均密度也就约是甲的两倍。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为相同体积，右侧为质量与平均密度之比。右侧标注“1 ∶ 2”。观察“密度限制内部组成”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.plate",
+            "components.guided.guided_steps",
+            "components.planet_art.planet_surface",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“密度限制内部组成”"
+            },
+            {
+              "id": "show",
+              "text": "右侧标注“1 ∶ 2”。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "密度能帮我们筛选内部结构模型。至于岩石、水和气体各有多少，还要找别的证据。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 20513
+    }
+  ]
+}

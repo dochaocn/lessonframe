@@ -679,14 +679,16 @@
     "title": "为什么恒星的整组谱线会一起左右移动？",
     "focus": "多普勒效应与视向速度，比较多条谱线的相对波长变化",
     "level": 2,
-    "status": "待制作",
+    "status": "已成片",
     "visual": "固定实验室谱线，让光源交替靠近和远离，跟踪三条暗线的偏移方向",
     "related": [
       "space-040",
       "space-042"
     ],
     "season": 2,
-    "episode": 1
+    "episode": 1,
+    "project": "stellar-doppler-illustrated",
+    "movie": "projects/stellar-doppler-illustrated/output/narration-music/stellar-doppler-illustrated.mp4"
   },
   {
     "id": "space-042",
@@ -694,7 +696,7 @@
     "title": "为什么看不见行星，也能从恒星的摆动发现它？",
     "focus": "恒星与行星绕共同质心运动，视向速度的周期信号",
     "level": 2,
-    "status": "待制作",
+    "status": "制作中",
     "visual": "遮住行星，先从速度曲线读出周期，再显示恒星和行星绕质心的运动",
     "related": [
       "space-009",
@@ -702,7 +704,8 @@
       "space-043"
     ],
     "season": 2,
-    "episode": 2
+    "episode": 2,
+    "project": "stellar-reflex-illustrated"
   },
   {
     "id": "space-043",
@@ -710,14 +713,15 @@
     "title": "为什么只靠恒星的视向速度，通常只能算出行星质量的下限？",
     "focus": "已知恒星质量时，轨道倾角与行星质量的简并",
     "level": 3,
-    "status": "待制作",
+    "status": "制作中",
     "visual": "将侧视的轨道倾斜四十五度，保持周期不变，增大行星质量直到速度曲线重合",
     "related": [
       "space-042",
       "space-044"
     ],
     "season": 2,
-    "episode": 3
+    "episode": 3,
+    "project": "inclined-orbit-mass-illustrated"
   },
   {
     "id": "space-044",
@@ -725,7 +729,7 @@
     "title": "为什么把凌日和恒星摆动放在一起看，就能估算行星的密度？",
     "focus": "已知恒星质量和半径时，用凌日约束半径比和倾角，再由视向速度估质量",
     "level": 3,
-    "status": "待制作",
+    "status": "制作中",
     "visual": "并排画出凌日和速度曲线，给两颗同样大的行星称重，比较平均密度",
     "related": [
       "space-028",
@@ -733,7 +737,8 @@
       "space-045"
     ],
     "season": 2,
-    "episode": 4
+    "episode": 4,
+    "project": "transit-density-illustrated"
   },
   {
     "id": "space-045",
@@ -741,7 +746,7 @@
     "title": "为什么用不同颜色的光观测凌日，行星的大小看起来会变？",
     "focus": "透射光谱与行星大气在不同波长上的有效遮挡半径",
     "level": 3,
-    "status": "待制作",
+    "status": "制作中",
     "visual": "叠合两个波段的凌日曲线，沿掠过大气的光路标出多挡住的一圈星光",
     "related": [
       "space-028",
@@ -749,7 +754,8 @@
       "space-044"
     ],
     "season": 2,
-    "episode": 5
+    "episode": 5,
+    "project": "transmission-atmosphere-illustrated"
   },
   {
     "id": "space-046",
@@ -757,14 +763,15 @@
     "title": "为什么飞船离开木星时也被往回拉，却还能借它加速？",
     "focus": "无动力飞掠中相对行星的渐近速率与日心系的能量交换",
     "level": 3,
-    "status": "待制作",
+    "status": "制作中",
     "visual": "先在木星参考系转动速度箭头，再加上木星的公转速度，比较飞掠前后箭头长度",
     "related": [
       "space-003",
       "space-047"
     ],
     "season": 2,
-    "episode": 6
+    "episode": 6,
+    "project": "jupiter-slingshot-illustrated"
   },
   {
     "id": "space-047",
@@ -772,14 +779,15 @@
     "title": "为什么同样提速，在近地点点火能增加更多轨道能量？",
     "focus": "奥伯特效应，同一椭圆轨道上等量顺行脉冲带来的比轨道能变化",
     "level": 3,
-    "status": "待制作",
+    "status": "制作中",
     "visual": "在近地点和远地点分别沿速度方向点火，用速度平方的增量比较能量收益",
     "related": [
       "space-005",
       "space-046"
     ],
     "season": 2,
-    "episode": 7
+    "episode": 7,
+    "project": "oberth-burn-illustrated"
   },
   {
     "id": "space-048",
@@ -787,14 +795,15 @@
     "title": "为什么韦布望远镜绕着拉格朗日点飞，还得定期修正轨道？",
     "focus": "日地第二拉格朗日点附近晕轨道的不稳定性与轨道维持",
     "level": 3,
-    "status": "待制作",
+    "status": "制作中",
     "visual": "在日地共转图上叠加韦布的两条模拟轨迹，比较同一微小偏差有无修正的结果",
     "related": [
       "space-006",
       "space-047"
     ],
     "season": 2,
-    "episode": 8
+    "episode": 8,
+    "project": "webb-halo-illustrated"
   },
   {
     "id": "space-049",
@@ -802,14 +811,15 @@
     "title": "为什么冥王星有时比海王星更靠近太阳，却能避开它？",
     "focus": "冥王星与海王星的轨道共振和相位保护",
     "level": 2,
-    "status": "待制作",
+    "status": "制作中",
     "visual": "让冥王星走两圈、海王星走三圈，每次冥王星过近日点都标出海王星的位置",
     "related": [
       "space-007",
       "space-050"
     ],
     "season": 2,
-    "episode": 9
+    "episode": 9,
+    "project": "pluto-resonance-illustrated"
   },
   {
     "id": "space-050",
@@ -817,7 +827,7 @@
     "title": "为什么木卫一离太阳那么远，火山却那么活跃？",
     "focus": "轨道共振维持偏心率，周期性潮汐形变在内部耗散能量",
     "level": 3,
-    "status": "待制作",
+    "status": "制作中",
     "visual": "对照同步自转的圆轨道和偏心轨道，放大木卫一每圈反复伸缩的幅度",
     "related": [
       "space-010",
@@ -825,7 +835,8 @@
       "space-049"
     ],
     "season": 2,
-    "episode": 10
+    "episode": 10,
+    "project": "io-tidal-heating-illustrated"
   },
   {
     "id": "space-051",
@@ -833,14 +844,15 @@
     "title": "为什么一团气体向外散热，中心反而能越来越热？",
     "focus": "原恒星准静态收缩时引力势能的释放与负热容",
     "level": 3,
-    "status": "待制作",
+    "status": "制作中",
     "visual": "跟踪收缩中的气体云，将释放的引力能分给向外的辐射和粒子的热运动",
     "related": [
       "space-016",
       "space-052"
     ],
     "season": 2,
-    "episode": 11
+    "episode": 11,
+    "project": "protostar-heat-illustrated"
   },
   {
     "id": "space-052",
@@ -848,7 +860,7 @@
     "title": "为什么太阳核心的聚变稍一加快，就会给自己降温？",
     "focus": "主序星的热调节，升温引起膨胀、冷却和聚变减弱",
     "level": 3,
-    "status": "待制作",
+    "status": "制作中",
     "visual": "轻微调高核心温度，依次跟踪产能率、核心半径和温度如何回调",
     "related": [
       "space-016",
@@ -856,7 +868,8 @@
       "space-053"
     ],
     "season": 2,
-    "episode": 12
+    "episode": 12,
+    "project": "solar-thermostat-illustrated"
   },
   {
     "id": "space-053",
@@ -864,7 +877,7 @@
     "title": "为什么大质量恒星的燃料更多，寿命反而更短？",
     "focus": "主序寿命取决于可用核燃料与光度的比值",
     "level": 2,
-    "status": "待制作",
+    "status": "制作中",
     "visual": "让两颗主序星共用一只时钟，对照可用燃料总量和每秒消耗量",
     "related": [
       "space-016",
@@ -872,7 +885,8 @@
       "space-054"
     ],
     "season": 2,
-    "episode": 13
+    "episode": 13,
+    "project": "massive-star-lifetime-illustrated"
   },
   {
     "id": "space-054",
@@ -880,14 +894,15 @@
     "title": "为什么看哪些恒星已经离开主序，就能估计星团的年龄？",
     "focus": "同龄星团的主序转折点与恒星演化时标",
     "level": 2,
-    "status": "待制作",
+    "status": "制作中",
     "visual": "在颜色与光度图上推进同一星团的年龄，圈出恒星陆续离开主序的位置",
     "related": [
       "space-025",
       "space-053"
     ],
     "season": 2,
-    "episode": 14
+    "episode": 14,
+    "project": "cluster-turnoff-illustrated"
   },
   {
     "id": "space-055",
@@ -895,14 +910,15 @@
     "title": "为什么白矮星越重，个头反而越小？",
     "focus": "冷白矮星中电子简并压与自引力平衡下的质量半径关系",
     "level": 3,
-    "status": "待制作",
+    "status": "制作中",
     "visual": "对照两颗成分相同的冷白矮星，在同一比例尺下标出平衡半径与内部密度",
     "related": [
       "space-051",
       "space-056"
     ],
     "season": 2,
-    "episode": 15
+    "episode": 15,
+    "project": "white-dwarf-radius-illustrated"
   },
   {
     "id": "space-056",
@@ -910,7 +926,7 @@
     "title": "为什么大质量恒星的核心聚变到铁，供能就遇到了难关？",
     "focus": "每个核子的平均结合能在铁族附近达到峰值",
     "level": 3,
-    "status": "待制作",
+    "status": "制作中",
     "visual": "沿结合能曲线移动两组反应前后的标记，比较轻核和铁族核继续融合的能量收支",
     "related": [
       "space-016",
@@ -918,7 +934,8 @@
       "space-057"
     ],
     "season": 2,
-    "episode": 16
+    "episode": 16,
+    "project": "iron-core-energy-illustrated"
   },
   {
     "id": "space-057",
@@ -926,14 +943,15 @@
     "title": "为什么 1987 年那次超新星爆发，中微子比亮光先到？",
     "focus": "超新星 SN 1987A 核心坍缩后的中微子逃逸与激波抵达星表的时间差",
     "level": 2,
-    "status": "待制作",
+    "status": "制作中",
     "visual": "从坍缩时刻同时计时，跟踪中微子穿出星体和激波冲出星表的先后",
     "related": [
       "space-056",
       "space-058"
     ],
     "season": 2,
-    "episode": 17
+    "episode": 17,
+    "project": "supernova-neutrinos-illustrated"
   },
   {
     "id": "space-058",
@@ -941,14 +959,15 @@
     "title": "为什么中子星持续发出电波，我们收到的却是一串脉冲？",
     "focus": "自转轴和磁轴不重合时的脉冲星灯塔模型",
     "level": 2,
-    "status": "待制作",
+    "status": "制作中",
     "visual": "固定接收方向，转动倾斜的辐射束，每次扫过视线就在下方记一个脉冲",
     "related": [
       "space-057",
       "space-059"
     ],
     "season": 2,
-    "episode": 18
+    "episode": 18,
+    "project": "pulsar-beam-illustrated"
   },
   {
     "id": "space-059",
@@ -956,14 +975,15 @@
     "title": "为什么给脉冲星计时，能发现双星的轨道正在缩小？",
     "focus": "双星脉冲到达时刻的周期调制与近星点时刻的长期提前",
     "level": 3,
-    "status": "待制作",
+    "status": "制作中",
     "visual": "从脉冲到达的早晚标出每圈的近星点，对比固定周期预报与多年计时记录",
     "related": [
       "space-058",
       "space-060"
     ],
     "season": 2,
-    "episode": 19
+    "episode": 19,
+    "project": "binary-pulsar-timing-illustrated"
   },
   {
     "id": "space-060",
@@ -971,7 +991,7 @@
     "title": "为什么两个黑洞合并前，引力波的音调会越来越高？",
     "focus": "引力波带走轨道能量，近圆轨道收缩带来啁啾信号",
     "level": 3,
-    "status": "待制作",
+    "status": "制作中",
     "visual": "同步缩小双黑洞间距并记录波峰，比较相等时间内的公转圈数和波峰数",
     "related": [
       "space-007",
@@ -979,7 +999,8 @@
       "space-061"
     ],
     "season": 2,
-    "episode": 20
+    "episode": 20,
+    "project": "gravitational-chirp-illustrated"
   },
   {
     "id": "space-061",
@@ -987,7 +1008,7 @@
     "title": "为什么追踪一颗恒星，就能给银河系中心的黑洞称重？",
     "focus": "用银河系中心距离、S2 的真实轨道尺度与周期估算中心质量",
     "level": 2,
-    "status": "待制作",
+    "status": "制作中",
     "visual": "将天球上的投影轨道还原到轨道平面，固定长轴，比较不同中心质量下的绕行时间",
     "related": [
       "space-007",
@@ -995,7 +1016,8 @@
       "space-062"
     ],
     "season": 2,
-    "episode": 21
+    "episode": 21,
+    "project": "s2-central-mass-illustrated"
   },
   {
     "id": "space-062",
@@ -1003,14 +1025,15 @@
     "title": "为什么银河系中心的恒星 S2 每绕一圈，椭圆轨道就转一点？",
     "focus": "S2 的史瓦西进动与牛顿点质量轨道的比较",
     "level": 3,
-    "status": "待制作",
+    "status": "制作中",
     "visual": "固定黑洞位置，叠加相邻两圈轨迹，放大显示相对论模型中椭圆长轴转过的角度",
     "related": [
       "space-002",
       "space-061"
     ],
     "season": 2,
-    "episode": 22
+    "episode": 22,
+    "project": "s2-precession-illustrated"
   },
   {
     "id": "space-063",
@@ -1018,7 +1041,7 @@
     "title": "为什么黑洞质量越大，视界处的潮汐力反而越弱？",
     "focus": "比较不同质量的无自转黑洞在各自视界处的潮汐梯度",
     "level": 3,
-    "status": "待制作",
+    "status": "制作中",
     "visual": "让两对间距相同的小球分别落过两个黑洞的视界，比较球间距离增大的快慢",
     "related": [
       "space-002",
@@ -1026,7 +1049,8 @@
       "space-050"
     ],
     "season": 2,
-    "episode": 23
+    "episode": 23,
+    "project": "horizon-tides-illustrated"
   },
   {
     "id": "space-064",
@@ -1034,7 +1058,7 @@
     "title": "为什么从黑洞上方看，竟能看见吸积盘的底面？",
     "focus": "强引力弯曲光线形成薄吸积盘底面的高阶像",
     "level": 3,
-    "status": "待制作",
+    "status": "制作中",
     "visual": "把薄盘上下两面涂成不同颜色，追踪从底面绕过黑洞抵达相机的光线",
     "related": [
       "space-001",
@@ -1042,7 +1066,8 @@
       "space-065"
     ],
     "season": 2,
-    "episode": 24
+    "episode": 24,
+    "project": "disk-underside-illustrated"
   },
   {
     "id": "space-065",
@@ -1050,7 +1075,7 @@
     "title": "为什么均匀发光的黑洞吸积盘，拍出来却一边亮一边暗？",
     "focus": "倾斜视角下高速公转物质的相对论性多普勒增亮",
     "level": 3,
-    "status": "待制作",
+    "status": "制作中",
     "visual": "固定环上各处的本地亮度，将视角从正面转向斜侧，比较迎面与背离两侧",
     "related": [
       "space-001",
@@ -1058,7 +1083,8 @@
       "space-064"
     ],
     "season": 2,
-    "episode": 25
+    "episode": 25,
+    "project": "disk-beaming-illustrated"
   },
   {
     "id": "space-066",
@@ -1066,7 +1092,7 @@
     "title": "为什么许多星系外围的气体，转得比预想中快？",
     "focus": "用可见物质分布预测圆周速度，与观测到的平坦旋转曲线比较",
     "level": 2,
-    "status": "待制作",
+    "status": "制作中",
     "visual": "沿星系盘逐圈取样，在同一张速度图上叠加可见物质模型与观测点",
     "related": [
       "space-007",
@@ -1074,7 +1100,8 @@
       "space-061"
     ],
     "season": 2,
-    "episode": 26
+    "episode": 26,
+    "project": "flat-rotation-illustrated"
   },
   {
     "id": "space-067",
@@ -1082,7 +1109,7 @@
     "title": "为什么星系团里的星系跑得那么快，却没有四散飞走？",
     "focus": "近似平衡星系团的速度弥散、尺度与维里质量估计",
     "level": 3,
-    "status": "待制作",
+    "status": "制作中",
     "visual": "固定星系团大小，先按发光物质估计速度范围，再叠加成员星系的视向速度分布",
     "related": [
       "space-041",
@@ -1090,7 +1117,8 @@
       "space-066"
     ],
     "season": 2,
-    "episode": 27
+    "episode": 27,
+    "project": "cluster-dispersion-illustrated"
   },
   {
     "id": "space-068",
@@ -1098,14 +1126,15 @@
     "title": "为什么看远方星系朝哪边拉长，就能推测前方的质量分布？",
     "focus": "弱引力透镜的相干剪切与投影质量重建",
     "level": 3,
-    "status": "待制作",
+    "status": "制作中",
     "visual": "从随机朝向的背景星系中分区求平均形变，逐步显出前景团块周围的切向排列",
     "related": [
       "space-029",
       "space-069"
     ],
     "season": 2,
-    "episode": 28
+    "episode": 28,
+    "project": "weak-lensing-shear-illustrated"
   },
   {
     "id": "space-069",
@@ -1113,14 +1142,15 @@
     "title": "为什么子弹星系团里，质量最集中的地方偏离了最亮的热气体？",
     "focus": "碰撞中热气体受阻，X 射线亮度峰与透镜推算的投影质量峰分离",
     "level": 3,
-    "status": "待制作",
+    "status": "制作中",
     "visual": "对齐星系位置、热气体的 X 射线图与透镜质量图，逐层标出峰值的位置",
     "related": [
       "space-067",
       "space-068"
     ],
     "season": 2,
-    "episode": 29
+    "episode": 29,
+    "project": "bullet-cluster-illustrated"
   },
   {
     "id": "space-070",
@@ -1128,7 +1158,7 @@
     "title": "为什么超新星只爆炸一次，天文学家却能预报它何时再次出现？",
     "focus": "超新星 Refsdal多重像的几何时延与引力时延",
     "level": 3,
-    "status": "待制作",
+    "status": "制作中",
     "visual": "从同一次爆发沿不同光路计时，用透镜模型预报下一幅像出现的位置和时间",
     "related": [
       "space-026",
@@ -1136,7 +1166,8 @@
       "space-068"
     ],
     "season": 2,
-    "episode": 30
+    "episode": 30,
+    "project": "refsdal-delay-illustrated"
   },
   {
     "id": "space-071",
@@ -1144,14 +1175,15 @@
     "title": "为什么知道造父变星的亮度和变亮周期，就能估计它有多远？",
     "focus": "用近邻造父变星标定周光关系，再从校正消光后的亮度估距",
     "level": 2,
-    "status": "待制作",
+    "status": "制作中",
     "visual": "用已知视差的近星标定曲线，为一颗远星读出周期和光度，再与观测亮度比较",
     "related": [
       "space-027",
       "space-072"
     ],
     "season": 2,
-    "episode": 31
+    "episode": 31,
+    "project": "cepheid-distance-illustrated"
   },
   {
     "id": "space-072",
@@ -1159,14 +1191,15 @@
     "title": "为什么 Ia 型超新星亮度不一，却能用来测距离？",
     "focus": "Ia 型超新星的光变曲线宽度与峰值光度关系及颜色校正",
     "level": 3,
-    "status": "待制作",
+    "status": "制作中",
     "visual": "叠加已知距离的两次爆发，比较按光变宽度和颜色校正前后的峰值差异",
     "related": [
       "space-071",
       "space-075"
     ],
     "season": 2,
-    "episode": 32
+    "episode": 32,
+    "project": "supernova-candles-illustrated"
   },
   {
     "id": "space-073",
@@ -1174,7 +1207,7 @@
     "title": "为什么宇宙膨胀会让远方星系的光发生红移？",
     "focus": "共动光源和观测者之间的宇宙学红移与尺度因子之比",
     "level": 2,
-    "status": "待制作",
+    "status": "制作中",
     "visual": "在膨胀网格上追踪相邻两道波峰，将接收光谱与发射光谱按波长比对齐",
     "related": [
       "space-026",
@@ -1182,7 +1215,8 @@
       "space-074"
     ],
     "season": 2,
-    "episode": 33
+    "episode": 33,
+    "project": "cosmological-redshift-illustrated"
   },
   {
     "id": "space-074",
@@ -1190,14 +1224,15 @@
     "title": "为什么换个星系看，自己好像也在宇宙膨胀的中心？",
     "focus": "均匀膨胀模型中共动观测者测得的距离与退行速度关系",
     "level": 2,
-    "status": "待制作",
+    "status": "制作中",
     "visual": "把同一组星系的两张快照分别对齐两个观测点，各画一次距离与退行速度图",
     "related": [
       "space-073",
       "space-075"
     ],
     "season": 2,
-    "episode": 34
+    "episode": 34,
+    "project": "expansion-center-illustrated"
   },
   {
     "id": "space-075",
@@ -1205,7 +1240,7 @@
     "title": "为什么远处的超新星比预期更暗，提示宇宙正在加速膨胀？",
     "focus": "在相同红移下比较标准化超新星的亮度与不同膨胀历史的预测",
     "level": 3,
-    "status": "待制作",
+    "status": "制作中",
     "visual": "先用近处超新星校准刻度，再叠加远处数据，比较减速与加速模型的偏差",
     "related": [
       "space-072",
@@ -1213,7 +1248,8 @@
       "space-074"
     ],
     "season": 2,
-    "episode": 35
+    "episode": 35,
+    "project": "accelerating-expansion-illustrated"
   },
   {
     "id": "space-076",
@@ -1221,14 +1257,15 @@
     "title": "为什么望远镜看得再远，也很难用光看穿早期宇宙的浓雾？",
     "focus": "氢复合使自由电子减少，光子从频繁散射过渡到自由传播",
     "level": 2,
-    "status": "待制作",
+    "status": "制作中",
     "visual": "在同一尺度下减少自由电子，比较光子连续两次散射之间走过的距离",
     "related": [
       "space-026",
       "space-077"
     ],
     "season": 2,
-    "episode": 36
+    "episode": 36,
+    "project": "last-scattering-illustrated"
   },
   {
     "id": "space-077",
@@ -1236,7 +1273,7 @@
     "title": "为什么早期宇宙那么热，留下的光如今却成了微波？",
     "focus": "宇宙膨胀使黑体辐射的波长伸长、温度降低",
     "level": 2,
-    "status": "待制作",
+    "status": "制作中",
     "visual": "用同一条对数波长轴追踪热辐射谱峰从近红外区移到微波区",
     "related": [
       "space-073",
@@ -1244,7 +1281,8 @@
       "space-078"
     ],
     "season": 2,
-    "episode": 37
+    "episode": 37,
+    "project": "relic-temperature-illustrated"
   },
   {
     "id": "space-078",
@@ -1252,7 +1290,7 @@
     "title": "为什么宇宙微波背景的冷热斑里，藏着早期宇宙的声波？",
     "focus": "光子与重子流体的声学振荡在最后散射时留下特征尺度",
     "level": 3,
-    "status": "待制作",
+    "status": "制作中",
     "visual": "让不同波长的密度波同时起振，在光子脱离时定格，比较各尺度的压缩与稀疏程度",
     "related": [
       "space-076",
@@ -1260,7 +1298,8 @@
       "space-079"
     ],
     "season": 2,
-    "episode": 38
+    "episode": 38,
+    "project": "acoustic-peaks-illustrated"
   },
   {
     "id": "space-079",
@@ -1268,14 +1307,15 @@
     "title": "为什么从今天的星系分布里，还能量出早期宇宙声波传播的尺度？",
     "focus": "重子声学振荡在星系两点相关函数中留下的特征尺度",
     "level": 3,
-    "status": "待制作",
+    "status": "制作中",
     "visual": "从一个初始密度峰跟踪向外扩散的声波壳，按间距统计星系对，找出比随机分布多出的峰",
     "related": [
       "space-074",
       "space-078"
     ],
     "season": 2,
-    "episode": 39
+    "episode": 39,
+    "project": "baryon-acoustic-ruler-illustrated"
   },
   {
     "id": "space-080",
@@ -1283,7 +1323,7 @@
     "title": "为什么宇宙才约 138 亿岁，可观测宇宙的半径却约有 460 亿光年？",
     "focus": "标准宇宙学模型中粒子视界的今天距离与光行时间的区别",
     "level": 3,
-    "status": "待制作",
+    "status": "制作中",
     "visual": "在膨胀网格中逐段追踪向我们传播的光，把每段路换算到今天的尺度再累加",
     "related": [
       "space-026",
@@ -1291,6 +1331,7 @@
       "space-076"
     ],
     "season": 2,
-    "episode": 40
+    "episode": 40,
+    "project": "particle-horizon-illustrated"
   }
 ]

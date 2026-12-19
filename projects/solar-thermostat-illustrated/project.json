@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/project.schema.json",
+  "version": "0.1.0",
+  "project_id": "solar-thermostat-illustrated",
+  "title": "为什么太阳核心的聚变稍一加快，就会给自己降温？",
+  "subject": "天文",
+  "audience": "初中生和普通科普观众",
+  "language": "zh-CN",
+  "objectives": [
+    "结合“太阳核心的压强”与“升温后的聚变”解释“原子核更容易靠近”",
+    "结合“暂时固定密度”与“温度和产能增幅”解释“气体有空间膨胀”",
+    "结合“核心膨胀”与“温度和密度回落”解释“聚变减慢”",
+    "结合“核心收缩”与“轻微降温后的调节”解释“长期的负反馈”"
+  ],
+  "renderer": "manimgx",
+  "style": "dark",
+  "art_style": "立体插画",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "duration_basis": "playback",
+    "target_duration_ms": 97569,
+    "tolerance_ms": 500
+  }
+}

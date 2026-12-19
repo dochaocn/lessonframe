@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/project.schema.json",
+  "version": "0.1.0",
+  "project_id": "relic-temperature-illustrated",
+  "title": "为什么早期宇宙那么热，留下的光如今却成了微波？",
+  "subject": "天文",
+  "audience": "初中生和普通科普观众",
+  "language": "zh-CN",
+  "objectives": [
+    "结合“热辐射谱”与“今天的微波背景”解释“先看完整的光谱”",
+    "结合“单位波长的辐射强度”与“横轴每格十倍”解释“把横轴拉长”",
+    "结合“波长伸长”与“同一把对数尺”解释“整条热谱一起变化”",
+    "结合“约 3000 K”与“约 2.7 K”解释“和实际光谱对照”"
+  ],
+  "renderer": "manimgx",
+  "style": "dark",
+  "art_style": "立体插画",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "duration_basis": "playback",
+    "target_duration_ms": 104375,
+    "tolerance_ms": 500
+  }
+}

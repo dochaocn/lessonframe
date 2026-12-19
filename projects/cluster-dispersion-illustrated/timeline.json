@@ -1,0 +1,496 @@
+{
+  "$schema": "../../schemas/timeline.schema.json",
+  "version": "0.1.0",
+  "project_id": "cluster-dispersion-illustrated",
+  "timing": "estimated",
+  "scenes": [
+    {
+      "scene_id": "scene_01",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 8798,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8588
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3964,
+              "text": "这次把镜头拉远。画面里的每一个亮斑，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 4024,
+              "duration_ms": 4624,
+              "text": "都是一座星系。整群星系又组成了一个星系团。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 7398,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 7188
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3485,
+              "text": "测光谱时，许多成员都在远离我们。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3545,
+              "duration_ms": 3703,
+              "text": "先把整个星系团共同的退行速度扣掉。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 8406,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8026
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 4013,
+              "text": "这时有的成员朝我们这边跑，有的朝另一边跑。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 4073,
+              "duration_ms": 4013,
+              "text": "它们跑得这么快，什么力量能把它们留在一起？",
+              "narration_id": "voice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_02",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 8485,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8275
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 2971,
+              "text": "给每个星系标出沿视线的速度，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3031,
+              "duration_ms": 2546,
+              "text": "零点放在全团的平均值上。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 5577,
+              "duration_ms": 2758,
+              "text": "跑得越快，点离零点就越远。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 7610,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 7400
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3918,
+              "text": "把带正负号的速度再平均一次，会怎样？",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3978,
+              "duration_ms": 3482,
+              "text": "两边互相抵消，结果又回到零附近。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 7985,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 7775
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 4092,
+              "text": "我们要的是这些点散得有多开。把偏差平方，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 4152,
+              "duration_ms": 3683,
+              "text": "取平均，再开平方，就得到了速度弥散。",
+              "narration_id": "voice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_03",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 8398,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8188
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 2285,
+              "text": "如果星系团已经存在很久，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 2345,
+              "duration_ms": 2666,
+              "text": "既没迅速散开，也没整体坍缩，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 5011,
+              "duration_ms": 3237,
+              "text": "内部运动和引力就有一定的平衡关系。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 7410,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 7200
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3032,
+              "text": "在同样大的范围里，成员跑得越快，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3092,
+              "duration_ms": 4168,
+              "text": "要维持这样的平衡，就需要越多的质量提供引力。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 6880,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6500
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 2347,
+              "text": "对于结构相似的两个星系团，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 2407,
+              "duration_ms": 4153,
+              "text": "如果速度弥散是原来的三倍，估计的质量会是几倍？",
+              "narration_id": "voice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_04",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 8735,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8525
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3836,
+              "text": "大约九倍。把这个办法用到真实星系团，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3896,
+              "duration_ms": 4689,
+              "text": "算出来的总质量，常常比只看星光得到的大得多。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 8385,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8175
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 2592,
+              "text": "星系之间还有大量高温气体。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 2652,
+              "duration_ms": 2592,
+              "text": "利用它们发出的射线来估算，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 5244,
+              "duration_ms": 2991,
+              "text": "即使加上这部分，往往还有缺口。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 9123,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8913
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 2519,
+              "text": "暗物质可以提供额外的引力。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 2579,
+              "duration_ms": 2519,
+              "text": "不过遇到正在碰撞的星系团，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 5098,
+              "duration_ms": 3875,
+              "text": "平衡假设就不可靠了，还得用别的方法测量。",
+              "narration_id": "voice"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

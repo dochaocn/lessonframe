@@ -1,0 +1,490 @@
+{
+  "$schema": "../../schemas/timeline.schema.json",
+  "version": "0.1.0",
+  "project_id": "binary-pulsar-timing-illustrated",
+  "timing": "estimated",
+  "scenes": [
+    {
+      "scene_id": "scene_01",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 8693,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8313
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 4354,
+              "text": "一颗脉冲星每转一圈，就能把一束电波扫向我们。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 4414,
+              "duration_ms": 3959,
+              "text": "如果它还有一颗伴星，钟声会发生什么变化？",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 9148,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8938
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 4578,
+              "text": "把收到的每个脉冲都跟预计时刻比较。过一阵，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 4638,
+              "duration_ms": 4360,
+              "text": "信号来得早一点。再过一阵，又来得晚一点。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 8285,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8075
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3400,
+              "text": "因为脉冲星还在绕着共同质心运行。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3460,
+              "duration_ms": 4675,
+              "text": "它在轨道的远侧发出信号，电波就得多走一段路。",
+              "narration_id": "voice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_02",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 7035,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6825
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 2465,
+              "text": "把一整圈的早晚变化拼起来，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 2525,
+              "duration_ms": 4360,
+              "text": "找到一条能解释这些到达时间的轨道，再算下一圈。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 8573,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8363
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 4080,
+              "text": "这是一条椭圆轨道。两颗星相距最近的地方，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 4140,
+              "duration_ms": 4283,
+              "text": "叫近星点。我们把每次经过那里的时刻记下来。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 7698,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 7488
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3648,
+              "text": "先假设周期永远不变，从第一次经过开始，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3708,
+              "duration_ms": 3840,
+              "text": "每隔一个周期，就在时间线上画一道预报线。",
+              "narration_id": "voice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_03",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 7385,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 7175
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3075,
+              "text": "把真实计时想成一个放大的例子。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3135,
+              "duration_ms": 4100,
+              "text": "第一圈比预报短一格，第二圈比预报短两格。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 7598,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 7388
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3594,
+              "text": "第二次经过时，前一圈省下的时间还在。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3654,
+              "duration_ms": 3794,
+              "text": "加上这一圈又省的两格，一共提前了三格。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 8473,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8263
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 2272,
+              "text": "照这样下去，四圈以后，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 2332,
+              "duration_ms": 2686,
+              "text": "累计提前了一加二加三加四，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 5018,
+              "duration_ms": 3305,
+              "text": "总共十格。微小的变化就被放大了。",
+              "narration_id": "voice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_04",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 6935,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6725
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3176,
+              "text": "真正做观测时，还得校正地球的运动，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3236,
+              "duration_ms": 3549,
+              "text": "以及我们和双星在银河系里的加速度差别。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 7410,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 7200
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 2585,
+              "text": "如果两颗星的总质量基本不变，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 2645,
+              "duration_ms": 2030,
+              "text": "绕一圈的时间越来越短，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 4675,
+              "duration_ms": 2585,
+              "text": "就意味着轨道的长半轴在减小。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 9773,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 9563
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3188,
+              "text": "对赫尔斯和泰勒发现的那对双星，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3248,
+              "duration_ms": 4037,
+              "text": "测得的衰减和引力波带走能量的预言相符。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 7285,
+              "duration_ms": 2338,
+              "text": "这是引力波的间接证据。",
+              "narration_id": "voice"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

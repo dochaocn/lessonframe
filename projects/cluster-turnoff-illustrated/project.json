@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/project.schema.json",
+  "version": "0.1.0",
+  "project_id": "cluster-turnoff-illustrated",
+  "title": "为什么看哪些恒星已经离开主序，就能估计星团的年龄？",
+  "subject": "天文",
+  "audience": "初中生和普通科普观众",
+  "language": "zh-CN",
+  "objectives": [
+    "结合“同一片星云诞生”与“不同质量的成员”解释“质量各不相同”",
+    "结合“左热，右冷”与“向上光度增加”解释“一条斜着的主序”",
+    "结合“不同年龄的星团”与“主序转折点”解释“找到主序转折点”",
+    "结合“甲星团”与“乙星团”解释“用模型换成年龄”"
+  ],
+  "renderer": "manimgx",
+  "style": "dark",
+  "art_style": "立体插画",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "duration_basis": "playback",
+    "target_duration_ms": 97931,
+    "tolerance_ms": 500
+  }
+}

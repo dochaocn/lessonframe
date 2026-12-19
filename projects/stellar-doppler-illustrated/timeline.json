@@ -1,0 +1,688 @@
+{
+  "$schema": "../../schemas/timeline.schema.json",
+  "version": "0.1.0",
+  "project_id": "stellar-doppler-illustrated",
+  "timing": "estimated",
+  "scenes": [
+    {
+      "scene_id": "scene_01",
+      "shots": [
+        {
+          "shot_id": "reference",
+          "duration_ms": 7000,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 1350,
+              "duration_ms": 2100
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6800
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "text": "给同一颗恒星拍两次光谱。",
+              "start_ms": 60,
+              "duration_ms": 2720
+            },
+            {
+              "narration_id": "voice",
+              "text": "你看，这三条暗线，怎么一起挪了位置？",
+              "start_ms": 2780,
+              "duration_ms": 4080
+            }
+          ]
+        },
+        {
+          "shot_id": "axis",
+          "duration_ms": 6063,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 300,
+              "duration_ms": 1300
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 5863
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "text": "上面是实验室里的参照谱。",
+              "start_ms": 60,
+              "duration_ms": 2706
+            },
+            {
+              "narration_id": "voice",
+              "text": "从左往右，光的波长越来越长。",
+              "start_ms": 2766,
+              "duration_ms": 3157
+            }
+          ]
+        },
+        {
+          "shot_id": "compare",
+          "duration_ms": 6125,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 270,
+              "duration_ms": 1300
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 5925
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "text": "沿着上面的暗线往下看。",
+              "start_ms": 60,
+              "duration_ms": 2414
+            },
+            {
+              "narration_id": "voice",
+              "text": "下面三条线，都偏向了红光这一头。",
+              "start_ms": 2474,
+              "duration_ms": 3511
+            }
+          ]
+        },
+        {
+          "shot_id": "reverse",
+          "duration_ms": 5692,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 460,
+              "duration_ms": 2650
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 5492
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "text": "可再过一段时间，它们又一起偏向了蓝光那头。",
+              "start_ms": 60,
+              "duration_ms": 4272
+            },
+            {
+              "narration_id": "voice",
+              "text": "是什么在变？",
+              "start_ms": 4332,
+              "duration_ms": 1220
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_02",
+      "shots": [
+        {
+          "shot_id": "spacing",
+          "duration_ms": 5638,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 300,
+              "duration_ms": 1300
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 5438
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "text": "只看朝我们传来的光。",
+              "start_ms": 60,
+              "duration_ms": 2014
+            },
+            {
+              "narration_id": "voice",
+              "text": "两个相邻波峰之间的距离，叫作波长。",
+              "start_ms": 2074,
+              "duration_ms": 3424
+            }
+          ]
+        },
+        {
+          "shot_id": "toward",
+          "duration_ms": 6888,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 350,
+              "duration_ms": 2360
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6688
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "text": "恒星朝我们靠近，下一个波峰出发时，",
+              "start_ms": 60,
+              "duration_ms": 3248
+            },
+            {
+              "narration_id": "voice",
+              "text": "起点也往前挪了，两道波峰就挨得更近。",
+              "start_ms": 3308,
+              "duration_ms": 3440
+            }
+          ]
+        },
+        {
+          "shot_id": "away",
+          "duration_ms": 7550,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 340,
+              "duration_ms": 2400
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 7350
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "text": "恒星远离我们，下一个波峰就从更远的地方出发。",
+              "start_ms": 60,
+              "duration_ms": 4756
+            },
+            {
+              "narration_id": "voice",
+              "text": "这样一来，间距就拉大了。",
+              "start_ms": 4816,
+              "duration_ms": 2594
+            }
+          ]
+        },
+        {
+          "shot_id": "doppler",
+          "duration_ms": 8338,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 300,
+              "duration_ms": 1300
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8138
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "text": "波长变短，谱线就往蓝端移。",
+              "start_ms": 60,
+              "duration_ms": 2859
+            },
+            {
+              "narration_id": "voice",
+              "text": "波长变长，谱线就往红端移。",
+              "start_ms": 2919,
+              "duration_ms": 2860
+            },
+            {
+              "narration_id": "voice",
+              "text": "这就是光的多普勒效应。",
+              "start_ms": 5779,
+              "duration_ms": 2419
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_03",
+      "shots": [
+        {
+          "shot_id": "measure",
+          "duration_ms": 6875,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 300,
+              "duration_ms": 1300
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6675
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "text": "回到这次红移。为了看得清，",
+              "start_ms": 60,
+              "duration_ms": 2630
+            },
+            {
+              "narration_id": "voice",
+              "text": "我们把偏移放大，用两条模拟谱线来量一量。",
+              "start_ms": 2690,
+              "duration_ms": 4045
+            }
+          ]
+        },
+        {
+          "shot_id": "green",
+          "duration_ms": 5863,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 300,
+              "duration_ms": 1300
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 5663
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "text": "五百纳米这条线，移到了五百二十五纳米。",
+              "start_ms": 60,
+              "duration_ms": 3985
+            },
+            {
+              "narration_id": "voice",
+              "text": "多了二十五纳米。",
+              "start_ms": 4045,
+              "duration_ms": 1678
+            }
+          ]
+        },
+        {
+          "shot_id": "orange",
+          "duration_ms": 5863,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 300,
+              "duration_ms": 1300
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 5663
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "text": "六百纳米这条呢？",
+              "start_ms": 60,
+              "duration_ms": 1742
+            },
+            {
+              "narration_id": "voice",
+              "text": "它移到了六百三十纳米，多了三十纳米。",
+              "start_ms": 1802,
+              "duration_ms": 3921
+            }
+          ]
+        },
+        {
+          "shot_id": "fraction",
+          "duration_ms": 6788,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 1070,
+              "duration_ms": 1500
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6588
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "text": "把各自多出来的部分，除以原来的波长。",
+              "start_ms": 60,
+              "duration_ms": 3706
+            },
+            {
+              "narration_id": "voice",
+              "text": "瞧，两条线都增加了百分之五。",
+              "start_ms": 3766,
+              "duration_ms": 2882
+            }
+          ]
+        },
+        {
+          "shot_id": "together",
+          "duration_ms": 8550,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 300,
+              "duration_ms": 1300
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8350
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "text": "恒星沿视线运动，对每种颜色的光，",
+              "start_ms": 60,
+              "duration_ms": 3426
+            },
+            {
+              "narration_id": "voice",
+              "text": "波长改变的比例都一样。所以整组谱线会一起移动。",
+              "start_ms": 3486,
+              "duration_ms": 4924
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_04",
+      "shots": [
+        {
+          "shot_id": "reset",
+          "duration_ms": 5638,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 300,
+              "duration_ms": 1300
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 5438
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "text": "现在换一组观测。",
+              "start_ms": 60,
+              "duration_ms": 1740
+            },
+            {
+              "narration_id": "voice",
+              "text": "还是这三条暗线，还是同一把波长尺。",
+              "start_ms": 1800,
+              "duration_ms": 3698
+            }
+          ]
+        },
+        {
+          "shot_id": "observe",
+          "duration_ms": 4538,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 550,
+              "duration_ms": 2320
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 4338
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "text": "盯住下排，三条暗线全都落在了参照线的左边。",
+              "start_ms": 60,
+              "duration_ms": 4338
+            }
+          ]
+        },
+        {
+          "shot_id": "ask",
+          "duration_ms": 3049,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 270,
+              "duration_ms": 450
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 2659
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "text": "恒星在靠近，还是在远离？",
+              "start_ms": 60,
+              "duration_ms": 2659
+            }
+          ]
+        },
+        {
+          "shot_id": "answer",
+          "duration_ms": 4600,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 270,
+              "duration_ms": 830
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 4400
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "text": "波长变短了，是蓝移。",
+              "start_ms": 60,
+              "duration_ms": 2316
+            },
+            {
+              "narration_id": "voice",
+              "text": "恒星正在靠近我们。",
+              "start_ms": 2376,
+              "duration_ms": 2084
+            }
+          ]
+        },
+        {
+          "shot_id": "limit",
+          "duration_ms": 7888,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 300,
+              "duration_ms": 1200
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 7688
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "text": "实际运动还可能有横向的分量。",
+              "start_ms": 60,
+              "duration_ms": 2990
+            },
+            {
+              "narration_id": "voice",
+              "text": "只靠这组谱线，我们通常只能量出沿视线的速度。",
+              "start_ms": 3050,
+              "duration_ms": 4698
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

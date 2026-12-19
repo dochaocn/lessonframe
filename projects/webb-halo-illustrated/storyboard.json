@@ -1,0 +1,457 @@
+{
+  "$schema": "../../schemas/storyboard.schema.json",
+  "version": "0.1.0",
+  "project_id": "webb-halo-illustrated",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "title": "为什么韦布望远镜绕着拉格朗日点飞，还得定期修正轨道？",
+      "objective": "结合“日地连线向外延伸”与“同一公转节拍”解释“地球再拉一把”",
+      "parameters": {
+        "cues": [
+          "韦布比地球离太阳远",
+          "只算太阳的引力",
+          "地球再拉一把"
+        ],
+        "section": "追上地球的节拍"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为日地连线向外延伸，右侧为同一公转节拍。左侧标记位置、标注“L2”，右侧标记位置。观察“韦布比地球离太阳远”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.astronomy.shaded_earth",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.dash",
+            "components.drawing.dot",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“韦布比地球离太阳远”"
+            },
+            {
+              "id": "show",
+              "text": "左侧标记位置、标注“L2”，右侧标记位置。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "在地球背向太阳的那一侧，韦布望远镜离我们大约一百五十万千米。它怎么能跟地球一起绕太阳走？"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为日地连线向外延伸，右侧为同一公转节拍。左侧画出方向箭头，右侧沿曲线跟踪白色标记。观察“只算太阳的引力”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.astronomy.shaded_earth",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.dash",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“只算太阳的引力”"
+            },
+            {
+              "id": "show",
+              "text": "左侧画出方向箭头，右侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "如果这里仅有太阳在拉，离太阳更远的物体，在圆轨道上绕一圈要花更长时间。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为日地连线向外延伸，右侧为同一公转节拍。右侧标出航天器。观察“地球再拉一把”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.astronomy.satellite",
+            "components.astronomy.shaded_earth",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.dash",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“地球再拉一把”"
+            },
+            {
+              "id": "show",
+              "text": "右侧标出航天器。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "地球也把望远镜往太阳那一侧拉。在合适的位置，两份引力加起来，正好能跟上地球的节拍。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 24476
+    },
+    {
+      "id": "scene_02",
+      "title": "在转动的图上看",
+      "objective": "结合“日地共转视角”与“晕轨道投影”解释“中心没有一颗天体”",
+      "parameters": {
+        "cues": [
+          "让地球停在画面里",
+          "望远镜绕点运行",
+          "中心没有一颗天体"
+        ],
+        "section": "在转动的图上看"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为日地共转视角，右侧为晕轨道投影。左侧标记位置、标注“L2”，右侧标记位置。观察“让地球停在画面里”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.astronomy.shaded_earth",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.dash",
+            "components.drawing.dot",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“让地球停在画面里”"
+            },
+            {
+              "id": "show",
+              "text": "左侧标记位置、标注“L2”，右侧标记位置。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "把相机跟着地球公转。太阳、地球和它们外侧的第二拉格朗日点，在这张图上都不动了。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为日地共转视角，右侧为晕轨道投影。左侧沿曲线跟踪白色标记，右侧沿曲线跟踪白色标记。观察“望远镜绕点运行”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.astronomy.shaded_earth",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.dash",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“望远镜绕点运行”"
+            },
+            {
+              "id": "show",
+              "text": "左侧沿曲线跟踪白色标记，右侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "韦布并没有停在那个点上。它沿着一条立体轨道绕行。从某些角度看，就像那个点周围的一圈光晕。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为日地共转视角，右侧为晕轨道投影。右侧标出航天器。观察“中心没有一颗天体”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.astronomy.satellite",
+            "components.astronomy.shaded_earth",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.dash",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“中心没有一颗天体”"
+            },
+            {
+              "id": "show",
+              "text": "右侧标出航天器。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "轨道中央看起来空空的。真正牵引韦布的，仍然是远处的太阳和地球。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 24431
+    },
+    {
+      "id": "scene_03",
+      "title": "给轨迹一点偏差",
+      "objective": "结合“初始位置微小偏差”与“偏离随时间放大”解释“偏差不会自动消失”",
+      "parameters": {
+        "cues": [
+          "复制一条计划轨迹",
+          "起初很难分辨",
+          "偏差不会自动消失"
+        ],
+        "section": "给轨迹一点偏差"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为初始位置微小偏差，右侧为偏离随时间放大。左侧标记位置、标注“L2”，右侧标注“偏差放大示意”。观察“复制一条计划轨迹”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.astronomy.shaded_earth",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.dash",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“复制一条计划轨迹”"
+            },
+            {
+              "id": "show",
+              "text": "左侧标记位置、标注“L2”，右侧标注“偏差放大示意”。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "在计划轨迹旁边，再放一架虚拟的望远镜。出发时，只沿一个不稳定的方向推它一点点。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为初始位置微小偏差，右侧为偏离随时间放大。左侧沿曲线跟踪白色标记，右侧沿曲线跟踪白色标记。观察“起初很难分辨”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.astronomy.shaded_earth",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.dash",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“起初很难分辨”"
+            },
+            {
+              "id": "show",
+              "text": "左侧沿曲线跟踪白色标记，右侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "开始，两条线几乎重合。可把时间往前推，偏差在这个方向上会逐渐放大。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为初始位置微小偏差，右侧为偏离随时间放大。右侧沿曲线跟踪白色标记。观察“偏差不会自动消失”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.astronomy.shaded_earth",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.dash",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“偏差不会自动消失”"
+            },
+            {
+              "id": "show",
+              "text": "右侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "想象把小球放在山脊上。即使山顶那一刻恰好平衡，稍稍偏向一侧，小球也可能越滚越远。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 24768
+    },
+    {
+      "id": "scene_04",
+      "title": "为什么要提早修正",
+      "objective": "结合“相同的起点”与“修正前后”解释“维持轨道”",
+      "parameters": {
+        "cues": [
+          "在偏差还小时点火",
+          "对比后续轨迹",
+          "维持轨道"
+        ],
+        "section": "为什么要提早修正"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为相同的起点，右侧为修正前后。左侧标记位置、标注“L2”，右侧标注“偏差放大示意”。观察“在偏差还小时点火”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.astronomy.shaded_earth",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.dash",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“在偏差还小时点火”"
+            },
+            {
+              "id": "show",
+              "text": "左侧标记位置、标注“L2”，右侧标注“偏差放大示意”。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "让两架望远镜从相同的偏差出发。这一次，给其中一架安排一次小小的速度修正。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为相同的起点，右侧为修正前后。左侧沿曲线跟踪白色标记，右侧沿曲线跟踪白色标记。观察“对比后续轨迹”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.astronomy.shaded_earth",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.dash",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“对比后续轨迹”"
+            },
+            {
+              "id": "show",
+              "text": "左侧沿曲线跟踪白色标记，右侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "继续向前走，没修正的那架逐渐偏离。另一架在接下来的路程中，仍能贴近计划轨迹。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为相同的起点，右侧为修正前后。右侧沿曲线跟踪白色标记、标记位置。观察“维持轨道”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.astronomy.shaded_earth",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.dash",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“维持轨道”"
+            },
+            {
+              "id": "show",
+              "text": "右侧沿曲线跟踪白色标记、标记位置。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "所以定期点火，是为了控制会增长的偏差。绕着拉格朗日点飞，也需要不断检查自己走到了哪里。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 25143
+    }
+  ]
+}

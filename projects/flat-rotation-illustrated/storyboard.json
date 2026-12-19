@@ -1,0 +1,416 @@
+{
+  "$schema": "../../schemas/storyboard.schema.json",
+  "version": "0.1.0",
+  "project_id": "flat-rotation-illustrated",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "title": "为什么许多星系外围的气体，转得比预想中快？",
+      "objective": "结合“氢气与星系盘”与“中性氢的射电谱线”解释“用频移测量运动”",
+      "parameters": {
+        "cues": [
+          "把恒星换成气体",
+          "射电望远镜能看见",
+          "用频移测量运动"
+        ],
+        "section": "星系外围的一圈气体"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为氢气与星系盘，右侧为中性氢的射电谱线。左侧描出轨迹，右侧沿曲线跟踪白色标记。观察“把恒星换成气体”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“把恒星换成气体”"
+            },
+            {
+              "id": "show",
+              "text": "左侧描出轨迹，右侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "看一座旋涡星系。亮眼的旋臂之外，还有很稀薄的氢气，一直延伸到照片里看似空白的地方。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为氢气与星系盘，右侧为中性氢的射电谱线。左侧描出轨迹，右侧沿曲线跟踪白色标记。观察“射电望远镜能看见”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“射电望远镜能看见”"
+            },
+            {
+              "id": "show",
+              "text": "左侧描出轨迹，右侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "中性氢能发出一种特征电波，波长大约二十一厘米。即使那里星光很弱，我们也能追踪气体。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为氢气与星系盘，右侧为中性氢的射电谱线。左侧描出轨迹，右侧标注“21 厘米”、标注“波长 →”、引出参照虚线。观察“用频移测量运动”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.dash",
+            "components.drawing.polyline",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“用频移测量运动”"
+            },
+            {
+              "id": "show",
+              "text": "左侧描出轨迹，右侧标注“21 厘米”、标注“波长 →”、引出参照虚线。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "看这条谱线在星系两侧往哪边偏。扣掉整个星系的运动，再校正盘面的倾角，就能估计绕行速度。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 26856
+    },
+    {
+      "id": "scene_02",
+      "title": "先画一条预报线",
+      "objective": "结合“发光物质分布”与“预计圆周速度”解释“半径四倍，速度减半”",
+      "parameters": {
+        "cues": [
+          "从亮处估计质量",
+          "走到亮盘之外",
+          "半径四倍，速度减半"
+        ],
+        "section": "先画一条预报线"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为发光物质分布，右侧为预计圆周速度。左侧描出轨迹，右侧沿曲线跟踪白色标记。观察“从亮处估计质量”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“从亮处估计质量”"
+            },
+            {
+              "id": "show",
+              "text": "左侧描出轨迹，右侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "把各处的星光换算成恒星质量，再加上测到的气体。假设这些就是全部能产生引力的物质。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为发光物质分布，右侧为预计圆周速度。左侧描出轨迹。观察“走到亮盘之外”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“走到亮盘之外”"
+            },
+            {
+              "id": "show",
+              "text": "左侧描出轨迹。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "在离亮盘足够远的地方，绝大部分发光物质已经被圈在里面。再往外走，包围的质量增加不多。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为发光物质分布，右侧为预计圆周速度。左侧描出轨迹，右侧标记位置。观察“半径四倍，速度减半”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“半径四倍，速度减半”"
+            },
+            {
+              "id": "show",
+              "text": "左侧描出轨迹，右侧标记位置。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "用中心集中的质量来估算。轨道半径变到四倍，绕行速度就该降到一半。画出这条下降的曲线。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 27086
+    },
+    {
+      "id": "scene_03",
+      "title": "把观测点叠上去",
+      "objective": "结合“逐圈取样”与“速度对半径”解释“平坦的是速度曲线”",
+      "parameters": {
+        "cues": [
+          "每个点代表一圈",
+          "外围没有照着下降",
+          "平坦的是速度曲线"
+        ],
+        "section": "把观测点叠上去"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为逐圈取样，右侧为速度对半径。左侧描出轨迹，右侧沿曲线跟踪白色标记。观察“每个点代表一圈”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“每个点代表一圈”"
+            },
+            {
+              "id": "show",
+              "text": "左侧描出轨迹，右侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "现在沿着星系盘，从里到外一圈圈取样。横轴是离中心的距离，纵轴是绕行速度。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为逐圈取样，右侧为速度对半径。左侧描出轨迹，右侧标记位置。观察“外围没有照着下降”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“外围没有照着下降”"
+            },
+            {
+              "id": "show",
+              "text": "左侧描出轨迹，右侧标记位置。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "在许多旋涡星系里，外围的点并没有沿着预报线往下掉，而是在差不多的高度延伸出去。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为逐圈取样，右侧为速度对半径。左侧描出轨迹，右侧标注“平坦的外段”。观察“平坦的是速度曲线”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“平坦的是速度曲线”"
+            },
+            {
+              "id": "show",
+              "text": "左侧描出轨迹，右侧标注“平坦的外段”。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "这里说的平坦，是不同半径上的速度差不多。外圈的路更长，所以它绕完一圈还是要花更长时间。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 24430
+    },
+    {
+      "id": "scene_04",
+      "title": "反过来推算引力",
+      "objective": "结合“延展的暗晕”与“包围质量对半径”解释“延伸到亮盘外的暗晕”",
+      "parameters": {
+        "cues": [
+          "假设速度保持不变",
+          "包围质量也要增加",
+          "延伸到亮盘外的暗晕"
+        ],
+        "section": "反过来推算引力"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为延展的暗晕，右侧为包围质量对半径。左侧描出轨迹，右侧沿曲线跟踪白色标记。观察“假设速度保持不变”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“假设速度保持不变”"
+            },
+            {
+              "id": "show",
+              "text": "左侧描出轨迹，右侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "如果半径变成四倍，速度却没变，按一个近似球形的质量模型，里面要圈进多少质量？"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为延展的暗晕，右侧为包围质量对半径。左侧描出轨迹，右侧标记位置。观察“包围质量也要增加”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“包围质量也要增加”"
+            },
+            {
+              "id": "show",
+              "text": "左侧描出轨迹，右侧标记位置。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "大约要变成四倍。可把恒星和气体都算进去，通常仍凑不够这些质量。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为延展的暗晕，右侧为包围质量对半径。左侧描出轨迹，右侧标注“质量继续增加”。观察“延伸到亮盘外的暗晕”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“延伸到亮盘外的暗晕”"
+            },
+            {
+              "id": "show",
+              "text": "左侧描出轨迹，右侧标注“质量继续增加”。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "一种解释是，星系周围还有一大团暗物质，远远超出了发光的星盘。我们从气体怎么跑，读出了看不见的引力来源。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 24851
+    }
+  ]
+}

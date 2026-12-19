@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/project.schema.json",
+  "version": "0.1.0",
+  "project_id": "acoustic-peaks-illustrated",
+  "title": "为什么宇宙微波背景的冷热斑里，藏着早期宇宙的声波？",
+  "subject": "天文",
+  "audience": "初中生和普通科普观众",
+  "language": "zh-CN",
+  "objectives": [
+    "结合“放大的温度起伏”与“角尺度上的起伏强度”解释“曲线上出现一串峰”",
+    "结合“引力和光压”与“压缩与稀疏交替”解释“压缩和稀疏交替”",
+    "结合“三种振动节拍”与“同一时刻定格”解释“有的振动恰好经过中间”",
+    "结合“振动的极值”与“简化的声学峰”解释“声学峰”"
+  ],
+  "renderer": "manimgx",
+  "style": "dark",
+  "art_style": "立体插画",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "duration_basis": "playback",
+    "target_duration_ms": 110106,
+    "tolerance_ms": 500
+  }
+}

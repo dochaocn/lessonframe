@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/project.schema.json",
+  "version": "0.1.0",
+  "project_id": "s2-precession-illustrated",
+  "title": "为什么银河系中心的恒星 S2 每绕一圈，椭圆轨道就转一点？",
+  "subject": "天文",
+  "audience": "初中生和普通科普观众",
+  "language": "zh-CN",
+  "objectives": [
+    "结合“从黑洞指向近心点”与“相邻两圈”解释“下一圈还能对齐吗”",
+    "结合“点质量模型”与“重合的两条轴”解释“两种周期恰好相同”",
+    "结合“方向逐圈转动”与“进动角已放大”解释“这叫近心点进动”",
+    "结合“实测约 12 角分”与“示意放大比较”解释“比较多年测量”"
+  ],
+  "renderer": "manimgx",
+  "style": "dark",
+  "art_style": "立体插画",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "duration_basis": "playback",
+    "target_duration_ms": 102540,
+    "tolerance_ms": 500
+  }
+}

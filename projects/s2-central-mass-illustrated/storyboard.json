@@ -1,0 +1,419 @@
+{
+  "$schema": "../../schemas/storyboard.schema.json",
+  "version": "0.1.0",
+  "project_id": "s2-central-mass-illustrated",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "title": "为什么追踪一颗恒星，就能给银河系中心的黑洞称重？",
+      "objective": "结合“S2 的天球投影”与“连续多年的位置”解释“约十六年一圈”",
+      "parameters": {
+        "cues": [
+          "对齐同一片天空",
+          "每年标一个点",
+          "约十六年一圈"
+        ],
+        "section": "追一颗跑得快的星"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为S2 的天球投影，右侧为连续多年的位置。左侧沿曲线跟踪白色标记。观察“对齐同一片天空”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.black_hole.hole",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“对齐同一片天空”"
+            },
+            {
+              "id": "show",
+              "text": "左侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "把银河系中心连续多年的红外照片叠起来。周围的星点很拥挤，其中一颗叫做艾斯二的恒星格外引人注意。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为S2 的天球投影，右侧为连续多年的位置。左侧标记位置，右侧沿曲线跟踪白色标记、标记位置。观察“每年标一个点”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.black_hole.hole",
+            "components.classroom.watermark",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“每年标一个点”"
+            },
+            {
+              "id": "show",
+              "text": "左侧标记位置，右侧沿曲线跟踪白色标记、标记位置。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "给它每年的位置做个记号。它沿着一条很扁的弧线转弯，有时几个月就跑过很长一段。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为S2 的天球投影，右侧为连续多年的位置。左侧引出参照虚线，右侧引出参照虚线。观察“约十六年一圈”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.black_hole.hole",
+            "components.classroom.watermark",
+            "components.drawing.dash",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“约十六年一圈”"
+            },
+            {
+              "id": "show",
+              "text": "左侧引出参照虚线，右侧引出参照虚线。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "大约十六年后，它又回到了出发位置附近。是什么把这颗星牢牢拴在这里？"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 24751
+    },
+    {
+      "id": "scene_02",
+      "title": "量出真实的轨道",
+      "objective": "结合“压扁的投影”与“还原轨道平面”解释“角度换成长度”",
+      "parameters": {
+        "cues": [
+          "照片只有两个方向",
+          "光谱补上深度线索",
+          "角度换成长度"
+        ],
+        "section": "量出真实的轨道"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为压扁的投影，右侧为还原轨道平面。左侧沿曲线跟踪白色标记。观察“照片只有两个方向”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.black_hole.hole",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“照片只有两个方向”"
+            },
+            {
+              "id": "show",
+              "text": "左侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "先别急着拿尺量。照片只保留了天空平面上的投影，一条倾斜的轨道就像斜着看的盘子。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为压扁的投影，右侧为还原轨道平面。左侧标记位置，右侧沿曲线跟踪白色标记、标记位置。观察“光谱补上深度线索”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.black_hole.hole",
+            "components.classroom.watermark",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“光谱补上深度线索”"
+            },
+            {
+              "id": "show",
+              "text": "左侧标记位置，右侧沿曲线跟踪白色标记、标记位置。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "再从谱线读出它朝我们靠近或远离的速度。把位置和速度一起拟合，就能恢复轨道的倾角。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为压扁的投影，右侧为还原轨道平面。左侧引出参照虚线，右侧引出参照虚线。观察“角度换成长度”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.black_hole.hole",
+            "components.classroom.watermark",
+            "components.drawing.dash",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“角度换成长度”"
+            },
+            {
+              "id": "show",
+              "text": "左侧引出参照虚线，右侧引出参照虚线。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "结合银河系中心到我们的距离，才能把天上的角度换成长度。轨道的长半轴约为一千个天文单位。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 25911
+    },
+    {
+      "id": "scene_03",
+      "title": "用周期称重",
+      "objective": "结合“长半轴保持不变”与“周期与中心质量”解释“约四百万个太阳”",
+      "parameters": {
+        "cues": [
+          "把长半轴固定",
+          "用地球轨道作单位",
+          "约四百万个太阳"
+        ],
+        "section": "用周期称重"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为长半轴保持不变，右侧为周期与中心质量。左侧沿曲线跟踪白色标记。观察“把长半轴固定”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.black_hole.hole",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“把长半轴固定”"
+            },
+            {
+              "id": "show",
+              "text": "左侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "先让两条模拟轨道一样大，在中心分别放进不同的质量。引力越强，恒星完成一圈就越快。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为长半轴保持不变，右侧为周期与中心质量。左侧标记位置，右侧沿曲线跟踪白色标记。观察“用地球轨道作单位”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.black_hole.hole",
+            "components.classroom.watermark",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“用地球轨道作单位”"
+            },
+            {
+              "id": "show",
+              "text": "左侧标记位置，右侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "用地球到太阳的平均距离作长度单位，用年作时间单位。长半轴的三次方，除以周期的平方，就能估计质量。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为长半轴保持不变，右侧为周期与中心质量。左侧引出参照虚线，右侧标注“约 400 万个太阳”。观察“约四百万个太阳”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.black_hole.hole",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.dash",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“约四百万个太阳”"
+            },
+            {
+              "id": "show",
+              "text": "左侧引出参照虚线，右侧标注“约 400 万个太阳”。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "一千的三次方，除以十六的平方，算出来接近四百万。这里的单位，是一个太阳的质量。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 27056
+    },
+    {
+      "id": "scene_04",
+      "title": "称到的究竟是什么",
+      "objective": "结合“同一处引力中心”与“不同恒星的轨道”解释“多条轨道交叉验证”",
+      "parameters": {
+        "cues": [
+          "质量集中在哪里",
+          "还要限制空间大小",
+          "多条轨道交叉验证"
+        ],
+        "section": "称到的究竟是什么"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为同一处引力中心，右侧为不同恒星的轨道。左侧沿曲线跟踪白色标记。观察“质量集中在哪里”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.black_hole.hole",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“质量集中在哪里”"
+            },
+            {
+              "id": "show",
+              "text": "左侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "绕行告诉我们的是，轨道内部集中了多少质量。只看这一个数字，能直接断定它就是黑洞吗？"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为同一处引力中心，右侧为不同恒星的轨道。左侧标记位置，右侧沿曲线跟踪白色标记、标记位置。观察“还要限制空间大小”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.black_hole.hole",
+            "components.classroom.watermark",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“还要限制空间大小”"
+            },
+            {
+              "id": "show",
+              "text": "左侧标记位置，右侧沿曲线跟踪白色标记、标记位置。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "还得看恒星最靠近中心时，离中心有多近。它能贴得很近，说明这团巨大的质量挤在极小的空间里。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为同一处引力中心，右侧为不同恒星的轨道。左侧描出轨迹，右侧描出轨迹。观察“多条轨道交叉验证”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.black_hole.hole",
+            "components.classroom.watermark",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“多条轨道交叉验证”"
+            },
+            {
+              "id": "show",
+              "text": "左侧描出轨迹，右侧描出轨迹。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "再追踪其他恒星，它们也绕着同一个位置运行。这些轨道一起，为银河系中心的超大质量黑洞提供了证据。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 28101
+    }
+  ]
+}

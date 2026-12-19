@@ -1,0 +1,490 @@
+{
+  "$schema": "../../schemas/timeline.schema.json",
+  "version": "0.1.0",
+  "project_id": "expansion-center-illustrated",
+  "timing": "estimated",
+  "scenes": [
+    {
+      "scene_id": "scene_01",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 10173,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 9963
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 4982,
+              "text": "向天空不同方向看，遥远星系的光大多发生了红移。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 5042,
+              "duration_ms": 4981,
+              "text": "在合适的距离范围里，越远的星系通常退行得越快。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 6760,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6550
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3480,
+              "text": "如果把每座星系的退行方向画成箭头，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3540,
+              "duration_ms": 3070,
+              "text": "箭头好像从我们这里向四周散开。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 8180,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 7800
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3033,
+              "text": "这幅图很像烟花炸开的一瞬间。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3093,
+              "duration_ms": 4767,
+              "text": "难道银河系恰好占据了宇宙中最特别的那个位置？",
+              "narration_id": "voice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_02",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 8373,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8163
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 5074,
+              "text": "做个实验。在一张远比画面大的网格上放几座星系。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 5134,
+              "duration_ms": 3089,
+              "text": "每座星系都跟着自己的格点走。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 7523,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 7313
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3755,
+              "text": "等格子从一份变成一点二份，再拍第二张。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3815,
+              "duration_ms": 3558,
+              "text": "把两张图叠起来，先对齐中间的甲星系。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 8960,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8750
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3628,
+              "text": "原来隔一格的，多出零点二格的距离。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3688,
+              "duration_ms": 3201,
+              "text": "原来隔两格的，就多出零点四格。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 6889,
+              "duration_ms": 1921,
+              "text": "用的时间却一样长。",
+              "narration_id": "voice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_03",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 9435,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 9225
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3312,
+              "text": "现在把同样两张照片重新对齐。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3372,
+              "duration_ms": 2365,
+              "text": "这次只平移整张照片，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 5737,
+              "duration_ms": 3548,
+              "text": "让靠边的乙星系在两张图上重合。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 9523,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 9313
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 4543,
+              "text": "看，甲星系也在远离乙。从乙这里往四面看，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 4603,
+              "duration_ms": 4770,
+              "text": "其他星系的箭头也全都朝外，越远的箭头越长。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 7674,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 7464
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3412,
+              "text": "从乙出发，重新量距离和退行速度。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3472,
+              "duration_ms": 4052,
+              "text": "画到图上，点仍落在斜率相同的直线附近。",
+              "narration_id": "voice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_04",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 5905,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 3757
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 5525
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 2286,
+              "text": "如果改站在第三座星系上，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 2346,
+              "duration_ms": 3239,
+              "text": "能不能从这套规律里找出唯一的中心？",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 8735,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8525
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3951,
+              "text": "不能。均匀膨胀让任意两个格点间的距离，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 4011,
+              "duration_ms": 4574,
+              "text": "按相同的比例增长，换原点也不会破坏这条规律。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 9635,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 9425
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3278,
+              "text": "真正的近邻星系还受彼此引力影响，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3338,
+              "duration_ms": 3893,
+              "text": "有的甚至在靠近我们。把尺度拉得足够大，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 7231,
+              "duration_ms": 2254,
+              "text": "才更容易看到整体膨胀。",
+              "narration_id": "voice"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

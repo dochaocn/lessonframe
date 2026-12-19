@@ -1,0 +1,446 @@
+{
+  "$schema": "../../schemas/storyboard.schema.json",
+  "version": "0.1.0",
+  "project_id": "protostar-heat-illustrated",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "title": "为什么一团气体向外散热，中心反而能越来越热？",
+      "objective": "结合“星云的外轮廓”与“半径缩小，中心升温”解释“多看一眼半径”",
+      "parameters": {
+        "cues": [
+          "向外发光的云",
+          "中心却越来越热",
+          "多看一眼半径"
+        ],
+        "section": "云里藏着一颗星"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为星云的外轮廓，右侧为半径缩小，中心升温。左侧标记位置、画出方向箭头。观察“向外发光的云”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“向外发光的云”"
+            },
+            {
+              "id": "show",
+              "text": "左侧标记位置、画出方向箭头。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "一团气体正把热量送到太空里。要是换成一杯热水，温度应该越来越低。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为星云的外轮廓，右侧为半径缩小，中心升温。左侧显出恒星，右侧沿曲线跟踪白色标记。观察“中心却越来越热”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“中心却越来越热”"
+            },
+            {
+              "id": "show",
+              "text": "左侧显出恒星，右侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "可在正在形成的恒星里，我们常常看到相反的情形。云在散热，中心却越来越热。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为星云的外轮廓，右侧为半径缩小，中心升温。右侧沿曲线跟踪白色标记、标注“温度”。观察“多看一眼半径”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“多看一眼半径”"
+            },
+            {
+              "id": "show",
+              "text": "右侧沿曲线跟踪白色标记、标注“温度”。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "把两次的轮廓叠起来，有个细节很重要。气体云在变小，粒子之间的距离也在缩短。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 22465
+    },
+    {
+      "id": "scene_02",
+      "title": "是什么在做功",
+      "objective": "结合“向内压缩”与“引力释放的能量”解释“下落释放引力能”",
+      "parameters": {
+        "cues": [
+          "压力暂时撑住气体",
+          "散热打破平衡",
+          "下落释放引力能"
+        ],
+        "section": "是什么在做功"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为向内压缩，右侧为引力释放的能量。左侧标记位置、画出方向箭头，右侧比较柱高、标注“势能”。观察“压力暂时撑住气体”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.dot",
+            "components.drawing.plate",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“压力暂时撑住气体”"
+            },
+            {
+              "id": "show",
+              "text": "左侧标记位置、画出方向箭头，右侧比较柱高、标注“势能”。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "想象一层层气体。外层被引力往里拉，内侧较高的压强又把它往外推。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为向内压缩，右侧为引力释放的能量。左侧显出恒星，右侧比较柱高、标注“热运动”。观察“散热打破平衡”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.dot",
+            "components.drawing.plate",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“散热打破平衡”"
+            },
+            {
+              "id": "show",
+              "text": "左侧显出恒星，右侧比较柱高、标注“热运动”。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "热量跑出去以后，原来的支撑不够了。外层往里落，压缩了更深处的气体。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为向内压缩，右侧为引力释放的能量。右侧比较柱高、标注“辐射”。观察“下落释放引力能”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.dot",
+            "components.drawing.plate",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“下落释放引力能”"
+            },
+            {
+              "id": "show",
+              "text": "右侧比较柱高、标注“辐射”。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "就像压缩打气筒里的空气，外界对气体做功。这一次，推动压缩的是气体云自身的引力。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 22080
+    },
+    {
+      "id": "scene_03",
+      "title": "算一笔能量账",
+      "objective": "结合“能量从哪里来”与“十份能量的分配”解释“还有五份留在里面”",
+      "parameters": {
+        "cues": [
+          "先给引力能记负号",
+          "释放十份能量",
+          "还有五份留在里面"
+        ],
+        "section": "算一笔能量账"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为能量从哪里来，右侧为十份能量的分配。左侧标记位置、画出方向箭头，右侧比较柱高、标注“势能”。观察“先给引力能记负号”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.dot",
+            "components.drawing.plate",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“先给引力能记负号”"
+            },
+            {
+              "id": "show",
+              "text": "左侧标记位置、画出方向箭头，右侧比较柱高、标注“势能”。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "把相隔无限远时的引力势能定为零。粒子靠得越近，势能就变得越负。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为能量从哪里来，右侧为十份能量的分配。左侧显出恒星，右侧比较柱高、标注“热运动”。观察“释放十份能量”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.dot",
+            "components.drawing.plate",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“释放十份能量”"
+            },
+            {
+              "id": "show",
+              "text": "左侧显出恒星，右侧比较柱高、标注“热运动”。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "在这个简化模型里，气体云慢慢收缩，势能降低了十份。大约五份能量以辐射的形式离开。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为能量从哪里来，右侧为十份能量的分配。右侧比较柱高、标注“辐射”。观察“还有五份留在里面”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.dot",
+            "components.drawing.plate",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“还有五份留在里面”"
+            },
+            {
+              "id": "show",
+              "text": "右侧比较柱高、标注“辐射”。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "另外五份增加了粒子热运动的能量。粒子跑得更快，气体温度也就升高了。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 22156
+    },
+    {
+      "id": "scene_04",
+      "title": "总能量和温度",
+      "objective": "结合“气体云前后对比”与“总能量变化”解释“引力束缚是关键”",
+      "parameters": {
+        "cues": [
+          "把两项合起来",
+          "总能量减少五份",
+          "引力束缚是关键"
+        ],
+        "section": "总能量和温度"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为气体云前后对比，右侧为总能量变化。左侧标记位置、画出方向箭头，右侧比较柱高、标注“势能”。观察“把两项合起来”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.dot",
+            "components.drawing.plate",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“把两项合起来”"
+            },
+            {
+              "id": "show",
+              "text": "左侧标记位置、画出方向箭头，右侧比较柱高、标注“势能”。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "势能少了十份，热运动多了五份。两项相加，整团气体的能量到底多了还是少了？"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为气体云前后对比，右侧为总能量变化。左侧显出恒星，右侧比较柱高、标注“热运动”。观察“总能量减少五份”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.dot",
+            "components.drawing.plate",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“总能量减少五份”"
+            },
+            {
+              "id": "show",
+              "text": "左侧显出恒星，右侧比较柱高、标注“热运动”。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "合起来少了五份。这正是跑出去的辐射能。能量守恒和中心升温，完全可以同时发生。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为气体云前后对比，右侧为总能量变化。右侧比较柱高、标注“总能量”。观察“引力束缚是关键”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.dot",
+            "components.drawing.plate",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“引力束缚是关键”"
+            },
+            {
+              "id": "show",
+              "text": "右侧比较柱高、标注“总能量”。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "这种反常表现叫作负热容。它适用于这里靠自身引力维持、缓慢收缩的气体，不能直接套在一杯水上。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 26221
+    }
+  ]
+}

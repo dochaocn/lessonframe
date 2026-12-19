@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/project.schema.json",
+  "version": "0.1.0",
+  "project_id": "pluto-resonance-illustrated",
+  "title": "为什么冥王星有时比海王星更靠近太阳，却能避开它？",
+  "subject": "天文",
+  "audience": "初中生和普通科普观众",
+  "language": "zh-CN",
+  "objectives": [
+    "结合“两条轨道的俯视图”与“比较日心距离”解释“还得看什么时候到”",
+    "结合“冥王星两圈”与“海王星三圈”解释“两圈后再看”",
+    "结合“冥王星过近日点”与“海王星在另一方位”解释“引力维持这种配合”",
+    "结合“改动出发相位”与“危险的重复也可能发生”解释“真实轨道还有倾角”"
+  ],
+  "renderer": "manimgx",
+  "style": "dark",
+  "art_style": "立体插画",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "duration_basis": "playback",
+    "target_duration_ms": 93250,
+    "tolerance_ms": 500
+  }
+}

@@ -1,0 +1,431 @@
+{
+  "$schema": "../../schemas/storyboard.schema.json",
+  "version": "0.1.0",
+  "project_id": "iron-core-energy-illustrated",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "title": "为什么大质量恒星的核心聚变到铁，供能就遇到了难关？",
+      "objective": "结合“晚年恒星分层”与“每个核子的结合能”解释“先问能量从哪来”",
+      "parameters": {
+        "cues": [
+          "从外层向里看",
+          "越往里，原子核越重",
+          "先问能量从哪来"
+        ],
+        "section": "洋葱一样的晚年"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为晚年恒星分层，右侧为每个核子的结合能。左侧圈出范围，右侧沿曲线跟踪白色标记。观察“从外层向里看”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.drawing.ring",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“从外层向里看”"
+            },
+            {
+              "id": "show",
+              "text": "左侧圈出范围，右侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "剖开一颗晚年的大质量恒星，里面像一颗洋葱。不同的层里，正在进行不同的核反应。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为晚年恒星分层，右侧为每个核子的结合能。左侧圈出范围，右侧标记位置、标注“铁族”。观察“越往里，原子核越重”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.drawing.ring",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“越往里，原子核越重”"
+            },
+            {
+              "id": "show",
+              "text": "左侧圈出范围，右侧标记位置、标注“铁族”。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "从氢到氦，再到碳、氧，直到核心里积累起大量铁族元素。为什么到了这里，供能就困难了？"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为晚年恒星分层，右侧为每个核子的结合能。左侧圈出范围，右侧画出方向箭头。观察“先问能量从哪来”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.drawing.ring",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“先问能量从哪来”"
+            },
+            {
+              "id": "show",
+              "text": "左侧圈出范围，右侧画出方向箭头。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "把反应前后的粒子分别装进两个盒子。要知道有没有能量释放，得比较它们结合得有多紧。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 25726
+    },
+    {
+      "id": "scene_02",
+      "title": "拆开原子核要花能量",
+      "objective": "结合“分开与结合”与“越高越难拆开”解释“越高代表结合越紧”",
+      "parameters": {
+        "cues": [
+          "把一个核拆开",
+          "平摊到每个核子",
+          "越高代表结合越紧"
+        ],
+        "section": "拆开原子核要花能量"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为分开与结合，右侧为越高越难拆开。左侧标记位置，右侧沿曲线跟踪白色标记。观察“把一个核拆开”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“把一个核拆开”"
+            },
+            {
+              "id": "show",
+              "text": "左侧标记位置，右侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "想把一个原子核拆成分散的质子和中子，需要向里面输入能量。这份能量叫结合能。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为分开与结合，右侧为越高越难拆开。左侧画出方向箭头，右侧标记位置、标注“铁族”。观察“平摊到每个核子”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“平摊到每个核子”"
+            },
+            {
+              "id": "show",
+              "text": "左侧画出方向箭头，右侧标记位置、标注“铁族”。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "质子和中子统称核子。大核里面的核子多，为了公平比较，我们算每个核子平均分到多少结合能。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为分开与结合，右侧为越高越难拆开。左侧标记位置，右侧画出方向箭头。观察“越高代表结合越紧”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“越高代表结合越紧”"
+            },
+            {
+              "id": "show",
+              "text": "左侧标记位置，右侧画出方向箭头。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "沿着这条曲线往上走，平均每个核子就越难拆出来。反过来，结合得更紧时，能量就有机会释放。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 26718
+    },
+    {
+      "id": "scene_03",
+      "title": "从氦走到碳",
+      "objective": "结合“三个氦核合成碳”与“结合更紧释放能量”解释“再走向铁族”",
+      "parameters": {
+        "cues": [
+          "先数十二个核子",
+          "碳的位置更高",
+          "再走向铁族"
+        ],
+        "section": "从氦走到碳"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为三个氦核合成碳，右侧为结合更紧释放能量。左侧标记位置，右侧沿曲线跟踪白色标记。观察“先数十二个核子”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“先数十二个核子”"
+            },
+            {
+              "id": "show",
+              "text": "左侧标记位置，右侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "拿三个氦核作例子。每个有四个核子，加在一起是十二个，恰好能组成一个碳十二的原子核。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为三个氦核合成碳，右侧为结合更紧释放能量。左侧画出方向箭头，右侧标记位置、标注“铁族”。观察“碳的位置更高”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“碳的位置更高”"
+            },
+            {
+              "id": "show",
+              "text": "左侧画出方向箭头，右侧标记位置、标注“铁族”。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "从氦走到碳，曲线升高了。核子总数一样，新的组合结合得更紧，于是释放出了能量。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为三个氦核合成碳，右侧为结合更紧释放能量。左侧标记位置，右侧画出方向箭头。观察“再走向铁族”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“再走向铁族”"
+            },
+            {
+              "id": "show",
+              "text": "左侧标记位置，右侧画出方向箭头。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "可顺着曲线继续往右，坡度逐渐变缓。到了铁和镍这一带，已经非常接近峰顶。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 24931
+    },
+    {
+      "id": "scene_04",
+      "title": "越过峰顶之后",
+      "objective": "结合“铁族接近峰顶”与“继续融合的能量成本”解释“失去持续的聚变供能”",
+      "parameters": {
+        "cues": [
+          "更重不一定更紧",
+          "继续融合通常要吸收能量",
+          "失去持续的聚变供能"
+        ],
+        "section": "越过峰顶之后"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为铁族接近峰顶，右侧为继续融合的能量成本。左侧圈出范围，右侧沿曲线跟踪白色标记。观察“更重不一定更紧”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.drawing.ring",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“更重不一定更紧”"
+            },
+            {
+              "id": "show",
+              "text": "左侧圈出范围，右侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "假如把两个铁族原子核硬拼成一个重得多的核，还能像氦变成碳那样向外供能吗？"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为铁族接近峰顶，右侧为继续融合的能量成本。左侧标注“铁芯”，右侧标记位置、标注“铁族”。观察“继续融合通常要吸收能量”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.drawing.ring",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“继续融合通常要吸收能量”"
+            },
+            {
+              "id": "show",
+              "text": "左侧标注“铁芯”，右侧标记位置、标注“铁族”。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "这时曲线总体往下走。沿这条路继续融合，通常反而要从周围吸收能量。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为铁族接近峰顶，右侧为继续融合的能量成本。右侧画出方向箭头。观察“失去持续的聚变供能”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.drawing.ring",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“失去持续的聚变供能”"
+            },
+            {
+              "id": "show",
+              "text": "右侧画出方向箭头。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "铁芯仍有压力支撑。但随着它继续增重，失去稳定后就可能迅速坍缩，走向一次超新星爆发。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 23222
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/project.schema.json",
+  "version": "0.1.0",
+  "project_id": "refsdal-delay-illustrated",
+  "title": "为什么超新星只爆炸一次，天文学家却能预报它何时再次出现？",
+  "subject": "天文",
+  "audience": "初中生和普通科普观众",
+  "language": "zh-CN",
+  "objectives": [
+    "结合“背景超新星”与“十字排列的四个像”解释“一个源，多个像”",
+    "结合“同一次爆发”与“不同路径的到达时差”解释“还要考虑引力时延”",
+    "结合“拟合前景质量”与“预测另一幅像”解释“指出再现的区域”",
+    "结合“2014 年的像”与“2015 年再现”解释“时间差也能检验模型”"
+  ],
+  "renderer": "manimgx",
+  "style": "dark",
+  "art_style": "立体插画",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "duration_basis": "playback",
+    "target_duration_ms": 107125,
+    "tolerance_ms": 500
+  }
+}

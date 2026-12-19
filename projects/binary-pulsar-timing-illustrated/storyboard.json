@@ -1,0 +1,405 @@
+{
+  "$schema": "../../schemas/storyboard.schema.json",
+  "version": "0.1.0",
+  "project_id": "binary-pulsar-timing-illustrated",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "title": "为什么给脉冲星计时，能发现双星的轨道正在缩小？",
+      "objective": "结合“双星围绕质心转动”与“到达时刻的早晚”解释“路程也在变”",
+      "parameters": {
+        "cues": [
+          "脉冲星给出钟声",
+          "有时提前，有时推迟",
+          "路程也在变"
+        ],
+        "section": "一只绕圈的钟"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为双星围绕质心转动，右侧为到达时刻的早晚。左侧沿曲线跟踪白色标记、标记位置。观察“脉冲星给出钟声”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“脉冲星给出钟声”"
+            },
+            {
+              "id": "show",
+              "text": "左侧沿曲线跟踪白色标记、标记位置。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "一颗脉冲星每转一圈，就能把一束电波扫向我们。如果它还有一颗伴星，钟声会发生什么变化？"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为双星围绕质心转动，右侧为到达时刻的早晚。左侧沿曲线跟踪白色标记，右侧沿曲线跟踪白色标记。观察“有时提前，有时推迟”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“有时提前，有时推迟”"
+            },
+            {
+              "id": "show",
+              "text": "左侧沿曲线跟踪白色标记，右侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "把收到的每个脉冲都跟预计时刻比较。过一阵，信号来得早一点。再过一阵，又来得晚一点。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为双星围绕质心转动，右侧为到达时刻的早晚。右侧引出参照虚线。观察“路程也在变”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dash",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“路程也在变”"
+            },
+            {
+              "id": "show",
+              "text": "右侧引出参照虚线。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "因为脉冲星还在绕着共同质心运行。它在轨道的远侧发出信号，电波就得多走一段路。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 26126
+    },
+    {
+      "id": "scene_02",
+      "title": "从脉冲还原轨道",
+      "objective": "结合“近星点位置”与“固定周期预报”解释“用固定周期做预报”",
+      "parameters": {
+        "cues": [
+          "先拟合一整圈",
+          "选择近星点",
+          "用固定周期做预报"
+        ],
+        "section": "从脉冲还原轨道"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为近星点位置，右侧为固定周期预报。左侧沿曲线跟踪白色标记、标记位置。观察“先拟合一整圈”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“先拟合一整圈”"
+            },
+            {
+              "id": "show",
+              "text": "左侧沿曲线跟踪白色标记、标记位置。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "把一整圈的早晚变化拼起来，找到一条能解释这些到达时间的轨道，再算下一圈。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为近星点位置，右侧为固定周期预报。左侧沿曲线跟踪白色标记，右侧沿曲线跟踪白色标记。观察“选择近星点”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“选择近星点”"
+            },
+            {
+              "id": "show",
+              "text": "左侧沿曲线跟踪白色标记，右侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "这是一条椭圆轨道。两颗星相距最近的地方，叫近星点。我们把每次经过那里的时刻记下来。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为近星点位置，右侧为固定周期预报。右侧引出参照虚线。观察“用固定周期做预报”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dash",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“用固定周期做预报”"
+            },
+            {
+              "id": "show",
+              "text": "右侧引出参照虚线。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "先假设周期永远不变，从第一次经过开始，每隔一个周期，就在时间线上画一道预报线。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 23306
+    },
+    {
+      "id": "scene_03",
+      "title": "提前量会累积",
+      "objective": "结合“每一圈节省的时间”与“累计提前量”解释“第四圈累计早十格”",
+      "parameters": {
+        "cues": [
+          "第一圈早了一格",
+          "第二圈累计早三格",
+          "第四圈累计早十格"
+        ],
+        "section": "提前量会累积"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为每一圈节省的时间，右侧为累计提前量。左侧比较柱高。观察“第一圈早了一格”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.plate",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“第一圈早了一格”"
+            },
+            {
+              "id": "show",
+              "text": "左侧比较柱高。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "把真实计时想成一个放大的例子。第一圈比预报短一格，第二圈比预报短两格。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为每一圈节省的时间，右侧为累计提前量。右侧比较柱高。观察“第二圈累计早三格”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.plate",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“第二圈累计早三格”"
+            },
+            {
+              "id": "show",
+              "text": "右侧比较柱高。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "第二次经过时，前一圈省下的时间还在。加上这一圈又省的两格，一共提前了三格。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为每一圈节省的时间，右侧为累计提前量。右侧标注“1”、标注“3”、标注“6”、标注“10”。观察“第四圈累计早十格”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.plate",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“第四圈累计早十格”"
+            },
+            {
+              "id": "show",
+              "text": "右侧标注“1”、标注“3”、标注“6”、标注“10”。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "照这样下去，四圈以后，累计提前了一加二加三加四，总共十格。微小的变化就被放大了。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 23456
+    },
+    {
+      "id": "scene_04",
+      "title": "为什么周期越来越短",
+      "objective": "结合“两条轨道的尺度”与“计时与模型”解释“与引力波预言比较”",
+      "parameters": {
+        "cues": [
+          "排除观测者的运动",
+          "周期缩短，轨道缩小",
+          "与引力波预言比较"
+        ],
+        "section": "为什么周期越来越短"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为两条轨道的尺度，右侧为计时与模型。左侧描出轨迹。观察“排除观测者的运动”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“排除观测者的运动”"
+            },
+            {
+              "id": "show",
+              "text": "左侧描出轨迹。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "真正做观测时，还得校正地球的运动，以及我们和双星在银河系里的加速度差别。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为两条轨道的尺度，右侧为计时与模型。左侧沿曲线跟踪白色标记，右侧沿曲线跟踪白色标记。观察“周期缩短，轨道缩小”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“周期缩短，轨道缩小”"
+            },
+            {
+              "id": "show",
+              "text": "左侧沿曲线跟踪白色标记，右侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "如果两颗星的总质量基本不变，绕一圈的时间越来越短，就意味着轨道的长半轴在减小。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为两条轨道的尺度，右侧为计时与模型。右侧标记位置。观察“与引力波预言比较”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“与引力波预言比较”"
+            },
+            {
+              "id": "show",
+              "text": "右侧标记位置。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "对赫尔斯和泰勒发现的那对双星，测得的衰减和引力波带走能量的预言相符。这是引力波的间接证据。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 24118
+    }
+  ]
+}

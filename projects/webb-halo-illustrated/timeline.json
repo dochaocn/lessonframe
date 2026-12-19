@@ -1,0 +1,496 @@
+{
+  "$schema": "../../schemas/timeline.schema.json",
+  "version": "0.1.0",
+  "project_id": "webb-halo-illustrated",
+  "timing": "estimated",
+  "scenes": [
+    {
+      "scene_id": "scene_01",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 9243,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8863
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 2417,
+              "text": "在地球背向太阳的那一侧，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 2477,
+              "duration_ms": 3626,
+              "text": "韦布望远镜离我们大约一百五十万千米。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 6103,
+              "duration_ms": 2820,
+              "text": "它怎么能跟地球一起绕太阳走？",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 6973,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6763
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3865,
+              "text": "如果这里仅有太阳在拉，离太阳更远的物体，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3925,
+              "duration_ms": 2898,
+              "text": "在圆轨道上绕一圈要花更长时间。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 8260,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8050
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 4320,
+              "text": "地球也把望远镜往太阳那一侧拉。在合适的位置，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 4380,
+              "duration_ms": 3730,
+              "text": "两份引力加起来，正好能跟上地球的节拍。",
+              "narration_id": "voice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_02",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 7873,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 7663
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 1965,
+              "text": "把相机跟着地球公转。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 2025,
+              "duration_ms": 3733,
+              "text": "太阳、地球和它们外侧的第二拉格朗日点，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 5758,
+              "duration_ms": 1965,
+              "text": "在这张图上都不动了。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 9623,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 9413
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 2567,
+              "text": "韦布并没有停在那个点上。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 2627,
+              "duration_ms": 2567,
+              "text": "它沿着一条立体轨道绕行。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 5194,
+              "duration_ms": 4279,
+              "text": "从某些角度看，就像那个点周围的一圈光晕。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 6935,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6725
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 4122,
+              "text": "轨道中央看起来空空的。真正牵引韦布的，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 4182,
+              "duration_ms": 2603,
+              "text": "仍然是远处的太阳和地球。",
+              "narration_id": "voice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_03",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 8398,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8188
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3989,
+              "text": "在计划轨迹旁边，再放一架虚拟的望远镜。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 4049,
+              "duration_ms": 4199,
+              "text": "出发时，只沿一个不稳定的方向推它一点点。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 7610,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 7400
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 4261,
+              "text": "开始，两条线几乎重合。可把时间往前推，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 4321,
+              "duration_ms": 3139,
+              "text": "偏差在这个方向上会逐渐放大。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 8760,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8550
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 4916,
+              "text": "想象把小球放在山脊上。即使山顶那一刻恰好平衡，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 4976,
+              "duration_ms": 3634,
+              "text": "稍稍偏向一侧，小球也可能越滚越远。",
+              "narration_id": "voice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_04",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 7885,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 7675
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 4051,
+              "text": "让两架望远镜从相同的偏差出发。这一次，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 4111,
+              "duration_ms": 3624,
+              "text": "给其中一架安排一次小小的速度修正。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 8335,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8125
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3635,
+              "text": "继续向前走，没修正的那架逐渐偏离。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3695,
+              "duration_ms": 4490,
+              "text": "另一架在接下来的路程中，仍能贴近计划轨迹。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 8923,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8713
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3850,
+              "text": "所以定期点火，是为了控制会增长的偏差。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3910,
+              "duration_ms": 1824,
+              "text": "绕着拉格朗日点飞，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 5734,
+              "duration_ms": 3039,
+              "text": "也需要不断检查自己走到了哪里。",
+              "narration_id": "voice"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

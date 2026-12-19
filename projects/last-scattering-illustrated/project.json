@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/project.schema.json",
+  "version": "0.1.0",
+  "project_id": "last-scattering-illustrated",
+  "title": "为什么望远镜看得再远，也很难用光看穿早期宇宙的浓雾？",
+  "subject": "天文",
+  "audience": "初中生和普通科普观众",
+  "language": "zh-CN",
+  "objectives": [
+    "结合“追溯光的来源”与“早期高温气体”解释“雾里到处都有光”",
+    "结合“频繁散射”与“原方向被打乱”解释“光还在，图像却模糊了”",
+    "结合“电子尚未结合”与“自由电子减少”解释“直行的距离变长”",
+    "结合“最后一次散射”与“各方向的来光”解释“早期宇宙的照片”"
+  ],
+  "renderer": "manimgx",
+  "style": "dark",
+  "art_style": "立体插画",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "duration_basis": "playback",
+    "target_duration_ms": 106292,
+    "tolerance_ms": 500
+  }
+}

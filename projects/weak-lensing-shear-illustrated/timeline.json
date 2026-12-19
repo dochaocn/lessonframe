@@ -1,0 +1,496 @@
+{
+  "$schema": "../../schemas/timeline.schema.json",
+  "version": "0.1.0",
+  "project_id": "weak-lensing-shear-illustrated",
+  "timing": "estimated",
+  "scenes": [
+    {
+      "scene_id": "scene_01",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 7098,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6718
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3952,
+              "text": "照片里有一座细长的星系。它原本就这么扁，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 4012,
+              "duration_ms": 2766,
+              "text": "还是半路上被什么东西拉长了？",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 8410,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8200
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3710,
+              "text": "在它和我们之间，有个质量很大的星系团。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3770,
+              "duration_ms": 4490,
+              "text": "经过星系团两侧的光，会沿着略有差别的路径传来。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 9660,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 9450
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3956,
+              "text": "差别很小，星系的像却可能被拉长一点。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 4016,
+              "duration_ms": 2637,
+              "text": "这叫弱引力透镜。难处是，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 6653,
+              "duration_ms": 2857,
+              "text": "我们没有原来的照片作对照。",
+              "narration_id": "voice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_02",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 8160,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 7950
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3557,
+              "text": "找出同一小片天空里许多更远的星系。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3617,
+              "duration_ms": 4393,
+              "text": "给每一座画条短线，表示它看起来最长的方向。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 8288,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8078
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 4143,
+              "text": "假定这些星系原来的朝向大致随机，有的横，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 4203,
+              "duration_ms": 3935,
+              "text": "有的竖。样本足够多，原来的偏好就很小。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 8785,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8575
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 4387,
+              "text": "可同一片前景引力会给它们加上一点相似的形变。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 4447,
+              "duration_ms": 4188,
+              "text": "把形状一起统计，这个共同的倾向就会冒出来。",
+              "narration_id": "voice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_03",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 8373,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8163
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 2647,
+              "text": "现在把画面分成很多小块。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 2707,
+              "duration_ms": 2648,
+              "text": "每一块里只留下一根记号，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 5355,
+              "duration_ms": 2868,
+              "text": "表示平均的拉伸方向和强弱。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 9460,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 9250
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 4162,
+              "text": "看一个近似圆形的前景团块。在它上方，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 4222,
+              "duration_ms": 5088,
+              "text": "星系像偏向横着拉长。在它两侧，则更偏向竖着。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 8535,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8325
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3858,
+              "text": "这些方向连起来，像沿着圆周排开的细线。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3918,
+              "duration_ms": 4467,
+              "text": "换一个质量分布，整片形变的纹路也会跟着改变。",
+              "narration_id": "voice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_04",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 6868,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6488
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3146,
+              "text": "假如把前景那团物质的光全部关掉，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3206,
+              "duration_ms": 3342,
+              "text": "只留下引力，背景星系的形变还在吗？",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 8460,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8250
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3300,
+              "text": "还在。用引力模型去匹配这些形变，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3360,
+              "duration_ms": 3094,
+              "text": "就能估计沿视线叠加起来的质量，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 6454,
+              "duration_ms": 1856,
+              "text": "在哪些地方更集中。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 9535,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 9325
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3316,
+              "text": "实际测量还要扣除仪器造成的拉伸。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3376,
+              "duration_ms": 2901,
+              "text": "这张图包含普通物质和暗物质，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 6277,
+              "duration_ms": 3108,
+              "text": "要区分两者，还得对照其他观测。",
+              "narration_id": "voice"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

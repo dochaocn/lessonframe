@@ -1,0 +1,414 @@
+{
+  "$schema": "../../schemas/storyboard.schema.json",
+  "version": "0.1.0",
+  "project_id": "particle-horizon-illustrated",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "title": "为什么宇宙才约 138 亿岁，可观测宇宙的半径却约有 460 亿光年？",
+      "objective": "结合“光行时间乘光速”与“今天的距离”解释“题目问的是今天”",
+      "parameters": {
+        "cues": [
+          "看起来超速了",
+          "先画一把固定的尺",
+          "题目问的是今天"
+        ],
+        "section": "一百三十八和四百六十"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为光行时间乘光速，右侧为今天的距离。左侧比较柱高。观察“看起来超速了”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.plate",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“看起来超速了”"
+            },
+            {
+              "id": "show",
+              "text": "左侧比较柱高。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "宇宙年龄大约一百三十八亿年。光每年走一光年，可观测宇宙的半径怎么会有大约四百六十亿光年？"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为光行时间乘光速，右侧为今天的距离。右侧比较柱高。观察“先画一把固定的尺”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.plate",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“先画一把固定的尺”"
+            },
+            {
+              "id": "show",
+              "text": "右侧比较柱高。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "如果空间从来没有膨胀，把光速乘以这段时间，的确只能得到一百三十八亿光年左右。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为光行时间乘光速，右侧为今天的距离。左侧标注“138 亿光年”，右侧标注“460 亿光年”。观察“题目问的是今天”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.plate",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“题目问的是今天”"
+            },
+            {
+              "id": "show",
+              "text": "左侧标注“138 亿光年”，右侧标注“460 亿光年”。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "可这里问的半径，是把最远能传来消息的那些地方，按今天的空间尺度来量。两把尺子不一样。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 25350
+    },
+    {
+      "id": "scene_02",
+      "title": "每段路都在变化",
+      "objective": "结合“光经过时的刻度”与“今天的刻度”解释“同一段路，今天更长”",
+      "parameters": {
+        "cues": [
+          "先标出一排格点",
+          "经过一格就留下记号",
+          "同一段路，今天更长"
+        ],
+        "section": "每段路都在变化"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为光经过时的刻度，右侧为今天的刻度。左侧标记位置。观察“先标出一排格点”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dash",
+            "components.drawing.dot",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“先标出一排格点”"
+            },
+            {
+              "id": "show",
+              "text": "左侧标记位置。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "在膨胀的宇宙里，想象有一排跟着空间一起分开的格点。一束光沿着这些格点向我们传来。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为光经过时的刻度，右侧为今天的刻度。右侧标记位置。观察“经过一格就留下记号”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dash",
+            "components.drawing.dot",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“经过一格就留下记号”"
+            },
+            {
+              "id": "show",
+              "text": "右侧标记位置。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "早期的格子很小，光用一段时间就能跨过许多格。光走过以后，那些格子还在继续变大。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为光经过时的刻度，右侧为今天的刻度。左侧画出方向箭头，右侧画出方向箭头。观察“同一段路，今天更长”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.dash",
+            "components.drawing.dot",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“同一段路，今天更长”"
+            },
+            {
+              "id": "show",
+              "text": "左侧画出方向箭头，右侧画出方向箭头。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "比如经过时某段路长一光年，后来空间尺度变成两倍。今天再量那两个格点，间距已经是两光年。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 25679
+    },
+    {
+      "id": "scene_03",
+      "title": "分段换算再相加",
+      "objective": "结合“不同年代的路段”与“换算到同一时刻”解释“得到今天的粒子视界”",
+      "parameters": {
+        "cues": [
+          "不能把全程乘同一个倍数",
+          "越早经过，换算倍数越大",
+          "得到今天的粒子视界"
+        ],
+        "section": "分段换算再相加"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为不同年代的路段，右侧为换算到同一时刻。左侧比较柱高，右侧比较柱高。观察“不能把全程乘同一个倍数”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.plate",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“不能把全程乘同一个倍数”"
+            },
+            {
+              "id": "show",
+              "text": "左侧比较柱高，右侧比较柱高。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "那直接把一百三十八亿乘一个膨胀倍数行不行？早走的那段路，和刚走完的那段，经历的膨胀并不一样。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为不同年代的路段，右侧为换算到同一时刻。左侧比较柱高，右侧比较柱高。观察“越早经过，换算倍数越大”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.plate",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“越早经过，换算倍数越大”"
+            },
+            {
+              "id": "show",
+              "text": "左侧比较柱高，右侧比较柱高。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "把时间切成许多小段，每一段都先按当地光速算出路程，再用今天和当时的尺度之比，把它换算到今天。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为不同年代的路段，右侧为换算到同一时刻。左侧比较柱高，右侧比较柱高。观察“得到今天的粒子视界”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.plate",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“得到今天的粒子视界”"
+            },
+            {
+              "id": "show",
+              "text": "左侧比较柱高，右侧比较柱高。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "沿着标准宇宙模型的膨胀历史，把这些小段加起来，就得到大约四百六十亿光年。这个界限叫粒子视界。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 28393
+    },
+    {
+      "id": "scene_04",
+      "title": "这条界限意味着什么",
+      "objective": "结合“过去光锥”与“今天的粒子视界”解释“可观测范围并非实体边缘”",
+      "parameters": {
+        "cues": [
+          "检查每一小段",
+          "能收到消息的范围",
+          "可观测范围并非实体边缘"
+        ],
+        "section": "这条界限意味着什么"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为过去光锥，右侧为今天的粒子视界。左侧沿曲线跟踪白色标记。观察“检查每一小段”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.astronomy.shaded_earth",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“检查每一小段”"
+            },
+            {
+              "id": "show",
+              "text": "左侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "在刚才的计算里，有哪一小段需要光跑得比光速更快吗？没有。每一段用的都是当地测到的光速。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为过去光锥，右侧为今天的粒子视界。左侧标注“今天”，右侧圈出范围。观察“能收到消息的范围”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.astronomy.shaded_earth",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.drawing.ring",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“能收到消息的范围”"
+            },
+            {
+              "id": "show",
+              "text": "左侧标注“今天”，右侧圈出范围。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "变化的是那些格点之间的距离。这个半径描述的是从宇宙早期到今天，信号原则上能到达我们的范围。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为过去光锥，右侧为今天的粒子视界。右侧圈出范围、画出方向箭头。观察“可观测范围并非实体边缘”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.astronomy.shaded_earth",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.polyline",
+            "components.drawing.ring",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“可观测范围并非实体边缘”"
+            },
+            {
+              "id": "show",
+              "text": "右侧圈出范围、画出方向箭头。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "用光实际看到的微波背景还要近一些。再往外，也没有理由画一道墙。看得多远，和整个宇宙有多大，是两个问题。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 29880
+    }
+  ]
+}

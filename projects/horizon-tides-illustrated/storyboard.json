@@ -1,0 +1,431 @@
+{
+  "$schema": "../../schemas/storyboard.schema.json",
+  "version": "0.1.0",
+  "project_id": "horizon-tides-illustrated",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "title": "为什么黑洞质量越大，视界处的潮汐力反而越弱？",
+      "objective": "结合“小黑洞的视界”与“大黑洞的视界”解释“看球间距离”",
+      "parameters": {
+        "cues": [
+          "两个不同质量的黑洞",
+          "放下两对小球",
+          "看球间距离"
+        ],
+        "section": "谁会把你拉得更长"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为小黑洞的视界，右侧为大黑洞的视界。左侧标记位置，右侧标记位置。观察“两个不同质量的黑洞”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.black_hole.hole",
+            "components.classroom.watermark",
+            "components.drawing.dash",
+            "components.drawing.dot",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“两个不同质量的黑洞”"
+            },
+            {
+              "id": "show",
+              "text": "左侧标记位置，右侧标记位置。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "想象有两个不旋转的黑洞，大的质量是小的十倍。让两组探测器分别落向各自的事件视界。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为小黑洞的视界，右侧为大黑洞的视界。左侧画出方向箭头，右侧画出方向箭头。观察“放下两对小球”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.black_hole.hole",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.dash",
+            "components.drawing.dot",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“放下两对小球”"
+            },
+            {
+              "id": "show",
+              "text": "左侧画出方向箭头，右侧画出方向箭头。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "在每个地方，都放一对自由下落的小球。两球前后排列，间距一样，开始时彼此静止。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为小黑洞的视界，右侧为大黑洞的视界。左侧标注“M”，右侧标注“10 M”。观察“看球间距离”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.black_hole.hole",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.dash",
+            "components.drawing.dot",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“看球间距离”"
+            },
+            {
+              "id": "show",
+              "text": "左侧标注“M”，右侧标注“10 M”。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "你觉得，哪一对会更快拉开距离？要回答这个问题，得看两颗球受到的引力有什么差别。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 23984
+    },
+    {
+      "id": "scene_02",
+      "title": "拉扯来自差别",
+      "objective": "结合“比较前后两球”与“加速度差”解释“这就是潮汐效应”",
+      "parameters": {
+        "cues": [
+          "近的一颗落得更急",
+          "一起下落也会分离",
+          "这就是潮汐效应"
+        ],
+        "section": "拉扯来自差别"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为比较前后两球，右侧为加速度差。左侧标记位置，右侧标记位置。观察“近的一颗落得更急”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.black_hole.hole",
+            "components.classroom.watermark",
+            "components.drawing.dash",
+            "components.drawing.dot",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“近的一颗落得更急”"
+            },
+            {
+              "id": "show",
+              "text": "左侧标记位置，右侧标记位置。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "沿着指向黑洞中心的方向，前面的小球更近，后面的稍远。两颗球的下落趋势有一点不同。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为比较前后两球，右侧为加速度差。左侧画出方向箭头，右侧画出方向箭头。观察“一起下落也会分离”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.black_hole.hole",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.dash",
+            "components.drawing.dot",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“一起下落也会分离”"
+            },
+            {
+              "id": "show",
+              "text": "左侧画出方向箭头，右侧画出方向箭头。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "假如它们每时每刻都一样加速，间距就不会变。让它们越分越开的是加速度之差。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为比较前后两球，右侧为加速度差。左侧标注“前后两球”，右侧标注“比较箭头长度”。观察“这就是潮汐效应”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.black_hole.hole",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.dash",
+            "components.drawing.dot",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“这就是潮汐效应”"
+            },
+            {
+              "id": "show",
+              "text": "左侧标注“前后两球”，右侧标注“比较箭头长度”。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "把两颗小球换成头和脚，这份差别就表现为身体被拉伸。我们要比的是这份潮汐效应。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 24156
+    },
+    {
+      "id": "scene_03",
+      "title": "比较地点也变了",
+      "objective": "结合“质量扩大十倍”与“半径也扩大十倍”解释“半径的三次方”",
+      "parameters": {
+        "cues": [
+          "先固定到中心的距离",
+          "视界半径跟着质量变大",
+          "半径的三次方"
+        ],
+        "section": "比较地点也变了"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为质量扩大十倍，右侧为半径也扩大十倍。左侧标记位置，右侧标记位置。观察“先固定到中心的距离”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.black_hole.hole",
+            "components.classroom.watermark",
+            "components.drawing.dash",
+            "components.drawing.dot",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“先固定到中心的距离”"
+            },
+            {
+              "id": "show",
+              "text": "左侧标记位置，右侧标记位置。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "在同样的半径上比较，质量增加到十倍，径向的潮汐拉伸也会增加到十倍。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为质量扩大十倍，右侧为半径也扩大十倍。左侧画出方向箭头，右侧画出方向箭头。观察“视界半径跟着质量变大”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.black_hole.hole",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.dash",
+            "components.drawing.dot",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“视界半径跟着质量变大”"
+            },
+            {
+              "id": "show",
+              "text": "左侧画出方向箭头，右侧画出方向箭头。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "可我们要在小球落过各自视界的那一刻比较。黑洞的质量大十倍，视界半径也跟着变成十倍。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为质量扩大十倍，右侧为半径也扩大十倍。左侧标注“半径 ×1”，右侧标注“半径 ×10”。观察“半径的三次方”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.black_hole.hole",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.dash",
+            "components.drawing.dot",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“半径的三次方”"
+            },
+            {
+              "id": "show",
+              "text": "左侧标注“半径 ×1”，右侧标注“半径 ×10”。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "同样长的一小段距离上，潮汐差别跟半径的三次方成反比。半径变成十倍，这一项就缩到千分之一。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 24357
+    },
+    {
+      "id": "scene_04",
+      "title": "把两项乘起来",
+      "objective": "结合“相同初始间距”与“潮汐差缩到百分之一”解释“视界以内仍然危险”",
+      "parameters": {
+        "cues": [
+          "十倍乘千分之一",
+          "小黑洞这边拉开得更快",
+          "视界以内仍然危险"
+        ],
+        "section": "把两项乘起来"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为相同初始间距，右侧为潮汐差缩到百分之一。左侧标记位置，右侧标记位置。观察“十倍乘千分之一”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.black_hole.hole",
+            "components.classroom.watermark",
+            "components.drawing.dash",
+            "components.drawing.dot",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“十倍乘千分之一”"
+            },
+            {
+              "id": "show",
+              "text": "左侧标记位置，右侧标记位置。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "质量带来十倍，距离带来千分之一。把两项合在一起，大黑洞视界处的拉伸只剩百分之一。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为相同初始间距，右侧为潮汐差缩到百分之一。左侧画出方向箭头，右侧画出方向箭头。观察“小黑洞这边拉开得更快”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.black_hole.hole",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.dash",
+            "components.drawing.dot",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“小黑洞这边拉开得更快”"
+            },
+            {
+              "id": "show",
+              "text": "左侧画出方向箭头，右侧画出方向箭头。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "回到那两对小球。在相同的短暂下落时间里，小黑洞这边的两颗球，距离增长得更快。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为相同初始间距，右侧为潮汐差缩到百分之一。左侧标注“相对加速度 ×1”，右侧标注“相对加速度 ×0.01”。观察“视界以内仍然危险”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.black_hole.hole",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.dash",
+            "components.drawing.dot",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“视界以内仍然危险”"
+            },
+            {
+              "id": "show",
+              "text": "左侧标注“相对加速度 ×1”，右侧标注“相对加速度 ×0.01”。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "这可不意味着能安全返回。越过视界就无法向外传出消息，继续往深处落，潮汐效应也会增强。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 25118
+    }
+  ]
+}

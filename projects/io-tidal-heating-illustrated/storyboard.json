@@ -1,0 +1,431 @@
+{
+  "$schema": "../../schemas/storyboard.schema.json",
+  "version": "0.1.0",
+  "project_id": "io-tidal-heating-illustrated",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "title": "为什么木卫一离太阳那么远，火山却那么活跃？",
+      "objective": "结合“木星和木卫一”与“两侧的引力差”解释“近侧和远侧受力不同”",
+      "parameters": {
+        "cues": [
+          "太阳照得很弱",
+          "先找内部的热源",
+          "近侧和远侧受力不同"
+        ],
+        "section": "火山的热从哪儿来"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为木星和木卫一，右侧为两侧的引力差。左侧画出方向箭头，右侧描出轨迹。观察“太阳照得很弱”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.planet_art.planet_surface",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“太阳照得很弱”"
+            },
+            {
+              "id": "show",
+              "text": "左侧画出方向箭头，右侧描出轨迹。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "木星附近的阳光比地球这里弱得多。可看它的卫星木卫一，竟然有火山把物质喷到高空。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为木星和木卫一，右侧为两侧的引力差。左侧画出方向箭头，右侧描出轨迹。观察“先找内部的热源”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.planet_art.planet_surface",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“先找内部的热源”"
+            },
+            {
+              "id": "show",
+              "text": "左侧画出方向箭头，右侧描出轨迹。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "火山需要内部的热量。要找到给它加热的过程，得看木卫一每绕一圈，身体经历了什么。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为木星和木卫一，右侧为两侧的引力差。右侧沿曲线跟踪白色标记。观察“近侧和远侧受力不同”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.planet_art.planet_surface",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“近侧和远侧受力不同”"
+            },
+            {
+              "id": "show",
+              "text": "右侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "朝着木星的一面被拉得更强，背面被拉得更弱。这份差别会把木卫一沿着连线拉长。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 24180
+    },
+    {
+      "id": "scene_02",
+      "title": "一直拉着还不够",
+      "objective": "结合“相同半球朝向木星”与“放大潮汐形变”解释“反复发生形变”",
+      "parameters": {
+        "cues": [
+          "先放在圆轨道上",
+          "换成略扁的椭圆",
+          "反复发生形变"
+        ],
+        "section": "一直拉着还不够"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为相同半球朝向木星，右侧为放大潮汐形变。左侧画出方向箭头，右侧描出轨迹。观察“先放在圆轨道上”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.planet_art.planet_surface",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“先放在圆轨道上”"
+            },
+            {
+              "id": "show",
+              "text": "左侧画出方向箭头，右侧描出轨迹。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "先把轨道调成正圆，让木卫一始终用同一面朝向木星。等形状稳定下来，隆起就大致固定了。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为相同半球朝向木星，右侧为放大潮汐形变。左侧画出方向箭头，右侧描出轨迹。观察“换成略扁的椭圆”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.planet_art.planet_surface",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“换成略扁的椭圆”"
+            },
+            {
+              "id": "show",
+              "text": "左侧画出方向箭头，右侧描出轨迹。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "现在恢复一点点偏心。靠近木星时，两侧引力的差别增大。离远以后，差别又减小。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为相同半球朝向木星，右侧为放大潮汐形变。右侧沿曲线跟踪白色标记。观察“反复发生形变”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.planet_art.planet_surface",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“反复发生形变”"
+            },
+            {
+              "id": "show",
+              "text": "右侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "于是每绕一圈，木卫一都被反复揉动。为了看清这个过程，画面把形变放大了许多。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 25418
+    },
+    {
+      "id": "scene_03",
+      "title": "揉动怎样变成热",
+      "objective": "结合“形变与回弹”与“拉力和响应的相位差”解释“潮汐加热”",
+      "parameters": {
+        "cues": [
+          "形变跟不上拉力",
+          "回弹还不回全部能量",
+          "潮汐加热"
+        ],
+        "section": "揉动怎样变成热"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为形变与回弹，右侧为拉力和响应的相位差。左侧画出方向箭头。观察“形变跟不上拉力”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.planet_art.planet_surface",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“形变跟不上拉力”"
+            },
+            {
+              "id": "show",
+              "text": "左侧画出方向箭头。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "内部的岩石有弹性，也会缓慢流动。外面的拉力变了，里面的形状却要迟一点才跟上。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为形变与回弹，右侧为拉力和响应的相位差。左侧画出方向箭头，右侧沿曲线跟踪白色标记。观察“回弹还不回全部能量”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.planet_art.planet_surface",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“回弹还不回全部能量”"
+            },
+            {
+              "id": "show",
+              "text": "左侧画出方向箭头，右侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "想想反复弯折一块橡皮。松手时，回弹只能还回一部分功，剩下的变成了热。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为形变与回弹，右侧为拉力和响应的相位差。右侧沿曲线跟踪白色标记。观察“潮汐加热”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.planet_art.planet_surface",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“潮汐加热”"
+            },
+            {
+              "id": "show",
+              "text": "右侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "这样的损耗一圈一圈地积累，就能让内部持续发热，甚至让部分岩石熔化。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 22613
+    },
+    {
+      "id": "scene_04",
+      "title": "轨道为何没有变圆",
+      "objective": "结合“三颗卫星”与“公转圈数”解释“共振维持偏心”",
+      "parameters": {
+        "cues": [
+          "耗散会削弱偏心",
+          "另外两颗卫星也在拉",
+          "共振维持偏心"
+        ],
+        "section": "轨道为何没有变圆"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为三颗卫星，右侧为公转圈数。左侧标记位置，右侧比较柱高、标注“4”。观察“耗散会削弱偏心”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.dot",
+            "components.drawing.plate",
+            "components.guided.guided_steps",
+            "components.planet_art.planet_surface",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“耗散会削弱偏心”"
+            },
+            {
+              "id": "show",
+              "text": "左侧标记位置，右侧比较柱高、标注“4”。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "可是不断消耗机械能，轨道本来会慢慢变圆。那反复揉动怎么还能维持下去？"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为三颗卫星，右侧为公转圈数。左侧标记位置，右侧比较柱高、标注“2”。观察“另外两颗卫星也在拉”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.dot",
+            "components.drawing.plate",
+            "components.guided.guided_steps",
+            "components.planet_art.planet_surface",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“另外两颗卫星也在拉”"
+            },
+            {
+              "id": "show",
+              "text": "左侧标记位置，右侧比较柱高、标注“2”。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "木卫一绕四圈，木卫二大约绕两圈，木卫三绕一圈。它们的引力按一定节奏反复作用。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为三颗卫星，右侧为公转圈数。左侧标记位置，右侧比较柱高、标注“1”。观察“共振维持偏心”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.dot",
+            "components.drawing.plate",
+            "components.guided.guided_steps",
+            "components.planet_art.planet_surface",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“共振维持偏心”"
+            },
+            {
+              "id": "show",
+              "text": "左侧标记位置，右侧比较柱高、标注“1”。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "这种共振帮助木卫一保留一点轨道偏心。正是这点差别，让木星的潮汐能持续给火山供热。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 24838
+    }
+  ]
+}

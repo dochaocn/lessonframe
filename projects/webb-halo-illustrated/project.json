@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/project.schema.json",
+  "version": "0.1.0",
+  "project_id": "webb-halo-illustrated",
+  "title": "为什么韦布望远镜绕着拉格朗日点飞，还得定期修正轨道？",
+  "subject": "天文",
+  "audience": "初中生和普通科普观众",
+  "language": "zh-CN",
+  "objectives": [
+    "结合“日地连线向外延伸”与“同一公转节拍”解释“地球再拉一把”",
+    "结合“日地共转视角”与“晕轨道投影”解释“中心没有一颗天体”",
+    "结合“初始位置微小偏差”与“偏离随时间放大”解释“偏差不会自动消失”",
+    "结合“相同的起点”与“修正前后”解释“维持轨道”"
+  ],
+  "renderer": "manimgx",
+  "style": "dark",
+  "art_style": "立体插画",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "duration_basis": "playback",
+    "target_duration_ms": 102718,
+    "tolerance_ms": 500
+  }
+}

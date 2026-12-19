@@ -1,0 +1,478 @@
+{
+  "$schema": "../../schemas/timeline.schema.json",
+  "version": "0.1.0",
+  "project_id": "pluto-resonance-illustrated",
+  "timing": "estimated",
+  "scenes": [
+    {
+      "scene_id": "scene_01",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 6423,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4225
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6213
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 2205,
+              "text": "冥王星绕太阳的路很扁。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 2265,
+              "duration_ms": 4008,
+              "text": "它飞到最近的地方时，离太阳比海王星还近。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 7180,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6800
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3510,
+              "text": "从上方看，两条轨道像在路口交叉。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3570,
+              "duration_ms": 3290,
+              "text": "要是两颗星刚好同时赶到那里呢？",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 6935,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6725
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3758,
+              "text": "先把高度差放在一边。光有路线图还不够，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3818,
+              "duration_ms": 2967,
+              "text": "我们得给两颗星加上一张时刻表。",
+              "narration_id": "voice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_02",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 8148,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 7938
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3647,
+              "text": "从冥王星最靠近太阳的位置开始计时，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3707,
+              "duration_ms": 4291,
+              "text": "这个位置叫近日点。记下海王星此时在哪边。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 5923,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 3885
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 5713
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 1659,
+              "text": "冥王星回到近日点，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 1719,
+              "duration_ms": 4054,
+              "text": "海王星已经走了大约一圈半，到了太阳的另一边。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 7973,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 7763
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 4313,
+              "text": "再等冥王星走一圈，海王星总共走了约三圈。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 4373,
+              "duration_ms": 3450,
+              "text": "两颗星的相对位置，又接近起点了。",
+              "narration_id": "voice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_03",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 7298,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 7088
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 4378,
+              "text": "把一连几次的画面叠起来。冥王星靠近太阳时，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 4438,
+              "duration_ms": 2710,
+              "text": "海王星总在离它很远的方向。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 7454,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 7244
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 4553,
+              "text": "继续追踪。等到两颗星和太阳大致排在同一方向，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 4613,
+              "duration_ms": 2691,
+              "text": "冥王星已经到了轨道的外侧。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 8973,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8763
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3261,
+              "text": "每次相遇时的引力作用，长期积累，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3321,
+              "duration_ms": 3260,
+              "text": "让这种位置配合在一定范围内摆动。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 6581,
+              "duration_ms": 2242,
+              "text": "这就是轨道共振的保护。",
+              "narration_id": "voice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_04",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 6985,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6775
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3291,
+              "text": "换一个假想系统，仍旧是两圈对三圈，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3351,
+              "duration_ms": 3484,
+              "text": "却让它们第一次就同时赶到同一个路口。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 7585,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 7375
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 4214,
+              "text": "这样排时刻表，两圈以后重复的反而是危险。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 4274,
+              "duration_ms": 3161,
+              "text": "只看周期之比，并不能保证安全。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 8473,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8263
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 4873,
+              "text": "真正的冥王星既有合适的相遇时机，轨道还倾斜着。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 4933,
+              "duration_ms": 3390,
+              "text": "平面图里的交叉，远远不等于相撞。",
+              "narration_id": "voice"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/project.schema.json",
+  "version": "0.1.0",
+  "project_id": "oberth-burn-illustrated",
+  "title": "为什么同样提速，在近地点点火能增加更多轨道能量？",
+  "subject": "天文",
+  "audience": "初中生和普通科普观众",
+  "language": "zh-CN",
+  "objectives": [
+    "结合“同一条椭圆轨道”与“速度增量（千米每秒）”解释“比较轨道能的增量”",
+    "结合“地心与轨道两端”与“点火前速度”解释“点火前的速度不同”",
+    "结合“边长增加相同”与“新增面积比较”解释“大正方形多出的面积更大”",
+    "结合“近地点和远地点”与“能量增量（兆焦每千克）”解释“奥伯特效应”"
+  ],
+  "renderer": "manimgx",
+  "style": "dark",
+  "art_style": "立体插画",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "duration_basis": "playback",
+    "target_duration_ms": 93398,
+    "tolerance_ms": 500
+  }
+}

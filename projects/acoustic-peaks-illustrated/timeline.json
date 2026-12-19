@@ -1,0 +1,502 @@
+{
+  "$schema": "../../schemas/timeline.schema.json",
+  "version": "0.1.0",
+  "project_id": "acoustic-peaks-illustrated",
+  "timing": "estimated",
+  "scenes": [
+    {
+      "scene_id": "scene_01",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 9030,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8820
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 4410,
+              "text": "这张满是斑点的天空图，画的是宇宙微波背景。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 4470,
+              "duration_ms": 4410,
+              "text": "红一点、蓝一点，只表示非常微小的温度差别。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 9023,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8813
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 2664,
+              "text": "拿几把角度不同的尺子去量。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 2724,
+              "duration_ms": 3280,
+              "text": "先看大片的起伏，再看小片的起伏，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 6004,
+              "duration_ms": 2869,
+              "text": "统计每种尺度上的温差有多强。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 8673,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8463
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 4335,
+              "text": "把结果画成一条曲线，竟然有些尺度特别突出。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 4395,
+              "duration_ms": 4128,
+              "text": "要理解这些峰，得回到宇宙还不透明的时候。",
+              "narration_id": "voice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_02",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 9710,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 9500
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3314,
+              "text": "那时候，自由电子频繁散射光子，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3374,
+              "duration_ms": 2651,
+              "text": "电子又跟原子核相互牵连。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 6025,
+              "duration_ms": 3535,
+              "text": "光和普通物质像流体一样共同运动。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 7623,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 7413
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3706,
+              "text": "在稍微密一点的地方，引力把物质往里拉。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3766,
+              "duration_ms": 3707,
+              "text": "压缩以后，光产生的压力又把流体向外推。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 10448,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 10238
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3267,
+              "text": "这样的压缩和稀疏会向周围传播。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3327,
+              "duration_ms": 4139,
+              "text": "这就是声波。它发生在早期宇宙的流体里，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 7466,
+              "duration_ms": 2832,
+              "text": "跟今天空旷的太空很不一样。",
+              "narration_id": "voice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_03",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 8610,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8400
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 4200,
+              "text": "让不同波长的扰动从相似的初始状态开始。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 4260,
+              "duration_ms": 4200,
+              "text": "短波变化快，长波变化慢，节拍各不相同。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 9098,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8888
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 2963,
+              "text": "等到光子可以大规模自由传播，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3023,
+              "duration_ms": 2327,
+              "text": "想象我们同时按下快门。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 5350,
+              "duration_ms": 3598,
+              "text": "有的区域正压得最紧，有的刚好最稀。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 8448,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8238
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3501,
+              "text": "还有一些尺度，密度恰好接近平均值。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3561,
+              "duration_ms": 4737,
+              "text": "只看密度这项，它们在快照上留下的起伏就小得多。",
+              "narration_id": "voice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_04",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 6960,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6750
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3649,
+              "text": "在同一段时间里，有的振动走到第一次压缩，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3709,
+              "duration_ms": 3101,
+              "text": "有的已经反弹，又走到了下一次压缩。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 8473,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8263
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 4338,
+              "text": "我们统计的是起伏的强弱。无论偏高还是偏低，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 4398,
+              "duration_ms": 3925,
+              "text": "跟平均值相差得多，都能贡献很强的信号。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 10110,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 9900
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 4089,
+              "text": "于是一些特定尺度反复突出，形成声学峰。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 4149,
+              "duration_ms": 2583,
+              "text": "测量这些峰的位置和高度，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 6732,
+              "duration_ms": 3228,
+              "text": "就能研究早期宇宙里有哪些物质。",
+              "narration_id": "voice"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

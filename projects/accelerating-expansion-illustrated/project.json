@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/project.schema.json",
+  "version": "0.1.0",
+  "project_id": "accelerating-expansion-illustrated",
+  "title": "为什么远处的超新星比预期更暗，提示宇宙正在加速膨胀？",
+  "subject": "天文",
+  "audience": "初中生和普通科普观众",
+  "language": "zh-CN",
+  "objectives": [
+    "结合“近处与远方的爆发”与“红移与光度距离”解释“还差一把距离尺”",
+    "结合“近处校准”与“减速模型”解释“给每个红移算亮度”",
+    "结合“同一红移”与“光度距离与红移”解释“换一条膨胀历史”",
+    "结合“多次独立爆发”与“实测趋势示意”解释“加速和原因分开”"
+  ],
+  "renderer": "manimgx",
+  "style": "dark",
+  "art_style": "立体插画",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "duration_basis": "playback",
+    "target_duration_ms": 105014,
+    "tolerance_ms": 500
+  }
+}

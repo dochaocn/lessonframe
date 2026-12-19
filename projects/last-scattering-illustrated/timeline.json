@@ -1,0 +1,508 @@
+{
+  "$schema": "../../schemas/timeline.schema.json",
+  "version": "0.1.0",
+  "project_id": "last-scattering-illustrated",
+  "timing": "estimated",
+  "scenes": [
+    {
+      "scene_id": "scene_01",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 9655,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 9275
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3020,
+              "text": "我们能看到几十亿年前的星系。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3080,
+              "duration_ms": 2804,
+              "text": "那么，把望远镜做得足够大，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 5884,
+              "duration_ms": 3451,
+              "text": "能不能一直看到宇宙最初的那一刻？",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 7235,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 7025
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 1479,
+              "text": "沿着光路往回追，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 1539,
+              "duration_ms": 3143,
+              "text": "追到宇宙年龄大约三十八万年的时候，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 4682,
+              "duration_ms": 2403,
+              "text": "视野里就像出现了一层浓雾。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 8923,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8713
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 4792,
+              "text": "那时的宇宙很热，里面有大量的光。真正的困难，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 4852,
+              "duration_ms": 3921,
+              "text": "是这些光很难把更早的图像完整送过来。",
+              "narration_id": "voice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_02",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 7448,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 7238
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 4606,
+              "text": "温度很高时，电子很难长久地留在原子核身边。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 4666,
+              "duration_ms": 2632,
+              "text": "空间里到处都是自由电子。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 8760,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8550
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3545,
+              "text": "跟着一颗光子走。它刚向前走出一段，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3605,
+              "duration_ms": 2920,
+              "text": "就被电子散射，换了一个方向。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 6525,
+              "duration_ms": 2085,
+              "text": "接着又碰到了下一个。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 8060,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 7850
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3718,
+              "text": "就像隔着浓雾看车灯。你知道前面很亮，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3778,
+              "duration_ms": 4132,
+              "text": "却很难沿着收到的光，找回灯上原来的图案。",
+              "narration_id": "voice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_03",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 7985,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 7775
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3240,
+              "text": "随着宇宙膨胀，温度降低。后来，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3300,
+              "duration_ms": 4535,
+              "text": "能把氢原子重新打散的高能光子也越来越少了。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 9385,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 9175
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 4699,
+              "text": "大量自由电子被质子俘获，组成中性的氢原子。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 4759,
+              "duration_ms": 4476,
+              "text": "能让这批光子频繁转向的自由电子大大减少。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 9310,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 9100
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 1416,
+              "text": "做个简化比较。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 1476,
+              "duration_ms": 3640,
+              "text": "自由电子的数密度降到原来的十分之一，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 5116,
+              "duration_ms": 4044,
+              "text": "光子平均能走过的距离就增加到原来的十倍。",
+              "narration_id": "voice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_04",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 9548,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 9338
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 2842,
+              "text": "从今天收到的一颗光子往回找，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 2902,
+              "duration_ms": 3451,
+              "text": "在它最后一次被散射的地方做个记号。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 6353,
+              "duration_ms": 3045,
+              "text": "再给不同方向的光子也做上记号。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 7885,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 7675
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3434,
+              "text": "这些位置大致围成一个以我们为中心、",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3494,
+              "duration_ms": 4241,
+              "text": "有一定厚度的球壳。我们把它叫作最后散射面。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 8198,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 7988
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3072,
+              "text": "它留下了宇宙变得透明时的图像。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3132,
+              "duration_ms": 1844,
+              "text": "要了解更早的事情，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 4976,
+              "duration_ms": 3072,
+              "text": "就得从这张图里留下的线索反推。",
+              "narration_id": "voice"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

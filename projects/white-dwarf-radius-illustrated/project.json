@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/project.schema.json",
+  "version": "0.1.0",
+  "project_id": "white-dwarf-radius-illustrated",
+  "title": "为什么白矮星越重，个头反而越小？",
+  "subject": "天文",
+  "audience": "初中生和普通科普观众",
+  "language": "zh-CN",
+  "objectives": [
+    "结合“低温白矮星”与“同成分，同一尺度”解释“内部靠什么支撑”",
+    "结合“电子可占据的状态”与“高动量状态”解释“压缩会增大压力”",
+    "结合“质量增加”与“需要更高的支撑压强”解释“收缩到新的平衡”",
+    "结合“质量与半径”与“质量与平均密度”解释“不能无限增加质量”"
+  ],
+  "renderer": "manimgx",
+  "style": "dark",
+  "art_style": "立体插画",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "duration_basis": "playback",
+    "target_duration_ms": 102729,
+    "tolerance_ms": 500
+  }
+}

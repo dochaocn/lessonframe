@@ -1,0 +1,502 @@
+{
+  "$schema": "../../schemas/timeline.schema.json",
+  "version": "0.1.0",
+  "project_id": "cosmological-redshift-illustrated",
+  "timing": "estimated",
+  "scenes": [
+    {
+      "scene_id": "scene_01",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 8798,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8588
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 4624,
+              "text": "把遥远星系的光摊成光谱。有几条熟悉的暗线，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 4684,
+              "duration_ms": 3964,
+              "text": "排列的样子很像实验室里测到的那一组。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 7748,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 7538
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 1933,
+              "text": "可要让它们一一重合，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 1993,
+              "duration_ms": 3865,
+              "text": "得把每条线的波长都乘上同一个大于一的数。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 5858,
+              "duration_ms": 1740,
+              "text": "我们看到的是红移。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 7530,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 7320
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3275,
+              "text": "即使星系不在周围的空间里额外穿行，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3335,
+              "duration_ms": 4045,
+              "text": "光穿过不断膨胀的宇宙，也会带来这样的变化。",
+              "narration_id": "voice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_02",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 9798,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 9588
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 4080,
+              "text": "在一张会变大的网格上，给两座星系做记号。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 4140,
+              "duration_ms": 2652,
+              "text": "让它们各自守着原来的格点，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 6792,
+              "duration_ms": 2856,
+              "text": "格点之间的实际距离却在增加。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 8060,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 7850
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 2970,
+              "text": "现在让一座星系发出一列光波，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3030,
+              "duration_ms": 4880,
+              "text": "选出前后相邻的两道波峰。它们都在向接收端前进。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 8935,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8725
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3192,
+              "text": "当它们跨过这段正在膨胀的空间，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3252,
+              "duration_ms": 3405,
+              "text": "实际间距也随宇宙的尺度一起增长。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 6657,
+              "duration_ms": 2128,
+              "text": "这个间距，正是波长。",
+              "narration_id": "voice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_03",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 9260,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 9050
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 2586,
+              "text": "用一段数值演示。发光时，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 2646,
+              "duration_ms": 2801,
+              "text": "一格空间的大小记作零点八。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 5447,
+              "duration_ms": 3663,
+              "text": "等光传到我们这里，一格已经长到一。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 6260,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6050
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 2823,
+              "text": "一除以零点八，等于一点二五。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 2883,
+              "duration_ms": 3227,
+              "text": "波长也会变成发出时的一点二五倍。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 8473,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8263
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 4525,
+              "text": "原来波长五百纳米的光，现在变成六百二十五纳米。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 4585,
+              "duration_ms": 3738,
+              "text": "比原来多出四分之一，红移就是零点二五。",
+              "narration_id": "voice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_04",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 7673,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 7463
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 4517,
+              "text": "两道波峰之间的距离增加了。对身旁的接收器来说，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 4577,
+              "duration_ms": 2946,
+              "text": "等到下一道波峰的时间也会变长。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 6198,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4072
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 5988
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 2139,
+              "text": "波长变长，频率降低。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 2199,
+              "duration_ms": 3849,
+              "text": "当地测到的真空光速，仍然是同一个值。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 9985,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 9775
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3258,
+              "text": "所以在扣除星系自身运动等影响后，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3318,
+              "duration_ms": 4277,
+              "text": "比较整组谱线的波长，就能知道从发光到今天，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 7595,
+              "duration_ms": 2240,
+              "text": "宇宙的尺度增长了多少。",
+              "narration_id": "voice"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

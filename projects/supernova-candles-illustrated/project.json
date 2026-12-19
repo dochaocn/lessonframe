@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/project.schema.json",
+  "version": "0.1.0",
+  "project_id": "supernova-candles-illustrated",
+  "title": "为什么 Ia 型超新星亮度不一，却能用来测距离？",
+  "subject": "天文",
+  "audience": "初中生和普通科普观众",
+  "language": "zh-CN",
+  "objectives": [
+    "结合“同一距离的爆发”与“峰值光度”解释“光度并不完全相等”",
+    "结合“最亮的一天对齐”与“峰后第十五天”解释“亮的往往退得慢”",
+    "结合“先测宽度和颜色”与“校正后的光度”解释“把峰值归到同一尺度”",
+    "结合“连续观测”与“用光变曲线测距”解释“从亮度差推距离”"
+  ],
+  "renderer": "manimgx",
+  "style": "dark",
+  "art_style": "立体插画",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "duration_basis": "playback",
+    "target_duration_ms": 106086,
+    "tolerance_ms": 500
+  }
+}

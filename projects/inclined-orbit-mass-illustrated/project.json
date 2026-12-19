@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/project.schema.json",
+  "version": "0.1.0",
+  "project_id": "inclined-orbit-mass-illustrated",
+  "title": "为什么只靠恒星的视向速度，通常只能算出行星质量的下限？",
+  "subject": "天文",
+  "audience": "初中生和普通科普观众",
+  "language": "zh-CN",
+  "objectives": [
+    "结合“完整速度与投影”与“视向速度”解释“看波峰离零线多远”",
+    "结合“同一轨道，改变倾角”与“侧视与倾斜”解释“正面看不到起伏”",
+    "结合“调整质量补回投影”与“保持周期不变”解释“轻而侧视，重而倾斜”",
+    "结合“质量与倾角”与“相同的观测振幅”解释“还缺轨道倾角”"
+  ],
+  "renderer": "manimgx",
+  "style": "dark",
+  "art_style": "立体插画",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "duration_basis": "playback",
+    "target_duration_ms": 94076,
+    "tolerance_ms": 500
+  }
+}

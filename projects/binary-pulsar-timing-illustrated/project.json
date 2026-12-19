@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/project.schema.json",
+  "version": "0.1.0",
+  "project_id": "binary-pulsar-timing-illustrated",
+  "title": "为什么给脉冲星计时，能发现双星的轨道正在缩小？",
+  "subject": "天文",
+  "audience": "初中生和普通科普观众",
+  "language": "zh-CN",
+  "objectives": [
+    "结合“双星围绕质心转动”与“到达时刻的早晚”解释“路程也在变”",
+    "结合“近星点位置”与“固定周期预报”解释“用固定周期做预报”",
+    "结合“每一圈节省的时间”与“累计提前量”解释“第四圈累计早十格”",
+    "结合“两条轨道的尺度”与“计时与模型”解释“与引力波预言比较”"
+  ],
+  "renderer": "manimgx",
+  "style": "dark",
+  "art_style": "立体插画",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "duration_basis": "playback",
+    "target_duration_ms": 100906,
+    "tolerance_ms": 500
+  }
+}

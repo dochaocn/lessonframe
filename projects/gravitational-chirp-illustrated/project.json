@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/project.schema.json",
+  "version": "0.1.0",
+  "project_id": "gravitational-chirp-illustrated",
+  "title": "为什么两个黑洞合并前，引力波的音调会越来越高？",
+  "subject": "天文",
+  "audience": "初中生和普通科普观众",
+  "language": "zh-CN",
+  "objectives": [
+    "结合“双黑洞绕行”与“波峰越来越密 · 模拟音”解释“频率升高”",
+    "结合“半圈后位置互换”与“一圈对应两个波峰”解释“主波频率约为两倍”",
+    "结合“间距逐渐缩小”与“轨道频率上升”解释“间距减半试一试”",
+    "结合“最后几圈”与“并合与余振”解释“余振逐渐消失”"
+  ],
+  "renderer": "manimgx",
+  "style": "dark",
+  "art_style": "立体插画",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "duration_basis": "playback",
+    "target_duration_ms": 99289,
+    "tolerance_ms": 500
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/project.schema.json",
+  "version": "0.1.0",
+  "project_id": "cluster-dispersion-illustrated",
+  "title": "为什么星系团里的星系跑得那么快，却没有四散飞走？",
+  "subject": "天文",
+  "audience": "初中生和普通科普观众",
+  "language": "zh-CN",
+  "objectives": [
+    "结合“星系团成员”与“扣掉平均速度”解释“还剩很大的差别”",
+    "结合“相对速度”与“分布宽度”解释“量一量分布有多宽”",
+    "结合“半径相同”与“速度弥散与质量”解释“速度弥散要平方”",
+    "结合“发光物质和气体”与“动力学推算”解释“再用其他方法复核”"
+  ],
+  "renderer": "manimgx",
+  "style": "dark",
+  "art_style": "立体插画",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "duration_basis": "playback",
+    "target_duration_ms": 101513,
+    "tolerance_ms": 500
+  }
+}

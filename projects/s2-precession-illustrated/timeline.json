@@ -1,0 +1,490 @@
+{
+  "$schema": "../../schemas/timeline.schema.json",
+  "version": "0.1.0",
+  "project_id": "s2-precession-illustrated",
+  "timing": "estimated",
+  "scenes": [
+    {
+      "scene_id": "scene_01",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 6916,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6706
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3353,
+              "text": "银河系中心有一颗叫艾斯二的恒星。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3413,
+              "duration_ms": 3353,
+              "text": "它绕黑洞跑一圈，差不多要十六年。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 6473,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6263
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 4445,
+              "text": "每次它离黑洞最近，我们就从黑洞向它画一条线。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 4505,
+              "duration_ms": 1818,
+              "text": "这个位置叫近心点。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 7998,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 7788
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3994,
+              "text": "照着第一圈的椭圆，预报下一次转弯的位置。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 4054,
+              "duration_ms": 3794,
+              "text": "把两条线叠起来，竟然能看出一点点夹角。",
+              "narration_id": "voice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_02",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 8335,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8125
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 2641,
+              "text": "用牛顿引力做一次对照实验。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 2701,
+              "duration_ms": 3047,
+              "text": "假设所有中心质量都集中在一点，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 5748,
+              "duration_ms": 2437,
+              "text": "旁边没有别的天体来干扰。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 9035,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8825
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3971,
+              "text": "恒星先向外跑，到达最远处，再向内落。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 4031,
+              "duration_ms": 4854,
+              "text": "下一次回到最近处，绕中心的角度正好走满一圈。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 7710,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 7500
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3750,
+              "text": "从近到远再回到近，和方向转过一整圈，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3810,
+              "duration_ms": 3750,
+              "text": "正好用一样长的时间。于是椭圆闭合了。",
+              "narration_id": "voice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_03",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 8460,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8250
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 4442,
+              "text": "把模型换成广义相对论。黑洞附近时空的弯曲，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 4502,
+              "duration_ms": 3808,
+              "text": "让径向起伏和绕行的节拍不再完全合拍。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 9135,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8925
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 4462,
+              "text": "等距离又一次缩到最小，恒星已经多转过一点点。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 4522,
+              "duration_ms": 4463,
+              "text": "从黑洞指向近心点的方向，就这样逐圈向前转动。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 8210,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8000
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3789,
+              "text": "把这个角度大大放大，叠上许多圈轨迹，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3849,
+              "duration_ms": 4211,
+              "text": "看起来像花瓣一样。这种变化叫近心点进动。",
+              "narration_id": "voice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_04",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 8135,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 7925
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3213,
+              "text": "真实的转角远没有动画里这么大。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3273,
+              "duration_ms": 4712,
+              "text": "艾斯二每绕行一圈，近心方向大约前进十二角分。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 9298,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 9088
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3246,
+              "text": "一度里面有六十角分。十二角分，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3306,
+              "duration_ms": 2596,
+              "text": "换算一下只有五分之一度。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 5902,
+              "duration_ms": 3246,
+              "text": "这里说的是轨道自身转过的角度。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 8935,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8725
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3102,
+              "text": "把多年的位置和光谱测量放在一起，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3162,
+              "duration_ms": 2521,
+              "text": "再考虑附近其他物质的影响，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 5683,
+              "duration_ms": 3102,
+              "text": "就能检验相对论预言的那一点偏转。",
+              "narration_id": "voice"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/project.schema.json",
+  "version": "0.1.0",
+  "project_id": "disk-underside-illustrated",
+  "title": "为什么从黑洞上方看，竟能看见吸积盘的底面？",
+  "subject": "天文",
+  "audience": "初中生和普通科普观众",
+  "language": "zh-CN",
+  "objectives": [
+    "结合“不透明的盘”与“带内缘的发光盘”解释“换成黑洞周围的薄盘”",
+    "结合“底面向下出发”与“穿过内缘空隙”解释“从内缘空隙穿过”",
+    "结合“从相机反推光路”与“不同表面留下的像”解释“同一个盘，多条路径”",
+    "结合“回到视界外侧”与“遮挡改变可见范围”解释“能否看见还取决于遮挡”"
+  ],
+  "renderer": "manimgx",
+  "style": "dark",
+  "art_style": "立体插画",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "duration_basis": "playback",
+    "target_duration_ms": 108410,
+    "tolerance_ms": 500
+  }
+}

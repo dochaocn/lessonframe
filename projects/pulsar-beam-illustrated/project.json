@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/project.schema.json",
+  "version": "0.1.0",
+  "project_id": "pulsar-beam-illustrated",
+  "title": "为什么中子星持续发出电波，我们收到的却是一串脉冲？",
+  "subject": "天文",
+  "audience": "初中生和普通科普观众",
+  "language": "zh-CN",
+  "objectives": [
+    "结合“接收方向”与“脉冲节拍 · 模拟音”解释“换个角度看灯塔”",
+    "结合“自转轴和磁轴”与“波束扫过视线”解释“辐射束画出圆锥”",
+    "结合“灯塔模型”与“四个峰，三个间隔”解释“四个峰有三个间隔”",
+    "结合“错过波束”与“双峰的可能性”解释“一圈也可能看到两次”"
+  ],
+  "renderer": "manimgx",
+  "style": "dark",
+  "art_style": "立体插画",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "duration_basis": "playback",
+    "target_duration_ms": 102201,
+    "tolerance_ms": 500
+  }
+}

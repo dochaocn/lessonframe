@@ -1,0 +1,428 @@
+{
+  "$schema": "../../schemas/storyboard.schema.json",
+  "version": "0.1.0",
+  "project_id": "supernova-candles-illustrated",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "title": "为什么 Ia 型超新星亮度不一，却能用来测距离？",
+      "objective": "结合“同一距离的爆发”与“峰值光度”解释“光度并不完全相等”",
+      "parameters": {
+        "cues": [
+          "先把距离这一项拿掉",
+          "先确认属于同一类",
+          "光度并不完全相等"
+        ],
+        "section": "标准烛光也有差别"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为同一距离的爆发，右侧为峰值光度。左侧标出星点，右侧沿曲线跟踪白色标记。观察“先把距离这一项拿掉”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“先把距离这一项拿掉”"
+            },
+            {
+              "id": "show",
+              "text": "左侧标出星点，右侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "把两次发生在已知距离上的超新星爆发，换算到相同的距离。结果，一次更亮，一次更暗。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为同一距离的爆发，右侧为峰值光度。左侧标出星点，右侧沿曲线跟踪白色标记。观察“先确认属于同一类”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“先确认属于同一类”"
+            },
+            {
+              "id": "show",
+              "text": "左侧标出星点，右侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "天文学家会先用光谱筛选。这里挑的是一类跟白矮星热核爆发有关的超新星，叫作一A型超新星。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为同一距离的爆发，右侧为峰值光度。右侧引出参照虚线、标注“同一时刻”。观察“光度并不完全相等”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.dash",
+            "components.drawing.polyline",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“光度并不完全相等”"
+            },
+            {
+              "id": "show",
+              "text": "右侧引出参照虚线、标注“同一时刻”。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "它们都非常明亮，但最高光度有差别。要拿来测距离，还得在爆发过程中找到别的线索。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 25468
+    },
+    {
+      "id": "scene_02",
+      "title": "亮度下降的快慢",
+      "objective": "结合“最亮的一天对齐”与“峰后第十五天”解释“亮的往往退得慢”",
+      "parameters": {
+        "cues": [
+          "把最亮的日子对齐",
+          "往后数十五天",
+          "亮的往往退得慢"
+        ],
+        "section": "亮度下降的快慢"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为最亮的一天对齐，右侧为峰后第十五天。左侧标出星点，右侧沿曲线跟踪白色标记。观察“把最亮的日子对齐”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“把最亮的日子对齐”"
+            },
+            {
+              "id": "show",
+              "text": "左侧标出星点，右侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "在图上，横轴表示天数，纵轴表示光度。把两条曲线最亮的那一天，挪到同一个位置。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为最亮的一天对齐，右侧为峰后第十五天。左侧标出星点，右侧沿曲线跟踪白色标记。观察“往后数十五天”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“往后数十五天”"
+            },
+            {
+              "id": "show",
+              "text": "左侧标出星点，右侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "再从峰顶往后数十五天。看，原先更亮的那次爆发，光度下降的比例反而更小。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为最亮的一天对齐，右侧为峰后第十五天。右侧引出参照虚线、标注“第 15 天”。观察“亮的往往退得慢”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.dash",
+            "components.drawing.polyline",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“亮的往往退得慢”"
+            },
+            {
+              "id": "show",
+              "text": "右侧引出参照虚线、标注“第 15 天”。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "积累许多正常样本后，会发现这样的规律。峰值更亮的，往往暗得更慢，整条光变曲线也更宽。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 25643
+    },
+    {
+      "id": "scene_03",
+      "title": "把差异变成校正量",
+      "objective": "结合“先测宽度和颜色”与“校正后的光度”解释“把峰值归到同一尺度”",
+      "parameters": {
+        "cues": [
+          "从已知距离开始",
+          "颜色也是线索",
+          "把峰值归到同一尺度"
+        ],
+        "section": "把差异变成校正量"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为先测宽度和颜色，右侧为校正后的光度。左侧标出星点，右侧沿曲线跟踪白色标记。观察“从已知距离开始”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“从已知距离开始”"
+            },
+            {
+              "id": "show",
+              "text": "左侧标出星点，右侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "用已经量过距离的星系做标尺。先学会根据曲线有多宽，估计峰值光度通常会偏高还是偏低。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为先测宽度和颜色，右侧为校正后的光度。左侧标出星点，右侧沿曲线跟踪白色标记。观察“颜色也是线索”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“颜色也是线索”"
+            },
+            {
+              "id": "show",
+              "text": "左侧标出星点，右侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "还要在多个波段观察颜色。尘埃会让爆发显得更暗、更红，超新星自身也有颜色差别。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为先测宽度和颜色，右侧为校正后的光度。右侧引出参照虚线、标注“同一时刻”。观察“把峰值归到同一尺度”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.dash",
+            "components.drawing.polyline",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“把峰值归到同一尺度”"
+            },
+            {
+              "id": "show",
+              "text": "右侧引出参照虚线、标注“同一时刻”。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "把宽度和颜色的影响一起校正，原先散开的峰值就靠得更近了。这样的光源才能当作距离标尺。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 25856
+    },
+    {
+      "id": "scene_04",
+      "title": "怎样测更远的星系",
+      "objective": "结合“连续观测”与“用光变曲线测距”解释“从亮度差推距离”",
+      "parameters": {
+        "cues": [
+          "找到一次新的爆发",
+          "连续跟踪亮度变化",
+          "从亮度差推距离"
+        ],
+        "section": "怎样测更远的星系"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为连续观测，右侧为用光变曲线测距。左侧标出星点，右侧沿曲线跟踪白色标记。观察“找到一次新的爆发”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“找到一次新的爆发”"
+            },
+            {
+              "id": "show",
+              "text": "左侧标出星点，右侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "现在发现一次遥远的爆发。只拍最亮那一晚，够不够？那样可看不出它后来暗得有多快。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为连续观测，右侧为用光变曲线测距。左侧标出星点，右侧沿曲线跟踪白色标记。观察“连续跟踪亮度变化”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“连续跟踪亮度变化”"
+            },
+            {
+              "id": "show",
+              "text": "左侧标出星点，右侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "需要连续许多天记录亮度，结合颜色和红移，恢复爆发本身的光变过程。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为连续观测，右侧为用光变曲线测距。右侧标记位置、引出参照虚线、标注“同一时刻”。观察“从亮度差推距离”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.dash",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“从亮度差推距离”"
+            },
+            {
+              "id": "show",
+              "text": "右侧标记位置、引出参照虚线、标注“同一时刻”。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "有了校正后的光度，再跟收到的亮度比较，就能估计距离。许多这样的测量合在一起，还能追踪宇宙怎样膨胀。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 25219
+    }
+  ]
+}

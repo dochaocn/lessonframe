@@ -1,0 +1,496 @@
+{
+  "$schema": "../../schemas/timeline.schema.json",
+  "version": "0.1.0",
+  "project_id": "relic-temperature-illustrated",
+  "timing": "estimated",
+  "scenes": [
+    {
+      "scene_id": "scene_01",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 7560,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 7350
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3150,
+              "text": "把射电设备对着远离银河的天空，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3210,
+              "duration_ms": 4200,
+              "text": "仍能从四面八方收到一层很微弱的微波背景。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 9918,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 9538
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 2903,
+              "text": "这批光大规模开始自由传播时，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 2963,
+              "duration_ms": 2903,
+              "text": "宇宙的温度还接近三千开尔文。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 5866,
+              "duration_ms": 3732,
+              "text": "这样的热辐射，怎么会变成今天的微波？",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 8460,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8250
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 2750,
+              "text": "把不同波长的光按顺序排开。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 2810,
+              "duration_ms": 2962,
+              "text": "热物体发出的光有许多种波长，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 5772,
+              "duration_ms": 2538,
+              "text": "强度连成一座宽宽的山峰。",
+              "narration_id": "voice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_02",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 8785,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8575
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3974,
+              "text": "我们一直按相同的波长间隔统计辐射强度。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 4034,
+              "duration_ms": 4601,
+              "text": "温度越高，这座山峰的峰顶就越靠近短波的一侧。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 6648,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6438
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3823,
+              "text": "在三千开尔文附近，峰顶波长接近一微米，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3883,
+              "duration_ms": 2615,
+              "text": "落在靠近可见光的红外区域。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 9110,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8900
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3312,
+              "text": "现在沿着长波方向把尺子延伸出去。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3372,
+              "duration_ms": 3104,
+              "text": "为了把很不一样的尺度放在一起，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 6476,
+              "duration_ms": 2484,
+              "text": "每跨一大格，波长都乘十。",
+              "narration_id": "voice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_03",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 8760,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8550
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3545,
+              "text": "宇宙膨胀时，传播中的光波也在伸长。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3605,
+              "duration_ms": 1668,
+              "text": "今天的宇宙尺度，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 5273,
+              "duration_ms": 3337,
+              "text": "大约是最后散射时期的一千一百倍。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 7860,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 7650
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3624,
+              "text": "原来接近一微米的波长，拉长一千多倍，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3684,
+              "duration_ms": 4026,
+              "text": "就到了约一毫米。峰顶于是移进了微波波段。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 9348,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 9138
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 4777,
+              "text": "短波和长波都按同样的倍数伸长。原本的热辐射谱，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 4837,
+              "duration_ms": 4361,
+              "text": "仍然保持着黑体谱的形状，却对应更低的温度。",
+              "narration_id": "voice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_04",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 8218,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 7838
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 4206,
+              "text": "对于黑体辐射，峰值波长和温度的乘积保持不变。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 4266,
+              "duration_ms": 3632,
+              "text": "波长变成一千一百倍，温度就要除以多少？",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 7123,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6913
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3753,
+              "text": "也要除以一千一百。三千开尔文这样一除，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3813,
+              "duration_ms": 3160,
+              "text": "得到的温度大约只有二点七开尔文。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 8685,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8475
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 4754,
+              "text": "把这个估计跟测到的微波背景光谱一比，非常接近。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 4814,
+              "duration_ms": 3721,
+              "text": "这层微波，保留着宇宙早年炽热的痕迹。",
+              "narration_id": "voice"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

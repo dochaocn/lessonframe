@@ -126,7 +126,7 @@ self.add(watermark(), earth(0, 0, 1.35), circle_arc(0, 0, 2, 1.57), satellite(0,
 | 分库 | 接口数 | 检索参数 |
 |---|---:|---|
 | [通用](components/catalogs/common.json) | 42 | `--domain common` |
-| [天文航天](components/catalogs/astronomy.json) | 42 | `--domain astronomy` |
+| [天文航天](components/catalogs/astronomy.json) | 43 | `--domain astronomy` |
 | [物理](components/catalogs/physics.json) | 7 | `--domain physics` |
 | [光学](components/catalogs/optics.json) | 9 | `--domain optics` |
 | [数学](components/catalogs/mathematics.json) | 4 | `--domain mathematics` |
@@ -177,7 +177,7 @@ self.add(watermark(), earth(0, 0, 1.35), circle_arc(0, 0, 2, 1.57), satellite(0,
 
 ### 公开接口
 
-共 106 个接口。点名称看图例，点模块名查默认值和调用方式。
+共 107 个接口。点名称看图例，点模块名查默认值和调用方式。
 
 #### 通用 · [components.black_hole](components/black_hole.py)
 
@@ -377,6 +377,12 @@ self.add(watermark(), earth(0, 0, 1.35), circle_arc(0, 0, 2, 1.57), satellite(0,
 |---|---|---|---|---|
 | [带光晕的星点](docs/components/star_point.png) | `star_point` | 天球北极 | 光晕不表示恒星半径 | [实例](projects/polaris-trails-illustrated/scenes/art.py) |
 | [撞击坑剖面](docs/components/crater_profile.png) | `crater_profile` | 撞击与地表更新 | 只作定性比较，不模拟撞击动力学 | [实例](projects/lunar-crater-record-illustrated/scenes/art.py) |
+
+#### 天文航天 · [components.sky_pair](components/sky_pair.py)
+
+| 名称 | 接口 | 用途 | 使用条件 | 参考 |
+|---|---|---|---|---|
+| 天文双图分步演示 | `SkyPair` | 轨道运动与速度曲线并排对照、比较两种观测条件 | 横屏正视布局，每幕三个镜头，使用 cue 与 show 两个串行动作。轨迹跟踪点按路径前进，不能作为物理计时器 | [实例](projects/stellar-reflex-illustrated/scenes/figures.py) |
 
 #### 物理 · [components.buoyancy](components/buoyancy.py)
 

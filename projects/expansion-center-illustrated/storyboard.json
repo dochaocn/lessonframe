@@ -1,0 +1,423 @@
+{
+  "$schema": "../../schemas/storyboard.schema.json",
+  "version": "0.1.0",
+  "project_id": "expansion-center-illustrated",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "title": "为什么换个星系看，自己好像也在宇宙膨胀的中心？",
+      "objective": "结合“以甲为原点”与“距离和退行速度”解释“我们真在中心吗”",
+      "parameters": {
+        "cues": [
+          "站在银河系看",
+          "四面八方都在远离",
+          "我们真在中心吗"
+        ],
+        "section": "一张很容易误读的星图"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为以甲为原点，右侧为距离和退行速度。左侧沿曲线跟踪白色标记、圈出范围。观察“站在银河系看”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.drawing.ring",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“站在银河系看”"
+            },
+            {
+              "id": "show",
+              "text": "左侧沿曲线跟踪白色标记、圈出范围。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "向天空不同方向看，遥远星系的光大多发生了红移。在合适的距离范围里，越远的星系通常退行得越快。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为以甲为原点，右侧为距离和退行速度。右侧沿曲线跟踪白色标记。观察“四面八方都在远离”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.drawing.ring",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“四面八方都在远离”"
+            },
+            {
+              "id": "show",
+              "text": "右侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "如果把每座星系的退行方向画成箭头，箭头好像从我们这里向四周散开。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为以甲为原点，右侧为距离和退行速度。左侧标记位置，右侧标记位置。观察“我们真在中心吗”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.drawing.ring",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“我们真在中心吗”"
+            },
+            {
+              "id": "show",
+              "text": "左侧标记位置，右侧标记位置。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "这幅图很像烟花炸开的一瞬间。难道银河系恰好占据了宇宙中最特别的那个位置？"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 25113
+    },
+    {
+      "id": "scene_02",
+      "title": "拍下两张快照",
+      "objective": "结合“膨胀前后”与“两张快照叠加”解释“越远多出来的路越长”",
+      "parameters": {
+        "cues": [
+          "只改变格子的大小",
+          "对齐第一座星系",
+          "越远多出来的路越长"
+        ],
+        "section": "拍下两张快照"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为膨胀前后，右侧为两张快照叠加。左侧沿曲线跟踪白色标记、圈出范围，右侧圈出范围。观察“只改变格子的大小”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.drawing.ring",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“只改变格子的大小”"
+            },
+            {
+              "id": "show",
+              "text": "左侧沿曲线跟踪白色标记、圈出范围，右侧圈出范围。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "做个实验。在一张远比画面大的网格上放几座星系。每座星系都跟着自己的格点走。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为膨胀前后，右侧为两张快照叠加。右侧沿曲线跟踪白色标记。观察“对齐第一座星系”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.drawing.ring",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“对齐第一座星系”"
+            },
+            {
+              "id": "show",
+              "text": "右侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "等格子从一份变成一点二份，再拍第二张。把两张图叠起来，先对齐中间的甲星系。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为膨胀前后，右侧为两张快照叠加。左侧标记位置，右侧标记位置。观察“越远多出来的路越长”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.drawing.ring",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“越远多出来的路越长”"
+            },
+            {
+              "id": "show",
+              "text": "左侧标记位置，右侧标记位置。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "原来隔一格的，多出零点二格的距离。原来隔两格的，就多出零点四格。用的时间却一样长。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 24856
+    },
+    {
+      "id": "scene_03",
+      "title": "把原点挪到一旁",
+      "objective": "结合“对齐甲星系”与“对齐乙星系”解释“再画一次速度图”",
+      "parameters": {
+        "cues": [
+          "改为对齐乙星系",
+          "箭头换了起点",
+          "再画一次速度图"
+        ],
+        "section": "把原点挪到一旁"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为对齐甲星系，右侧为对齐乙星系。左侧沿曲线跟踪白色标记、圈出范围，右侧圈出范围。观察“改为对齐乙星系”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.drawing.ring",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“改为对齐乙星系”"
+            },
+            {
+              "id": "show",
+              "text": "左侧沿曲线跟踪白色标记、圈出范围，右侧圈出范围。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "现在把同样两张照片重新对齐。这次只平移整张照片，让靠边的乙星系在两张图上重合。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为对齐甲星系，右侧为对齐乙星系。右侧沿曲线跟踪白色标记。观察“箭头换了起点”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.drawing.ring",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“箭头换了起点”"
+            },
+            {
+              "id": "show",
+              "text": "右侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "看，甲星系也在远离乙。从乙这里往四面看，其他星系的箭头也全都朝外，越远的箭头越长。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为对齐甲星系，右侧为对齐乙星系。左侧标记位置，右侧标记位置。观察“再画一次速度图”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.drawing.ring",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“再画一次速度图”"
+            },
+            {
+              "id": "show",
+              "text": "左侧标记位置，右侧标记位置。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "从乙出发，重新量距离和退行速度。画到图上，点仍落在斜率相同的直线附近。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 26632
+    },
+    {
+      "id": "scene_04",
+      "title": "中心来自选定的视角",
+      "objective": "结合“第三个原点”与“同一条速度直线”解释“身边还有局部引力”",
+      "parameters": {
+        "cues": [
+          "再换一座星系",
+          "每个格点都一样",
+          "身边还有局部引力"
+        ],
+        "section": "中心来自选定的视角"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为第三个原点，右侧为同一条速度直线。左侧沿曲线跟踪白色标记、圈出范围。观察“再换一座星系”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.drawing.ring",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“再换一座星系”"
+            },
+            {
+              "id": "show",
+              "text": "左侧沿曲线跟踪白色标记、圈出范围。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "如果改站在第三座星系上，能不能从这套规律里找出唯一的中心？"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为第三个原点，右侧为同一条速度直线。右侧沿曲线跟踪白色标记。观察“每个格点都一样”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.drawing.ring",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“每个格点都一样”"
+            },
+            {
+              "id": "show",
+              "text": "右侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "不能。均匀膨胀让任意两个格点间的距离，按相同的比例增长，换原点也不会破坏这条规律。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为第三个原点，右侧为同一条速度直线。左侧标记位置，右侧标记位置。观察“身边还有局部引力”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.drawing.ring",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“身边还有局部引力”"
+            },
+            {
+              "id": "show",
+              "text": "左侧标记位置，右侧标记位置。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "真正的近邻星系还受彼此引力影响，有的甚至在靠近我们。把尺度拉得足够大，才更容易看到整体膨胀。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 24275
+    }
+  ]
+}

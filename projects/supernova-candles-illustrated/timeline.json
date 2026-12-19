@@ -1,0 +1,508 @@
+{
+  "$schema": "../../schemas/timeline.schema.json",
+  "version": "0.1.0",
+  "project_id": "supernova-candles-illustrated",
+  "timing": "estimated",
+  "scenes": [
+    {
+      "scene_id": "scene_01",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 8260,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8050
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3622,
+              "text": "把两次发生在已知距离上的超新星爆发，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3682,
+              "duration_ms": 4428,
+              "text": "换算到相同的距离。结果，一次更亮，一次更暗。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 9073,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8863
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 2473,
+              "text": "天文学家会先用光谱筛选。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 2533,
+              "duration_ms": 4535,
+              "text": "这里挑的是一类跟白矮星热核爆发有关的超新星，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 7068,
+              "duration_ms": 1855,
+              "text": "叫作一A型超新星。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 8135,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 7925
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3454,
+              "text": "它们都非常明亮，但最高光度有差别。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3514,
+              "duration_ms": 4471,
+              "text": "要拿来测距离，还得在爆发过程中找到别的线索。",
+              "narration_id": "voice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_02",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 8448,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8238
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3902,
+              "text": "在图上，横轴表示天数，纵轴表示光度。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3962,
+              "duration_ms": 4336,
+              "text": "把两条曲线最亮的那一天，挪到同一个位置。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 7760,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 7550
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 2804,
+              "text": "再从峰顶往后数十五天。看，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 2864,
+              "duration_ms": 4746,
+              "text": "原先更亮的那次爆发，光度下降的比例反而更小。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 9435,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 9225
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 4173,
+              "text": "积累许多正常样本后，会发现这样的规律。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 4233,
+              "duration_ms": 5052,
+              "text": "峰值更亮的，往往暗得更慢，整条光变曲线也更宽。",
+              "narration_id": "voice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_03",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 8748,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8538
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 2915,
+              "text": "用已经量过距离的星系做标尺。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 2975,
+              "duration_ms": 2291,
+              "text": "先学会根据曲线有多宽，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 5266,
+              "duration_ms": 3332,
+              "text": "估计峰值光度通常会偏高还是偏低。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 8210,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8000
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 2526,
+              "text": "还要在多个波段观察颜色。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 2586,
+              "duration_ms": 2948,
+              "text": "尘埃会让爆发显得更暗、更红，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 5534,
+              "duration_ms": 2526,
+              "text": "超新星自身也有颜色差别。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 8898,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8688
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 2896,
+              "text": "把宽度和颜色的影响一起校正，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 2956,
+              "duration_ms": 2896,
+              "text": "原先散开的峰值就靠得更近了。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 5852,
+              "duration_ms": 2896,
+              "text": "这样的光源才能当作距离标尺。",
+              "narration_id": "voice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_04",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 8598,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8388
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 2581,
+              "text": "现在发现一次遥远的爆发。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 2641,
+              "duration_ms": 2581,
+              "text": "只拍最亮那一晚，够不够？",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 5222,
+              "duration_ms": 3226,
+              "text": "那样可看不出它后来暗得有多快。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 6623,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6413
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 2405,
+              "text": "需要连续许多天记录亮度，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 2465,
+              "duration_ms": 4008,
+              "text": "结合颜色和红移，恢复爆发本身的光变过程。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 9998,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 9788
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3795,
+              "text": "有了校正后的光度，再跟收到的亮度比较，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3855,
+              "duration_ms": 3796,
+              "text": "就能估计距离。许多这样的测量合在一起，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 7651,
+              "duration_ms": 2197,
+              "text": "还能追踪宇宙怎样膨胀。",
+              "narration_id": "voice"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

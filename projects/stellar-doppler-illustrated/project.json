@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/project.schema.json",
+  "version": "0.1.0",
+  "project_id": "stellar-doppler-illustrated",
+  "title": "为什么恒星的整组谱线会一起左右移动？",
+  "subject": "天文",
+  "audience": "初中生和普通科普观众",
+  "language": "zh-CN",
+  "objectives": [
+    "固定实验室参照，读出恒星谱线的偏移方向",
+    "根据相邻波峰的间距，解释靠近时蓝移、远离时红移",
+    "比较两条谱线的波长增量和相对变化",
+    "用谱线的共同偏移判断视向运动，并区分视向速度与总速度"
+  ],
+  "renderer": "manimgx",
+  "art_style": "立体插画",
+  "style": "dark",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "duration_basis": "playback",
+    "target_duration_ms": 116846,
+    "tolerance_ms": 500
+  }
+}

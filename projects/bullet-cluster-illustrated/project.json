@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/project.schema.json",
+  "version": "0.1.0",
+  "project_id": "bullet-cluster-illustrated",
+  "title": "为什么子弹星系团里，质量最集中的地方偏离了最亮的热气体？",
+  "subject": "天文",
+  "audience": "初中生和普通科普观众",
+  "language": "zh-CN",
+  "objectives": [
+    "结合“可见光里的两团星系”与“热气体轮廓”解释“第二张找热气体”",
+    "结合“相遇以前”与“相遇以后”解释“气体相互阻挡”",
+    "结合“透镜质量峰”与“气体峰与质量峰”解释“质量峰偏向两侧”",
+    "结合“气体减速”与“大部分质量穿过”解释“对暗物质的独立检验”"
+  ],
+  "renderer": "manimgx",
+  "style": "dark",
+  "art_style": "立体插画",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "duration_basis": "playback",
+    "target_duration_ms": 106013,
+    "tolerance_ms": 500
+  }
+}

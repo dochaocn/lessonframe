@@ -1,0 +1,412 @@
+{
+  "$schema": "../../schemas/storyboard.schema.json",
+  "version": "0.1.0",
+  "project_id": "last-scattering-illustrated",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "title": "为什么望远镜看得再远，也很难用光看穿早期宇宙的浓雾？",
+      "objective": "结合“追溯光的来源”与“早期高温气体”解释“雾里到处都有光”",
+      "parameters": {
+        "cues": [
+          "远处的光来自过去",
+          "最早的光有一道屏障",
+          "雾里到处都有光"
+        ],
+        "section": "把望远镜当成时光机"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为追溯光的来源，右侧为早期高温气体。左侧沿曲线跟踪白色标记。观察“远处的光来自过去”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“远处的光来自过去”"
+            },
+            {
+              "id": "show",
+              "text": "左侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "我们能看到几十亿年前的星系。那么，把望远镜做得足够大，能不能一直看到宇宙最初的那一刻？"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为追溯光的来源，右侧为早期高温气体。右侧沿曲线跟踪白色标记。观察“最早的光有一道屏障”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“最早的光有一道屏障”"
+            },
+            {
+              "id": "show",
+              "text": "右侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "沿着光路往回追，追到宇宙年龄大约三十八万年的时候，视野里就像出现了一层浓雾。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为追溯光的来源，右侧为早期高温气体。左侧圈出范围，右侧圈出范围。观察“雾里到处都有光”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.drawing.ring",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“雾里到处都有光”"
+            },
+            {
+              "id": "show",
+              "text": "左侧圈出范围，右侧圈出范围。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "那时的宇宙很热，里面有大量的光。真正的困难，是这些光很难把更早的图像完整送过来。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 25813
+    },
+    {
+      "id": "scene_02",
+      "title": "方向被反复打乱",
+      "objective": "结合“频繁散射”与“原方向被打乱”解释“光还在，图像却模糊了”",
+      "parameters": {
+        "cues": [
+          "自由电子四处游动",
+          "每碰一次就可能转向",
+          "光还在，图像却模糊了"
+        ],
+        "section": "方向被反复打乱"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为频繁散射，右侧为原方向被打乱。左侧沿曲线跟踪白色标记。观察“自由电子四处游动”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“自由电子四处游动”"
+            },
+            {
+              "id": "show",
+              "text": "左侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "温度很高时，电子很难长久地留在原子核身边。空间里到处都是自由电子。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为频繁散射，右侧为原方向被打乱。右侧沿曲线跟踪白色标记。观察“每碰一次就可能转向”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“每碰一次就可能转向”"
+            },
+            {
+              "id": "show",
+              "text": "右侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "跟着一颗光子走。它刚向前走出一段，就被电子散射，换了一个方向。接着又碰到了下一个。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为频繁散射，右侧为原方向被打乱。左侧圈出范围，右侧圈出范围。观察“光还在，图像却模糊了”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.drawing.ring",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“光还在，图像却模糊了”"
+            },
+            {
+              "id": "show",
+              "text": "左侧圈出范围，右侧圈出范围。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "就像隔着浓雾看车灯。你知道前面很亮，却很难沿着收到的光，找回灯上原来的图案。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 24268
+    },
+    {
+      "id": "scene_03",
+      "title": "雾怎样散开",
+      "objective": "结合“电子尚未结合”与“自由电子减少”解释“直行的距离变长”",
+      "parameters": {
+        "cues": [
+          "膨胀让宇宙冷却",
+          "电子和原子核结合",
+          "直行的距离变长"
+        ],
+        "section": "雾怎样散开"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为电子尚未结合，右侧为自由电子减少。左侧沿曲线跟踪白色标记。观察“膨胀让宇宙冷却”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“膨胀让宇宙冷却”"
+            },
+            {
+              "id": "show",
+              "text": "左侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "随着宇宙膨胀，温度降低。后来，能把氢原子重新打散的高能光子也越来越少了。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为电子尚未结合，右侧为自由电子减少。右侧沿曲线跟踪白色标记。观察“电子和原子核结合”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“电子和原子核结合”"
+            },
+            {
+              "id": "show",
+              "text": "右侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "大量自由电子被质子俘获，组成中性的氢原子。能让这批光子频繁转向的自由电子大大减少。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为电子尚未结合，右侧为自由电子减少。左侧圈出范围，右侧圈出范围。观察“直行的距离变长”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.drawing.ring",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“直行的距离变长”"
+            },
+            {
+              "id": "show",
+              "text": "左侧圈出范围，右侧圈出范围。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "做个简化比较。自由电子的数密度降到原来的十分之一，光子平均能走过的距离就增加到原来的十倍。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 26680
+    },
+    {
+      "id": "scene_04",
+      "title": "最后一次散射",
+      "objective": "结合“最后一次散射”与“各方向的来光”解释“早期宇宙的照片”",
+      "parameters": {
+        "cues": [
+          "给最后转向的位置做记号",
+          "得到遥远的球面",
+          "早期宇宙的照片"
+        ],
+        "section": "最后一次散射"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为最后一次散射，右侧为各方向的来光。左侧沿曲线跟踪白色标记。观察“给最后转向的位置做记号”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.astronomy.shaded_earth",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“给最后转向的位置做记号”"
+            },
+            {
+              "id": "show",
+              "text": "左侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "从今天收到的一颗光子往回找，在它最后一次被散射的地方做个记号。再给不同方向的光子也做上记号。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为最后一次散射，右侧为各方向的来光。左侧圈出范围，右侧圈出范围。观察“得到遥远的球面”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.astronomy.shaded_earth",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.drawing.ring",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“得到遥远的球面”"
+            },
+            {
+              "id": "show",
+              "text": "左侧圈出范围，右侧圈出范围。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "这些位置大致围成一个以我们为中心、有一定厚度的球壳。我们把它叫作最后散射面。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为最后一次散射，右侧为各方向的来光。右侧沿曲线跟踪白色标记。观察“早期宇宙的照片”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.astronomy.shaded_earth",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.drawing.ring",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“早期宇宙的照片”"
+            },
+            {
+              "id": "show",
+              "text": "右侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "它留下了宇宙变得透明时的图像。要了解更早的事情，就得从这张图里留下的线索反推。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 25631
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 <!-- 由 video_build.py catalog 自动生成。 -->
 # 视频目录
 
-本机共 **45** 个正片版本，点击片名播放 MP4。
+本机共 **46** 个正片版本，点击片名播放 MP4。
 
 按[系列总目录](series/hundred-thousand-whys/README.md)分栏。点击栏目名查看选题和排期，独立作品不占集号。
 
@@ -49,6 +49,7 @@
 | 第 1 季 EP38 | [为什么同一星座的星星可能离得很远？](projects/constellation-depth-illustrated/output/narration-music/constellation-depth-illustrated.mp4) | 旁白＋音乐 | 01:30 | 1920×1080 | 2026-12-19 18:13 |
 | 第 1 季 EP39 | [为什么银河看起来像一条带子？](projects/milky-way-band-illustrated/output/narration-music/milky-way-band-illustrated.mp4) | 旁白＋音乐 | 01:28 | 1920×1080 | 2026-12-19 18:14 |
 | 第 1 季 EP40 | [为什么科学家能从星光里认出元素？](projects/stellar-fingerprints-illustrated/output/narration-music/stellar-fingerprints-illustrated.mp4) | 旁白＋音乐 | 01:37 | 1920×1080 | 2026-12-19 18:14 |
+| 第 2 季 EP01 | [为什么恒星的整组谱线会一起左右移动？](projects/stellar-doppler-illustrated/output/narration-music/stellar-doppler-illustrated.mp4) | 旁白＋音乐 | 01:57 | 1920×1080 | 2026-12-19 18:38 |
 
 ## [自然篇 · 神奇自然](series/hundred-thousand-whys/nature/README.md)
 

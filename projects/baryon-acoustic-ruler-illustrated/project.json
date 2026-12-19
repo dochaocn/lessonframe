@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/project.schema.json",
+  "version": "0.1.0",
+  "project_id": "baryon-acoustic-ruler-illustrated",
+  "title": "为什么从今天的星系分布里，还能量出早期宇宙声波传播的尺度？",
+  "subject": "天文",
+  "audience": "初中生和普通科普观众",
+  "language": "zh-CN",
+  "objectives": [
+    "结合“星系的位置”与“星系对的距离”解释“有个间距略受偏爱”",
+    "结合“中心的密度峰”与“声波球壳”解释“传播留下尺度”",
+    "结合“重叠的扰动”与“大量星系对的统计”解释“统计上找回那把尺”",
+    "结合“同体积的随机目录”与“相对配对超额”解释“重子声学振荡”"
+  ],
+  "renderer": "manimgx",
+  "style": "dark",
+  "art_style": "立体插画",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "duration_basis": "playback",
+    "target_duration_ms": 113632,
+    "tolerance_ms": 500
+  }
+}

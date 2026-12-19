@@ -1,0 +1,520 @@
+{
+  "$schema": "../../schemas/timeline.schema.json",
+  "version": "0.1.0",
+  "project_id": "s2-central-mass-illustrated",
+  "timing": "estimated",
+  "scenes": [
+    {
+      "scene_id": "scene_01",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 9948,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 9738
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3937,
+              "text": "把银河系中心连续多年的红外照片叠起来。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3997,
+              "duration_ms": 1864,
+              "text": "周围的星点很拥挤，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 5861,
+              "duration_ms": 3937,
+              "text": "其中一颗叫做艾斯二的恒星格外引人注意。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 7698,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 7488
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 2365,
+              "text": "给它每年的位置做个记号。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 2425,
+              "duration_ms": 2561,
+              "text": "它沿着一条很扁的弧线转弯，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 4986,
+              "duration_ms": 2562,
+              "text": "有时几个月就跑过很长一段。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 7105,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6725
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3872,
+              "text": "大约十六年后，它又回到了出发位置附近。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3932,
+              "duration_ms": 2853,
+              "text": "是什么把这颗星牢牢拴在这里？",
+              "narration_id": "voice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_02",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 8473,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8263
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 4873,
+              "text": "先别急着拿尺量。照片只保留了天空平面上的投影，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 4933,
+              "duration_ms": 3390,
+              "text": "一条倾斜的轨道就像斜着看的盘子。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 8103,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 7893
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3749,
+              "text": "再从谱线读出它朝我们靠近或远离的速度。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3809,
+              "duration_ms": 4144,
+              "text": "把位置和速度一起拟合，就能恢复轨道的倾角。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 9335,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 9125
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 2971,
+              "text": "结合银河系中心到我们的距离，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3031,
+              "duration_ms": 2759,
+              "text": "才能把天上的角度换成长度。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 5790,
+              "duration_ms": 3395,
+              "text": "轨道的长半轴约为一千个天文单位。",
+              "narration_id": "voice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_03",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 8823,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8613
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 2584,
+              "text": "先让两条模拟轨道一样大，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 2644,
+              "duration_ms": 2799,
+              "text": "在中心分别放进不同的质量。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 5443,
+              "duration_ms": 3230,
+              "text": "引力越强，恒星完成一圈就越快。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 10085,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 9875
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3497,
+              "text": "用地球到太阳的平均距离作长度单位，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3557,
+              "duration_ms": 3292,
+              "text": "用年作时间单位。长半轴的三次方，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 6849,
+              "duration_ms": 3086,
+              "text": "除以周期的平方，就能估计质量。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 8148,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 7938
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3053,
+              "text": "一千的三次方，除以十六的平方，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3113,
+              "duration_ms": 1832,
+              "text": "算出来接近四百万。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 4945,
+              "duration_ms": 3053,
+              "text": "这里的单位，是一个太阳的质量。",
+              "narration_id": "voice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_04",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 8868,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8488
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 4348,
+              "text": "绕行告诉我们的是，轨道内部集中了多少质量。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 4408,
+              "duration_ms": 4140,
+              "text": "只看这一个数字，能直接断定它就是黑洞吗？",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 9423,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 9213
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 2513,
+              "text": "还得看恒星最靠近中心时，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 2573,
+              "duration_ms": 2931,
+              "text": "离中心有多近。它能贴得很近，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 5504,
+              "duration_ms": 3769,
+              "text": "说明这团巨大的质量挤在极小的空间里。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 9810,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 9600
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 1634,
+              "text": "再追踪其他恒星，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 1694,
+              "duration_ms": 4085,
+              "text": "它们也绕着同一个位置运行。这些轨道一起，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 5779,
+              "duration_ms": 3881,
+              "text": "为银河系中心的超大质量黑洞提供了证据。",
+              "narration_id": "voice"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

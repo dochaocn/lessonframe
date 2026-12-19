@@ -1,0 +1,438 @@
+{
+  "$schema": "../../schemas/storyboard.schema.json",
+  "version": "0.1.0",
+  "project_id": "oberth-burn-illustrated",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "title": "为什么同样提速，在近地点点火能增加更多轨道能量？",
+      "objective": "结合“同一条椭圆轨道”与“速度增量（千米每秒）”解释“比较轨道能的增量”",
+      "parameters": {
+        "cues": [
+          "先把两次试飞分开",
+          "给速度加上相同的一截",
+          "比较轨道能的增量"
+        ],
+        "section": "同一条轨道，两次试飞"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为同一条椭圆轨道，右侧为速度增量（千米每秒）。左侧引出参照虚线、画出方向箭头。观察“先把两次试飞分开”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.astronomy.shaded_earth",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.dash",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“先把两次试飞分开”"
+            },
+            {
+              "id": "show",
+              "text": "左侧引出参照虚线、画出方向箭头。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "把同一艘飞船的旅程重放两次。一次在最靠近地球时点火，另一次在最远处点火。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为同一条椭圆轨道，右侧为速度增量（千米每秒）。左侧画出方向箭头、引出参照虚线，右侧比较柱高、标注“+0.1”。观察“给速度加上相同的一截”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.astronomy.shaded_earth",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.dash",
+            "components.drawing.plate",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“给速度加上相同的一截”"
+            },
+            {
+              "id": "show",
+              "text": "左侧画出方向箭头、引出参照虚线，右侧比较柱高、标注“+0.1”。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "两次都顺着飞行方向，提速一百米每秒。两根新添的箭头完全一样长。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为同一条椭圆轨道，右侧为速度增量（千米每秒）。右侧比较柱高、标注“+0.1”。观察“比较轨道能的增量”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.astronomy.shaded_earth",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.dash",
+            "components.drawing.plate",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“比较轨道能的增量”"
+            },
+            {
+              "id": "show",
+              "text": "右侧比较柱高、标注“+0.1”。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "既然提速相同，飞船每千克增加的轨道能量也一样吗？先看看点火前它跑得多快。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 22356
+    },
+    {
+      "id": "scene_02",
+      "title": "近地点飞得快",
+      "objective": "结合“地心与轨道两端”与“点火前速度”解释“点火前的速度不同”",
+      "parameters": {
+        "cues": [
+          "同样时间扫过相同面积",
+          "离得近，弧线要更长",
+          "点火前的速度不同"
+        ],
+        "section": "近地点飞得快"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为地心与轨道两端，右侧为点火前速度。左侧引出参照虚线、画出方向箭头、沿曲线跟踪白色标记、描出轨迹。观察“同样时间扫过相同面积”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.astronomy.shaded_earth",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.dash",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“同样时间扫过相同面积”"
+            },
+            {
+              "id": "show",
+              "text": "左侧引出参照虚线、画出方向箭头、沿曲线跟踪白色标记、描出轨迹。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "从地心向飞船连一条线。发动机关闭时，相同的时间里，这条线扫过相同的面积。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为地心与轨道两端，右侧为点火前速度。左侧引出参照虚线、画出方向箭头、沿曲线跟踪白色标记、描出轨迹，右侧比较柱高、标注“8 km/s”。观察“离得近，弧线要更长”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.astronomy.shaded_earth",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.dash",
+            "components.drawing.plate",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“离得近，弧线要更长”"
+            },
+            {
+              "id": "show",
+              "text": "左侧引出参照虚线、画出方向箭头、沿曲线跟踪白色标记、描出轨迹，右侧比较柱高、标注“8 km/s”。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "在近地点，这条线短，飞船就得跑过更长的一段弧，才能扫出一样大的面积。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为地心与轨道两端，右侧为点火前速度。右侧比较柱高、标注“4 km/s”。观察“点火前的速度不同”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.astronomy.shaded_earth",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.dash",
+            "components.drawing.plate",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“点火前的速度不同”"
+            },
+            {
+              "id": "show",
+              "text": "右侧比较柱高、标注“4 km/s”。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "这次模拟，近地点速度是每秒八千米，远地点只有每秒四千米。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 20868
+    },
+    {
+      "id": "scene_03",
+      "title": "动能看速度的平方",
+      "objective": "结合“边长增加相同”与“新增面积比较”解释“大正方形多出的面积更大”",
+      "parameters": {
+        "cues": [
+          "位置来不及变",
+          "把速度画成正方形",
+          "大正方形多出的面积更大"
+        ],
+        "section": "动能看速度的平方"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为边长增加相同，右侧为新增面积比较。左侧描出轨迹。观察“位置来不及变”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“位置来不及变”"
+            },
+            {
+              "id": "show",
+              "text": "左侧描出轨迹。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "把点火时间看得很短，飞船的位置几乎没变。增加的轨道能量就等于增加的动能。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为边长增加相同，右侧为新增面积比较。左侧描出轨迹，右侧比较柱高、标注“长边”。观察“把速度画成正方形”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.plate",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“把速度画成正方形”"
+            },
+            {
+              "id": "show",
+              "text": "左侧描出轨迹，右侧比较柱高、标注“长边”。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "每千克动能等于速度平方的一半。用正方形的边长表示速度，面积就表示速度的平方。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为边长增加相同，右侧为新增面积比较。右侧比较柱高、标注“短边”。观察“大正方形多出的面积更大”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.plate",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“大正方形多出的面积更大”"
+            },
+            {
+              "id": "show",
+              "text": "右侧比较柱高、标注“短边”。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "给两条边都加上同样的一小截。原来的边越长，沿边多出来的两条窄带就越大。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 22731
+    },
+    {
+      "id": "scene_04",
+      "title": "近地点点火的优势",
+      "objective": "结合“近地点和远地点”与“能量增量（兆焦每千克）”解释“奥伯特效应”",
+      "parameters": {
+        "cues": [
+          "比较新增的色带",
+          "能量仍然守恒",
+          "奥伯特效应"
+        ],
+        "section": "近地点点火的优势"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为近地点和远地点，右侧为能量增量（兆焦每千克）。左侧引出参照虚线、画出方向箭头。观察“比较新增的色带”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.astronomy.shaded_earth",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.dash",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“比较新增的色带”"
+            },
+            {
+              "id": "show",
+              "text": "左侧引出参照虚线、画出方向箭头。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "把两块新增面积放在一起。近地点这次得到的能量增量，差不多是远地点的两倍。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为近地点和远地点，右侧为能量增量（兆焦每千克）。左侧引出参照虚线、画出方向箭头，右侧比较柱高、标注“0.805”。观察“能量仍然守恒”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.astronomy.shaded_earth",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.dash",
+            "components.drawing.plate",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“能量仍然守恒”"
+            },
+            {
+              "id": "show",
+              "text": "左侧引出参照虚线、画出方向箭头，右侧比较柱高、标注“0.805”。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "那多出来的能量从哪来？别忘了喷出去的燃气，它原先也跟着飞船高速飞行。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为近地点和远地点，右侧为能量增量（兆焦每千克）。右侧比较柱高、标注“0.405”。观察“奥伯特效应”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.astronomy.shaded_earth",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.dash",
+            "components.drawing.plate",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“奥伯特效应”"
+            },
+            {
+              "id": "show",
+              "text": "右侧比较柱高、标注“0.405”。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "把燃气的能量变化也算进去，能量仍然守恒。高速处顺行点火的这份优势，就叫奥伯特效应。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 23543
+    }
+  ]
+}

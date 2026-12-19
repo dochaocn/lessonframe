@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/project.schema.json",
+  "version": "0.1.0",
+  "project_id": "supernova-neutrinos-illustrated",
+  "title": "为什么 1987 年那次超新星爆发，中微子比亮光先到？",
+  "subject": "天文",
+  "audience": "初中生和普通科普观众",
+  "language": "zh-CN",
+  "objectives": [
+    "结合“大麦哲伦云”与“地球收到信号的先后”解释“先到就一定跑得快吗”",
+    "结合“核心坍缩”与“中微子穿出外层”解释“很快穿出外层”",
+    "结合“激波向外传播”与“亮光离开星表”解释“激波冲出表面”",
+    "结合“从同一时刻计时”与“到达顺序”解释“记录还取决于观测时刻”"
+  ],
+  "renderer": "manimgx",
+  "style": "dark",
+  "art_style": "立体插画",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "duration_basis": "playback",
+    "target_duration_ms": 100980,
+    "tolerance_ms": 500
+  }
+}

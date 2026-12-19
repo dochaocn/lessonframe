@@ -1,0 +1,490 @@
+{
+  "$schema": "../../schemas/timeline.schema.json",
+  "version": "0.1.0",
+  "project_id": "supernova-neutrinos-illustrated",
+  "timing": "estimated",
+  "scenes": [
+    {
+      "scene_id": "scene_01",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 7935,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 7725
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 4593,
+              "text": "一九八七年，一颗大质量恒星在大麦哲伦云爆发。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 4653,
+              "duration_ms": 3132,
+              "text": "这次爆发给地球送来了两种消息。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 9810,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 9600
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 2922,
+              "text": "一种是突然增加的中微子信号。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 2982,
+              "duration_ms": 2713,
+              "text": "另一种是天空中出现的亮点。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 5695,
+              "duration_ms": 3965,
+              "text": "把时间排好，中微子的记录早了几个小时。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 8860,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8650
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 4879,
+              "text": "光在真空里已经跑得最快了。中微子怎么能先到？",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 4939,
+              "duration_ms": 3771,
+              "text": "我们漏看了两种消息各自的出发时间。",
+              "narration_id": "voice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_02",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 7948,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 7738
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 4643,
+              "text": "恒星深处，铁芯失去稳定，物质急速向内坠落。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 4703,
+              "duration_ms": 3095,
+              "text": "一个极其致密的天体正在形成。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 6960,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6750
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3048,
+              "text": "这个过程中产生了大量中微子。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3108,
+              "duration_ms": 3702,
+              "text": "它们跟普通物质相互作用的机会很小。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 7723,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 7513
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 4320,
+              "text": "虽然刚开始核心非常致密，中微子也会被困一会儿，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 4380,
+              "duration_ms": 3193,
+              "text": "可它们很快就能穿出恒星广阔的外层。",
+              "narration_id": "voice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_03",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 8023,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 7813
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 4223,
+              "text": "再看这颗星的外层。爆发推动激波向外传播，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 4283,
+              "duration_ms": 3590,
+              "text": "从核心走到恒星表面，需要一段时间。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 7985,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 7775
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 4535,
+              "text": "恒星内部的物质很不透明。光子不断遇到粒子，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 4595,
+              "duration_ms": 3240,
+              "text": "没法沿一条直线把消息送到地球。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 7460,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 7250
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3838,
+              "text": "等激波抵达外层，辐射才容易向外逃逸。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3898,
+              "duration_ms": 3412,
+              "text": "恒星的亮度也随之发生剧烈的变化。",
+              "narration_id": "voice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_04",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 8180,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 7800
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 2463,
+              "text": "假设两种信号离开恒星后，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 2523,
+              "duration_ms": 3079,
+              "text": "都用几乎一样长的时间到达这里。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 5602,
+              "duration_ms": 2258,
+              "text": "哪一种会先被地球接收？",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 7598,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 7388
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 4593,
+              "text": "中微子本来就更早离开。即使一路都没有超过光速，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 4653,
+              "duration_ms": 2795,
+              "text": "也能比后来发出的亮光先抵达。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 8598,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8388
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3273,
+              "text": "地面的望远镜也未必正好盯着那里。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3333,
+              "duration_ms": 2251,
+              "text": "要从记录反推爆发过程，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 5584,
+              "duration_ms": 2864,
+              "text": "得把观测的时间间隔一起考虑。",
+              "narration_id": "voice"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

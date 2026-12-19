@@ -1,0 +1,419 @@
+{
+  "$schema": "../../schemas/storyboard.schema.json",
+  "version": "0.1.0",
+  "project_id": "pluto-resonance-illustrated",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "title": "为什么冥王星有时比海王星更靠近太阳，却能避开它？",
+      "objective": "结合“两条轨道的俯视图”与“比较日心距离”解释“还得看什么时候到”",
+      "parameters": {
+        "cues": [
+          "先看离太阳的距离",
+          "把轨道压到同一平面",
+          "还得看什么时候到"
+        ],
+        "section": "两条轨道看似相交"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为两条轨道的俯视图，右侧为比较日心距离。左侧沿曲线跟踪白色标记。观察“先看离太阳的距离”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“先看离太阳的距离”"
+            },
+            {
+              "id": "show",
+              "text": "左侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "冥王星绕太阳的路很扁。它飞到最近的地方时，离太阳比海王星还近。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为两条轨道的俯视图，右侧为比较日心距离。左侧标记位置，右侧沿曲线跟踪白色标记。观察“把轨道压到同一平面”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“把轨道压到同一平面”"
+            },
+            {
+              "id": "show",
+              "text": "左侧标记位置，右侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "从上方看，两条轨道像在路口交叉。要是两颗星刚好同时赶到那里呢？"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为两条轨道的俯视图，右侧为比较日心距离。右侧标记位置、引出参照虚线。观察“还得看什么时候到”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dash",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“还得看什么时候到”"
+            },
+            {
+              "id": "show",
+              "text": "右侧标记位置、引出参照虚线。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "先把高度差放在一边。光有路线图还不够，我们得给两颗星加上一张时刻表。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 20538
+    },
+    {
+      "id": "scene_02",
+      "title": "两圈对三圈",
+      "objective": "结合“冥王星两圈”与“海王星三圈”解释“两圈后再看”",
+      "parameters": {
+        "cues": [
+          "同时启动时钟",
+          "冥王星走完一圈",
+          "两圈后再看"
+        ],
+        "section": "两圈对三圈"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为冥王星两圈，右侧为海王星三圈。左侧沿曲线跟踪白色标记。观察“同时启动时钟”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“同时启动时钟”"
+            },
+            {
+              "id": "show",
+              "text": "左侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "从冥王星最靠近太阳的位置开始计时，这个位置叫近日点。记下海王星此时在哪边。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为冥王星两圈，右侧为海王星三圈。左侧标记位置，右侧沿曲线跟踪白色标记。观察“冥王星走完一圈”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“冥王星走完一圈”"
+            },
+            {
+              "id": "show",
+              "text": "左侧标记位置，右侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "冥王星回到近日点，海王星已经走了大约一圈半，到了太阳的另一边。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为冥王星两圈，右侧为海王星三圈。右侧标记位置、引出参照虚线。观察“两圈后再看”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dash",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“两圈后再看”"
+            },
+            {
+              "id": "show",
+              "text": "右侧标记位置、引出参照虚线。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "再等冥王星走一圈，海王星总共走了约三圈。两颗星的相对位置，又接近起点了。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 22044
+    },
+    {
+      "id": "scene_03",
+      "title": "相遇的地点有讲究",
+      "objective": "结合“冥王星过近日点”与“海王星在另一方位”解释“引力维持这种配合”",
+      "parameters": {
+        "cues": [
+          "每次经过近日点就定格",
+          "追到同一方向",
+          "引力维持这种配合"
+        ],
+        "section": "相遇的地点有讲究"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为冥王星过近日点，右侧为海王星在另一方位。左侧沿曲线跟踪白色标记。观察“每次经过近日点就定格”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“每次经过近日点就定格”"
+            },
+            {
+              "id": "show",
+              "text": "左侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "把一连几次的画面叠起来。冥王星靠近太阳时，海王星总在离它很远的方向。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为冥王星过近日点，右侧为海王星在另一方位。左侧标记位置，右侧沿曲线跟踪白色标记。观察“追到同一方向”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“追到同一方向”"
+            },
+            {
+              "id": "show",
+              "text": "左侧标记位置，右侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "继续追踪。等到两颗星和太阳大致排在同一方向，冥王星已经到了轨道的外侧。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为冥王星过近日点，右侧为海王星在另一方位。右侧标记位置、引出参照虚线。观察“引力维持这种配合”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dash",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“引力维持这种配合”"
+            },
+            {
+              "id": "show",
+              "text": "右侧标记位置、引出参照虚线。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "每次相遇时的引力作用，长期积累，让这种位置配合在一定范围内摆动。这就是轨道共振的保护。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 23725
+    },
+    {
+      "id": "scene_04",
+      "title": "只有周期比够吗",
+      "objective": "结合“改动出发相位”与“危险的重复也可能发生”解释“真实轨道还有倾角”",
+      "parameters": {
+        "cues": [
+          "只改出发位置",
+          "危险也可能重演",
+          "真实轨道还有倾角"
+        ],
+        "section": "只有周期比够吗"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为改动出发相位，右侧为危险的重复也可能发生。左侧沿曲线跟踪白色标记。观察“只改出发位置”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“只改出发位置”"
+            },
+            {
+              "id": "show",
+              "text": "左侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "换一个假想系统，仍旧是两圈对三圈，却让它们第一次就同时赶到同一个路口。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为改动出发相位，右侧为危险的重复也可能发生。左侧标记位置，右侧沿曲线跟踪白色标记。观察“危险也可能重演”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“危险也可能重演”"
+            },
+            {
+              "id": "show",
+              "text": "左侧标记位置，右侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "这样排时刻表，两圈以后重复的反而是危险。只看周期之比，并不能保证安全。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为改动出发相位，右侧为危险的重复也可能发生。右侧圈出范围。观察“真实轨道还有倾角”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.drawing.ring",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“真实轨道还有倾角”"
+            },
+            {
+              "id": "show",
+              "text": "右侧圈出范围。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "真正的冥王星既有合适的相遇时机，轨道还倾斜着。平面图里的交叉，远远不等于相撞。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 23043
+    }
+  ]
+}

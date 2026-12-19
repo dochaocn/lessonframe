@@ -1,0 +1,419 @@
+{
+  "$schema": "../../schemas/storyboard.schema.json",
+  "version": "0.1.0",
+  "project_id": "relic-temperature-illustrated",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "title": "为什么早期宇宙那么热，留下的光如今却成了微波？",
+      "objective": "结合“热辐射谱”与“今天的微波背景”解释“先看完整的光谱”",
+      "parameters": {
+        "cues": [
+          "看不见的余辉",
+          "当年却很热",
+          "先看完整的光谱"
+        ],
+        "section": "一张来自热宇宙的照片"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为热辐射谱，右侧为今天的微波背景。左侧沿曲线跟踪白色标记。观察“看不见的余辉”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dash",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“看不见的余辉”"
+            },
+            {
+              "id": "show",
+              "text": "左侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "把射电设备对着远离银河的天空，仍能从四面八方收到一层很微弱的微波背景。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为热辐射谱，右侧为今天的微波背景。左侧标记位置，右侧沿曲线跟踪白色标记、标记位置。观察“当年却很热”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dash",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“当年却很热”"
+            },
+            {
+              "id": "show",
+              "text": "左侧标记位置，右侧沿曲线跟踪白色标记、标记位置。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "这批光大规模开始自由传播时，宇宙的温度还接近三千开尔文。这样的热辐射，怎么会变成今天的微波？"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为热辐射谱，右侧为今天的微波背景。左侧标注“约 1 微米”，右侧标注“约 1 毫米”。观察“先看完整的光谱”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.dash",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“先看完整的光谱”"
+            },
+            {
+              "id": "show",
+              "text": "左侧标注“约 1 微米”，右侧标注“约 1 毫米”。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "把不同波长的光按顺序排开。热物体发出的光有许多种波长，强度连成一座宽宽的山峰。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 25938
+    },
+    {
+      "id": "scene_02",
+      "title": "峰顶在哪里",
+      "objective": "结合“单位波长的辐射强度”与“横轴每格十倍”解释“把横轴拉长”",
+      "parameters": {
+        "cues": [
+          "选择同一种画法",
+          "从三千开尔文开始",
+          "把横轴拉长"
+        ],
+        "section": "峰顶在哪里"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为单位波长的辐射强度，右侧为横轴每格十倍。左侧沿曲线跟踪白色标记。观察“选择同一种画法”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dash",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“选择同一种画法”"
+            },
+            {
+              "id": "show",
+              "text": "左侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "我们一直按相同的波长间隔统计辐射强度。温度越高，这座山峰的峰顶就越靠近短波的一侧。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为单位波长的辐射强度，右侧为横轴每格十倍。左侧标记位置，右侧沿曲线跟踪白色标记、标记位置。观察“从三千开尔文开始”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dash",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“从三千开尔文开始”"
+            },
+            {
+              "id": "show",
+              "text": "左侧标记位置，右侧沿曲线跟踪白色标记、标记位置。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "在三千开尔文附近，峰顶波长接近一微米，落在靠近可见光的红外区域。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为单位波长的辐射强度，右侧为横轴每格十倍。左侧标注“约 1 微米”，右侧标注“约 1 毫米”。观察“把横轴拉长”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.dash",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“把横轴拉长”"
+            },
+            {
+              "id": "show",
+              "text": "左侧标注“约 1 微米”，右侧标注“约 1 毫米”。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "现在沿着长波方向把尺子延伸出去。为了把很不一样的尺度放在一起，每跨一大格，波长都乘十。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 24543
+    },
+    {
+      "id": "scene_03",
+      "title": "随宇宙一起拉长",
+      "objective": "结合“波长伸长”与“同一把对数尺”解释“整条热谱一起变化”",
+      "parameters": {
+        "cues": [
+          "跟着相邻的波峰",
+          "一微米变成一毫米左右",
+          "整条热谱一起变化"
+        ],
+        "section": "随宇宙一起拉长"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为波长伸长，右侧为同一把对数尺。左侧沿曲线跟踪白色标记。观察“跟着相邻的波峰”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dash",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“跟着相邻的波峰”"
+            },
+            {
+              "id": "show",
+              "text": "左侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "宇宙膨胀时，传播中的光波也在伸长。今天的宇宙尺度，大约是最后散射时期的一千一百倍。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为波长伸长，右侧为同一把对数尺。左侧标记位置，右侧沿曲线跟踪白色标记、标记位置。观察“一微米变成一毫米左右”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dash",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“一微米变成一毫米左右”"
+            },
+            {
+              "id": "show",
+              "text": "左侧标记位置，右侧沿曲线跟踪白色标记、标记位置。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "原来接近一微米的波长，拉长一千多倍，就到了约一毫米。峰顶于是移进了微波波段。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为波长伸长，右侧为同一把对数尺。左侧标注“约 1 微米”，右侧标注“约 1 毫米”。观察“整条热谱一起变化”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.dash",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“整条热谱一起变化”"
+            },
+            {
+              "id": "show",
+              "text": "左侧标注“约 1 微米”，右侧标注“约 1 毫米”。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "短波和长波都按同样的倍数伸长。原本的热辐射谱，仍然保持着黑体谱的形状，却对应更低的温度。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 25968
+    },
+    {
+      "id": "scene_04",
+      "title": "今天的温度有多低",
+      "objective": "结合“约 3000 K”与“约 2.7 K”解释“和实际光谱对照”",
+      "parameters": {
+        "cues": [
+          "峰值波长和温度反着变",
+          "用三千除以一千一百",
+          "和实际光谱对照"
+        ],
+        "section": "今天的温度有多低"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为约 3000 K，右侧为约 2.7 K。左侧沿曲线跟踪白色标记。观察“峰值波长和温度反着变”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dash",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“峰值波长和温度反着变”"
+            },
+            {
+              "id": "show",
+              "text": "左侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "对于黑体辐射，峰值波长和温度的乘积保持不变。波长变成一千一百倍，温度就要除以多少？"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为约 3000 K，右侧为约 2.7 K。左侧标记位置，右侧沿曲线跟踪白色标记、标记位置。观察“用三千除以一千一百”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dash",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“用三千除以一千一百”"
+            },
+            {
+              "id": "show",
+              "text": "左侧标记位置，右侧沿曲线跟踪白色标记、标记位置。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "也要除以一千一百。三千开尔文这样一除，得到的温度大约只有二点七开尔文。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为约 3000 K，右侧为约 2.7 K。左侧标注“约 1 微米”，右侧标注“约 1 毫米”。观察“和实际光谱对照”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.dash",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“和实际光谱对照”"
+            },
+            {
+              "id": "show",
+              "text": "左侧标注“约 1 微米”，右侧标注“约 1 毫米”。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "把这个估计跟测到的微波背景光谱一比，非常接近。这层微波，保留着宇宙早年炽热的痕迹。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 24026
+    }
+  ]
+}

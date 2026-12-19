@@ -1,0 +1,490 @@
+{
+  "$schema": "../../schemas/timeline.schema.json",
+  "version": "0.1.0",
+  "project_id": "iron-core-energy-illustrated",
+  "timing": "estimated",
+  "scenes": [
+    {
+      "scene_id": "scene_01",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 7948,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 7738
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 4276,
+              "text": "剖开一颗晚年的大质量恒星，里面像一颗洋葱。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 4336,
+              "duration_ms": 3462,
+              "text": "不同的层里，正在进行不同的核反应。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 9455,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 9075
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 2435,
+              "text": "从氢到氦，再到碳、氧，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 2495,
+              "duration_ms": 3320,
+              "text": "直到核心里积累起大量铁族元素。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 5815,
+              "duration_ms": 3320,
+              "text": "为什么到了这里，供能就困难了？",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 8323,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8113
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3448,
+              "text": "把反应前后的粒子分别装进两个盒子。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3508,
+              "duration_ms": 4665,
+              "text": "要知道有没有能量释放，得比较它们结合得有多紧。",
+              "narration_id": "voice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_02",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 8085,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 7875
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3831,
+              "text": "想把一个原子核拆成分散的质子和中子，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3891,
+              "duration_ms": 4044,
+              "text": "需要向里面输入能量。这份能量叫结合能。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 9185,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8975
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 2087,
+              "text": "质子和中子统称核子。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 2147,
+              "duration_ms": 3340,
+              "text": "大核里面的核子多，为了公平比较，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 5487,
+              "duration_ms": 3548,
+              "text": "我们算每个核子平均分到多少结合能。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 9448,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 9238
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 4941,
+              "text": "沿着这条曲线往上走，平均每个核子就越难拆出来。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 5001,
+              "duration_ms": 4297,
+              "text": "反过来，结合得更紧时，能量就有机会释放。",
+              "narration_id": "voice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_03",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 8523,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8313
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 1825,
+              "text": "拿三个氦核作例子。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 1885,
+              "duration_ms": 3447,
+              "text": "每个有四个核子，加在一起是十二个，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 5332,
+              "duration_ms": 3041,
+              "text": "恰好能组成一个碳十二的原子核。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 8435,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8225
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 4112,
+              "text": "从氦走到碳，曲线升高了。核子总数一样，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 4172,
+              "duration_ms": 4113,
+              "text": "新的组合结合得更紧，于是释放出了能量。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 7973,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 7763
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3771,
+              "text": "可顺着曲线继续往右，坡度逐渐变缓。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3831,
+              "duration_ms": 3992,
+              "text": "到了铁和镍这一带，已经非常接近峰顶。",
+              "narration_id": "voice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_04",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 7230,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6850
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3996,
+              "text": "假如把两个铁族原子核硬拼成一个重得多的核，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 4056,
+              "duration_ms": 2854,
+              "text": "还能像氦变成碳那样向外供能吗？",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 7140,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6930
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 4115,
+              "text": "这时曲线总体往下走。沿这条路继续融合，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 4175,
+              "duration_ms": 2815,
+              "text": "通常反而要从周围吸收能量。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 8852,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8642
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3794,
+              "text": "铁芯仍有压力支撑。但随着它继续增重，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3854,
+              "duration_ms": 4848,
+              "text": "失去稳定后就可能迅速坍缩，走向一次超新星爆发。",
+              "narration_id": "voice"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

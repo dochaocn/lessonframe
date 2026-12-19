@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/project.schema.json",
+  "version": "0.1.0",
+  "project_id": "massive-star-lifetime-illustrated",
+  "title": "为什么大质量恒星的燃料更多，寿命反而更短？",
+  "subject": "天文",
+  "audience": "初中生和普通科普观众",
+  "language": "zh-CN",
+  "objectives": [
+    "结合“同龄的主序星”与“燃料储量”解释“还要看每秒用了多少”",
+    "结合“不同的核心温度”与“光度增长更快”解释“光度增长更快”",
+    "结合“燃料与消耗速率”与“剩余燃料随时间变化”解释“十除以一千”",
+    "结合“同一时间起点”与“核心氢耗尽”解释“寿命取决于消耗速度”"
+  ],
+  "renderer": "manimgx",
+  "style": "dark",
+  "art_style": "立体插画",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "duration_basis": "playback",
+    "target_duration_ms": 96288,
+    "tolerance_ms": 500
+  }
+}

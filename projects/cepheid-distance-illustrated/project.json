@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/project.schema.json",
+  "version": "0.1.0",
+  "project_id": "cepheid-distance-illustrated",
+  "title": "为什么知道造父变星的亮度和变亮周期，就能估计它有多远？",
+  "subject": "天文",
+  "audience": "初中生和普通科普观众",
+  "language": "zh-CN",
+  "objectives": [
+    "结合“亮度起伏”与“脉动周期”解释“从一个峰量到下一个峰”",
+    "结合“近邻变星”与“周光关系”解释“周期越长，通常越亮”",
+    "结合“远处的变星”与“从周期读光度”解释“再看实际收到的光”",
+    "结合“相同的光度”与“收到的光随距离减弱”解释“一阶接一阶”"
+  ],
+  "renderer": "manimgx",
+  "style": "dark",
+  "art_style": "立体插画",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "duration_basis": "playback",
+    "target_duration_ms": 106420,
+    "tolerance_ms": 500
+  }
+}

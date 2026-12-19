@@ -1,0 +1,419 @@
+{
+  "$schema": "../../schemas/storyboard.schema.json",
+  "version": "0.1.0",
+  "project_id": "cosmological-redshift-illustrated",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "title": "为什么宇宙膨胀会让远方星系的光发生红移？",
+      "objective": "结合“实验室与远方星系”与“谱线位置”解释“把局部运动暂时拿掉”",
+      "parameters": {
+        "cues": [
+          "先和实验室比较",
+          "波长整体增加",
+          "把局部运动暂时拿掉"
+        ],
+        "section": "远方星系的整组谱线"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为实验室与远方星系，右侧为谱线位置。左侧画出方向箭头，右侧显示谱带。观察“先和实验室比较”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.spectrum.visible_band"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“先和实验室比较”"
+            },
+            {
+              "id": "show",
+              "text": "左侧画出方向箭头，右侧显示谱带。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "把遥远星系的光摊成光谱。有几条熟悉的暗线，排列的样子很像实验室里测到的那一组。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为实验室与远方星系，右侧为谱线位置。右侧显示谱带。观察“波长整体增加”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.spectrum.visible_band"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“波长整体增加”"
+            },
+            {
+              "id": "show",
+              "text": "右侧显示谱带。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "可要让它们一一重合，得把每条线的波长都乘上同一个大于一的数。我们看到的是红移。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为实验室与远方星系，右侧为谱线位置。右侧描出轨迹、标注“500 → 625 nm”。观察“把局部运动暂时拿掉”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.polyline",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.spectrum.visible_band"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“把局部运动暂时拿掉”"
+            },
+            {
+              "id": "show",
+              "text": "右侧描出轨迹、标注“500 → 625 nm”。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "即使星系不在周围的空间里额外穿行，光穿过不断膨胀的宇宙，也会带来这样的变化。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 24076
+    },
+    {
+      "id": "scene_02",
+      "title": "两道相邻的波峰",
+      "objective": "结合“发光时的格点”与“接收时的格点”解释“传播中间距增长”",
+      "parameters": {
+        "cues": [
+          "在空间里标出格子",
+          "发出一列光波",
+          "传播中间距增长"
+        ],
+        "section": "两道相邻的波峰"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为发光时的格点，右侧为接收时的格点。左侧沿曲线跟踪白色标记。观察“在空间里标出格子”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dash",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“在空间里标出格子”"
+            },
+            {
+              "id": "show",
+              "text": "左侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "在一张会变大的网格上，给两座星系做记号。让它们各自守着原来的格点，格点之间的实际距离却在增加。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为发光时的格点，右侧为接收时的格点。右侧沿曲线跟踪白色标记。观察“发出一列光波”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dash",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“发出一列光波”"
+            },
+            {
+              "id": "show",
+              "text": "右侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "现在让一座星系发出一列光波，选出前后相邻的两道波峰。它们都在向接收端前进。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为发光时的格点，右侧为接收时的格点。左侧画出方向箭头，右侧画出方向箭头。观察“传播中间距增长”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.dash",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“传播中间距增长”"
+            },
+            {
+              "id": "show",
+              "text": "左侧画出方向箭头，右侧画出方向箭头。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "当它们跨过这段正在膨胀的空间，实际间距也随宇宙的尺度一起增长。这个间距，正是波长。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 26793
+    },
+    {
+      "id": "scene_03",
+      "title": "看尺度增加了几倍",
+      "objective": "结合“尺度增加四分之一”与“波长从 500 到 625 纳米”解释“五百变成六百二十五”",
+      "parameters": {
+        "cues": [
+          "出发时量一次",
+          "用今天除以当时",
+          "五百变成六百二十五"
+        ],
+        "section": "看尺度增加了几倍"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为尺度增加四分之一，右侧为波长从 500 到 625 纳米。左侧画出方向箭头，右侧显示谱带。观察“出发时量一次”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.spectrum.visible_band"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“出发时量一次”"
+            },
+            {
+              "id": "show",
+              "text": "左侧画出方向箭头，右侧显示谱带。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "用一段数值演示。发光时，一格空间的大小记作零点八。等光传到我们这里，一格已经长到一。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为尺度增加四分之一，右侧为波长从 500 到 625 纳米。右侧显示谱带。观察“用今天除以当时”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.spectrum.visible_band"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“用今天除以当时”"
+            },
+            {
+              "id": "show",
+              "text": "右侧显示谱带。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "一除以零点八，等于一点二五。波长也会变成发出时的一点二五倍。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为尺度增加四分之一，右侧为波长从 500 到 625 纳米。右侧描出轨迹、标注“500 → 625 nm”。观察“五百变成六百二十五”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.polyline",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.spectrum.visible_band"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“五百变成六百二十五”"
+            },
+            {
+              "id": "show",
+              "text": "右侧描出轨迹、标注“500 → 625 nm”。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "原来波长五百纳米的光，现在变成六百二十五纳米。比原来多出四分之一，红移就是零点二五。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 23993
+    },
+    {
+      "id": "scene_04",
+      "title": "光速有没有改变",
+      "objective": "结合“较短的波长”与“较低的频率”解释“红移记录了膨胀”",
+      "parameters": {
+        "cues": [
+          "看波峰通过的节拍",
+          "频率降低，光速不变",
+          "红移记录了膨胀"
+        ],
+        "section": "光速有没有改变"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为较短的波长，右侧为较低的频率。左侧沿曲线跟踪白色标记。观察“看波峰通过的节拍”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dash",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“看波峰通过的节拍”"
+            },
+            {
+              "id": "show",
+              "text": "左侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "两道波峰之间的距离增加了。对身旁的接收器来说，等到下一道波峰的时间也会变长。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为较短的波长，右侧为较低的频率。右侧沿曲线跟踪白色标记。观察“频率降低，光速不变”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dash",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“频率降低，光速不变”"
+            },
+            {
+              "id": "show",
+              "text": "右侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "波长变长，频率降低。当地测到的真空光速，仍然是同一个值。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为较短的波长，右侧为较低的频率。左侧画出方向箭头，右侧画出方向箭头。观察“红移记录了膨胀”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.dash",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“红移记录了膨胀”"
+            },
+            {
+              "id": "show",
+              "text": "左侧画出方向箭头，右侧画出方向箭头。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "所以在扣除星系自身运动等影响后，比较整组谱线的波长，就能知道从发光到今天，宇宙的尺度增长了多少。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 23856
+    }
+  ]
+}

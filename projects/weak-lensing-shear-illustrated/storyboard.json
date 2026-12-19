@@ -1,0 +1,405 @@
+{
+  "$schema": "../../schemas/storyboard.schema.json",
+  "version": "0.1.0",
+  "project_id": "weak-lensing-shear-illustrated",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "title": "为什么看远方星系朝哪边拉长，就能推测前方的质量分布？",
+      "objective": "结合“背景星系本来的方向”与“经过前景后的像”解释“图像发生轻微形变”",
+      "parameters": {
+        "cues": [
+          "先挑一座远方星系",
+          "光路穿过前景",
+          "图像发生轻微形变"
+        ],
+        "section": "一张歪掉的照片"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为背景星系本来的方向，右侧为经过前景后的像。左侧描出轨迹。观察“先挑一座远方星系”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“先挑一座远方星系”"
+            },
+            {
+              "id": "show",
+              "text": "左侧描出轨迹。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "照片里有一座细长的星系。它原本就这么扁，还是半路上被什么东西拉长了？"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为背景星系本来的方向，右侧为经过前景后的像。右侧描出轨迹。观察“光路穿过前景”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“光路穿过前景”"
+            },
+            {
+              "id": "show",
+              "text": "右侧描出轨迹。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "在它和我们之间，有个质量很大的星系团。经过星系团两侧的光，会沿着略有差别的路径传来。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为背景星系本来的方向，右侧为经过前景后的像。右侧圈出范围。观察“图像发生轻微形变”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.drawing.ring",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“图像发生轻微形变”"
+            },
+            {
+              "id": "show",
+              "text": "右侧圈出范围。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "差别很小，星系的像却可能被拉长一点。这叫弱引力透镜。难处是，我们没有原来的照片作对照。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 25168
+    },
+    {
+      "id": "scene_02",
+      "title": "一座看不出，就看一群",
+      "objective": "结合“随机朝向的长轴”与“叠加微弱共同形变”解释“共同倾向留下来”",
+      "parameters": {
+        "cues": [
+          "给长轴做记号",
+          "原本的朝向很杂",
+          "共同倾向留下来"
+        ],
+        "section": "一座看不出，就看一群"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为随机朝向的长轴，右侧为叠加微弱共同形变。左侧描出轨迹。观察“给长轴做记号”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“给长轴做记号”"
+            },
+            {
+              "id": "show",
+              "text": "左侧描出轨迹。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "找出同一小片天空里许多更远的星系。给每一座画条短线，表示它看起来最长的方向。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为随机朝向的长轴，右侧为叠加微弱共同形变。右侧描出轨迹。观察“原本的朝向很杂”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“原本的朝向很杂”"
+            },
+            {
+              "id": "show",
+              "text": "右侧描出轨迹。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "假定这些星系原来的朝向大致随机，有的横，有的竖。样本足够多，原来的偏好就很小。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为随机朝向的长轴，右侧为叠加微弱共同形变。右侧画出方向箭头。观察“共同倾向留下来”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“共同倾向留下来”"
+            },
+            {
+              "id": "show",
+              "text": "右侧画出方向箭头。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "可同一片前景引力会给它们加上一点相似的形变。把形状一起统计，这个共同的倾向就会冒出来。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 25233
+    },
+    {
+      "id": "scene_03",
+      "title": "围绕质量中心的纹路",
+      "objective": "结合“逐区取平均”与“切向剪切”解释“拼出剪切图”",
+      "parameters": {
+        "cues": [
+          "把天空分成小块",
+          "沿着圆周排列",
+          "拼出剪切图"
+        ],
+        "section": "围绕质量中心的纹路"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为逐区取平均，右侧为切向剪切。左侧描出轨迹。观察“把天空分成小块”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“把天空分成小块”"
+            },
+            {
+              "id": "show",
+              "text": "左侧描出轨迹。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "现在把画面分成很多小块。每一块里只留下一根记号，表示平均的拉伸方向和强弱。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为逐区取平均，右侧为切向剪切。右侧描出轨迹。观察“沿着圆周排列”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“沿着圆周排列”"
+            },
+            {
+              "id": "show",
+              "text": "右侧描出轨迹。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "看一个近似圆形的前景团块。在它上方，星系像偏向横着拉长。在它两侧，则更偏向竖着。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为逐区取平均，右侧为切向剪切。右侧圈出范围。观察“拼出剪切图”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.drawing.ring",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“拼出剪切图”"
+            },
+            {
+              "id": "show",
+              "text": "右侧圈出范围。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "这些方向连起来，像沿着圆周排开的细线。换一个质量分布，整片形变的纹路也会跟着改变。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 26368
+    },
+    {
+      "id": "scene_04",
+      "title": "地图画的是什么",
+      "objective": "结合“不可见的前景”与“由形变定位质量”解释“还要校正望远镜的影响”",
+      "parameters": {
+        "cues": [
+          "让前景物质发不出光",
+          "只要引力还在",
+          "还要校正望远镜的影响"
+        ],
+        "section": "地图画的是什么"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为不可见的前景，右侧为由形变定位质量。左侧描出轨迹。观察“让前景物质发不出光”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“让前景物质发不出光”"
+            },
+            {
+              "id": "show",
+              "text": "左侧描出轨迹。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "假如把前景那团物质的光全部关掉，只留下引力，背景星系的形变还在吗？"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为不可见的前景，右侧为由形变定位质量。右侧描出轨迹。观察“只要引力还在”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“只要引力还在”"
+            },
+            {
+              "id": "show",
+              "text": "右侧描出轨迹。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "还在。用引力模型去匹配这些形变，就能估计沿视线叠加起来的质量，在哪些地方更集中。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为不可见的前景，右侧为由形变定位质量。右侧圈出范围。观察“还要校正望远镜的影响”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.drawing.ring",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“还要校正望远镜的影响”"
+            },
+            {
+              "id": "show",
+              "text": "右侧圈出范围。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "实际测量还要扣除仪器造成的拉伸。这张图包含普通物质和暗物质，要区分两者，还得对照其他观测。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 24863
+    }
+  ]
+}

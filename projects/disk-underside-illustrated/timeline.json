@@ -1,0 +1,490 @@
+{
+  "$schema": "../../schemas/timeline.schema.json",
+  "version": "0.1.0",
+  "project_id": "disk-underside-illustrated",
+  "timing": "estimated",
+  "scenes": [
+    {
+      "scene_id": "scene_01",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 8335,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8125
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3250,
+              "text": "把一张不透明的圆盘悬在空中。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3310,
+              "duration_ms": 4875,
+              "text": "上面涂金色，底面涂蓝色。相机放在盘面上方。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 8548,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8338
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3752,
+              "text": "如果光只沿直线走，相机能拍到上表面。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3812,
+              "duration_ms": 4586,
+              "text": "底面发出的光要么向下走，要么被圆盘自己挡住。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 9310,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 9100
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 4757,
+              "text": "现在挖去中央一块，把它换成围绕黑洞发光的薄盘。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 4817,
+              "duration_ms": 4343,
+              "text": "相机仍在上方，图像里却多了一道很细的蓝弧。",
+              "narration_id": "voice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_02",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 8535,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8325
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 4601,
+              "text": "从薄盘底面挑一束朝下、又稍微朝向黑洞的光。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 4661,
+              "duration_ms": 3724,
+              "text": "开始，它确实离上方的相机越来越远。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 9735,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 9525
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 2598,
+              "text": "黑洞周围的时空强烈弯曲。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 2658,
+              "duration_ms": 2814,
+              "text": "这束光如果经过合适的位置，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 5472,
+              "duration_ms": 4113,
+              "text": "向前走的同时，路径就能发生很大的偏折。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 8123,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 7913
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3956,
+              "text": "它绕过黑洞，从薄盘内缘的空隙穿到上方。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 4016,
+              "duration_ms": 3957,
+              "text": "只要没有再撞上盘面，就有机会进入相机。",
+              "narration_id": "voice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_03",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 8510,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8300
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3618,
+              "text": "天文学家做模拟时，常从相机往回追。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3678,
+              "duration_ms": 4682,
+              "text": "先选一个金色的像素，沿着它对应的方向往回走。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 9235,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 9025
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 2728,
+              "text": "这条光路先碰到盘的上表面。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 2788,
+              "duration_ms": 2519,
+              "text": "再换到蓝弧里的一个像素，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 5307,
+              "duration_ms": 3778,
+              "text": "反向的光路绕过去，先碰到的却是底面。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 7898,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 7688
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3295,
+              "text": "两种颜色标的是同一张盘的两面。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3355,
+              "duration_ms": 4393,
+              "text": "蓝弧的位置，记录的是光到达相机时的方向。",
+              "narration_id": "voice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_04",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 8418,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8038
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 4122,
+              "text": "把镜头推近，找找这束光离黑洞最近的地方。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 4182,
+              "duration_ms": 3916,
+              "text": "它有没有穿过事件视界，再从里面钻出来？",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 9028,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8818
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3086,
+              "text": "没有。能抵达相机的这条光路，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3146,
+              "duration_ms": 2205,
+              "text": "从头到尾都在视界外。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 5351,
+              "duration_ms": 3527,
+              "text": "再靠里一些的光，可能就回不来了。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 8835,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8625
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 4312,
+              "text": "如果盘很厚，空隙被挡住，这道弧也可能消失。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 4372,
+              "duration_ms": 4313,
+              "text": "看到底面，既要光路弯得够多，还要一路畅通。",
+              "narration_id": "voice"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

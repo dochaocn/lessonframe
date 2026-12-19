@@ -1489,5 +1489,39 @@
       "rim",
       "color"
     ]
+  },
+  {
+    "id": "components.sky_pair.SkyPair",
+    "name": "天文双图分步演示",
+    "category": "时间轴",
+    "aliases": [
+      "天文对照",
+      "观测分步"
+    ],
+    "tags": [
+      "轨迹",
+      "对照",
+      "时间轴"
+    ],
+    "description": "登记左右两幅图的既有组件、路径和出现顺序，按同一镜头时钟揭示三步证据",
+    "use_cases": [
+      "轨道运动与速度曲线并排对照",
+      "比较两种观测条件"
+    ],
+    "limitations": [
+      "横屏正视布局，每幕三个镜头，使用 cue 与 show 两个串行动作",
+      "轨迹跟踪点按路径前进，不能作为物理计时器"
+    ],
+    "example": "projects/stellar-reflex-illustrated/scenes/figures.py",
+    "preview": null,
+    "related": [
+      "components.guided.guided_steps",
+      "components.drawing.polyline",
+      "components.astronomy.rim_stars"
+    ],
+    "parameters": [
+      "left",
+      "right"
+    ]
   }
 ]

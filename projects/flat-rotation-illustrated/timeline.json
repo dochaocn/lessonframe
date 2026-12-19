@@ -1,0 +1,502 @@
+{
+  "$schema": "../../schemas/timeline.schema.json",
+  "version": "0.1.0",
+  "project_id": "flat-rotation-illustrated",
+  "timing": "estimated",
+  "scenes": [
+    {
+      "scene_id": "scene_01",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 8835,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8625
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3366,
+              "text": "看一座旋涡星系。亮眼的旋臂之外，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3426,
+              "duration_ms": 1893,
+              "text": "还有很稀薄的氢气，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 5319,
+              "duration_ms": 3366,
+              "text": "一直延伸到照片里看似空白的地方。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 8373,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8163
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 4579,
+              "text": "中性氢能发出一种特征电波，波长大约二十一厘米。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 4639,
+              "duration_ms": 3584,
+              "text": "即使那里星光很弱，我们也能追踪气体。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 9648,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 9438
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3292,
+              "text": "看这条谱线在星系两侧往哪边偏。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3352,
+              "duration_ms": 2195,
+              "text": "扣掉整个星系的运动，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 5547,
+              "duration_ms": 3951,
+              "text": "再校正盘面的倾角，就能估计绕行速度。",
+              "narration_id": "voice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_02",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 8823,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8613
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 4952,
+              "text": "把各处的星光换算成恒星质量，再加上测到的气体。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 5012,
+              "duration_ms": 3661,
+              "text": "假设这些就是全部能产生引力的物质。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 8935,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8725
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 2285,
+              "text": "在离亮盘足够远的地方，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 2345,
+              "duration_ms": 3324,
+              "text": "绝大部分发光物质已经被圈在里面。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 5669,
+              "duration_ms": 3116,
+              "text": "再往外走，包围的质量增加不多。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 9328,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 9118
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 4559,
+              "text": "用中心集中的质量来估算。轨道半径变到四倍，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 4619,
+              "duration_ms": 4559,
+              "text": "绕行速度就该降到一半。画出这条下降的曲线。",
+              "narration_id": "voice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_03",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 7960,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 7750
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3875,
+              "text": "现在沿着星系盘，从里到外一圈圈取样。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3935,
+              "duration_ms": 3875,
+              "text": "横轴是离中心的距离，纵轴是绕行速度。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 7460,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 7250
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 1673,
+              "text": "在许多旋涡星系里，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 1733,
+              "duration_ms": 2974,
+              "text": "外围的点并没有沿着预报线往下掉，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 4707,
+              "duration_ms": 2603,
+              "text": "而是在差不多的高度延伸出去。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 9010,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8800
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 4093,
+              "text": "这里说的平坦，是不同半径上的速度差不多。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 4153,
+              "duration_ms": 4707,
+              "text": "外圈的路更长，所以它绕完一圈还是要花更长时间。",
+              "narration_id": "voice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_04",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 7830,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 7450
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 2941,
+              "text": "如果半径变成四倍，速度却没变，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3001,
+              "duration_ms": 4509,
+              "text": "按一个近似球形的质量模型，里面要圈进多少质量？",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 6923,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6713
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 4331,
+              "text": "大约要变成四倍。可把恒星和气体都算进去，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 4391,
+              "duration_ms": 2382,
+              "text": "通常仍凑不够这些质量。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 10098,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 9888
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3684,
+              "text": "一种解释是，星系周围还有一大团暗物质，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3744,
+              "duration_ms": 3877,
+              "text": "远远超出了发光的星盘。我们从气体怎么跑，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 7621,
+              "duration_ms": 2327,
+              "text": "读出了看不见的引力来源。",
+              "narration_id": "voice"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

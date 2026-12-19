@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/project.schema.json",
+  "version": "0.1.0",
+  "project_id": "stellar-reflex-illustrated",
+  "title": "为什么看不见行星，也能从恒星的摆动发现它？",
+  "subject": "天文",
+  "audience": "初中生和普通科普观众",
+  "language": "zh-CN",
+  "objectives": [
+    "结合“同一颗星的暗线”与“视向速度随时间变化”解释“向两边交替偏移”",
+    "结合“第四、八、十二天”与“波峰间隔”解释“每隔四天重复”",
+    "结合“围绕共同质心”与“一圈的速度投影”解释“一圈对应一个周期”",
+    "结合“行星与星斑”与“对照另一次观测”解释“检查线形和亮度”"
+  ],
+  "renderer": "manimgx",
+  "style": "dark",
+  "art_style": "立体插画",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "duration_basis": "playback",
+    "target_duration_ms": 89976,
+    "tolerance_ms": 500
+  }
+}

@@ -1,0 +1,408 @@
+{
+  "$schema": "../../schemas/storyboard.schema.json",
+  "version": "0.1.0",
+  "project_id": "s2-precession-illustrated",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "title": "为什么银河系中心的恒星 S2 每绕一圈，椭圆轨道就转一点？",
+      "objective": "结合“从黑洞指向近心点”与“相邻两圈”解释“下一圈还能对齐吗”",
+      "parameters": {
+        "cues": [
+          "找到离黑洞最近的位置",
+          "画出近心方向",
+          "下一圈还能对齐吗"
+        ],
+        "section": "在轨道上留个记号"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为从黑洞指向近心点，右侧为相邻两圈。左侧沿曲线跟踪白色标记、描出轨迹，右侧沿曲线跟踪白色标记、描出轨迹。观察“找到离黑洞最近的位置”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.black_hole.hole",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“找到离黑洞最近的位置”"
+            },
+            {
+              "id": "show",
+              "text": "左侧沿曲线跟踪白色标记、描出轨迹，右侧沿曲线跟踪白色标记、描出轨迹。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "银河系中心有一颗叫艾斯二的恒星。它绕黑洞跑一圈，差不多要十六年。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为从黑洞指向近心点，右侧为相邻两圈。左侧沿曲线跟踪白色标记、描出轨迹，右侧沿曲线跟踪白色标记、描出轨迹。观察“画出近心方向”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.black_hole.hole",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“画出近心方向”"
+            },
+            {
+              "id": "show",
+              "text": "左侧沿曲线跟踪白色标记、描出轨迹，右侧沿曲线跟踪白色标记、描出轨迹。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "每次它离黑洞最近，我们就从黑洞向它画一条线。这个位置叫近心点。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为从黑洞指向近心点，右侧为相邻两圈。左侧沿曲线跟踪白色标记、描出轨迹，右侧沿曲线跟踪白色标记、描出轨迹。观察“下一圈还能对齐吗”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.black_hole.hole",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“下一圈还能对齐吗”"
+            },
+            {
+              "id": "show",
+              "text": "左侧沿曲线跟踪白色标记、描出轨迹，右侧沿曲线跟踪白色标记、描出轨迹。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "照着第一圈的椭圆，预报下一次转弯的位置。把两条线叠起来，竟然能看出一点点夹角。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 21387
+    },
+    {
+      "id": "scene_02",
+      "title": "闭合的椭圆",
+      "objective": "结合“点质量模型”与“重合的两条轴”解释“两种周期恰好相同”",
+      "parameters": {
+        "cues": [
+          "先只放一个中心天体",
+          "从近心点出发",
+          "两种周期恰好相同"
+        ],
+        "section": "闭合的椭圆"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为点质量模型，右侧为重合的两条轴。左侧沿曲线跟踪白色标记、描出轨迹，右侧沿曲线跟踪白色标记、描出轨迹。观察“先只放一个中心天体”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.black_hole.hole",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“先只放一个中心天体”"
+            },
+            {
+              "id": "show",
+              "text": "左侧沿曲线跟踪白色标记、描出轨迹，右侧沿曲线跟踪白色标记、描出轨迹。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "用牛顿引力做一次对照实验。假设所有中心质量都集中在一点，旁边没有别的天体来干扰。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为点质量模型，右侧为重合的两条轴。左侧沿曲线跟踪白色标记、描出轨迹，右侧沿曲线跟踪白色标记、描出轨迹。观察“从近心点出发”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.black_hole.hole",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“从近心点出发”"
+            },
+            {
+              "id": "show",
+              "text": "左侧沿曲线跟踪白色标记、描出轨迹，右侧沿曲线跟踪白色标记、描出轨迹。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "恒星先向外跑，到达最远处，再向内落。下一次回到最近处，绕中心的角度正好走满一圈。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为点质量模型，右侧为重合的两条轴。左侧沿曲线跟踪白色标记、描出轨迹，右侧沿曲线跟踪白色标记、描出轨迹。观察“两种周期恰好相同”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.black_hole.hole",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“两种周期恰好相同”"
+            },
+            {
+              "id": "show",
+              "text": "左侧沿曲线跟踪白色标记、描出轨迹，右侧沿曲线跟踪白色标记、描出轨迹。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "从近到远再回到近，和方向转过一整圈，正好用一样长的时间。于是椭圆闭合了。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 25080
+    },
+    {
+      "id": "scene_03",
+      "title": "相对论多出一点角度",
+      "objective": "结合“方向逐圈转动”与“进动角已放大”解释“这叫近心点进动”",
+      "parameters": {
+        "cues": [
+          "换成弯曲时空",
+          "再次到达近心点",
+          "这叫近心点进动"
+        ],
+        "section": "相对论多出一点角度"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为方向逐圈转动，右侧为进动角已放大。左侧沿曲线跟踪白色标记、描出轨迹，右侧沿曲线跟踪白色标记、描出轨迹。观察“换成弯曲时空”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.black_hole.hole",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“换成弯曲时空”"
+            },
+            {
+              "id": "show",
+              "text": "左侧沿曲线跟踪白色标记、描出轨迹，右侧沿曲线跟踪白色标记、描出轨迹。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "把模型换成广义相对论。黑洞附近时空的弯曲，让径向起伏和绕行的节拍不再完全合拍。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为方向逐圈转动，右侧为进动角已放大。左侧沿曲线跟踪白色标记、描出轨迹，右侧沿曲线跟踪白色标记、描出轨迹。观察“再次到达近心点”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.black_hole.hole",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“再次到达近心点”"
+            },
+            {
+              "id": "show",
+              "text": "左侧沿曲线跟踪白色标记、描出轨迹，右侧沿曲线跟踪白色标记、描出轨迹。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "等距离又一次缩到最小，恒星已经多转过一点点。从黑洞指向近心点的方向，就这样逐圈向前转动。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为方向逐圈转动，右侧为进动角已放大。左侧沿曲线跟踪白色标记、描出轨迹，右侧沿曲线跟踪白色标记、描出轨迹。观察“这叫近心点进动”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.black_hole.hole",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“这叫近心点进动”"
+            },
+            {
+              "id": "show",
+              "text": "左侧沿曲线跟踪白色标记、描出轨迹，右侧沿曲线跟踪白色标记、描出轨迹。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "把这个角度大大放大，叠上许多圈轨迹，看起来像花瓣一样。这种变化叫近心点进动。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 25805
+    },
+    {
+      "id": "scene_04",
+      "title": "这么小也能测吗",
+      "objective": "结合“实测约 12 角分”与“示意放大比较”解释“比较多年测量”",
+      "parameters": {
+        "cues": [
+          "一圈大约十二角分",
+          "一度分成六十份",
+          "比较多年测量"
+        ],
+        "section": "这么小也能测吗"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为实测约 12 角分，右侧为示意放大比较。左侧沿曲线跟踪白色标记、描出轨迹，右侧沿曲线跟踪白色标记、描出轨迹。观察“一圈大约十二角分”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.black_hole.hole",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“一圈大约十二角分”"
+            },
+            {
+              "id": "show",
+              "text": "左侧沿曲线跟踪白色标记、描出轨迹，右侧沿曲线跟踪白色标记、描出轨迹。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "真实的转角远没有动画里这么大。艾斯二每绕行一圈，近心方向大约前进十二角分。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为实测约 12 角分，右侧为示意放大比较。左侧沿曲线跟踪白色标记、描出轨迹，右侧沿曲线跟踪白色标记、描出轨迹。观察“一度分成六十份”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.black_hole.hole",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“一度分成六十份”"
+            },
+            {
+              "id": "show",
+              "text": "左侧沿曲线跟踪白色标记、描出轨迹，右侧沿曲线跟踪白色标记、描出轨迹。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "一度里面有六十角分。十二角分，换算一下只有五分之一度。这里说的是轨道自身转过的角度。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为实测约 12 角分，右侧为示意放大比较。左侧沿曲线跟踪白色标记、描出轨迹、标注“1° = 60′”，右侧沿曲线跟踪白色标记、描出轨迹、标注“12′ = 0.2°”。观察“比较多年测量”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.black_hole.hole",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“比较多年测量”"
+            },
+            {
+              "id": "show",
+              "text": "左侧沿曲线跟踪白色标记、描出轨迹、标注“1° = 60′”，右侧沿曲线跟踪白色标记、描出轨迹、标注“12′ = 0.2°”。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "把多年的位置和光谱测量放在一起，再考虑附近其他物质的影响，就能检验相对论预言的那一点偏转。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 26368
+    }
+  ]
+}

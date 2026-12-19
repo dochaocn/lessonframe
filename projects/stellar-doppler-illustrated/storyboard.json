@@ -1,0 +1,580 @@
+{
+  "$schema": "../../schemas/storyboard.schema.json",
+  "version": "0.1.0",
+  "project_id": "stellar-doppler-illustrated",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "title": "三条暗线跑到哪儿去了",
+      "objective": "固定实验室参照，读出恒星谱线的偏移方向",
+      "parameters": {
+        "cues": [
+          "先认出三条暗线",
+          "向右，波长增加",
+          "对准原来的位置",
+          "换个时刻再看"
+        ],
+        "rest_nm": [
+          440,
+          500,
+          600
+        ],
+        "red_factor": 1.05,
+        "blue_factor": 0.95
+      },
+      "shots": [
+        {
+          "id": "reference",
+          "visual": "左侧恒星，右侧共用波长轴。上方实验室与下方恒星的三线先对齐，再将下方三线按比例向右移。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.solar_art.photosphere",
+            "components.drawing.arrow",
+            "components.spectrum.visible_band"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示提示“先认出三条暗线”"
+            },
+            {
+              "id": "show",
+              "text": "上方实验室与下方恒星的三线先对齐，再将下方三线按比例向右移。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "给同一颗恒星拍两次光谱。你看，这三条暗线，怎么一起挪了位置？"
+            }
+          ]
+        },
+        {
+          "id": "axis",
+          "visual": "保留两条谱带，沿顶端波长尺从短波到长波画出刻度。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.solar_art.photosphere",
+            "components.drawing.arrow",
+            "components.spectrum.visible_band"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示提示“向右，波长增加”"
+            },
+            {
+              "id": "show",
+              "text": "保留两条谱带，沿顶端波长尺从短波到长波画出刻度。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "上面是实验室里的参照谱。从左往右，光的波长越来越长。"
+            }
+          ]
+        },
+        {
+          "id": "compare",
+          "visual": "在上排暗线处向下引三条垂线，标出下排偏移的起点。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.solar_art.photosphere",
+            "components.drawing.arrow",
+            "components.spectrum.visible_band"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示提示“对准原来的位置”"
+            },
+            {
+              "id": "show",
+              "text": "在上排暗线处向下引三条垂线，标出下排偏移的起点。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "沿着上面的暗线往下看。下面三条线，都偏向了红光这一头。"
+            }
+          ]
+        },
+        {
+          "id": "reverse",
+          "visual": "保持实验室谱和虚线不动，三条恒星暗线连续越过原位，停在偏蓝一侧。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.solar_art.photosphere",
+            "components.drawing.arrow",
+            "components.spectrum.visible_band"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示提示“换个时刻再看”"
+            },
+            {
+              "id": "show",
+              "text": "保持实验室谱和虚线不动，三条恒星暗线连续越过原位，停在偏蓝一侧。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "可再过一段时间，它们又一起偏向了蓝光那头。是什么在变？"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 24880
+    },
+    {
+      "id": "scene_02",
+      "title": "从波峰的间距看运动",
+      "objective": "根据相邻波峰的间距，解释靠近时蓝移、远离时红移",
+      "parameters": {
+        "cues": [
+          "相邻波峰的间距就是波长",
+          "靠近时，波长变短",
+          "远离时，波长变长",
+          "光的多普勒效应"
+        ]
+      },
+      "shots": [
+        {
+          "id": "spacing",
+          "visual": "右侧为观测端。固定光源，在波形上标出两个相邻波峰与间距。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.solar_art.photosphere",
+            "components.drawing.arrow",
+            "components.drawing.polyline"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示提示“相邻波峰的间距就是波长”"
+            },
+            {
+              "id": "show",
+              "text": "固定光源，在波形上标出两个相邻波峰与间距。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "只看朝我们传来的光。两个相邻波峰之间的距离，叫作波长。"
+            }
+          ]
+        },
+        {
+          "id": "toward",
+          "visual": "光源向右靠近观测端，切换到压缩的波列，把新间距与原间距作比较。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.solar_art.photosphere",
+            "components.drawing.arrow",
+            "components.drawing.polyline"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示提示“靠近时，波长变短”"
+            },
+            {
+              "id": "show",
+              "text": "光源向右靠近观测端，切换到压缩的波列，把新间距与原间距作比较。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "恒星朝我们靠近，下一个波峰出发时，起点也往前挪了，两道波峰就挨得更近。"
+            }
+          ]
+        },
+        {
+          "id": "away",
+          "visual": "光源向左远离观测端，切换到拉伸的波列，标出增大的间距。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.solar_art.photosphere",
+            "components.drawing.arrow",
+            "components.drawing.polyline"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示提示“远离时，波长变长”"
+            },
+            {
+              "id": "show",
+              "text": "光源向左远离观测端，切换到拉伸的波列，标出增大的间距。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "恒星远离我们，下一个波峰就从更远的地方出发。这样一来，间距就拉大了。"
+            }
+          ]
+        },
+        {
+          "id": "doppler",
+          "visual": "在波列下面并列显示短波蓝移与长波红移，保持观测方向。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.solar_art.photosphere",
+            "components.drawing.arrow",
+            "components.drawing.polyline"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示提示“光的多普勒效应”"
+            },
+            {
+              "id": "show",
+              "text": "在波列下面并列显示短波蓝移与长波红移，保持观测方向。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "波长变短，谱线就往蓝端移。波长变长，谱线就往红端移。这就是光的多普勒效应。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 28414
+    },
+    {
+      "id": "scene_03",
+      "title": "每条线都挪了一样远吗？",
+      "objective": "比较两条谱线的波长增量和相对变化",
+      "parameters": {
+        "cues": [
+          "看一次放大的红移",
+          "第一条增加了 25 纳米",
+          "第二条增加了 30 纳米",
+          "相同的是变化的比例",
+          "整组谱线按同一比例移动"
+        ],
+        "rest_nm": [
+          440,
+          500,
+          600
+        ],
+        "red_factor": 1.05,
+        "blue_factor": 0.95
+      },
+      "shots": [
+        {
+          "id": "measure",
+          "visual": "固定波长尺与两排模拟谱线，标出五百和六百纳米两条参考线。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.solar_art.photosphere",
+            "components.drawing.arrow",
+            "components.spectrum.visible_band"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示提示“看一次放大的红移”"
+            },
+            {
+              "id": "show",
+              "text": "固定波长尺与两排模拟谱线，标出五百和六百纳米两条参考线。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "回到这次红移。为了看得清，我们把偏移放大，用两条模拟谱线来量一量。"
+            }
+          ]
+        },
+        {
+          "id": "green",
+          "visual": "从五百纳米向右连接至五百二十五，读出第一条线的增量。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.solar_art.photosphere",
+            "components.drawing.arrow",
+            "components.spectrum.visible_band"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示提示“第一条增加了 25 纳米”"
+            },
+            {
+              "id": "show",
+              "text": "从五百纳米向右连接至五百二十五，读出第一条线的增量。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "五百纳米这条线，移到了五百二十五纳米。多了二十五纳米。"
+            }
+          ]
+        },
+        {
+          "id": "orange",
+          "visual": "从六百纳米连到六百三十，保留第一组读数。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.solar_art.photosphere",
+            "components.drawing.arrow",
+            "components.spectrum.visible_band"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示提示“第二条增加了 30 纳米”"
+            },
+            {
+              "id": "show",
+              "text": "从六百纳米连到六百三十，保留第一组读数。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "六百纳米这条呢？它移到了六百三十纳米，多了三十纳米。"
+            }
+          ]
+        },
+        {
+          "id": "fraction",
+          "visual": "两列分别用二十五除以五百、三十除以六百，得到相同百分比。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.solar_art.photosphere",
+            "components.drawing.arrow",
+            "components.spectrum.visible_band"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示提示“相同的是变化的比例”"
+            },
+            {
+              "id": "show",
+              "text": "两列分别用二十五除以五百、三十除以六百，得到相同百分比。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "把各自多出来的部分，除以原来的波长。瞧，两条线都增加了百分之五。"
+            }
+          ]
+        },
+        {
+          "id": "together",
+          "visual": "保留百分比，用两条连接线回指同一恒星光谱上的两条暗线。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.solar_art.photosphere",
+            "components.drawing.arrow",
+            "components.spectrum.visible_band"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示提示“整组谱线按同一比例移动”"
+            },
+            {
+              "id": "show",
+              "text": "保留百分比，用两条连接线回指同一恒星光谱上的两条暗线。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "恒星沿视线运动，对每种颜色的光，波长改变的比例都一样。所以整组谱线会一起移动。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 33939
+    },
+    {
+      "id": "scene_04",
+      "title": "换一组观测，你能判断吗？",
+      "objective": "用谱线的共同偏移判断视向运动，并区分视向速度与总速度",
+      "parameters": {
+        "cues": [
+          "实验室的刻度保持不动",
+          "看下排相对上排的位置",
+          "靠近，还是远离？",
+          "蓝移，恒星正在靠近",
+          "视向速度只看沿视线的分量"
+        ],
+        "rest_nm": [
+          440,
+          500,
+          600
+        ],
+        "red_factor": 1.05,
+        "blue_factor": 0.95
+      },
+      "shots": [
+        {
+          "id": "reset",
+          "visual": "上排显示实验室参考线，下排从对齐开始，给上排三线加固定参照。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.solar_art.photosphere",
+            "components.drawing.arrow",
+            "components.spectrum.visible_band"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示提示“实验室的刻度保持不动”"
+            },
+            {
+              "id": "show",
+              "text": "上排显示实验室参考线，下排从对齐开始，给上排三线加固定参照。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "现在换一组观测。还是这三条暗线，还是同一把波长尺。"
+            }
+          ]
+        },
+        {
+          "id": "observe",
+          "visual": "将三条恒星谱线按相同比例移向短波一侧，保留三条参照线。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.solar_art.photosphere",
+            "components.drawing.arrow",
+            "components.spectrum.visible_band"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示提示“看下排相对上排的位置”"
+            },
+            {
+              "id": "show",
+              "text": "将三条恒星谱线按相同比例移向短波一侧，保留三条参照线。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "盯住下排，三条暗线全都落在了参照线的左边。"
+            }
+          ]
+        },
+        {
+          "id": "ask",
+          "visual": "保持观测结果，使用中性颜色标出下排三线，不提前呈现运动方向。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.solar_art.photosphere",
+            "components.drawing.arrow",
+            "components.spectrum.visible_band"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示提示“靠近，还是远离？”"
+            },
+            {
+              "id": "show",
+              "text": "保持观测结果，使用中性颜色标出下排三线，不提前呈现运动方向。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "恒星在靠近，还是在远离？"
+            }
+          ]
+        },
+        {
+          "id": "answer",
+          "visual": "给光球加朝向观测者的箭头，在三条线的偏移处画出短波方向。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.solar_art.photosphere",
+            "components.drawing.arrow",
+            "components.spectrum.visible_band"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示提示“蓝移，恒星正在靠近”"
+            },
+            {
+              "id": "show",
+              "text": "给光球加朝向观测者的箭头，在三条线的偏移处画出短波方向。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "波长变短了，是蓝移。恒星正在靠近我们。"
+            }
+          ]
+        },
+        {
+          "id": "limit",
+          "visual": "切换到斜向速度与沿视线的投影，比较完整箭头和指向观测者的分量。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.solar_art.photosphere",
+            "components.drawing.arrow",
+            "components.spectrum.visible_band"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示提示“视向速度只看沿视线的分量”"
+            },
+            {
+              "id": "show",
+              "text": "切换到斜向速度与沿视线的投影，比较完整箭头和指向观测者的分量。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "实际运动还可能有横向的分量。只靠这组谱线，我们通常只能量出沿视线的速度。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 25713
+    }
+  ]
+}

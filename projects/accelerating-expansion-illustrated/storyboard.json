@@ -1,0 +1,429 @@
+{
+  "$schema": "../../schemas/storyboard.schema.json",
+  "version": "0.1.0",
+  "project_id": "accelerating-expansion-illustrated",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "title": "为什么远处的超新星比预期更暗，提示宇宙正在加速膨胀？",
+      "objective": "结合“近处与远方的爆发”与“红移与光度距离”解释“还差一把距离尺”",
+      "parameters": {
+        "cues": [
+          "远处的光出发得早",
+          "先确定红移",
+          "还差一把距离尺"
+        ],
+        "section": "给宇宙的过去拍快照"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为近处与远方的爆发，右侧为红移与光度距离。左侧标出星点，右侧沿曲线跟踪白色标记。观察“远处的光出发得早”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“远处的光出发得早”"
+            },
+            {
+              "id": "show",
+              "text": "左侧标出星点，右侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "望远镜收到一颗遥远超新星的光时，距离它爆发已经过去很久。这样的爆发能帮我们追问，宇宙过去膨胀得怎样。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为近处与远方的爆发，右侧为红移与光度距离。左侧标出星点，右侧引出参照虚线。观察“先确定红移”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dash",
+            "components.drawing.polyline",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“先确定红移”"
+            },
+            {
+              "id": "show",
+              "text": "左侧标出星点，右侧引出参照虚线。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "从所在星系的光谱测出红移。扣掉局部运动后，它告诉我们，从那时到今天，宇宙的尺度变了多少。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为近处与远方的爆发，右侧为红移与光度距离。右侧标记位置。观察“还差一把距离尺”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dash",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“还差一把距离尺”"
+            },
+            {
+              "id": "show",
+              "text": "右侧标记位置。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "同样的尺度变化，可以经历不同的膨胀过程。要分清这些过程，还需要独立的距离信息。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 27920
+    },
+    {
+      "id": "scene_02",
+      "title": "先画出减速的预报",
+      "objective": "结合“近处校准”与“减速模型”解释“给每个红移算亮度”",
+      "parameters": {
+        "cues": [
+          "用近处的爆发统一刻度",
+          "想象只有物质引力",
+          "给每个红移算亮度"
+        ],
+        "section": "先画出减速的预报"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为近处校准，右侧为减速模型。左侧标出星点，右侧沿曲线跟踪白色标记。观察“用近处的爆发统一刻度”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“用近处的爆发统一刻度”"
+            },
+            {
+              "id": "show",
+              "text": "左侧标出星点，右侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "拿附近同一类型的超新星，把光变曲线的宽度和颜色校正好，让亮度可以互相比较。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为近处校准，右侧为减速模型。左侧标出星点，右侧引出参照虚线。观察“想象只有物质引力”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dash",
+            "components.drawing.polyline",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“想象只有物质引力”"
+            },
+            {
+              "id": "show",
+              "text": "左侧标出星点，右侧引出参照虚线。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "先考虑一种简单模型，宇宙里的物质相互吸引，膨胀一直在减速。用今天测到的膨胀率作起点。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为近处校准，右侧为减速模型。右侧标记位置。观察“给每个红移算亮度”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dash",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“给每个红移算亮度”"
+            },
+            {
+              "id": "show",
+              "text": "右侧标记位置。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "按这个模型，可以算出在不同红移上，一次标准化的爆发应该显得多亮。先把预报画成曲线。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 25070
+    },
+    {
+      "id": "scene_03",
+      "title": "远处的点偏暗了",
+      "objective": "结合“同一红移”与“光度距离与红移”解释“换一条膨胀历史”",
+      "parameters": {
+        "cues": [
+          "要在同一红移上比",
+          "暗意味着光度距离更大",
+          "换一条膨胀历史"
+        ],
+        "section": "远处的点偏暗了"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为同一红移，右侧为光度距离与红移。左侧标出星点，右侧沿曲线跟踪白色标记。观察“要在同一红移上比”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“要在同一红移上比”"
+            },
+            {
+              "id": "show",
+              "text": "左侧标出星点，右侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "现在把遥远超新星的观测点放上去。沿着同一个红移往上看，许多爆发比减速模型预计的更暗。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为同一红移，右侧为光度距离与红移。左侧标出星点，右侧沿曲线跟踪白色标记、引出参照虚线。观察“暗意味着光度距离更大”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dash",
+            "components.drawing.polyline",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“暗意味着光度距离更大”"
+            },
+            {
+              "id": "show",
+              "text": "左侧标出星点，右侧沿曲线跟踪白色标记、引出参照虚线。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "对于校正后发光能力相同的光源，收到的光越少，推算出的光度距离就越大。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为同一红移，右侧为光度距离与红移。右侧标记位置。观察“换一条膨胀历史”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dash",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“换一条膨胀历史”"
+            },
+            {
+              "id": "show",
+              "text": "右侧标记位置。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "在今天膨胀率相同的条件下，允许宇宙在较晚时期加速膨胀，就能让距离曲线更贴近这批数据。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 24119
+    },
+    {
+      "id": "scene_04",
+      "title": "一颗暗星够不够",
+      "objective": "结合“多次独立爆发”与“实测趋势示意”解释“加速和原因分开”",
+      "parameters": {
+        "cues": [
+          "检查可能的干扰",
+          "跨越多个红移比较",
+          "加速和原因分开"
+        ],
+        "section": "一颗暗星够不够"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为多次独立爆发，右侧为实测趋势示意。左侧标出星点，右侧沿曲线跟踪白色标记。观察“检查可能的干扰”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“检查可能的干扰”"
+            },
+            {
+              "id": "show",
+              "text": "左侧标出星点，右侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "要是只看到一颗偏暗的超新星，就能宣布宇宙正在加速吗？尘埃也会让它变暗。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为多次独立爆发，右侧为实测趋势示意。左侧标出星点，右侧沿曲线跟踪白色标记。观察“跨越多个红移比较”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“跨越多个红移比较”"
+            },
+            {
+              "id": "show",
+              "text": "左侧标出星点，右侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "所以要看许多次爆发，用不同颜色检查尘埃，再看这种偏差怎样随红移变化。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为多次独立爆发，右侧为实测趋势示意。右侧标记位置。观察“加速和原因分开”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“加速和原因分开”"
+            },
+            {
+              "id": "show",
+              "text": "右侧标记位置。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "这些观测为宇宙晚期的加速膨胀提供了证据。至于驱动它的暗能量究竟是什么，还需要更多检验。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 24005
+    }
+  ]
+}

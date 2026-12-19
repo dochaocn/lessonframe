@@ -1,0 +1,514 @@
+{
+  "$schema": "../../schemas/timeline.schema.json",
+  "version": "0.1.0",
+  "project_id": "accelerating-expansion-illustrated",
+  "timing": "estimated",
+  "scenes": [
+    {
+      "scene_id": "scene_01",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 10098,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 9888
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3164,
+              "text": "望远镜收到一颗遥远超新星的光时，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3224,
+              "duration_ms": 2373,
+              "text": "距离它爆发已经过去很久。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 5597,
+              "duration_ms": 4351,
+              "text": "这样的爆发能帮我们追问，宇宙过去膨胀得怎样。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 9698,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 9488
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 2803,
+              "text": "从所在星系的光谱测出红移。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 2863,
+              "duration_ms": 3019,
+              "text": "扣掉局部运动后，它告诉我们，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 5882,
+              "duration_ms": 3666,
+              "text": "从那时到今天，宇宙的尺度变了多少。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 8124,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 7914
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 4058,
+              "text": "同样的尺度变化，可以经历不同的膨胀过程。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 4118,
+              "duration_ms": 3856,
+              "text": "要分清这些过程，还需要独立的距离信息。",
+              "narration_id": "voice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_02",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 7485,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 7275
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 2359,
+              "text": "拿附近同一类型的超新星，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 2419,
+              "duration_ms": 2950,
+              "text": "把光变曲线的宽度和颜色校正好，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 5369,
+              "duration_ms": 1966,
+              "text": "让亮度可以互相比较。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 9037,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8827
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 4414,
+              "text": "先考虑一种简单模型，宇宙里的物质相互吸引，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 4474,
+              "duration_ms": 4413,
+              "text": "膨胀一直在减速。用今天测到的膨胀率作起点。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 8548,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8338
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3457,
+              "text": "按这个模型，可以算出在不同红移上，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3517,
+              "duration_ms": 3051,
+              "text": "一次标准化的爆发应该显得多亮。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 6568,
+              "duration_ms": 1830,
+              "text": "先把预报画成曲线。",
+              "narration_id": "voice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_03",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 9098,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8888
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3386,
+              "text": "现在把遥远超新星的观测点放上去。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3446,
+              "duration_ms": 2328,
+              "text": "沿着同一个红移往上看，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 5774,
+              "duration_ms": 3174,
+              "text": "许多爆发比减速模型预计的更暗。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 6623,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6413
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 2829,
+              "text": "对于校正后发光能力相同的光源，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 2889,
+              "duration_ms": 3584,
+              "text": "收到的光越少，推算出的光度距离就越大。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 8398,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8188
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 2534,
+              "text": "在今天膨胀率相同的条件下，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 2594,
+              "duration_ms": 2730,
+              "text": "允许宇宙在较晚时期加速膨胀，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 5324,
+              "duration_ms": 2924,
+              "text": "就能让距离曲线更贴近这批数据。",
+              "narration_id": "voice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_04",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 7885,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 7675
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3070,
+              "text": "要是只看到一颗偏暗的超新星，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3130,
+              "duration_ms": 2631,
+              "text": "就能宣布宇宙正在加速吗？",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 5761,
+              "duration_ms": 1974,
+              "text": "尘埃也会让它变暗。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 7085,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6875
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 4044,
+              "text": "所以要看许多次爆发，用不同颜色检查尘埃，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 4104,
+              "duration_ms": 2831,
+              "text": "再看这种偏差怎样随红移变化。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 9035,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8825
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 4105,
+              "text": "这些观测为宇宙晚期的加速膨胀提供了证据。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 4165,
+              "duration_ms": 4720,
+              "text": "至于驱动它的暗能量究竟是什么，还需要更多检验。",
+              "narration_id": "voice"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

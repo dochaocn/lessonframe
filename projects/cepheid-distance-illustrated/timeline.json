@@ -1,0 +1,538 @@
+{
+  "$schema": "../../schemas/timeline.schema.json",
+  "version": "0.1.0",
+  "project_id": "cepheid-distance-illustrated",
+  "timing": "estimated",
+  "scenes": [
+    {
+      "scene_id": "scene_01",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 9148,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8938
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3270,
+              "text": "远处有两盏灯，一盏亮，一盏暗。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3330,
+              "duration_ms": 3270,
+              "text": "你能断定暗的那盏离我们更远吗？",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 6600,
+              "duration_ms": 2398,
+              "text": "也许它本来就没那么亮。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 8560,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8350
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3055,
+              "text": "有些恒星会有节奏地膨胀和收缩，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3115,
+              "duration_ms": 2036,
+              "text": "表面温度也跟着改变。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 5151,
+              "duration_ms": 3259,
+              "text": "我们看到的亮度就会周期性地起伏。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 8537,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8327
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 2776,
+              "text": "选出其中一类，叫造父变星。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 2836,
+              "duration_ms": 2562,
+              "text": "记下相邻两次最亮的时刻，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 5398,
+              "duration_ms": 2989,
+              "text": "相隔的天数就是它的脉动周期。",
+              "narration_id": "voice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_02",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 8098,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 7888
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 2886,
+              "text": "挑一些离我们比较近的造父变星。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 2946,
+              "duration_ms": 2309,
+              "text": "借助地球公转带来的视差，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 5255,
+              "duration_ms": 2693,
+              "text": "先用几何方法测出它们的距离。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 7335,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 7125
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 4312,
+              "text": "结合距离和收到的平均亮度，校正星际尘埃的遮挡，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 4372,
+              "duration_ms": 2813,
+              "text": "就能算出每颗星本身发出多少光。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 8698,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8488
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3395,
+              "text": "把周期和真实的发光能力画在一起。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3455,
+              "duration_ms": 1910,
+              "text": "同一类造父变星里，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 5365,
+              "duration_ms": 3183,
+              "text": "脉动越慢的，平均光度通常越高。",
+              "narration_id": "voice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_03",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 8485,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8275
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3152,
+              "text": "现在去另一座星系找一颗同类变星。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3212,
+              "duration_ms": 2365,
+              "text": "即使它远得很难测出视差，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 5577,
+              "duration_ms": 2758,
+              "text": "我们仍然可以数它几天亮一次。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 8798,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8588
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3595,
+              "text": "从这个周期出发，沿着校准好的关系图，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3655,
+              "duration_ms": 1797,
+              "text": "读出它大约有多亮。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 5452,
+              "duration_ms": 3196,
+              "text": "这就给了我们一直缺少的那条信息。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 8891,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8681
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 2826,
+              "text": "光向四周扩散，距离变成两倍，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 2886,
+              "duration_ms": 2827,
+              "text": "同样的光要分到四倍的面积上。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 5713,
+              "duration_ms": 3028,
+              "text": "我们收到的亮度就只剩四分之一。",
+              "narration_id": "voice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_04",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 9200,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8990
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 2927,
+              "text": "假设两颗同类变星的周期相同，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 2987,
+              "duration_ms": 2300,
+              "text": "本身的平均光度也相同。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 5287,
+              "duration_ms": 3763,
+              "text": "远处那颗看起来只有近处的九分之一亮。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 8710,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8500
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 1488,
+              "text": "它会远九倍吗？",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 1548,
+              "duration_ms": 3612,
+              "text": "把距离倍数平方才是亮度相差的倍数。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 5160,
+              "duration_ms": 3400,
+              "text": "三的平方等于九，所以距离是三倍。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 8060,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 7850
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 2272,
+              "text": "先用视差标定近处的星，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 2332,
+              "duration_ms": 2686,
+              "text": "再用脉动周期测量远方星系。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 5018,
+              "duration_ms": 2892,
+              "text": "这就是宇宙距离阶梯中的一步。",
+              "narration_id": "voice"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

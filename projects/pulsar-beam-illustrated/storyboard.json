@@ -1,0 +1,430 @@
+{
+  "$schema": "../../schemas/storyboard.schema.json",
+  "version": "0.1.0",
+  "project_id": "pulsar-beam-illustrated",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "title": "为什么中子星持续发出电波，我们收到的却是一串脉冲？",
+      "objective": "结合“接收方向”与“脉冲节拍 · 模拟音”解释“换个角度看灯塔”",
+      "parameters": {
+        "cues": [
+          "先听节拍",
+          "谁在打拍子",
+          "换个角度看灯塔"
+        ],
+        "section": "一串规律的电波"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为接收方向，右侧为脉冲节拍 · 模拟音。右侧沿曲线跟踪白色标记。观察“先听节拍”。 同步播放教学模拟音。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dash",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“先听节拍”"
+            },
+            {
+              "id": "show",
+              "text": "右侧沿曲线跟踪白色标记。 同步播放教学模拟音。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "把射电望远镜收到的信号转成声音。一下，又一下，像远处有一盏灯，在按固定的节奏开关。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为接收方向，右侧为脉冲节拍 · 模拟音。左侧沿曲线跟踪白色标记，右侧画出方向箭头。观察“谁在打拍子”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.dash",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“谁在打拍子”"
+            },
+            {
+              "id": "show",
+              "text": "左侧沿曲线跟踪白色标记，右侧画出方向箭头。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "每次收到的脉冲都很短。难道那颗星每发完一次电波，就要熄灭一会儿，再重新启动吗？"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为接收方向，右侧为脉冲节拍 · 模拟音。左侧画出方向箭头，右侧标注“时间 →”。观察“换个角度看灯塔”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.dash",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“换个角度看灯塔”"
+            },
+            {
+              "id": "show",
+              "text": "左侧画出方向箭头，右侧标注“时间 →”。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "想象夜晚站在岸边。海上的灯塔一直亮着，可你只有在灯光扫过眼睛时，才会看到强光。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 25877
+    },
+    {
+      "id": "scene_02",
+      "title": "两根轴没有对齐",
+      "objective": "结合“自转轴和磁轴”与“波束扫过视线”解释“辐射束画出圆锥”",
+      "parameters": {
+        "cues": [
+          "先找到自转轴",
+          "磁极偏在一边",
+          "辐射束画出圆锥"
+        ],
+        "section": "两根轴没有对齐"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为自转轴和磁轴，右侧为波束扫过视线。左侧描出轨迹，右侧沿曲线跟踪白色标记。观察“先找到自转轴”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dash",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“先找到自转轴”"
+            },
+            {
+              "id": "show",
+              "text": "左侧描出轨迹，右侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "把灯塔换成一颗高速旋转的中子星。穿过星体的这条直线，标出了它的自转轴。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为自转轴和磁轴，右侧为波束扫过视线。左侧沿曲线跟踪白色标记，右侧画出方向箭头。观察“磁极偏在一边”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.dash",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“磁极偏在一边”"
+            },
+            {
+              "id": "show",
+              "text": "左侧沿曲线跟踪白色标记，右侧画出方向箭头。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "再找磁极。连接两个磁极的方向，可能歪向一旁，跟自转轴夹着一个角度。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为自转轴和磁轴，右侧为波束扫过视线。左侧画出方向箭头，右侧标注“时间 →”。观察“辐射束画出圆锥”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.dash",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“辐射束画出圆锥”"
+            },
+            {
+              "id": "show",
+              "text": "左侧画出方向箭头，右侧标注“时间 →”。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "从磁极附近射出的窄束电波也跟着转。转完一圈，波束的方向就在空间里扫出一个圆锥面。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 23493
+    },
+    {
+      "id": "scene_03",
+      "title": "把地球放在远处",
+      "objective": "结合“灯塔模型”与“四个峰，三个间隔”解释“四个峰有三个间隔”",
+      "parameters": {
+        "cues": [
+          "固定观测方向",
+          "每扫过一次就记一个峰",
+          "四个峰有三个间隔"
+        ],
+        "section": "把地球放在远处"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为灯塔模型，右侧为四个峰，三个间隔。左侧描出轨迹，右侧沿曲线跟踪白色标记。观察“固定观测方向”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dash",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“固定观测方向”"
+            },
+            {
+              "id": "show",
+              "text": "左侧描出轨迹，右侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "从这颗星指向地球，画一条固定的视线。看，波束现在正从视线旁边经过，信号很弱。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为灯塔模型，右侧为四个峰，三个间隔。左侧沿曲线跟踪白色标记，右侧画出方向箭头。观察“每扫过一次就记一个峰”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.dash",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“每扫过一次就记一个峰”"
+            },
+            {
+              "id": "show",
+              "text": "左侧沿曲线跟踪白色标记，右侧画出方向箭头。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "继续转，当波束恰好扫过地球，接收器就记下一个峰。等它转过去，信号又弱下去。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为灯塔模型，右侧为四个峰，三个间隔。左侧画出方向箭头，右侧标注“2.4 秒”。观察“四个峰有三个间隔”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.dash",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“四个峰有三个间隔”"
+            },
+            {
+              "id": "show",
+              "text": "左侧画出方向箭头，右侧标注“2.4 秒”。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "这里四个峰，从第一个到最后一个用了二点四秒。三个间隔平均下来，每隔零点八秒扫过一次。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 25455
+    },
+    {
+      "id": "scene_04",
+      "title": "看不见时还在转吗",
+      "objective": "结合“错过波束”与“双峰的可能性”解释“一圈也可能看到两次”",
+      "parameters": {
+        "cues": [
+          "换个观测位置",
+          "波束可能一直错过我们",
+          "一圈也可能看到两次"
+        ],
+        "section": "看不见时还在转吗"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为错过波束，右侧为双峰的可能性。左侧描出轨迹，右侧沿曲线跟踪白色标记。观察“换个观测位置”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dash",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“换个观测位置”"
+            },
+            {
+              "id": "show",
+              "text": "左侧描出轨迹，右侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "假如把接收器移到圆锥扫不到的方向，中子星照常自转，还能看到这些脉冲吗？"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为错过波束，右侧为双峰的可能性。左侧沿曲线跟踪白色标记，右侧沿曲线跟踪白色标记。观察“波束可能一直错过我们”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dash",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“波束可能一直错过我们”"
+            },
+            {
+              "id": "show",
+              "text": "左侧沿曲线跟踪白色标记，右侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "看不到。只要波束一直绕开视线，即使它在发射电波，我们也可能漏掉这颗脉冲星。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为错过波束，右侧为双峰的可能性。左侧画出方向箭头，右侧标注“时间 →”。观察“一圈也可能看到两次”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.dash",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“一圈也可能看到两次”"
+            },
+            {
+              "id": "show",
+              "text": "左侧画出方向箭头，右侧标注“时间 →”。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "如果两个磁极的波束都能扫到我们，一圈还可能出现两个峰。读自转周期，要先看清重复的整套图案。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 23476
+    }
+  ]
+}

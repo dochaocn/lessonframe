@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/project.schema.json",
+  "version": "0.1.0",
+  "project_id": "disk-beaming-illustrated",
+  "title": "为什么均匀发光的黑洞吸积盘，拍出来却一边亮一边暗？",
+  "subject": "天文",
+  "audience": "初中生和普通科普观众",
+  "language": "zh-CN",
+  "objectives": [
+    "结合“正面看发光环”与“斜向观察”解释“把相机移向侧面”",
+    "结合“速度在视线上的投影”与“迎面与背离”解释“靠近的一侧蓝移”",
+    "结合“随气体运动的视角”与“向前集中的光”解释“相对论性增亮”",
+    "结合“顺向旋转”与“反向旋转”解释“亮度还受其他因素影响”"
+  ],
+  "renderer": "manimgx",
+  "style": "dark",
+  "art_style": "立体插画",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "duration_basis": "playback",
+    "target_duration_ms": 104130,
+    "tolerance_ms": 500
+  }
+}

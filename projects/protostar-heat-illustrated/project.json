@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/project.schema.json",
+  "version": "0.1.0",
+  "project_id": "protostar-heat-illustrated",
+  "title": "为什么一团气体向外散热，中心反而能越来越热？",
+  "subject": "天文",
+  "audience": "初中生和普通科普观众",
+  "language": "zh-CN",
+  "objectives": [
+    "结合“星云的外轮廓”与“半径缩小，中心升温”解释“多看一眼半径”",
+    "结合“向内压缩”与“引力释放的能量”解释“下落释放引力能”",
+    "结合“能量从哪里来”与“十份能量的分配”解释“还有五份留在里面”",
+    "结合“气体云前后对比”与“总能量变化”解释“引力束缚是关键”"
+  ],
+  "renderer": "manimgx",
+  "style": "dark",
+  "art_style": "立体插画",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "duration_basis": "playback",
+    "target_duration_ms": 96822,
+    "tolerance_ms": 500
+  }
+}

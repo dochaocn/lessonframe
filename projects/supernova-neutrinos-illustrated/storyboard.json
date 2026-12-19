@@ -1,0 +1,439 @@
+{
+  "$schema": "../../schemas/storyboard.schema.json",
+  "version": "0.1.0",
+  "project_id": "supernova-neutrinos-illustrated",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "title": "为什么 1987 年那次超新星爆发，中微子比亮光先到？",
+      "objective": "结合“大麦哲伦云”与“地球收到信号的先后”解释“先到就一定跑得快吗”",
+      "parameters": {
+        "cues": [
+          "来自大麦哲伦云",
+          "地下探测器先有记录",
+          "先到就一定跑得快吗"
+        ],
+        "section": "两条不同的消息"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为大麦哲伦云，右侧为地球收到信号的先后。左侧标出星点，右侧沿曲线跟踪白色标记、标注“中微子”。观察“来自大麦哲伦云”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“来自大麦哲伦云”"
+            },
+            {
+              "id": "show",
+              "text": "左侧标出星点，右侧沿曲线跟踪白色标记、标注“中微子”。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "一九八七年，一颗大质量恒星在大麦哲伦云爆发。这次爆发给地球送来了两种消息。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为大麦哲伦云，右侧为地球收到信号的先后。右侧沿曲线跟踪白色标记、标注“亮光”。观察“地下探测器先有记录”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“地下探测器先有记录”"
+            },
+            {
+              "id": "show",
+              "text": "右侧沿曲线跟踪白色标记、标注“亮光”。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "一种是突然增加的中微子信号。另一种是天空中出现的亮点。把时间排好，中微子的记录早了几个小时。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为大麦哲伦云，右侧为地球收到信号的先后。右侧引出参照虚线、画出方向箭头。观察“先到就一定跑得快吗”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.dash",
+            "components.drawing.polyline",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“先到就一定跑得快吗”"
+            },
+            {
+              "id": "show",
+              "text": "右侧引出参照虚线、画出方向箭头。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "光在真空里已经跑得最快了。中微子怎么能先到？我们漏看了两种消息各自的出发时间。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 26605
+    },
+    {
+      "id": "scene_02",
+      "title": "从核心开始计时",
+      "objective": "结合“核心坍缩”与“中微子穿出外层”解释“很快穿出外层”",
+      "parameters": {
+        "cues": [
+          "把钟拨回坍缩时刻",
+          "大量能量由中微子带走",
+          "很快穿出外层"
+        ],
+        "section": "从核心开始计时"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为核心坍缩，右侧为中微子穿出外层。左侧圈出范围，右侧沿曲线跟踪白色标记、标注“中微子”。观察“把钟拨回坍缩时刻”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.drawing.ring",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“把钟拨回坍缩时刻”"
+            },
+            {
+              "id": "show",
+              "text": "左侧圈出范围，右侧沿曲线跟踪白色标记、标注“中微子”。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "恒星深处，铁芯失去稳定，物质急速向内坠落。一个极其致密的天体正在形成。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为核心坍缩，右侧为中微子穿出外层。左侧沿曲线跟踪白色标记，右侧沿曲线跟踪白色标记、标注“亮光”。观察“大量能量由中微子带走”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.drawing.ring",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“大量能量由中微子带走”"
+            },
+            {
+              "id": "show",
+              "text": "左侧沿曲线跟踪白色标记，右侧沿曲线跟踪白色标记、标注“亮光”。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "这个过程中产生了大量中微子。它们跟普通物质相互作用的机会很小。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为核心坍缩，右侧为中微子穿出外层。右侧引出参照虚线、画出方向箭头。观察“很快穿出外层”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.dash",
+            "components.drawing.polyline",
+            "components.drawing.ring",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“很快穿出外层”"
+            },
+            {
+              "id": "show",
+              "text": "右侧引出参照虚线、画出方向箭头。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "虽然刚开始核心非常致密，中微子也会被困一会儿，可它们很快就能穿出恒星广阔的外层。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 22631
+    },
+    {
+      "id": "scene_03",
+      "title": "可见光要等什么",
+      "objective": "结合“激波向外传播”与“亮光离开星表”解释“激波冲出表面”",
+      "parameters": {
+        "cues": [
+          "激波还在往外走",
+          "深处的光难以直接出来",
+          "激波冲出表面"
+        ],
+        "section": "可见光要等什么"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为激波向外传播，右侧为亮光离开星表。左侧圈出范围，右侧沿曲线跟踪白色标记、标注“中微子”。观察“激波还在往外走”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.drawing.ring",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“激波还在往外走”"
+            },
+            {
+              "id": "show",
+              "text": "左侧圈出范围，右侧沿曲线跟踪白色标记、标注“中微子”。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "再看这颗星的外层。爆发推动激波向外传播，从核心走到恒星表面，需要一段时间。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为激波向外传播，右侧为亮光离开星表。左侧圈出范围，右侧沿曲线跟踪白色标记、标注“亮光”。观察“深处的光难以直接出来”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.drawing.ring",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“深处的光难以直接出来”"
+            },
+            {
+              "id": "show",
+              "text": "左侧圈出范围，右侧沿曲线跟踪白色标记、标注“亮光”。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "恒星内部的物质很不透明。光子不断遇到粒子，没法沿一条直线把消息送到地球。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为激波向外传播，右侧为亮光离开星表。左侧圈出范围，右侧引出参照虚线、画出方向箭头。观察“激波冲出表面”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.dash",
+            "components.drawing.polyline",
+            "components.drawing.ring",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“激波冲出表面”"
+            },
+            {
+              "id": "show",
+              "text": "左侧圈出范围，右侧引出参照虚线、画出方向箭头。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "等激波抵达外层，辐射才容易向外逃逸。恒星的亮度也随之发生剧烈的变化。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 23468
+    },
+    {
+      "id": "scene_04",
+      "title": "重新对齐两只钟",
+      "objective": "结合“从同一时刻计时”与“到达顺序”解释“记录还取决于观测时刻”",
+      "parameters": {
+        "cues": [
+          "把传播时间画成两条带子",
+          "先出发的先到",
+          "记录还取决于观测时刻"
+        ],
+        "section": "重新对齐两只钟"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为从同一时刻计时，右侧为到达顺序。左侧圈出范围，右侧沿曲线跟踪白色标记、标注“中微子”。观察“把传播时间画成两条带子”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.drawing.ring",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“把传播时间画成两条带子”"
+            },
+            {
+              "id": "show",
+              "text": "左侧圈出范围，右侧沿曲线跟踪白色标记、标注“中微子”。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "假设两种信号离开恒星后，都用几乎一样长的时间到达这里。哪一种会先被地球接收？"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为从同一时刻计时，右侧为到达顺序。左侧沿曲线跟踪白色标记，右侧沿曲线跟踪白色标记、标注“亮光”。观察“先出发的先到”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.drawing.ring",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“先出发的先到”"
+            },
+            {
+              "id": "show",
+              "text": "左侧沿曲线跟踪白色标记，右侧沿曲线跟踪白色标记、标注“亮光”。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "中微子本来就更早离开。即使一路都没有超过光速，也能比后来发出的亮光先抵达。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为从同一时刻计时，右侧为到达顺序。右侧引出参照虚线、画出方向箭头。观察“记录还取决于观测时刻”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.dash",
+            "components.drawing.polyline",
+            "components.drawing.ring",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“记录还取决于观测时刻”"
+            },
+            {
+              "id": "show",
+              "text": "右侧引出参照虚线、画出方向箭头。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "地面的望远镜也未必正好盯着那里。要从记录反推爆发过程，得把观测的时间间隔一起考虑。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 24376
+    }
+  ]
+}

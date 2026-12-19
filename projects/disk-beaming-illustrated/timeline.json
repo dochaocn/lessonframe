@@ -1,0 +1,496 @@
+{
+  "$schema": "../../schemas/timeline.schema.json",
+  "version": "0.1.0",
+  "project_id": "disk-beaming-illustrated",
+  "timing": "estimated",
+  "scenes": [
+    {
+      "scene_id": "scene_01",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 9535,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 9325
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3174,
+              "text": "黑洞旁的一圈热气体正在高速旋转。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3234,
+              "duration_ms": 1786,
+              "text": "先把它单独取出来，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 5020,
+              "duration_ms": 4365,
+              "text": "规定每一小块在自己身边看，都发出一样强的光。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 8260,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8050
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 4919,
+              "text": "相机正对着圆环中心，各处的气体都在横着运动。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 4979,
+              "duration_ms": 3131,
+              "text": "沿圆周看过去，亮度大致相同。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 7810,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 7600
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3903,
+              "text": "再把相机移到斜上方，保持发光条件不变。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3963,
+              "duration_ms": 3697,
+              "text": "奇怪，圆环的一侧突然比另一侧亮得多。",
+              "narration_id": "voice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_02",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 8173,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 7963
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3013,
+              "text": "在圆环左右两边各挑一团气体。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3073,
+              "duration_ms": 4950,
+              "text": "标出它们的运动方向，再从气体画一条线指向相机。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 8518,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8138
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3130,
+              "text": "一团气体有一部分速度朝着我们，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3190,
+              "duration_ms": 2921,
+              "text": "另一团有一部分速度背离我们。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 6111,
+              "duration_ms": 2087,
+              "text": "哪边的光会发生蓝移？",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 10010,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 9800
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 4048,
+              "text": "靠近的这一侧。相邻波峰到达的间隔缩短，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 4108,
+              "duration_ms": 2769,
+              "text": "频率升高。对同一种光来说，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 6877,
+              "duration_ms": 2983,
+              "text": "每个光子携带的能量也升高了。",
+              "narration_id": "voice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_03",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 7810,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 7600
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 4200,
+              "text": "现在跟着一小团气体看。在它自己的参考系里，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 4260,
+              "duration_ms": 3400,
+              "text": "我们假定向不同方向发出的光一样多。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 8460,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8250
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 4654,
+              "text": "换回相机所在的参考系，光线的方向分布也变了。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 4714,
+              "duration_ms": 3596,
+              "text": "更多的光集中到气体前进的方向附近。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 8735,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8525
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3857,
+              "text": "光子能量、到达节奏和方向分布一起改变，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3917,
+              "duration_ms": 4668,
+              "text": "让迎面运动的一侧显得特别亮。这叫相对论性增亮。",
+              "narration_id": "voice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_04",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 7393,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 7013
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 2654,
+              "text": "如果圆环的位置和相机都不变，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 2714,
+              "duration_ms": 4359,
+              "text": "只让气体反过来旋转，照片上发亮的地方会怎么变？",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 6491,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6281
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3647,
+              "text": "原先背离我们的一侧，现在正迎面而来。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3707,
+              "duration_ms": 2634,
+              "text": "亮的一边也就跟着换了位置。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 9035,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8825
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3209,
+              "text": "真实吸积盘还有温度差和光路弯曲。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3269,
+              "duration_ms": 2206,
+              "text": "不过这次对照告诉我们，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 5475,
+              "duration_ms": 3410,
+              "text": "只改变运动，也足以让两侧亮度不同。",
+              "narration_id": "voice"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

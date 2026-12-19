@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/project.schema.json",
+  "version": "0.1.0",
+  "project_id": "transmission-atmosphere-illustrated",
+  "title": "为什么用不同颜色的光观测凌日，行星的大小看起来会变？",
+  "subject": "天文",
+  "audience": "初中生和普通科普观众",
+  "language": "zh-CN",
+  "objectives": [
+    "结合“两种波段”与“凌日亮度”解释“沿边缘寻找差别”",
+    "结合“行星边缘的长光路”与“气体吸收”解释“有效半径变大”",
+    "结合“同一颗行星”与“有效半径与深度”解释“平方后得到凌日深度”",
+    "结合“逐个波段比较”与“透射光谱示意”解释“云层会遮住线索”"
+  ],
+  "renderer": "manimgx",
+  "style": "dark",
+  "art_style": "立体插画",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "duration_basis": "playback",
+    "target_duration_ms": 91281,
+    "tolerance_ms": 500
+  }
+}

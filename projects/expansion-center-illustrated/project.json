@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/project.schema.json",
+  "version": "0.1.0",
+  "project_id": "expansion-center-illustrated",
+  "title": "为什么换个星系看，自己好像也在宇宙膨胀的中心？",
+  "subject": "天文",
+  "audience": "初中生和普通科普观众",
+  "language": "zh-CN",
+  "objectives": [
+    "结合“以甲为原点”与“距离和退行速度”解释“我们真在中心吗”",
+    "结合“膨胀前后”与“两张快照叠加”解释“越远多出来的路越长”",
+    "结合“对齐甲星系”与“对齐乙星系”解释“再画一次速度图”",
+    "结合“第三个原点”与“同一条速度直线”解释“身边还有局部引力”"
+  ],
+  "renderer": "manimgx",
+  "style": "dark",
+  "art_style": "立体插画",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "duration_basis": "playback",
+    "target_duration_ms": 104776,
+    "tolerance_ms": 500
+  }
+}

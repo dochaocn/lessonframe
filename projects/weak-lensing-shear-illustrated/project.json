@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/project.schema.json",
+  "version": "0.1.0",
+  "project_id": "weak-lensing-shear-illustrated",
+  "title": "为什么看远方星系朝哪边拉长，就能推测前方的质量分布？",
+  "subject": "天文",
+  "audience": "初中生和普通科普观众",
+  "language": "zh-CN",
+  "objectives": [
+    "结合“背景星系本来的方向”与“经过前景后的像”解释“图像发生轻微形变”",
+    "结合“随机朝向的长轴”与“叠加微弱共同形变”解释“共同倾向留下来”",
+    "结合“逐区取平均”与“切向剪切”解释“拼出剪切图”",
+    "结合“不可见的前景”与“由形变定位质量”解释“还要校正望远镜的影响”"
+  ],
+  "renderer": "manimgx",
+  "style": "dark",
+  "art_style": "立体插画",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "duration_basis": "playback",
+    "target_duration_ms": 105532,
+    "tolerance_ms": 500
+  }
+}

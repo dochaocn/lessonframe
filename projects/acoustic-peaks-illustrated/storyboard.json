@@ -1,0 +1,407 @@
+{
+  "$schema": "../../schemas/storyboard.schema.json",
+  "version": "0.1.0",
+  "project_id": "acoustic-peaks-illustrated",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "title": "为什么宇宙微波背景的冷热斑里，藏着早期宇宙的声波？",
+      "objective": "结合“放大的温度起伏”与“角尺度上的起伏强度”解释“曲线上出现一串峰”",
+      "parameters": {
+        "cues": [
+          "先放大温差",
+          "挑出不同大小的斑点",
+          "曲线上出现一串峰"
+        ],
+        "section": "冷热斑的大小有规律吗"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为放大的温度起伏，右侧为角尺度上的起伏强度。左侧标记位置。观察“先放大温差”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“先放大温差”"
+            },
+            {
+              "id": "show",
+              "text": "左侧标记位置。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "这张满是斑点的天空图，画的是宇宙微波背景。红一点、蓝一点，只表示非常微小的温度差别。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为放大的温度起伏，右侧为角尺度上的起伏强度。右侧沿曲线跟踪白色标记。观察“挑出不同大小的斑点”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“挑出不同大小的斑点”"
+            },
+            {
+              "id": "show",
+              "text": "右侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "拿几把角度不同的尺子去量。先看大片的起伏，再看小片的起伏，统计每种尺度上的温差有多强。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为放大的温度起伏，右侧为角尺度上的起伏强度。右侧标记位置。观察“曲线上出现一串峰”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“曲线上出现一串峰”"
+            },
+            {
+              "id": "show",
+              "text": "右侧标记位置。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "把结果画成一条曲线，竟然有些尺度特别突出。要理解这些峰，得回到宇宙还不透明的时候。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 26726
+    },
+    {
+      "id": "scene_02",
+      "title": "光和物质一起振动",
+      "objective": "结合“引力和光压”与“压缩与稀疏交替”解释“压缩和稀疏交替”",
+      "parameters": {
+        "cues": [
+          "从一处密度偏高的地方开始",
+          "引力往里，压力往外",
+          "压缩和稀疏交替"
+        ],
+        "section": "光和物质一起振动"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为引力和光压，右侧为压缩与稀疏交替。左侧沿曲线跟踪白色标记。观察“从一处密度偏高的地方开始”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“从一处密度偏高的地方开始”"
+            },
+            {
+              "id": "show",
+              "text": "左侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "那时候，自由电子频繁散射光子，电子又跟原子核相互牵连。光和普通物质像流体一样共同运动。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为引力和光压，右侧为压缩与稀疏交替。左侧沿曲线跟踪白色标记、引出参照虚线，右侧沿曲线跟踪白色标记。观察“引力往里，压力往外”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dash",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“引力往里，压力往外”"
+            },
+            {
+              "id": "show",
+              "text": "左侧沿曲线跟踪白色标记、引出参照虚线，右侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "在稍微密一点的地方，引力把物质往里拉。压缩以后，光产生的压力又把流体向外推。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为引力和光压，右侧为压缩与稀疏交替。左侧沿曲线跟踪白色标记，右侧标记位置。观察“压缩和稀疏交替”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dash",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“压缩和稀疏交替”"
+            },
+            {
+              "id": "show",
+              "text": "左侧沿曲线跟踪白色标记，右侧标记位置。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "这样的压缩和稀疏会向周围传播。这就是声波。它发生在早期宇宙的流体里，跟今天空旷的太空很不一样。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 27781
+    },
+    {
+      "id": "scene_03",
+      "title": "同时按下快门",
+      "objective": "结合“三种振动节拍”与“同一时刻定格”解释“有的振动恰好经过中间”",
+      "parameters": {
+        "cues": [
+          "比较三种振动节拍",
+          "宇宙变得透明",
+          "有的振动恰好经过中间"
+        ],
+        "section": "同时按下快门"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为三种振动节拍，右侧为同一时刻定格。左侧沿曲线跟踪白色标记。观察“比较三种振动节拍”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“比较三种振动节拍”"
+            },
+            {
+              "id": "show",
+              "text": "左侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "让不同波长的扰动从相似的初始状态开始。短波变化快，长波变化慢，节拍各不相同。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为三种振动节拍，右侧为同一时刻定格。左侧沿曲线跟踪白色标记、引出参照虚线，右侧沿曲线跟踪白色标记。观察“宇宙变得透明”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dash",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“宇宙变得透明”"
+            },
+            {
+              "id": "show",
+              "text": "左侧沿曲线跟踪白色标记、引出参照虚线，右侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "等到光子可以大规模自由传播，想象我们同时按下快门。有的区域正压得最紧，有的刚好最稀。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为三种振动节拍，右侧为同一时刻定格。左侧沿曲线跟踪白色标记，右侧标记位置。观察“有的振动恰好经过中间”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dash",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“有的振动恰好经过中间”"
+            },
+            {
+              "id": "show",
+              "text": "左侧沿曲线跟踪白色标记，右侧标记位置。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "还有一些尺度，密度恰好接近平均值。只看密度这项，它们在快照上留下的起伏就小得多。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 26156
+    },
+    {
+      "id": "scene_04",
+      "title": "为什么不止一个峰",
+      "objective": "结合“振动的极值”与“简化的声学峰”解释“声学峰”",
+      "parameters": {
+        "cues": [
+          "不同次数都能到达极值",
+          "压缩和稀疏都能留下强信号",
+          "声学峰"
+        ],
+        "section": "为什么不止一个峰"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为振动的极值，右侧为简化的声学峰。左侧沿曲线跟踪白色标记。观察“不同次数都能到达极值”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“不同次数都能到达极值”"
+            },
+            {
+              "id": "show",
+              "text": "左侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "在同一段时间里，有的振动走到第一次压缩，有的已经反弹，又走到了下一次压缩。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为振动的极值，右侧为简化的声学峰。左侧沿曲线跟踪白色标记、引出参照虚线，右侧沿曲线跟踪白色标记。观察“压缩和稀疏都能留下强信号”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dash",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“压缩和稀疏都能留下强信号”"
+            },
+            {
+              "id": "show",
+              "text": "左侧沿曲线跟踪白色标记、引出参照虚线，右侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "我们统计的是起伏的强弱。无论偏高还是偏低，跟平均值相差得多，都能贡献很强的信号。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为振动的极值，右侧为简化的声学峰。左侧沿曲线跟踪白色标记，右侧标记位置。观察“声学峰”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dash",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“声学峰”"
+            },
+            {
+              "id": "show",
+              "text": "左侧沿曲线跟踪白色标记，右侧标记位置。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "于是一些特定尺度反复突出，形成声学峰。测量这些峰的位置和高度，就能研究早期宇宙里有哪些物质。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 25543
+    }
+  ]
+}

@@ -1,0 +1,432 @@
+{
+  "$schema": "../../schemas/storyboard.schema.json",
+  "version": "0.1.0",
+  "project_id": "solar-thermostat-illustrated",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "title": "为什么太阳核心的聚变稍一加快，就会给自己降温？",
+      "objective": "结合“太阳核心的压强”与“升温后的聚变”解释“原子核更容易靠近”",
+      "parameters": {
+        "cues": [
+          "先看两股作用",
+          "给核心一个小扰动",
+          "原子核更容易靠近"
+        ],
+        "section": "把太阳核心调热一点"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为太阳核心的压强，右侧为升温后的聚变。左侧圈出范围，右侧沿曲线跟踪白色标记。观察“先看两股作用”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.drawing.ring",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“先看两股作用”"
+            },
+            {
+              "id": "show",
+              "text": "左侧圈出范围，右侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "太阳这么重，内部的气体一直受到向内的引力。越往中心，支撑上层所需的压强越高。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为太阳核心的压强，右侧为升温后的聚变。左侧圈出范围、画出方向箭头，右侧沿曲线跟踪白色标记。观察“给核心一个小扰动”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.polyline",
+            "components.drawing.ring",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“给核心一个小扰动”"
+            },
+            {
+              "id": "show",
+              "text": "左侧圈出范围、画出方向箭头，右侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "现在做个思想实验。让核心温度稍微升高一点，最先发生变化的会是什么？"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为太阳核心的压强，右侧为升温后的聚变。右侧标注“回到平衡附近”。观察“原子核更容易靠近”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.polyline",
+            "components.drawing.ring",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“原子核更容易靠近”"
+            },
+            {
+              "id": "show",
+              "text": "右侧标注“回到平衡附近”。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "粒子热运动更快，能靠得足够近、发生聚变的机会增加，核心每秒释放的能量也跟着增加。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 23893
+    },
+    {
+      "id": "scene_02",
+      "title": "加速会一直继续吗",
+      "objective": "结合“暂时固定密度”与“温度和产能增幅”解释“气体有空间膨胀”",
+      "parameters": {
+        "cues": [
+          "先让密度保持不变",
+          "升温百分之一",
+          "气体有空间膨胀"
+        ],
+        "section": "加速会一直继续吗"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为暂时固定密度，右侧为温度和产能增幅。左侧圈出范围，右侧比较柱高。观察“先让密度保持不变”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.plate",
+            "components.drawing.ring",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“先让密度保持不变”"
+            },
+            {
+              "id": "show",
+              "text": "左侧圈出范围，右侧比较柱高。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "先把密度暂时固定。太阳核心主要靠质子之间开始的一串反应，把氢变成氦。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为暂时固定密度，右侧为温度和产能增幅。左侧圈出范围、画出方向箭头，右侧标注“+1.0%”、比较柱高。观察“升温百分之一”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.plate",
+            "components.drawing.ring",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“升温百分之一”"
+            },
+            {
+              "id": "show",
+              "text": "左侧圈出范围、画出方向箭头，右侧标注“+1.0%”、比较柱高。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "在太阳现在的核心温度附近，粗略估算，温度升高百分之一，产能速率就可能增加约百分之四。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为暂时固定密度，右侧为温度和产能增幅。右侧标注“+4.1%”。观察“气体有空间膨胀”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.plate",
+            "components.drawing.ring",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“气体有空间膨胀”"
+            },
+            {
+              "id": "show",
+              "text": "右侧标注“+4.1%”。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "多出来的能量使压强上升。要是把气体关在硬壳里，情况会不同。太阳却能向外膨胀。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 23581
+    },
+    {
+      "id": "scene_03",
+      "title": "膨胀带来降温",
+      "objective": "结合“核心膨胀”与“温度和密度回落”解释“聚变减慢”",
+      "parameters": {
+        "cues": [
+          "气体向外做功",
+          "温度和密度回落",
+          "聚变减慢"
+        ],
+        "section": "膨胀带来降温"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为核心膨胀，右侧为温度和密度回落。左侧圈出范围，右侧沿曲线跟踪白色标记。观察“气体向外做功”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.drawing.ring",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“气体向外做功”"
+            },
+            {
+              "id": "show",
+              "text": "左侧圈出范围，右侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "核心向外膨胀，要推开上方的物质，还得克服引力。这些功需要消耗能量。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为核心膨胀，右侧为温度和密度回落。左侧圈出范围、画出方向箭头，右侧沿曲线跟踪白色标记。观察“温度和密度回落”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.polyline",
+            "components.drawing.ring",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“温度和密度回落”"
+            },
+            {
+              "id": "show",
+              "text": "左侧圈出范围、画出方向箭头，右侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "膨胀中的气体冷却下来。同一份物质占据更多空间，单位体积里的粒子也少了。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为核心膨胀，右侧为温度和密度回落。右侧标注“回到平衡附近”。观察“聚变减慢”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.polyline",
+            "components.drawing.ring",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“聚变减慢”"
+            },
+            {
+              "id": "show",
+              "text": "右侧标注“回到平衡附近”。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "原子核相遇的机会减少，聚变不再像刚升温时那么快。这一步，抵消了最初的变化。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 22644
+    },
+    {
+      "id": "scene_04",
+      "title": "把扰动反过来",
+      "objective": "结合“核心收缩”与“轻微降温后的调节”解释“长期的负反馈”",
+      "parameters": {
+        "cues": [
+          "假设核心稍微变冷",
+          "收缩让气体回暖",
+          "长期的负反馈"
+        ],
+        "section": "把扰动反过来"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为核心收缩，右侧为轻微降温后的调节。左侧圈出范围，右侧沿曲线跟踪白色标记。观察“假设核心稍微变冷”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.drawing.ring",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“假设核心稍微变冷”"
+            },
+            {
+              "id": "show",
+              "text": "左侧圈出范围，右侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "如果一开始是温度偏低，聚变变慢，供给的能量赶不上流出去的能量，又会怎样？"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为核心收缩，右侧为轻微降温后的调节。左侧圈出范围、画出方向箭头，右侧沿曲线跟踪白色标记。观察“收缩让气体回暖”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.polyline",
+            "components.drawing.ring",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“收缩让气体回暖”"
+            },
+            {
+              "id": "show",
+              "text": "左侧圈出范围、画出方向箭头，右侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "内部支撑减弱，引力让核心略微收缩。压缩使气体重新升温，聚变又加快了。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为核心收缩，右侧为轻微降温后的调节。右侧标注“回到平衡附近”。观察“长期的负反馈”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.polyline",
+            "components.drawing.ring",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“长期的负反馈”"
+            },
+            {
+              "id": "show",
+              "text": "右侧标注“回到平衡附近”。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "这就是太阳的自我调节。它要花时间，也不能补回消耗掉的氢，却能让太阳长期稳定地发光。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 23551
+    }
+  ]
+}

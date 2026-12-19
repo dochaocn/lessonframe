@@ -1,0 +1,426 @@
+{
+  "$schema": "../../schemas/storyboard.schema.json",
+  "version": "0.1.0",
+  "project_id": "disk-underside-illustrated",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "title": "为什么从黑洞上方看，竟能看见吸积盘的底面？",
+      "objective": "结合“不透明的盘”与“带内缘的发光盘”解释“换成黑洞周围的薄盘”",
+      "parameters": {
+        "cues": [
+          "先看普通圆盘",
+          "挡住背面的光",
+          "换成黑洞周围的薄盘"
+        ],
+        "section": "给盘的两面涂色"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为不透明的盘，右侧为带内缘的发光盘。左侧标记位置、沿曲线跟踪白色标记，右侧标记位置、沿曲线跟踪白色标记。观察“先看普通圆盘”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.black_hole.hole",
+            "components.classroom.watermark",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“先看普通圆盘”"
+            },
+            {
+              "id": "show",
+              "text": "左侧标记位置、沿曲线跟踪白色标记，右侧标记位置、沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "把一张不透明的圆盘悬在空中。上面涂金色，底面涂蓝色。相机放在盘面上方。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为不透明的盘，右侧为带内缘的发光盘。左侧沿曲线跟踪白色标记，右侧沿曲线跟踪白色标记。观察“挡住背面的光”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.black_hole.hole",
+            "components.classroom.watermark",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“挡住背面的光”"
+            },
+            {
+              "id": "show",
+              "text": "左侧沿曲线跟踪白色标记，右侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "如果光只沿直线走，相机能拍到上表面。底面发出的光要么向下走，要么被圆盘自己挡住。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为不透明的盘，右侧为带内缘的发光盘。左侧圈出范围，右侧圈出范围。观察“换成黑洞周围的薄盘”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.black_hole.hole",
+            "components.classroom.watermark",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.drawing.ring",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“换成黑洞周围的薄盘”"
+            },
+            {
+              "id": "show",
+              "text": "左侧圈出范围，右侧圈出范围。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "现在挖去中央一块，把它换成围绕黑洞发光的薄盘。相机仍在上方，图像里却多了一道很细的蓝弧。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 26193
+    },
+    {
+      "id": "scene_02",
+      "title": "跟着一束光走",
+      "objective": "结合“底面向下出发”与“穿过内缘空隙”解释“从内缘空隙穿过”",
+      "parameters": {
+        "cues": [
+          "从底面向下发出",
+          "靠近黑洞时弯曲",
+          "从内缘空隙穿过"
+        ],
+        "section": "跟着一束光走"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为底面向下出发，右侧为穿过内缘空隙。左侧标记位置、沿曲线跟踪白色标记，右侧标记位置、沿曲线跟踪白色标记。观察“从底面向下发出”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.black_hole.hole",
+            "components.classroom.watermark",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“从底面向下发出”"
+            },
+            {
+              "id": "show",
+              "text": "左侧标记位置、沿曲线跟踪白色标记，右侧标记位置、沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "从薄盘底面挑一束朝下、又稍微朝向黑洞的光。开始，它确实离上方的相机越来越远。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为底面向下出发，右侧为穿过内缘空隙。左侧沿曲线跟踪白色标记，右侧沿曲线跟踪白色标记。观察“靠近黑洞时弯曲”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.black_hole.hole",
+            "components.classroom.watermark",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“靠近黑洞时弯曲”"
+            },
+            {
+              "id": "show",
+              "text": "左侧沿曲线跟踪白色标记，右侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "黑洞周围的时空强烈弯曲。这束光如果经过合适的位置，向前走的同时，路径就能发生很大的偏折。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为底面向下出发，右侧为穿过内缘空隙。左侧圈出范围，右侧圈出范围。观察“从内缘空隙穿过”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.black_hole.hole",
+            "components.classroom.watermark",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.drawing.ring",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“从内缘空隙穿过”"
+            },
+            {
+              "id": "show",
+              "text": "左侧圈出范围，右侧圈出范围。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "它绕过黑洞，从薄盘内缘的空隙穿到上方。只要没有再撞上盘面，就有机会进入相机。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 26393
+    },
+    {
+      "id": "scene_03",
+      "title": "从照片倒着找",
+      "objective": "结合“从相机反推光路”与“不同表面留下的像”解释“同一个盘，多条路径”",
+      "parameters": {
+        "cues": [
+          "从一个像素反推",
+          "第一次碰到哪一面",
+          "同一个盘，多条路径"
+        ],
+        "section": "从照片倒着找"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为从相机反推光路，右侧为不同表面留下的像。左侧标记位置、沿曲线跟踪白色标记，右侧显示盘面。观察“从一个像素反推”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.black_hole.disk",
+            "components.black_hole.hole",
+            "components.classroom.watermark",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“从一个像素反推”"
+            },
+            {
+              "id": "show",
+              "text": "左侧标记位置、沿曲线跟踪白色标记，右侧显示盘面。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "天文学家做模拟时，常从相机往回追。先选一个金色的像素，沿着它对应的方向往回走。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为从相机反推光路，右侧为不同表面留下的像。左侧沿曲线跟踪白色标记，右侧描出轨迹。观察“第一次碰到哪一面”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.black_hole.disk",
+            "components.black_hole.hole",
+            "components.classroom.watermark",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“第一次碰到哪一面”"
+            },
+            {
+              "id": "show",
+              "text": "左侧沿曲线跟踪白色标记，右侧描出轨迹。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "这条光路先碰到盘的上表面。再换到蓝弧里的一个像素，反向的光路绕过去，先碰到的却是底面。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为从相机反推光路，右侧为不同表面留下的像。左侧圈出范围，右侧圈出范围。观察“同一个盘，多条路径”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.black_hole.disk",
+            "components.black_hole.hole",
+            "components.classroom.watermark",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.drawing.ring",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“同一个盘，多条路径”"
+            },
+            {
+              "id": "show",
+              "text": "左侧圈出范围，右侧圈出范围。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "两种颜色标的是同一张盘的两面。蓝弧的位置，记录的是光到达相机时的方向。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 25643
+    },
+    {
+      "id": "scene_04",
+      "title": "能看见视界里面吗",
+      "objective": "结合“回到视界外侧”与“遮挡改变可见范围”解释“能否看见还取决于遮挡”",
+      "parameters": {
+        "cues": [
+          "检查最接近黑洞的位置",
+          "始终留在视界外",
+          "能否看见还取决于遮挡"
+        ],
+        "section": "能看见视界里面吗"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为回到视界外侧，右侧为遮挡改变可见范围。左侧标记位置、沿曲线跟踪白色标记，右侧标记位置、沿曲线跟踪白色标记。观察“检查最接近黑洞的位置”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.black_hole.hole",
+            "components.classroom.watermark",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“检查最接近黑洞的位置”"
+            },
+            {
+              "id": "show",
+              "text": "左侧标记位置、沿曲线跟踪白色标记，右侧标记位置、沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "把镜头推近，找找这束光离黑洞最近的地方。它有没有穿过事件视界，再从里面钻出来？"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为回到视界外侧，右侧为遮挡改变可见范围。左侧沿曲线跟踪白色标记，右侧沿曲线跟踪白色标记。观察“始终留在视界外”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.black_hole.hole",
+            "components.classroom.watermark",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“始终留在视界外”"
+            },
+            {
+              "id": "show",
+              "text": "左侧沿曲线跟踪白色标记，右侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "没有。能抵达相机的这条光路，从头到尾都在视界外。再靠里一些的光，可能就回不来了。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为回到视界外侧，右侧为遮挡改变可见范围。左侧圈出范围，右侧描出轨迹。观察“能否看见还取决于遮挡”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.black_hole.hole",
+            "components.classroom.watermark",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.drawing.ring",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“能否看见还取决于遮挡”"
+            },
+            {
+              "id": "show",
+              "text": "左侧圈出范围，右侧描出轨迹。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "如果盘很厚，空隙被挡住，这道弧也可能消失。看到底面，既要光路弯得够多，还要一路畅通。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 26281
+    }
+  ]
+}

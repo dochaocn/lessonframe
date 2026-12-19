@@ -1,0 +1,433 @@
+{
+  "$schema": "../../schemas/storyboard.schema.json",
+  "version": "0.1.0",
+  "project_id": "stellar-reflex-illustrated",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "title": "为什么看不见行星，也能从恒星的摆动发现它？",
+      "objective": "结合“同一颗星的暗线”与“视向速度随时间变化”解释“向两边交替偏移”",
+      "parameters": {
+        "cues": [
+          "看同一条暗线",
+          "扣掉整体运动",
+          "向两边交替偏移"
+        ],
+        "section": "光谱里有个节拍"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为同一颗星的暗线，右侧为视向速度随时间变化。左侧显示谱带，右侧沿曲线跟踪白色标记、标记位置。观察“看同一条暗线”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dash",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.spectrum.visible_band"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“看同一条暗线”"
+            },
+            {
+              "id": "show",
+              "text": "左侧显示谱带，右侧沿曲线跟踪白色标记、标记位置。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "照片上，这颗星旁边黑漆漆的。可把几晚的光谱排起来，暗线却来回挪动。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为同一颗星的暗线，右侧为视向速度随时间变化。左侧显示谱带，右侧标记位置。观察“扣掉整体运动”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dash",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.spectrum.visible_band"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“扣掉整体运动”"
+            },
+            {
+              "id": "show",
+              "text": "左侧显示谱带，右侧标记位置。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "先校正地球自己的运动，再减去恒星系统整体朝向我们的那部分速度。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为同一颗星的暗线，右侧为视向速度随时间变化。左侧显示谱带，右侧标记位置。观察“向两边交替偏移”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dash",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.spectrum.visible_band"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“向两边交替偏移”"
+            },
+            {
+              "id": "show",
+              "text": "左侧显示谱带，右侧标记位置。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "暗线一会儿偏蓝，一会儿偏红。恒星正轮流向我们靠近，又从我们身边退开。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 20893
+    },
+    {
+      "id": "scene_02",
+      "title": "从曲线读出周期",
+      "objective": "结合“第四、八、十二天”与“波峰间隔”解释“每隔四天重复”",
+      "parameters": {
+        "cues": [
+          "横轴记录天数",
+          "圈出三个波峰",
+          "每隔四天重复"
+        ],
+        "section": "从曲线读出周期"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为第四、八、十二天，右侧为波峰间隔。左侧显示谱带，右侧沿曲线跟踪白色标记。观察“横轴记录天数”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dash",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.spectrum.visible_band"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“横轴记录天数”"
+            },
+            {
+              "id": "show",
+              "text": "左侧显示谱带，右侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "把远离记在零线上方，靠近记在下方。每天测一次，就能画出一条速度曲线。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为第四、八、十二天，右侧为波峰间隔。左侧显示谱带，右侧标记位置、标注“4”、标注“8”、标注“12”。观察“圈出三个波峰”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.dash",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.spectrum.visible_band"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“圈出三个波峰”"
+            },
+            {
+              "id": "show",
+              "text": "左侧显示谱带，右侧标记位置、标注“4”、标注“8”、标注“12”。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "这组模拟数据里，第四天、第八天和第十二天，速度都到了最高点。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为第四、八、十二天，右侧为波峰间隔。左侧显示谱带，右侧画出方向箭头。观察“每隔四天重复”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.dash",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.spectrum.visible_band"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“每隔四天重复”"
+            },
+            {
+              "id": "show",
+              "text": "左侧显示谱带，右侧画出方向箭头。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "从一个波峰走到下一个，刚好四天。究竟是什么在有节奏地拉动这颗星？"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 20426
+    },
+    {
+      "id": "scene_03",
+      "title": "把行星放回画面",
+      "objective": "结合“围绕共同质心”与“一圈的速度投影”解释“一圈对应一个周期”",
+      "parameters": {
+        "cues": [
+          "两颗天体互相吸引",
+          "共同质心靠近恒星",
+          "一圈对应一个周期"
+        ],
+        "section": "把行星放回画面"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为围绕共同质心，右侧为一圈的速度投影。左侧沿曲线跟踪白色标记、标记位置，右侧沿曲线跟踪白色标记。观察“两颗天体互相吸引”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“两颗天体互相吸引”"
+            },
+            {
+              "id": "show",
+              "text": "左侧沿曲线跟踪白色标记、标记位置，右侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "把光芒里藏着的行星画出来。恒星拉住行星，行星也在拉动恒星。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为围绕共同质心，右侧为一圈的速度投影。左侧沿曲线跟踪白色标记、定位行星，右侧标记位置。观察“共同质心靠近恒星”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.planet_art.planet_surface",
+            "components.sky_pair.SkyPair",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“共同质心靠近恒星”"
+            },
+            {
+              "id": "show",
+              "text": "左侧沿曲线跟踪白色标记、定位行星，右侧标记位置。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "它们围绕同一个质心转。恒星重得多，绕的圈也小得多，这里特意画大了一些。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为围绕共同质心，右侧为一圈的速度投影。右侧标记位置、画出方向箭头。观察“一圈对应一个周期”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.planet_art.planet_surface",
+            "components.sky_pair.SkyPair",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“一圈对应一个周期”"
+            },
+            {
+              "id": "show",
+              "text": "右侧标记位置、画出方向箭头。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "从侧面看，小圈的一边朝向我们，另一边背离我们。绕完一圈，速度就重复一次。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 21219
+    },
+    {
+      "id": "scene_04",
+      "title": "怎样排除别的解释",
+      "objective": "结合“行星与星斑”与“对照另一次观测”解释“检查线形和亮度”",
+      "parameters": {
+        "cues": [
+          "四天只是线索",
+          "也要查恒星活动",
+          "检查线形和亮度"
+        ],
+        "section": "怎样排除别的解释"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为行星与星斑，右侧为对照另一次观测。左侧沿曲线跟踪白色标记、标记位置，右侧沿曲线跟踪白色标记。观察“四天只是线索”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“四天只是线索”"
+            },
+            {
+              "id": "show",
+              "text": "左侧沿曲线跟踪白色标记、标记位置，右侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "按这个模型，绕一圈要四天。可只凭这条曲线，就能确定是一颗行星吗？"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为行星与星斑，右侧为对照另一次观测。左侧沿曲线跟踪白色标记、定位行星，右侧沿曲线跟踪白色标记。观察“也要查恒星活动”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.planet_art.planet_surface",
+            "components.sky_pair.SkyPair",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“也要查恒星活动”"
+            },
+            {
+              "id": "show",
+              "text": "左侧沿曲线跟踪白色标记、定位行星，右侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "还得小心。恒星自转时，表面的暗斑也会轮流经过两侧，让谱线看起来在动。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为行星与星斑，右侧为对照另一次观测。右侧标注“相位是否稳定？”。观察“检查线形和亮度”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.planet_art.planet_surface",
+            "components.sky_pair.SkyPair",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“检查线形和亮度”"
+            },
+            {
+              "id": "show",
+              "text": "右侧标注“相位是否稳定？”。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "再对照谱线形状、亮度和长期的周期。排除了这些干扰，行星的解释才更有说服力。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 23538
+    }
+  ]
+}

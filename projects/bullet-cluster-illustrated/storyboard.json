@@ -1,0 +1,405 @@
+{
+  "$schema": "../../schemas/storyboard.schema.json",
+  "version": "0.1.0",
+  "project_id": "bullet-cluster-illustrated",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "title": "为什么子弹星系团里，质量最集中的地方偏离了最亮的热气体？",
+      "objective": "结合“可见光里的两团星系”与“热气体轮廓”解释“第二张找热气体”",
+      "parameters": {
+        "cues": [
+          "同一片天空",
+          "第一张找星系",
+          "第二张找热气体"
+        ],
+        "section": "把三张图对齐"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为可见光里的两团星系，右侧为热气体轮廓。左侧定位星系，右侧定位星系。观察“同一片天空”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“同一片天空”"
+            },
+            {
+              "id": "show",
+              "text": "左侧定位星系，右侧定位星系。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "两个星系团迎面穿过彼此。对准碰撞后的现场，我们能拍到三张看起来很不一样的图。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为可见光里的两团星系，右侧为热气体轮廓。右侧描出轨迹。观察“第一张找星系”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“第一张找星系”"
+            },
+            {
+              "id": "show",
+              "text": "右侧描出轨迹。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "在可见光照片里，先圈出两群星系。它们像两队已经擦肩而过的萤火虫，分散在左右两边。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为可见光里的两团星系，右侧为热气体轮廓。左侧画出方向箭头，右侧画出方向箭头。观察“第二张找热气体”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.polyline",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“第二张找热气体”"
+            },
+            {
+              "id": "show",
+              "text": "左侧画出方向箭头，右侧画出方向箭头。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "换到能看见高能射线的望远镜。两群星系之间，冒出大片明亮的热气体，其中一块像颗子弹。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 24963
+    },
+    {
+      "id": "scene_02",
+      "title": "为什么气体落在后面",
+      "objective": "结合“相遇以前”与“相遇以后”解释“气体相互阻挡”",
+      "parameters": {
+        "cues": [
+          "把碰撞倒放",
+          "星系彼此错过",
+          "气体相互阻挡"
+        ],
+        "section": "为什么气体落在后面"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为相遇以前，右侧为相遇以后。左侧定位星系，右侧定位星系。观察“把碰撞倒放”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“把碰撞倒放”"
+            },
+            {
+              "id": "show",
+              "text": "左侧定位星系，右侧定位星系。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "在相遇之前，每个星系团里都混着星系、热气体，还有我们想追踪的暗物质。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为相遇以前，右侧为相遇以后。左侧描出轨迹，右侧描出轨迹。观察“星系彼此错过”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“星系彼此错过”"
+            },
+            {
+              "id": "show",
+              "text": "左侧描出轨迹，右侧描出轨迹。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "两团迎面相遇，星系之间的空隙通常很大。大多数星系没发生直接碰撞，就穿了过去。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为相遇以前，右侧为相遇以后。左侧画出方向箭头，右侧画出方向箭头。观察“气体相互阻挡”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.polyline",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“气体相互阻挡”"
+            },
+            {
+              "id": "show",
+              "text": "左侧画出方向箭头，右侧画出方向箭头。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "两团气体却会挤压彼此，形成激波，升温减速。它们于是落在已经穿过去的星系后面。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 23768
+    },
+    {
+      "id": "scene_03",
+      "title": "第三张图给质量定位",
+      "objective": "结合“透镜质量峰”与“气体峰与质量峰”解释“质量峰偏向两侧”",
+      "parameters": {
+        "cues": [
+          "从背景星系借光",
+          "先猜峰值的位置",
+          "质量峰偏向两侧"
+        ],
+        "section": "第三张图给质量定位"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为透镜质量峰，右侧为气体峰与质量峰。左侧定位星系，右侧定位星系。观察“从背景星系借光”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“从背景星系借光”"
+            },
+            {
+              "id": "show",
+              "text": "左侧定位星系，右侧定位星系。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "再看更远处的星系。利用它们的像受到的引力扭曲，可以估算前面所有物质加起来的质量分布。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为透镜质量峰，右侧为气体峰与质量峰。右侧描出轨迹。观察“先猜峰值的位置”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“先猜峰值的位置”"
+            },
+            {
+              "id": "show",
+              "text": "右侧描出轨迹。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "星系团的普通物质里，热气体占了很大一部分。如果只有这些普通物质，质量峰应该更靠近哪儿？"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为透镜质量峰，右侧为气体峰与质量峰。左侧描出轨迹，右侧描出轨迹。观察“质量峰偏向两侧”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“质量峰偏向两侧”"
+            },
+            {
+              "id": "show",
+              "text": "左侧描出轨迹，右侧描出轨迹。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "叠上透镜测出的轮廓。主要的质量峰更靠近两侧的星系，和中间最亮的热气体明显错开了。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 26526
+    },
+    {
+      "id": "scene_04",
+      "title": "这次错位说明什么",
+      "objective": "结合“气体减速”与“大部分质量穿过”解释“对暗物质的独立检验”",
+      "parameters": {
+        "cues": [
+          "亮度不能直接当质量",
+          "大部分质量穿了过去",
+          "对暗物质的独立检验"
+        ],
+        "section": "这次错位说明什么"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为气体减速，右侧为大部分质量穿过。左侧定位星系，右侧定位星系。观察“亮度不能直接当质量”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“亮度不能直接当质量”"
+            },
+            {
+              "id": "show",
+              "text": "左侧定位星系，右侧定位星系。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "热气体发出的射线有多强，还跟密度和温度有关。所以要先估算气体的分布，再比较质量。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为气体减速，右侧为大部分质量穿过。左侧描出轨迹，右侧描出轨迹。观察“大部分质量穿了过去”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“大部分质量穿了过去”"
+            },
+            {
+              "id": "show",
+              "text": "左侧描出轨迹，右侧描出轨迹。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "比较后仍然可以看到，大量产生引力的物质跟着星系穿了过去，没有像气体那样受到强烈阻挡。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为气体减速，右侧为大部分质量穿过。左侧描出轨迹，右侧描出轨迹。观察“对暗物质的独立检验”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“对暗物质的独立检验”"
+            },
+            {
+              "id": "show",
+              "text": "左侧描出轨迹，右侧描出轨迹。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "这正是相互碰撞很少的暗物质模型所预期的表现。错开的两张图，让我们能检验暗物质在碰撞中怎样运动。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 26856
+    }
+  ]
+}

@@ -1,0 +1,502 @@
+{
+  "$schema": "../../schemas/timeline.schema.json",
+  "version": "0.1.0",
+  "project_id": "solar-thermostat-illustrated",
+  "timing": "estimated",
+  "scenes": [
+    {
+      "scene_id": "scene_01",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 8313,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8103
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 4478,
+              "text": "太阳这么重，内部的气体一直受到向内的引力。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 4538,
+              "duration_ms": 3625,
+              "text": "越往中心，支撑上层所需的压强越高。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 7520,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 7140
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 4544,
+              "text": "现在做个思想实验。让核心温度稍微升高一点，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 4604,
+              "duration_ms": 2596,
+              "text": "最先发生变化的会是什么？",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 8060,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 7850
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 1570,
+              "text": "粒子热运动更快，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 1630,
+              "duration_ms": 3336,
+              "text": "能靠得足够近、发生聚变的机会增加，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 4966,
+              "duration_ms": 2944,
+              "text": "核心每秒释放的能量也跟着增加。",
+              "narration_id": "voice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_02",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 7298,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 7088
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 1876,
+              "text": "先把密度暂时固定。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 1936,
+              "duration_ms": 3961,
+              "text": "太阳核心主要靠质子之间开始的一串反应，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 5897,
+              "duration_ms": 1251,
+              "text": "把氢变成氦。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 7673,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 7463
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 2310,
+              "text": "在太阳现在的核心温度附近，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 2370,
+              "duration_ms": 2488,
+              "text": "粗略估算，温度升高百分之一，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 4858,
+              "duration_ms": 2665,
+              "text": "产能速率就可能增加约百分之四。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 8610,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8400
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 5084,
+              "text": "多出来的能量使压强上升。要是把气体关在硬壳里，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 5144,
+              "duration_ms": 3316,
+              "text": "情况会不同。太阳却能向外膨胀。",
+              "narration_id": "voice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_03",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 7123,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6913
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3352,
+              "text": "核心向外膨胀，要推开上方的物质，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3412,
+              "duration_ms": 3561,
+              "text": "还得克服引力。这些功需要消耗能量。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 7598,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 7388
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 4855,
+              "text": "膨胀中的气体冷却下来。同一份物质占据更多空间，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 4915,
+              "duration_ms": 2533,
+              "text": "单位体积里的粒子也少了。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 7923,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 7713
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 2293,
+              "text": "原子核相遇的机会减少，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 2353,
+              "duration_ms": 2710,
+              "text": "聚变不再像刚升温时那么快。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 5063,
+              "duration_ms": 2710,
+              "text": "这一步，抵消了最初的变化。",
+              "narration_id": "voice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_04",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 7118,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6738
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 2995,
+              "text": "如果一开始是温度偏低，聚变变慢，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3055,
+              "duration_ms": 3743,
+              "text": "供给的能量赶不上流出去的能量，又会怎样？",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 7673,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 4250
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 7463
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 3732,
+              "text": "内部支撑减弱，引力让核心略微收缩。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 3792,
+              "duration_ms": 3731,
+              "text": "压缩使气体重新升温，聚变又加快了。",
+              "narration_id": "voice"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 8760,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 230
+            },
+            {
+              "action_id": "show",
+              "start_ms": 310,
+              "duration_ms": 1480
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8550
+            }
+          ],
+          "captions": [
+            {
+              "start_ms": 60,
+              "duration_ms": 2294,
+              "text": "这就是太阳的自我调节。",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 2354,
+              "duration_ms": 3545,
+              "text": "它要花时间，也不能补回消耗掉的氢，",
+              "narration_id": "voice"
+            },
+            {
+              "start_ms": 5899,
+              "duration_ms": 2711,
+              "text": "却能让太阳长期稳定地发光。",
+              "narration_id": "voice"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

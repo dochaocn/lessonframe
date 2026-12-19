@@ -1,0 +1,422 @@
+{
+  "$schema": "../../schemas/storyboard.schema.json",
+  "version": "0.1.0",
+  "project_id": "jupiter-slingshot-illustrated",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "title": "为什么飞船离开木星时也被往回拉，却还能借它加速？",
+      "objective": "结合“随木星飞行”与“相对速率相同”解释“快慢相同，方向变了”",
+      "parameters": {
+        "cues": [
+          "先跟着木星走",
+          "关掉发动机",
+          "快慢相同，方向变了"
+        ],
+        "section": "飞近又飞远"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为随木星飞行，右侧为相对速率相同。左侧沿曲线跟踪白色标记。观察“先跟着木星走”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.planet_art.planet_surface",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“先跟着木星走”"
+            },
+            {
+              "id": "show",
+              "text": "左侧沿曲线跟踪白色标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "飞船冲向木星，引力让它越来越快。可飞过木星以后，引力又在背后往回拉。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为随木星飞行，右侧为相对速率相同。左侧画出方向箭头，右侧画出方向箭头。观察“关掉发动机”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.planet_art.planet_surface",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“关掉发动机”"
+            },
+            {
+              "id": "show",
+              "text": "左侧画出方向箭头，右侧画出方向箭头。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "假定发动机全程关闭，先忽略太阳的干扰。在离木星同样远的两处，读出飞船的速率。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为随木星飞行，右侧为相对速率相同。右侧画出方向箭头、标注“10 km/s”。观察“快慢相同，方向变了”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.planet_art.planet_surface",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“快慢相同，方向变了”"
+            },
+            {
+              "id": "show",
+              "text": "右侧画出方向箭头、标注“10 km/s”。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "飞进来和飞出去一样快。木星把速度箭头拐了个弯，箭头的长度却没变。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 22109
+    },
+    {
+      "id": "scene_02",
+      "title": "换到太阳的视角",
+      "objective": "结合“木星绕日运动”与“速度首尾相接”解释“比较合成后的长度”",
+      "parameters": {
+        "cues": [
+          "木星也在前进",
+          "把两支箭头接起来",
+          "比较合成后的长度"
+        ],
+        "section": "换到太阳的视角"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为木星绕日运动，右侧为速度首尾相接。左侧沿曲线跟踪白色标记，右侧画出方向箭头。观察“木星也在前进”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.planet_art.planet_surface",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“木星也在前进”"
+            },
+            {
+              "id": "show",
+              "text": "左侧沿曲线跟踪白色标记，右侧画出方向箭头。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "现在把画面拉远。木星自己还在绕太阳跑，速度大约是每秒十三千米。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为木星绕日运动，右侧为速度首尾相接。左侧画出方向箭头，右侧画出方向箭头。观察“把两支箭头接起来”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.planet_art.planet_surface",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“把两支箭头接起来”"
+            },
+            {
+              "id": "show",
+              "text": "左侧画出方向箭头，右侧画出方向箭头。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "要知道飞船相对太阳跑多快，就得把相对木星的速度，接到木星速度箭头的末端。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为木星绕日运动，右侧为速度首尾相接。右侧画出方向箭头、标注“日心系”。观察“比较合成后的长度”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.planet_art.planet_surface",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“比较合成后的长度”"
+            },
+            {
+              "id": "show",
+              "text": "右侧画出方向箭头、标注“日心系”。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "从共同的起点连向两个终点。飞船离开时的那支合成箭头，明显更长。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 21669
+    },
+    {
+      "id": "scene_03",
+      "title": "能量从哪里来",
+      "objective": "结合“飞船与木星”与“日心速度变化”解释“木星也受到拉力”",
+      "parameters": {
+        "cues": [
+          "来时有一部分逆着走",
+          "去时有一部分顺着走",
+          "木星也受到拉力"
+        ],
+        "section": "能量从哪里来"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为飞船与木星，右侧为日心速度变化。左侧沿曲线跟踪白色标记，右侧画出方向箭头。观察“来时有一部分逆着走”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.planet_art.planet_surface",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“来时有一部分逆着走”"
+            },
+            {
+              "id": "show",
+              "text": "左侧沿曲线跟踪白色标记，右侧画出方向箭头。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "看这个例子。飞船来的时候，一部分速度跟木星前进的方向相反，抵消了木星的一部分速度。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为飞船与木星，右侧为日心速度变化。左侧画出方向箭头，右侧画出方向箭头。观察“去时有一部分顺着走”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.planet_art.planet_surface",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“去时有一部分顺着走”"
+            },
+            {
+              "id": "show",
+              "text": "左侧画出方向箭头，右侧画出方向箭头。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "飞出去时，这一部分变成了顺着木星走。站在太阳这边，飞船真的变快了。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为飞船与木星，右侧为日心速度变化。左侧画出方向箭头，右侧画出方向箭头、标注“动能增加”。观察“木星也受到拉力”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.planet_art.planet_surface",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“木星也受到拉力”"
+            },
+            {
+              "id": "show",
+              "text": "左侧画出方向箭头，右侧画出方向箭头、标注“动能增加”。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "多出来的能量来自木星的轨道运动。飞船同样拉了木星，只是木星太重，变化小得很难察觉。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 24781
+    },
+    {
+      "id": "scene_04",
+      "title": "换一边飞过去",
+      "objective": "结合“偏转方向相反”与“合成速度减小”解释“飞掠路线决定得失”",
+      "parameters": {
+        "cues": [
+          "把偏转方向反过来",
+          "日心速度反而减小",
+          "飞掠路线决定得失"
+        ],
+        "section": "换一边飞过去"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为偏转方向相反，右侧为合成速度减小。左侧沿曲线跟踪白色标记，右侧画出方向箭头。观察“把偏转方向反过来”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.planet_art.planet_surface",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“把偏转方向反过来”"
+            },
+            {
+              "id": "show",
+              "text": "左侧沿曲线跟踪白色标记，右侧画出方向箭头。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "假如把这次飞掠的偏转反过来，让飞船离开时更逆着木星的运动，会怎样？"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为偏转方向相反，右侧为合成速度减小。左侧画出方向箭头，右侧画出方向箭头。观察“日心速度反而减小”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.planet_art.planet_surface",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“日心速度反而减小”"
+            },
+            {
+              "id": "show",
+              "text": "左侧画出方向箭头，右侧画出方向箭头。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "这时合成的箭头变短，飞船把一部分轨道能量交还给了行星。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为偏转方向相反，右侧为合成速度减小。右侧画出方向箭头、标注“动能减少”。观察“飞掠路线决定得失”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.polyline",
+            "components.guided.guided_steps",
+            "components.planet_art.planet_surface",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“飞掠路线决定得失”"
+            },
+            {
+              "id": "show",
+              "text": "右侧画出方向箭头、标注“动能减少”。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "同一颗行星，既能帮飞船加速，也能帮它减速。关键要看飞掠把速度转向了哪边。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 20439
+    }
+  ]
+}

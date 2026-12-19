@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/project.schema.json",
+  "version": "0.1.0",
+  "project_id": "flat-rotation-illustrated",
+  "title": "为什么许多星系外围的气体，转得比预想中快？",
+  "subject": "天文",
+  "audience": "初中生和普通科普观众",
+  "language": "zh-CN",
+  "objectives": [
+    "结合“氢气与星系盘”与“中性氢的射电谱线”解释“用频移测量运动”",
+    "结合“发光物质分布”与“预计圆周速度”解释“半径四倍，速度减半”",
+    "结合“逐圈取样”与“速度对半径”解释“平坦的是速度曲线”",
+    "结合“延展的暗晕”与“包围质量对半径”解释“延伸到亮盘外的暗晕”"
+  ],
+  "renderer": "manimgx",
+  "style": "dark",
+  "art_style": "立体插画",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "duration_basis": "playback",
+    "target_duration_ms": 107123,
+    "tolerance_ms": 500
+  }
+}

@@ -1,0 +1,433 @@
+{
+  "$schema": "../../schemas/storyboard.schema.json",
+  "version": "0.1.0",
+  "project_id": "cluster-dispersion-illustrated",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "title": "为什么星系团里的星系跑得那么快，却没有四散飞走？",
+      "objective": "结合“星系团成员”与“扣掉平均速度”解释“还剩很大的差别”",
+      "parameters": {
+        "cues": [
+          "先分清两种运动",
+          "整团也在远离",
+          "还剩很大的差别"
+        ],
+        "section": "一群跑得很快的星系"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为星系团成员，右侧为扣掉平均速度。左侧画出方向箭头。观察“先分清两种运动”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.polyline",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“先分清两种运动”"
+            },
+            {
+              "id": "show",
+              "text": "左侧画出方向箭头。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "这次把镜头拉远。画面里的每一个亮斑，都是一座星系。整群星系又组成了一个星系团。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为星系团成员，右侧为扣掉平均速度。右侧标记位置、引出参照虚线。观察“整团也在远离”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.dash",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“整团也在远离”"
+            },
+            {
+              "id": "show",
+              "text": "右侧标记位置、引出参照虚线。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "测光谱时，许多成员都在远离我们。先把整个星系团共同的退行速度扣掉。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为星系团成员，右侧为扣掉平均速度。右侧画出方向箭头。观察“还剩很大的差别”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.dash",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“还剩很大的差别”"
+            },
+            {
+              "id": "show",
+              "text": "右侧画出方向箭头。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "这时有的成员朝我们这边跑，有的朝另一边跑。它们跑得这么快，什么力量能把它们留在一起？"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 24602
+    },
+    {
+      "id": "scene_02",
+      "title": "用一排点表示速度",
+      "objective": "结合“相对速度”与“分布宽度”解释“量一量分布有多宽”",
+      "parameters": {
+        "cues": [
+          "把成员排在速度轴上",
+          "不能直接求平均",
+          "量一量分布有多宽"
+        ],
+        "section": "用一排点表示速度"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为相对速度，右侧为分布宽度。左侧画出方向箭头。观察“把成员排在速度轴上”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.polyline",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“把成员排在速度轴上”"
+            },
+            {
+              "id": "show",
+              "text": "左侧画出方向箭头。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "给每个星系标出沿视线的速度，零点放在全团的平均值上。跑得越快，点离零点就越远。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为相对速度，右侧为分布宽度。右侧标记位置、引出参照虚线。观察“不能直接求平均”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.dash",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“不能直接求平均”"
+            },
+            {
+              "id": "show",
+              "text": "右侧标记位置、引出参照虚线。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "把带正负号的速度再平均一次，会怎样？两边互相抵消，结果又回到零附近。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为相对速度，右侧为分布宽度。右侧画出方向箭头。观察“量一量分布有多宽”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.dash",
+            "components.drawing.dot",
+            "components.drawing.polyline",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“量一量分布有多宽”"
+            },
+            {
+              "id": "show",
+              "text": "右侧画出方向箭头。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "我们要的是这些点散得有多开。把偏差平方，取平均，再开平方，就得到了速度弥散。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 24080
+    },
+    {
+      "id": "scene_03",
+      "title": "为什么能用它称重",
+      "objective": "结合“半径相同”与“速度弥散与质量”解释“速度弥散要平方”",
+      "parameters": {
+        "cues": [
+          "先选相对稳定的星系团",
+          "保持星系团大小不变",
+          "速度弥散要平方"
+        ],
+        "section": "为什么能用它称重"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为半径相同，右侧为速度弥散与质量。左侧画出方向箭头，右侧比较柱高、标注“基准”。观察“先选相对稳定的星系团”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.plate",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“先选相对稳定的星系团”"
+            },
+            {
+              "id": "show",
+              "text": "左侧画出方向箭头，右侧比较柱高、标注“基准”。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "如果星系团已经存在很久，既没迅速散开，也没整体坍缩，内部运动和引力就有一定的平衡关系。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为半径相同，右侧为速度弥散与质量。右侧比较柱高、标注“弥散 ×3”。观察“保持星系团大小不变”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.plate",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“保持星系团大小不变”"
+            },
+            {
+              "id": "show",
+              "text": "右侧比较柱高、标注“弥散 ×3”。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "在同样大的范围里，成员跑得越快，要维持这样的平衡，就需要越多的质量提供引力。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为半径相同，右侧为速度弥散与质量。右侧比较柱高、标注“质量 ×9”。观察“速度弥散要平方”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.plate",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“速度弥散要平方”"
+            },
+            {
+              "id": "show",
+              "text": "右侧比较柱高、标注“质量 ×9”。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "对于结构相似的两个星系团，如果速度弥散是原来的三倍，估计的质量会是几倍？"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 22688
+    },
+    {
+      "id": "scene_04",
+      "title": "看不见的束缚",
+      "objective": "结合“发光物质和气体”与“动力学推算”解释“再用其他方法复核”",
+      "parameters": {
+        "cues": [
+          "三的平方是九",
+          "把热气体也算进来",
+          "再用其他方法复核"
+        ],
+        "section": "看不见的束缚"
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定机位。左侧为发光物质和气体，右侧为动力学推算。左侧画出方向箭头，右侧比较柱高、标注“恒星”。观察“三的平方是九”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.plate",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“三的平方是九”"
+            },
+            {
+              "id": "show",
+              "text": "左侧画出方向箭头，右侧比较柱高、标注“恒星”。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "大约九倍。把这个办法用到真实星系团，算出来的总质量，常常比只看星光得到的大得多。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定机位。左侧为发光物质和气体，右侧为动力学推算。右侧比较柱高、标注“气体”。观察“把热气体也算进来”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.plate",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“把热气体也算进来”"
+            },
+            {
+              "id": "show",
+              "text": "右侧比较柱高、标注“气体”。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "星系之间还有大量高温气体。利用它们发出的射线来估算，即使加上这部分，往往还有缺口。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定机位。左侧为发光物质和气体，右侧为动力学推算。右侧比较柱高、标注“总质量”。观察“再用其他方法复核”。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.text",
+            "components.classroom.watermark",
+            "components.drawing.arrow",
+            "components.drawing.plate",
+            "components.galaxy_art.spiral_galaxy",
+            "components.guided.guided_steps",
+            "components.sky_pair.SkyPair"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示“再用其他方法复核”"
+            },
+            {
+              "id": "show",
+              "text": "右侧比较柱高、标注“总质量”。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "暗物质可以提供额外的引力。不过遇到正在碰撞的星系团，平衡假设就不可靠了，还得用别的方法测量。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 26243
+    }
+  ]
+}
