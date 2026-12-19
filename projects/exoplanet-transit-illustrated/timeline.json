@@ -1,0 +1,444 @@
+{
+  "version": "0.1.0",
+  "project_id": "exoplanet-transit-illustrated",
+  "$schema": "../../schemas/timeline.schema.json",
+  "timing": "estimated",
+  "scenes": [
+    {
+      "scene_id": "scene_01",
+      "shots": [
+        {
+          "shot_id": "evidence_1",
+          "duration_ms": 6300,
+          "actions": [
+            {
+              "action_id": "show",
+              "start_ms": 130,
+              "duration_ms": 900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160,
+              "text": "盯着一颗恒星测亮度，你可能会看到三个明显的小凹口。"
+            }
+          ]
+        },
+        {
+          "shot_id": "evidence_2",
+          "duration_ms": 6100,
+          "actions": [
+            {
+              "action_id": "show",
+              "start_ms": 130,
+              "duration_ms": 900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 5960
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 5960,
+              "text": "它们看起来差不多深，还隔着差不多相同的时间。"
+            }
+          ]
+        },
+        {
+          "shot_id": "evidence_3",
+          "duration_ms": 6300,
+          "actions": [
+            {
+              "action_id": "show",
+              "start_ms": 130,
+              "duration_ms": 900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160,
+              "text": "一种可能，是有一颗行星经过恒星前面。"
+            }
+          ]
+        },
+        {
+          "shot_id": "evidence_4",
+          "duration_ms": 6300,
+          "actions": [
+            {
+              "action_id": "show",
+              "start_ms": 130,
+              "duration_ms": 900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160,
+              "text": "不是恒星关了灯，而是有一部分光没能到达我们。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_02",
+      "shots": [
+        {
+          "shot_id": "evidence_1",
+          "duration_ms": 6300,
+          "actions": [
+            {
+              "action_id": "show",
+              "start_ms": 130,
+              "duration_ms": 900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160,
+              "text": "从我们的方向看，最初行星还在恒星圆面外。"
+            }
+          ]
+        },
+        {
+          "shot_id": "evidence_2",
+          "duration_ms": 6100,
+          "actions": [
+            {
+              "action_id": "show",
+              "start_ms": 130,
+              "duration_ms": 900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 5960
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 5960,
+              "text": "行星一碰到恒星边缘，遮住的面积开始变大。"
+            }
+          ]
+        },
+        {
+          "shot_id": "evidence_3",
+          "duration_ms": 6300,
+          "actions": [
+            {
+              "action_id": "show",
+              "start_ms": 130,
+              "duration_ms": 900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160,
+              "text": "行星全部投在圆面里，挡住的面积达到最大。"
+            }
+          ]
+        },
+        {
+          "shot_id": "evidence_4",
+          "duration_ms": 6300,
+          "actions": [
+            {
+              "action_id": "show",
+              "start_ms": 130,
+              "duration_ms": 900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160,
+              "text": "等它完全离开圆面，观测到的亮度就回到原来。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_03",
+      "shots": [
+        {
+          "shot_id": "evidence_1",
+          "duration_ms": 6300,
+          "actions": [
+            {
+              "action_id": "show",
+              "start_ms": 130,
+              "duration_ms": 900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160,
+              "text": "这颗行星并不是飞走了，它仍在绕恒星运动。"
+            }
+          ]
+        },
+        {
+          "shot_id": "evidence_2",
+          "duration_ms": 6100,
+          "actions": [
+            {
+              "action_id": "show",
+              "start_ms": 130,
+              "duration_ms": 900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 5960
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 5960,
+              "text": "一圈以后，它又从同一个朝向经过恒星前面。"
+            }
+          ]
+        },
+        {
+          "shot_id": "evidence_3",
+          "duration_ms": 6300,
+          "actions": [
+            {
+              "action_id": "show",
+              "start_ms": 130,
+              "duration_ms": 900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160,
+              "text": "相邻两个凹口间隔多长，通常就是一圈有多久。"
+            }
+          ]
+        },
+        {
+          "shot_id": "evidence_4",
+          "duration_ms": 6300,
+          "actions": [
+            {
+              "action_id": "show",
+              "start_ms": 130,
+              "duration_ms": 900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160,
+              "text": "如果轨道朝向不对，从我们这里就看不到遮挡。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_04",
+      "shots": [
+        {
+          "shot_id": "evidence_1",
+          "duration_ms": 6300,
+          "actions": [
+            {
+              "action_id": "show",
+              "start_ms": 130,
+              "duration_ms": 900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160,
+              "text": "均匀发光的简化模型里，行星越大，凹口通常越深。"
+            }
+          ]
+        },
+        {
+          "shot_id": "evidence_2",
+          "duration_ms": 6100,
+          "actions": [
+            {
+              "action_id": "show",
+              "start_ms": 130,
+              "duration_ms": 900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 5960
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 5960,
+              "text": "真实恒星的边缘往往较暗，所以真实凹口不一定有平底。"
+            }
+          ]
+        },
+        {
+          "shot_id": "evidence_3",
+          "duration_ms": 6300,
+          "actions": [
+            {
+              "action_id": "show",
+              "start_ms": 130,
+              "duration_ms": 900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160,
+              "text": "会相互遮挡的双星也可能让亮度周期变化，还得继续核验。"
+            }
+          ]
+        },
+        {
+          "shot_id": "evidence_4",
+          "duration_ms": 6300,
+          "actions": [
+            {
+              "action_id": "show",
+              "start_ms": 130,
+              "duration_ms": 900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160,
+              "text": "但当遮挡确认为行星，看不见的行星就这样留下了记录。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

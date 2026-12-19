@@ -1,0 +1,304 @@
+{
+  "$schema": "../../schemas/timeline.schema.json",
+  "version": "0.1.0",
+  "project_id": "sun-fusion-longevity-illustrated",
+  "timing": "estimated",
+  "scenes": [
+    {
+      "scene_id": "scene_01",
+      "shots": [
+        {
+          "shot_id": "explain",
+          "duration_ms": 24800,
+          "actions": [
+            {
+              "action_id": "step1",
+              "start_ms": 2700,
+              "duration_ms": 1000
+            },
+            {
+              "action_id": "step2",
+              "start_ms": 9200,
+              "duration_ms": 1000
+            },
+            {
+              "action_id": "step3",
+              "start_ms": 16000,
+              "duration_ms": 1000
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "v1",
+              "start_ms": 0,
+              "duration_ms": 6030
+            },
+            {
+              "narration_id": "v2",
+              "start_ms": 6200,
+              "duration_ms": 6030
+            },
+            {
+              "narration_id": "v3",
+              "start_ms": 12400,
+              "duration_ms": 6030
+            },
+            {
+              "narration_id": "v4",
+              "start_ms": 18600,
+              "duration_ms": 6030
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "v1",
+              "start_ms": 0,
+              "duration_ms": 6030,
+              "text": "太阳已经发光约四十六亿年。火能烧那么久吗？"
+            },
+            {
+              "narration_id": "v2",
+              "start_ms": 6200,
+              "duration_ms": 6030,
+              "text": "它不是靠化学燃烧。真正的能量源在太阳深处。"
+            },
+            {
+              "narration_id": "v3",
+              "start_ms": 12400,
+              "duration_ms": 6030,
+              "text": "核心约一千五百万摄氏度。这里能发生核聚变。"
+            },
+            {
+              "narration_id": "v4",
+              "start_ms": 18600,
+              "duration_ms": 6030,
+              "text": "我们看见的是表面发光，给它供能的却是核心。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_02",
+      "shots": [
+        {
+          "shot_id": "explain",
+          "duration_ms": 24800,
+          "actions": [
+            {
+              "action_id": "step1",
+              "start_ms": 2700,
+              "duration_ms": 1000
+            },
+            {
+              "action_id": "step2",
+              "start_ms": 9200,
+              "duration_ms": 1000
+            },
+            {
+              "action_id": "step3",
+              "start_ms": 16000,
+              "duration_ms": 1000
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "v1",
+              "start_ms": 0,
+              "duration_ms": 6030
+            },
+            {
+              "narration_id": "v2",
+              "start_ms": 6200,
+              "duration_ms": 6030
+            },
+            {
+              "narration_id": "v3",
+              "start_ms": 12400,
+              "duration_ms": 6030
+            },
+            {
+              "narration_id": "v4",
+              "start_ms": 18600,
+              "duration_ms": 6030
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "v1",
+              "start_ms": 0,
+              "duration_ms": 6030,
+              "text": "核心里氢的原子核经一连串反应，最终形成氦。"
+            },
+            {
+              "narration_id": "v2",
+              "start_ms": 6200,
+              "duration_ms": 6030,
+              "text": "比较净结果：反应产物的静质量，比原料略小。"
+            },
+            {
+              "narration_id": "v3",
+              "start_ms": 12400,
+              "duration_ms": 6030,
+              "text": "这点质量差对应巨大的能量，还伴随有粒子带走能量。"
+            },
+            {
+              "narration_id": "v4",
+              "start_ms": 18600,
+              "duration_ms": 6030,
+              "text": "大量反应不断发生，产生的热和辐射维持太阳发光。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_03",
+      "shots": [
+        {
+          "shot_id": "explain",
+          "duration_ms": 24800,
+          "actions": [
+            {
+              "action_id": "step1",
+              "start_ms": 2700,
+              "duration_ms": 1000
+            },
+            {
+              "action_id": "step2",
+              "start_ms": 9200,
+              "duration_ms": 1000
+            },
+            {
+              "action_id": "step3",
+              "start_ms": 16000,
+              "duration_ms": 1000
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "v1",
+              "start_ms": 0,
+              "duration_ms": 6030
+            },
+            {
+              "narration_id": "v2",
+              "start_ms": 6200,
+              "duration_ms": 6030
+            },
+            {
+              "narration_id": "v3",
+              "start_ms": 12400,
+              "duration_ms": 6030
+            },
+            {
+              "narration_id": "v4",
+              "start_ms": 18600,
+              "duration_ms": 6030
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "v1",
+              "start_ms": 0,
+              "duration_ms": 6030,
+              "text": "核心产生的能量并不会直接变成眼前这束阳光。"
+            },
+            {
+              "narration_id": "v2",
+              "start_ms": 6200,
+              "duration_ms": 6030,
+              "text": "在辐射区，能量通过反复吸收和重新发射慢慢向外传。"
+            },
+            {
+              "narration_id": "v3",
+              "start_ms": 12400,
+              "duration_ms": 6030,
+              "text": "更外面的对流区，热等离子体上升，较冷的物质下沉。"
+            },
+            {
+              "narration_id": "v4",
+              "start_ms": 18600,
+              "duration_ms": 6030,
+              "text": "到达光球后，一部分能量以可见光射入太空。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_04",
+      "shots": [
+        {
+          "shot_id": "explain",
+          "duration_ms": 24800,
+          "actions": [
+            {
+              "action_id": "step1",
+              "start_ms": 2700,
+              "duration_ms": 1000
+            },
+            {
+              "action_id": "step2",
+              "start_ms": 9200,
+              "duration_ms": 1000
+            },
+            {
+              "action_id": "step3",
+              "start_ms": 16000,
+              "duration_ms": 1000
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "v1",
+              "start_ms": 0,
+              "duration_ms": 6030
+            },
+            {
+              "narration_id": "v2",
+              "start_ms": 6200,
+              "duration_ms": 6030
+            },
+            {
+              "narration_id": "v3",
+              "start_ms": 12400,
+              "duration_ms": 6030
+            },
+            {
+              "narration_id": "v4",
+              "start_ms": 18600,
+              "duration_ms": 6030
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "v1",
+              "start_ms": 0,
+              "duration_ms": 6030,
+              "text": "质子聚变虽然常在发生，每一颗质子却不容易参与。"
+            },
+            {
+              "narration_id": "v2",
+              "start_ms": 6200,
+              "duration_ms": 6030,
+              "text": "给定能参与的燃料和输出，主序阶段约有一百亿年。"
+            },
+            {
+              "narration_id": "v3",
+              "start_ms": 12400,
+              "duration_ms": 6030,
+              "text": "核心稍热时会膨胀，膨胀又让它冷下来，抑制反应过快。"
+            },
+            {
+              "narration_id": "v4",
+              "start_ms": 18600,
+              "duration_ms": 6030,
+              "text": "所以太阳能长期稳定发光，但燃料不是无限的。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

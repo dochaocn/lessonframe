@@ -1,0 +1,338 @@
+{
+  "$schema": "../../schemas/timeline.schema.json",
+  "version": "0.1.0",
+  "project_id": "black-space-sunlight-illustrated",
+  "timing": "estimated",
+  "scenes": [
+    {
+      "scene_id": "scene_01",
+      "shots": [
+        {
+          "shot_id": "view",
+          "duration_ms": 23500,
+          "actions": [
+            {
+              "action_id": "a1",
+              "start_ms": 4400,
+              "duration_ms": 1150
+            },
+            {
+              "action_id": "a2",
+              "start_ms": 13200,
+              "duration_ms": 850
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "line_1",
+              "start_ms": 0,
+              "duration_ms": 4450
+            },
+            {
+              "narration_id": "line_2",
+              "start_ms": 4650,
+              "duration_ms": 4450
+            },
+            {
+              "narration_id": "line_3",
+              "start_ms": 9300,
+              "duration_ms": 4450
+            },
+            {
+              "narration_id": "line_4",
+              "start_ms": 13950,
+              "duration_ms": 4450
+            },
+            {
+              "narration_id": "line_5",
+              "start_ms": 18600,
+              "duration_ms": 4450
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "line_1",
+              "start_ms": 0,
+              "duration_ms": 4450,
+              "text": "为什么有阳光的太空看起来还是黑的？"
+            },
+            {
+              "narration_id": "line_2",
+              "start_ms": 4650,
+              "duration_ms": 4450,
+              "text": "太阳很亮，被它照到的地球也亮。"
+            },
+            {
+              "narration_id": "line_3",
+              "start_ms": 9300,
+              "duration_ms": 4450,
+              "text": "旁边的背景却是近乎黑的。"
+            },
+            {
+              "narration_id": "line_4",
+              "start_ms": 13950,
+              "duration_ms": 4450,
+              "text": "有光经过，和这束光进入眼里，不是一回事。"
+            },
+            {
+              "narration_id": "line_5",
+              "start_ms": 18600,
+              "duration_ms": 4450,
+              "text": "我们保持视线不变，试两种环境。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_02",
+      "shots": [
+        {
+          "shot_id": "view",
+          "duration_ms": 23500,
+          "actions": [
+            {
+              "action_id": "a1",
+              "start_ms": 4100,
+              "duration_ms": 1050
+            },
+            {
+              "action_id": "a2",
+              "start_ms": 10900,
+              "duration_ms": 1000
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "line_1",
+              "start_ms": 0,
+              "duration_ms": 4450
+            },
+            {
+              "narration_id": "line_2",
+              "start_ms": 4650,
+              "duration_ms": 4450
+            },
+            {
+              "narration_id": "line_3",
+              "start_ms": 9300,
+              "duration_ms": 4450
+            },
+            {
+              "narration_id": "line_4",
+              "start_ms": 13950,
+              "duration_ms": 4450
+            },
+            {
+              "narration_id": "line_5",
+              "start_ms": 18600,
+              "duration_ms": 4450
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "line_1",
+              "start_ms": 0,
+              "duration_ms": 4450,
+              "text": "左边发光，光束继续向右走。"
+            },
+            {
+              "narration_id": "line_2",
+              "start_ms": 4650,
+              "duration_ms": 4450,
+              "text": "而眼睛在侧面，看的不是太阳。"
+            },
+            {
+              "narration_id": "line_3",
+              "start_ms": 9300,
+              "duration_ms": 4450,
+              "text": "这条虚线只画看过去的方向。"
+            },
+            {
+              "narration_id": "line_4",
+              "start_ms": 13950,
+              "duration_ms": 4450,
+              "text": "近真空的散射物很少，没有多少光转过来。"
+            },
+            {
+              "narration_id": "line_5",
+              "start_ms": 18600,
+              "duration_ms": 4450,
+              "text": "所以那片背景暗，并不是没有阳光经过。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_03",
+      "shots": [
+        {
+          "shot_id": "view",
+          "duration_ms": 23500,
+          "actions": [
+            {
+              "action_id": "a1",
+              "start_ms": 3100,
+              "duration_ms": 950
+            },
+            {
+              "action_id": "a2",
+              "start_ms": 8100,
+              "duration_ms": 1500
+            },
+            {
+              "action_id": "a3",
+              "start_ms": 16100,
+              "duration_ms": 650
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "line_1",
+              "start_ms": 0,
+              "duration_ms": 4450
+            },
+            {
+              "narration_id": "line_2",
+              "start_ms": 4650,
+              "duration_ms": 4450
+            },
+            {
+              "narration_id": "line_3",
+              "start_ms": 9300,
+              "duration_ms": 4450
+            },
+            {
+              "narration_id": "line_4",
+              "start_ms": 13950,
+              "duration_ms": 4450
+            },
+            {
+              "narration_id": "line_5",
+              "start_ms": 18600,
+              "duration_ms": 4450
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "line_1",
+              "start_ms": 0,
+              "duration_ms": 4450,
+              "text": "把太阳和眼睛留在原地，只加空气。"
+            },
+            {
+              "narration_id": "line_2",
+              "start_ms": 4650,
+              "duration_ms": 4450,
+              "text": "空气分子会把部分阳光散到其他方向。"
+            },
+            {
+              "narration_id": "line_3",
+              "start_ms": 9300,
+              "duration_ms": 4450,
+              "text": "现在，一部分阳光散向侧面，进入眼睛。"
+            },
+            {
+              "narration_id": "line_4",
+              "start_ms": 13950,
+              "duration_ms": 4450,
+              "text": "可见光里，偏蓝那部分容易被空气散射。"
+            },
+            {
+              "narration_id": "line_5",
+              "start_ms": 18600,
+              "duration_ms": 4450,
+              "text": "所以晴天从地面看，天空往往是蓝的。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_04",
+      "shots": [
+        {
+          "shot_id": "view",
+          "duration_ms": 23500,
+          "actions": [
+            {
+              "action_id": "a1",
+              "start_ms": 4600,
+              "duration_ms": 1000
+            },
+            {
+              "action_id": "a2",
+              "start_ms": 9400,
+              "duration_ms": 900
+            },
+            {
+              "action_id": "a3",
+              "start_ms": 15000,
+              "duration_ms": 1040
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "line_1",
+              "start_ms": 0,
+              "duration_ms": 4450
+            },
+            {
+              "narration_id": "line_2",
+              "start_ms": 4650,
+              "duration_ms": 4450
+            },
+            {
+              "narration_id": "line_3",
+              "start_ms": 9300,
+              "duration_ms": 4450
+            },
+            {
+              "narration_id": "line_4",
+              "start_ms": 13950,
+              "duration_ms": 4450
+            },
+            {
+              "narration_id": "line_5",
+              "start_ms": 18600,
+              "duration_ms": 4450
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "line_1",
+              "start_ms": 0,
+              "duration_ms": 4450,
+              "text": "那在太空里，为什么还能看见月球？"
+            },
+            {
+              "narration_id": "line_2",
+              "start_ms": 4650,
+              "duration_ms": 4450,
+              "text": "月面受到阳光照射，再把一部分光反射出去。"
+            },
+            {
+              "narration_id": "line_3",
+              "start_ms": 9300,
+              "duration_ms": 4450,
+              "text": "反射光能进入眼睛，我们就看见它了。"
+            },
+            {
+              "narration_id": "line_4",
+              "start_ms": 13950,
+              "duration_ms": 4450,
+              "text": "它旁边的近真空没有那么多东西散射。"
+            },
+            {
+              "narration_id": "line_5",
+              "start_ms": 18600,
+              "duration_ms": 4450,
+              "text": "关键不是有没有阳光，而是光有没有进眼。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

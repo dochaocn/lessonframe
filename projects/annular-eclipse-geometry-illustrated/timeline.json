@@ -1,0 +1,304 @@
+{
+  "$schema": "../../schemas/timeline.schema.json",
+  "version": "0.1.0",
+  "project_id": "annular-eclipse-geometry-illustrated",
+  "timing": "estimated",
+  "scenes": [
+    {
+      "scene_id": "scene_01",
+      "shots": [
+        {
+          "shot_id": "main",
+          "duration_ms": 24000,
+          "actions": [
+            {
+              "action_id": "open",
+              "start_ms": 80,
+              "duration_ms": 1350
+            },
+            {
+              "action_id": "sample",
+              "start_ms": 5800,
+              "duration_ms": 2200
+            },
+            {
+              "action_id": "explain",
+              "start_ms": 11900,
+              "duration_ms": 2200
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "vo_0",
+              "start_ms": 130,
+              "duration_ms": 5770
+            },
+            {
+              "narration_id": "vo_1",
+              "start_ms": 6060,
+              "duration_ms": 5770
+            },
+            {
+              "narration_id": "vo_2",
+              "start_ms": 11990,
+              "duration_ms": 5770
+            },
+            {
+              "narration_id": "vo_3",
+              "start_ms": 17920,
+              "duration_ms": 5770
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "vo_0",
+              "start_ms": 130,
+              "duration_ms": 5770,
+              "text": "中央暗下去，太阳边缘却亮成一圈，这就是日环食。"
+            },
+            {
+              "narration_id": "vo_1",
+              "start_ms": 6060,
+              "duration_ms": 5770,
+              "text": "亮环不是月球在发光，也不是平时看不见的日冕。"
+            },
+            {
+              "narration_id": "vo_2",
+              "start_ms": 11990,
+              "duration_ms": 5770,
+              "text": "它就是没有被月球盖住的那部分太阳表面。"
+            },
+            {
+              "narration_id": "vo_3",
+              "start_ms": 17920,
+              "duration_ms": 5770,
+              "text": "想知道哪一圈会露出来，先分清真实大小和看起来的大小。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_02",
+      "shots": [
+        {
+          "shot_id": "main",
+          "duration_ms": 24000,
+          "actions": [
+            {
+              "action_id": "open",
+              "start_ms": 80,
+              "duration_ms": 1350
+            },
+            {
+              "action_id": "sample",
+              "start_ms": 5800,
+              "duration_ms": 2200
+            },
+            {
+              "action_id": "explain",
+              "start_ms": 11900,
+              "duration_ms": 2200
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "vo_0",
+              "start_ms": 130,
+              "duration_ms": 5770
+            },
+            {
+              "narration_id": "vo_1",
+              "start_ms": 6060,
+              "duration_ms": 5770
+            },
+            {
+              "narration_id": "vo_2",
+              "start_ms": 11990,
+              "duration_ms": 5770
+            },
+            {
+              "narration_id": "vo_3",
+              "start_ms": 17920,
+              "duration_ms": 5770
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "vo_0",
+              "start_ms": 130,
+              "duration_ms": 5770,
+              "text": "观察点不动，把同一个圆分别放在近处和远处。"
+            },
+            {
+              "narration_id": "vo_1",
+              "start_ms": 6060,
+              "duration_ms": 5770,
+              "text": "远处的圆实际没缩小，但是两条视线张开的角更小。"
+            },
+            {
+              "narration_id": "vo_2",
+              "start_ms": 11990,
+              "duration_ms": 5770,
+              "text": "月地距离会变化，月球较远时，看起来往往更小。"
+            },
+            {
+              "narration_id": "vo_3",
+              "start_ms": 17920,
+              "duration_ms": 5770,
+              "text": "太阳的视大小也会变，所以比较的是那一刻的两个视圆面。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_03",
+      "shots": [
+        {
+          "shot_id": "main",
+          "duration_ms": 24000,
+          "actions": [
+            {
+              "action_id": "open",
+              "start_ms": 80,
+              "duration_ms": 1350
+            },
+            {
+              "action_id": "sample",
+              "start_ms": 5800,
+              "duration_ms": 2200
+            },
+            {
+              "action_id": "explain",
+              "start_ms": 11900,
+              "duration_ms": 2200
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "vo_0",
+              "start_ms": 130,
+              "duration_ms": 5770
+            },
+            {
+              "narration_id": "vo_1",
+              "start_ms": 6060,
+              "duration_ms": 5770
+            },
+            {
+              "narration_id": "vo_2",
+              "start_ms": 11990,
+              "duration_ms": 5770
+            },
+            {
+              "narration_id": "vo_3",
+              "start_ms": 17920,
+              "duration_ms": 5770
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "vo_0",
+              "start_ms": 130,
+              "duration_ms": 5770,
+              "text": "日月对准时，先把两个太阳圆面设为一样大，做对照。"
+            },
+            {
+              "narration_id": "vo_1",
+              "start_ms": 6060,
+              "duration_ms": 5770,
+              "text": "左边月球视圆面足够大，能把整块太阳光球遮住。"
+            },
+            {
+              "narration_id": "vo_2",
+              "start_ms": 11990,
+              "duration_ms": 5770,
+              "text": "右边月球视圆面较小，只能盖住中心，露出外面一圈。"
+            },
+            {
+              "narration_id": "vo_3",
+              "start_ms": 17920,
+              "duration_ms": 5770,
+              "text": "不在中央带的观察者，可能只见到太阳被遮去一部分。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_04",
+      "shots": [
+        {
+          "shot_id": "main",
+          "duration_ms": 24000,
+          "actions": [
+            {
+              "action_id": "open",
+              "start_ms": 80,
+              "duration_ms": 1350
+            },
+            {
+              "action_id": "sample",
+              "start_ms": 5800,
+              "duration_ms": 2200
+            },
+            {
+              "action_id": "explain",
+              "start_ms": 11900,
+              "duration_ms": 2200
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "vo_0",
+              "start_ms": 130,
+              "duration_ms": 5770
+            },
+            {
+              "narration_id": "vo_1",
+              "start_ms": 6060,
+              "duration_ms": 5770
+            },
+            {
+              "narration_id": "vo_2",
+              "start_ms": 11990,
+              "duration_ms": 5770
+            },
+            {
+              "narration_id": "vo_3",
+              "start_ms": 17920,
+              "duration_ms": 5770
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "vo_0",
+              "start_ms": 130,
+              "duration_ms": 5770,
+              "text": "日环食全过程都有部分太阳光球露在外面。"
+            },
+            {
+              "narration_id": "vo_1",
+              "start_ms": 6060,
+              "duration_ms": 5770,
+              "text": "留在图里的这个环，依然是危险的直射阳光。"
+            },
+            {
+              "narration_id": "vo_2",
+              "start_ms": 11990,
+              "duration_ms": 5770,
+              "text": "因此没有可以安全裸眼直视的阶段。"
+            },
+            {
+              "narration_id": "vo_3",
+              "start_ms": 17920,
+              "duration_ms": 5770,
+              "text": "一句话记住：对得准，月面还偏小，太阳就会露出亮环。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

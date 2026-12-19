@@ -1,0 +1,523 @@
+{
+  "$schema": "../../schemas/storyboard.schema.json",
+  "version": "0.1.0",
+  "project_id": "jupiter-shadow-transit-illustrated",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "title": "跟着黑点走",
+      "objective": "找出沿云顶移动的黑点",
+      "parameters": {
+        "shadow_radius": 0.123,
+        "cues": [
+          "木星的云带",
+          "黑点在移动",
+          "旁边还有一颗亮点",
+          "两个点，一起走"
+        ]
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "正对木星云带，固定行星圆面。在云带上标出黑点起点，下方提示“木星的云带”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.planet_art.planet_surface",
+            "components.lunar_art.lunar_globe",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“木星的云带”"
+            },
+            {
+              "id": "show",
+              "text": "在云带上标出黑点起点"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "望远镜里，木星的条纹之间，怎么多了一颗小黑点？"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "正对木星云带，固定行星圆面。黑点横穿一段云带，下方提示“黑点在移动”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.planet_art.planet_surface",
+            "components.lunar_art.lunar_globe",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“黑点在移动”"
+            },
+            {
+              "id": "show",
+              "text": "黑点横穿一段云带"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "盯着同一条云带看，黑点会慢慢从这头走向那头。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "正对木星云带，固定行星圆面。显示靠近黑点的亮卫星，下方提示“旁边还有一颗亮点”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.planet_art.planet_surface",
+            "components.lunar_art.lunar_globe",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“旁边还有一颗亮点”"
+            },
+            {
+              "id": "show",
+              "text": "显示靠近黑点的亮卫星"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "仔细看旁边，有时还能找到一颗亮一些的小圆点。"
+            }
+          ]
+        },
+        {
+          "id": "step_4",
+          "visual": "正对木星云带，固定行星圆面。同时平移亮点和黑点，下方提示“两个点，一起走”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.planet_art.planet_surface",
+            "components.lunar_art.lunar_globe",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“两个点，一起走”"
+            },
+            {
+              "id": "show",
+              "text": "同时平移亮点和黑点"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "两个点一起移动，为什么一个亮，一个却这么暗？"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 17909
+    },
+    {
+      "id": "scene_02",
+      "title": "从侧面追踪阳光",
+      "objective": "指出哪一束光被挡住",
+      "parameters": {
+        "shadow_radius": 0.123,
+        "cues": [
+          "阳光从左边来",
+          "卫星经过中间",
+          "背光的一侧出现阴影",
+          "影子落在云顶"
+        ]
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "太阳在左，卫星居中，右侧木星迎光。画两束边缘平行光，下方提示“阳光从左边来”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.planet_art.planet_surface",
+            "components.lunar_art.lunar_globe",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“阳光从左边来”"
+            },
+            {
+              "id": "show",
+              "text": "画两束边缘平行光"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "换到侧面。左边是太阳，右边是木星，阳光从左往右走。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "太阳在左，卫星居中，右侧木星迎光。让卫星移入中间光路，下方提示“卫星经过中间”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.planet_art.planet_surface",
+            "components.lunar_art.lunar_globe",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“卫星经过中间”"
+            },
+            {
+              "id": "show",
+              "text": "让卫星移入中间光路"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "当一颗卫星转到它们中间，就会挡住一部分阳光。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "太阳在左，卫星居中，右侧木星迎光。从卫星背面铺出阴影带，下方提示“背光的一侧出现阴影”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.planet_art.planet_surface",
+            "components.lunar_art.lunar_globe",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“背光的一侧出现阴影”"
+            },
+            {
+              "id": "show",
+              "text": "从卫星背面铺出阴影带"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "沿着光来的方向往后看，卫星背后就有了一段阴影。"
+            }
+          ]
+        },
+        {
+          "id": "step_4",
+          "visual": "太阳在左，卫星居中，右侧木星迎光。在阴影与木星交界处画出暗斑，下方提示“影子落在云顶”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.planet_art.planet_surface",
+            "components.lunar_art.lunar_globe",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“影子落在云顶”"
+            },
+            {
+              "id": "show",
+              "text": "在阴影与木星交界处画出暗斑"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "阴影扫过木星的云顶，那里接到的直射阳光就少了。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 19340
+    },
+    {
+      "id": "scene_03",
+      "title": "换个角度看同一件事",
+      "objective": "解释卫星为何能和影子分开",
+      "parameters": {
+        "shadow_radius": 0.123,
+        "cues": [
+          "顺着阳光看",
+          "从稍偏的方向看",
+          "亮的是卫星",
+          "暗的是影子"
+        ]
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "左边光路示意，右边模拟望远镜视野。对齐右侧卫星与暗斑，下方提示“顺着阳光看”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.planet_art.planet_surface",
+            "components.lunar_art.lunar_globe",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“顺着阳光看”"
+            },
+            {
+              "id": "show",
+              "text": "对齐右侧卫星与暗斑"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "如果正好顺着阳光看，前面的卫星可能会遮住自己的影子。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "左边光路示意，右边模拟望远镜视野。侧视图中转动观察方向箭头，下方提示“从稍偏的方向看”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.planet_art.planet_surface",
+            "components.lunar_art.lunar_globe",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“从稍偏的方向看”"
+            },
+            {
+              "id": "show",
+              "text": "侧视图中转动观察方向箭头"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "从地球上观察时，我们的视线跟阳光的方向可以有个夹角。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "左边光路示意，右边模拟望远镜视野。视野内卫星移开，露出影子，下方提示“亮的是卫星”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.planet_art.planet_surface",
+            "components.lunar_art.lunar_globe",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“亮的是卫星”"
+            },
+            {
+              "id": "show",
+              "text": "视野内卫星移开，露出影子"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "这时两个点就分开了。卫星朝向我们的一面，还能反射阳光。"
+            }
+          ]
+        },
+        {
+          "id": "step_4",
+          "visual": "左边光路示意，右边模拟望远镜视野。圈出原位的暗斑，下方提示“暗的是影子”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.planet_art.planet_surface",
+            "components.lunar_art.lunar_globe",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“暗的是影子”"
+            },
+            {
+              "id": "show",
+              "text": "圈出原位的暗斑"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "黑点却贴在云顶上。那片云暂时躲进了卫星的影子里。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 22242
+    },
+    {
+      "id": "scene_04",
+      "title": "在影子里看太阳",
+      "objective": "预测影子里能看到什么",
+      "parameters": {
+        "shadow_radius": 0.123,
+        "cues": [
+          "想象相机漂在云顶",
+          "镜头朝向太阳",
+          "相机会拍到什么？",
+          "木星上的一次日食"
+        ]
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "对照云顶暗斑和当地朝向太阳的视野。标出木星上的暗斑及相机位置，下方提示“想象相机漂在云顶”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.planet_art.planet_surface",
+            "components.lunar_art.lunar_globe",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“想象相机漂在云顶”"
+            },
+            {
+              "id": "show",
+              "text": "标出木星上的暗斑及相机位置"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "设想有一台相机，恰好漂在这片阴影的中心。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "对照云顶暗斑和当地朝向太阳的视野。在右侧视野中显示日轮，下方提示“镜头朝向太阳”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.planet_art.planet_surface",
+            "components.lunar_art.lunar_globe",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“镜头朝向太阳”"
+            },
+            {
+              "id": "show",
+              "text": "在右侧视野中显示日轮"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "让镜头朝向太阳，卫星正从太阳前方经过。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "对照云顶暗斑和当地朝向太阳的视野。卫星移近太阳边缘，下方提示“相机会拍到什么？”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.planet_art.planet_surface",
+            "components.lunar_art.lunar_globe",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“相机会拍到什么？”"
+            },
+            {
+              "id": "show",
+              "text": "卫星移近太阳边缘"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "这台相机会拍到什么？"
+            }
+          ]
+        },
+        {
+          "id": "step_4",
+          "visual": "对照云顶暗斑和当地朝向太阳的视野。卫星遮住日轮，保留左侧影点，下方提示“木星上的一次日食”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.planet_art.planet_surface",
+            "components.lunar_art.lunar_globe",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“木星上的一次日食”"
+            },
+            {
+              "id": "show",
+              "text": "卫星遮住日轮，保留左侧影点"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "一次日食！从远处看到的小黑点，就是这场日食投在云顶的影子。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 17621
+    }
+  ]
+}

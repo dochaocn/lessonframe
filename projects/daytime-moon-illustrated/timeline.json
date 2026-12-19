@@ -1,0 +1,304 @@
+{
+  "$schema": "../../schemas/timeline.schema.json",
+  "version": "0.1.0",
+  "project_id": "daytime-moon-illustrated",
+  "timing": "estimated",
+  "scenes": [
+    {
+      "scene_id": "scene_01",
+      "shots": [
+        {
+          "shot_id": "main",
+          "duration_ms": 24000,
+          "actions": [
+            {
+              "action_id": "open",
+              "start_ms": 80,
+              "duration_ms": 1350
+            },
+            {
+              "action_id": "sample",
+              "start_ms": 5800,
+              "duration_ms": 2200
+            },
+            {
+              "action_id": "explain",
+              "start_ms": 11900,
+              "duration_ms": 2200
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "vo_0",
+              "start_ms": 130,
+              "duration_ms": 5770
+            },
+            {
+              "narration_id": "vo_1",
+              "start_ms": 6060,
+              "duration_ms": 5770
+            },
+            {
+              "narration_id": "vo_2",
+              "start_ms": 11990,
+              "duration_ms": 5770
+            },
+            {
+              "narration_id": "vo_3",
+              "start_ms": 17920,
+              "duration_ms": 5770
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "vo_0",
+              "start_ms": 130,
+              "duration_ms": 5770,
+              "text": "在一天还没结束时，抬头也可能看见一轮淡淡的月亮。"
+            },
+            {
+              "narration_id": "vo_1",
+              "start_ms": 6060,
+              "duration_ms": 5770,
+              "text": "它依然反射阳光，并不会只因为白天到了就暗下去。"
+            },
+            {
+              "narration_id": "vo_2",
+              "start_ms": 11990,
+              "duration_ms": 5770,
+              "text": "这时候它有两个条件：在可见天空里，并且能和背景分开。"
+            },
+            {
+              "narration_id": "vo_3",
+              "start_ms": 17920,
+              "duration_ms": 5770,
+              "text": "先来看地平线怎么改变我们能见到的天空。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_02",
+      "shots": [
+        {
+          "shot_id": "main",
+          "duration_ms": 24000,
+          "actions": [
+            {
+              "action_id": "open",
+              "start_ms": 80,
+              "duration_ms": 1350
+            },
+            {
+              "action_id": "sample",
+              "start_ms": 5800,
+              "duration_ms": 2200
+            },
+            {
+              "action_id": "explain",
+              "start_ms": 11900,
+              "duration_ms": 2200
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "vo_0",
+              "start_ms": 130,
+              "duration_ms": 5770
+            },
+            {
+              "narration_id": "vo_1",
+              "start_ms": 6060,
+              "duration_ms": 5770
+            },
+            {
+              "narration_id": "vo_2",
+              "start_ms": 11990,
+              "duration_ms": 5770
+            },
+            {
+              "narration_id": "vo_3",
+              "start_ms": 17920,
+              "duration_ms": 5770
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "vo_0",
+              "start_ms": 130,
+              "duration_ms": 5770,
+              "text": "地球转动，观察者的位置和地平线的方向也一起转动。"
+            },
+            {
+              "narration_id": "vo_1",
+              "start_ms": 6060,
+              "duration_ms": 5770,
+              "text": "在第一个位置，只有月球处在可见的一边，太阳还没升起来。"
+            },
+            {
+              "narration_id": "vo_2",
+              "start_ms": 11990,
+              "duration_ms": 5770,
+              "text": "转到第二个位置，太阳和月球就能同时在地平线上方。"
+            },
+            {
+              "narration_id": "vo_3",
+              "start_ms": 17920,
+              "duration_ms": 5770,
+              "text": "这里不是月亮跟着太阳转，而是观察者换了朝向。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_03",
+      "shots": [
+        {
+          "shot_id": "main",
+          "duration_ms": 24000,
+          "actions": [
+            {
+              "action_id": "open",
+              "start_ms": 80,
+              "duration_ms": 1350
+            },
+            {
+              "action_id": "sample",
+              "start_ms": 5800,
+              "duration_ms": 2200
+            },
+            {
+              "action_id": "explain",
+              "start_ms": 11900,
+              "duration_ms": 2200
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "vo_0",
+              "start_ms": 130,
+              "duration_ms": 5770
+            },
+            {
+              "narration_id": "vo_1",
+              "start_ms": 6060,
+              "duration_ms": 5770
+            },
+            {
+              "narration_id": "vo_2",
+              "start_ms": 11990,
+              "duration_ms": 5770
+            },
+            {
+              "narration_id": "vo_3",
+              "start_ms": 17920,
+              "duration_ms": 5770
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "vo_0",
+              "start_ms": 130,
+              "duration_ms": 5770,
+              "text": "上弦月约在中午升起来，下午常能和太阳共享天空。"
+            },
+            {
+              "narration_id": "vo_1",
+              "start_ms": 6060,
+              "duration_ms": 5770,
+              "text": "下弦月约在午夜升起来，所以早晨可能还在天上。"
+            },
+            {
+              "narration_id": "vo_2",
+              "start_ms": 11990,
+              "duration_ms": 5770,
+              "text": "满月方向和太阳相反，常在傍晚前后升起。"
+            },
+            {
+              "narration_id": "vo_3",
+              "start_ms": 17920,
+              "duration_ms": 5770,
+              "text": "这些是近似时段，具体要看日期和观测地点。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_04",
+      "shots": [
+        {
+          "shot_id": "main",
+          "duration_ms": 24000,
+          "actions": [
+            {
+              "action_id": "open",
+              "start_ms": 80,
+              "duration_ms": 1350
+            },
+            {
+              "action_id": "sample",
+              "start_ms": 5800,
+              "duration_ms": 2200
+            },
+            {
+              "action_id": "explain",
+              "start_ms": 11900,
+              "duration_ms": 2200
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "vo_0",
+              "start_ms": 130,
+              "duration_ms": 5770
+            },
+            {
+              "narration_id": "vo_1",
+              "start_ms": 6060,
+              "duration_ms": 5770
+            },
+            {
+              "narration_id": "vo_2",
+              "start_ms": 11990,
+              "duration_ms": 5770
+            },
+            {
+              "narration_id": "vo_3",
+              "start_ms": 17920,
+              "duration_ms": 5770
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "vo_0",
+              "start_ms": 130,
+              "duration_ms": 5770,
+              "text": "白天的大气会把阳光散到各个方向，让天空背景很亮。"
+            },
+            {
+              "narration_id": "vo_1",
+              "start_ms": 6060,
+              "duration_ms": 5770,
+              "text": "月亮和太阳靠得太近时，亮面也可能细得难以分辨。"
+            },
+            {
+              "narration_id": "vo_2",
+              "start_ms": 11990,
+              "duration_ms": 5770,
+              "text": "要在白天看见月亮，它得在地平线上方，还得有足够的亮暗反差。"
+            },
+            {
+              "narration_id": "vo_3",
+              "start_ms": 17920,
+              "duration_ms": 5770,
+              "text": "白昼只是改变了背景与视野，没有关掉月亮的反光。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

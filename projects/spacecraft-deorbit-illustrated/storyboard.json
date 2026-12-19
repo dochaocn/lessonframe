@@ -1,0 +1,374 @@
+{
+  "$schema": "../../schemas/storyboard.schema.json",
+  "version": "0.1.0",
+  "project_id": "spacecraft-deorbit-illustrated",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "title": "它一直在自由落下，为什么回不来？",
+      "objective": "它一直在自由落下，为什么回不来？",
+      "estimated_duration_ms": 19400,
+      "parameters": {
+        "view": "低轨模型 · 尺度夸张"
+      },
+      "shots": [
+        {
+          "id": "beat_01",
+          "visual": "亮地球大气边沿并展示飞船横行。",
+          "assets": [
+            "components.orbital_art.relief_earth",
+            "components.astronomy.rim_stars",
+            "components.reentry_capsule.capsule"
+          ],
+          "actions": [
+            {
+              "id": "demonstrate",
+              "text": "亮地球大气边沿并展示飞船横行。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line",
+              "text": "飞船一直被地球拉着，却沿着轨道一圈一圈飞。"
+            }
+          ]
+        },
+        {
+          "id": "beat_02",
+          "visual": "飞船沿圆弧掠过不落地。",
+          "assets": [
+            "components.orbital_art.relief_earth",
+            "components.astronomy.rim_stars",
+            "components.reentry_capsule.capsule"
+          ],
+          "actions": [
+            {
+              "id": "demonstrate",
+              "text": "飞船沿圆弧掠过不落地。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line",
+              "text": "它有很快的横向速度，地球表面不断从下方弯开。"
+            }
+          ]
+        },
+        {
+          "id": "beat_03",
+          "visual": "留同一轨道给下一幕作对照。",
+          "assets": [
+            "components.orbital_art.relief_earth",
+            "components.astronomy.rim_stars",
+            "components.reentry_capsule.capsule"
+          ],
+          "actions": [
+            {
+              "id": "demonstrate",
+              "text": "留同一轨道给下一幕作对照。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line",
+              "text": "要返回，得先让后面的路线改变。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_02",
+      "title": "减速是在原来的位置做的",
+      "objective": "减速是在原来的位置做的",
+      "estimated_duration_ms": 19400,
+      "parameters": {
+        "view": "顺行速度 · 逆行推力"
+      },
+      "shots": [
+        {
+          "id": "beat_01",
+          "visual": "固定飞船与地心，显示原切向箭头。",
+          "assets": [
+            "components.orbital_art.relief_earth",
+            "components.astronomy.rim_stars",
+            "components.reentry_capsule.capsule"
+          ],
+          "actions": [
+            {
+              "id": "demonstrate",
+              "text": "固定飞船与地心，显示原切向箭头。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line",
+              "text": "飞船先沿原轨道飞，速度朝圆的切线方向。"
+            }
+          ]
+        },
+        {
+          "id": "beat_02",
+          "visual": "短箭头作减速对照，方向不反转。",
+          "assets": [
+            "components.orbital_art.relief_earth",
+            "components.astronomy.rim_stars",
+            "components.reentry_capsule.capsule"
+          ],
+          "actions": [
+            {
+              "id": "demonstrate",
+              "text": "短箭头作减速对照，方向不反转。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line",
+              "text": "发动机短暂给飞船向后的推力，横向速度变小。"
+            }
+          ]
+        },
+        {
+          "id": "beat_03",
+          "visual": "保留原位置并强调速度先改变。",
+          "assets": [
+            "components.orbital_art.relief_earth",
+            "components.astronomy.rim_stars",
+            "components.reentry_capsule.capsule"
+          ],
+          "actions": [
+            {
+              "id": "demonstrate",
+              "text": "保留原位置并强调速度先改变。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line",
+              "text": "点火那一瞬间，飞船不掉头，也不突然下移。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_03",
+      "title": "原来的圆，变成低下去的椭圆",
+      "objective": "原来的圆，变成低下去的椭圆",
+      "estimated_duration_ms": 19400,
+      "parameters": {
+        "view": "形状变化 · 地球在焦点"
+      },
+      "shots": [
+        {
+          "id": "beat_01",
+          "visual": "圆和椭圆始于同一切点；地球在焦点。",
+          "assets": [
+            "components.orbital_art.relief_earth",
+            "components.astronomy.rim_stars",
+            "components.reentry_capsule.capsule"
+          ],
+          "actions": [
+            {
+              "id": "demonstrate",
+              "text": "圆和椭圆始于同一切点；地球在焦点。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line",
+              "text": "减速后，原位置成为新轨迹最远的地方。"
+            }
+          ]
+        },
+        {
+          "id": "beat_02",
+          "visual": "沿椭圆向近地点走，保留旧圆轨迹。",
+          "assets": [
+            "components.orbital_art.relief_earth",
+            "components.astronomy.rim_stars",
+            "components.reentry_capsule.capsule"
+          ],
+          "actions": [
+            {
+              "id": "demonstrate",
+              "text": "沿椭圆向近地点走，保留旧圆轨迹。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line",
+              "text": "对面那一侧变低，成为新的近地点。"
+            }
+          ]
+        },
+        {
+          "id": "beat_03",
+          "visual": "用大气叠层点明第一次相交。",
+          "assets": [
+            "components.orbital_art.relief_earth",
+            "components.astronomy.rim_stars",
+            "components.reentry_capsule.capsule"
+          ],
+          "actions": [
+            {
+              "id": "demonstrate",
+              "text": "用大气叠层点明第一次相交。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line",
+              "text": "减得合适，新轨迹会进入地球的大气层。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_04",
+      "title": "减得少，不一定就回来",
+      "objective": "减得少，不一定就回来",
+      "estimated_duration_ms": 19400,
+      "parameters": {
+        "view": "同一出发点 · 两个结果"
+      },
+      "shots": [
+        {
+          "id": "beat_01",
+          "visual": "同一点两个椭圆切线，先示较浅轨迹。",
+          "assets": [
+            "components.orbital_art.relief_earth",
+            "components.astronomy.rim_stars"
+          ],
+          "actions": [
+            {
+              "id": "demonstrate",
+              "text": "同一点两个椭圆切线，先示较浅轨迹。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line",
+              "text": "如果只减一点，近地点可能还在稀薄大气的外面。"
+            }
+          ]
+        },
+        {
+          "id": "beat_02",
+          "visual": "显示较低轨迹与大气相交。",
+          "assets": [
+            "components.orbital_art.relief_earth",
+            "components.astronomy.rim_stars"
+          ],
+          "actions": [
+            {
+              "id": "demonstrate",
+              "text": "显示较低轨迹与大气相交。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line",
+              "text": "减得够多，新路才会深入更稠密的空气。"
+            }
+          ]
+        },
+        {
+          "id": "beat_03",
+          "visual": "联系大气阻力与防热而非垂直落下。",
+          "assets": [
+            "components.orbital_art.relief_earth",
+            "components.astronomy.rim_stars"
+          ],
+          "actions": [
+            {
+              "id": "demonstrate",
+              "text": "联系大气阻力与防热而非垂直落下。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line",
+              "text": "大气会带走更多速度，防热系统还要抵挡高温。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_05",
+      "title": "发动机改路线，大气继续减速",
+      "objective": "发动机改路线，大气继续减速",
+      "estimated_duration_ms": 19400,
+      "parameters": {
+        "view": "同一张图 · 回到题目"
+      },
+      "shots": [
+        {
+          "id": "beat_01",
+          "visual": "保留点火、沿路飞行、入大气三个地点关系。",
+          "assets": [
+            "components.orbital_art.relief_earth",
+            "components.astronomy.rim_stars",
+            "components.reentry_capsule.capsule"
+          ],
+          "actions": [
+            {
+              "id": "demonstrate",
+              "text": "保留点火、沿路飞行、入大气三个地点关系。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line",
+              "text": "回地球不是直接往下飞，而是让轨道的一边下沉。"
+            }
+          ]
+        },
+        {
+          "id": "beat_02",
+          "visual": "标明变轨与再入先后。",
+          "assets": [
+            "components.orbital_art.relief_earth",
+            "components.astronomy.rim_stars",
+            "components.reentry_capsule.capsule"
+          ],
+          "actions": [
+            {
+              "id": "demonstrate",
+              "text": "标明变轨与再入先后。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line",
+              "text": "发动机先改路线，大气再带走许多速度。"
+            }
+          ]
+        },
+        {
+          "id": "beat_03",
+          "visual": "收成两步因果。",
+          "assets": [
+            "components.orbital_art.relief_earth",
+            "components.astronomy.rim_stars",
+            "components.reentry_capsule.capsule"
+          ],
+          "actions": [
+            {
+              "id": "demonstrate",
+              "text": "收成两步因果。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line",
+              "text": "这就是高速绕行的飞船，要先减速的原因。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

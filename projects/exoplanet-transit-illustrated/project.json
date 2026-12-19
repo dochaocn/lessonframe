@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/project.schema.json",
+  "version": "0.1.0",
+  "project_id": "exoplanet-transit-illustrated",
+  "title": "为什么有些星星会有规律地变暗？",
+  "subject": "天文",
+  "audience": "初中生和普通科普观众",
+  "language": "zh-CN",
+  "objectives": [
+    "金色有纹理的恒星与接收仪读数同时出现，依次亮起三次光变凹口。",
+    "左侧恒星图正视，右侧曲线共享行星位置和重叠面积。",
+    "转到倾斜轨道模型，粒子沿一个闭合轨道运动，标注接收方向。",
+    "以对照示意区分规律凌日与尚需排查的其他现象。"
+  ],
+  "renderer": "manimgx",
+  "art_style": "立体插画",
+  "style": "dark",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "duration_basis": "playback",
+    "target_duration_ms": 103900,
+    "tolerance_ms": 500
+  }
+}

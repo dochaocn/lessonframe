@@ -1167,5 +1167,327 @@
     "example": "projects/orbit-motion-study/cabin-flat/scenes/scene_01.py",
     "parameters": [],
     "art_styles": []
+  },
+  {
+    "id": "components.lunar_art.lunar_globe",
+    "name": "相位立体月球",
+    "category": "月球与光影",
+    "aliases": [
+      "相位月球",
+      "月面明暗"
+    ],
+    "tags": [
+      "立体月球",
+      "陨石坑",
+      "月相",
+      "半影",
+      "月食"
+    ],
+    "description": "按可见受光比例和明面方位绘制月球立体表面，包含程序撞击坑、月海与边缘光",
+    "use_cases": [
+      "月相视角对比",
+      "白昼月球辨认",
+      "日月食旁白的月面示意"
+    ],
+    "limitations": [
+      "程序示意，不能用于真实地貌定位或定量测光",
+      "地球阴影需由课程按几何关系单独绘制"
+    ],
+    "related": [
+      "components.orbital_art.relief_earth"
+    ],
+    "example": "projects/moon-phase-geometry-illustrated/scenes/art.py",
+    "preview": "docs/components/lunar_globe.png",
+    "art_styles": [
+      "立体插画"
+    ],
+    "parameters": [
+      "x",
+      "y",
+      "r",
+      "phase",
+      "angle",
+      "tint",
+      "shadow",
+      "n"
+    ]
+  },
+  {
+    "id": "components.solar_art.photosphere",
+    "name": "粒化光球与太阳黑子",
+    "category": "恒星表层",
+    "aliases": [
+      "太阳光球",
+      "太阳粒化",
+      "太阳立体剖面"
+    ],
+    "tags": [
+      "太阳",
+      "恒星",
+      "太阳黑子",
+      "光球",
+      "辐射"
+    ],
+    "description": "绘制有粒化纹理和边缘变暗的示意太阳，可启用本影半影或宏观剖面。",
+    "use_cases": [
+      "太阳发光与能量传递",
+      "太阳黑子对照",
+      "行星掩食光源"
+    ],
+    "limitations": [
+      "程序示意，不提供观测级测光或真实粒化运动",
+      "剖面边界仅作教具，非物理温度标尺"
+    ],
+    "related": [
+      "components.orbital_art.relief_earth"
+    ],
+    "example": "projects/sun-fusion-longevity-illustrated/scenes/art.py",
+    "preview": "docs/components/photosphere.png",
+    "art_styles": [
+      "立体插画"
+    ],
+    "parameters": [
+      "x",
+      "y",
+      "r",
+      "spot",
+      "section",
+      "n"
+    ]
+  },
+  {
+    "id": "components.planet_art.planet_surface",
+    "name": "带侧光的行星球面",
+    "category": "行星材质",
+    "aliases": [
+      "火星球面",
+      "土星球面",
+      "木星球面",
+      "天王星球面"
+    ],
+    "tags": [
+      "行星",
+      "侧光",
+      "陨石坑",
+      "极冠",
+      "气态行星"
+    ],
+    "description": "绘制火星、土星、木星和天王星的程序球面，支持椭圆扁率",
+    "use_cases": [
+      "火星在轨道与地面视角的比较",
+      "土星环前后遮挡下的带状云层",
+      "行星素材封面",
+      "卫星影子过境",
+      "天王星自转轴"
+    ],
+    "limitations": [
+      "地貌及云带是程序插画，非观测纹理",
+      "不包含环、轨道或科学尺寸比"
+    ],
+    "related": [
+      "components.orbital_art.relief_earth"
+    ],
+    "example": "projects/mars-retrograde-illustrated/scenes/scene_01.py",
+    "preview": "docs/components/planet_surface.png",
+    "art_styles": [
+      "立体插画"
+    ],
+    "parameters": [
+      "x",
+      "y",
+      "r",
+      "kind",
+      "flatten"
+    ]
+  },
+  {
+    "id": "components.galaxy_art.spiral_galaxy",
+    "name": "透视旋涡星系",
+    "category": "星系",
+    "aliases": [
+      "旋涡星系",
+      "螺旋星系",
+      "spiral galaxy"
+    ],
+    "tags": [
+      "星系",
+      "星系团",
+      "旋臂",
+      "引力透镜",
+      "银晕"
+    ],
+    "description": "绘制有星点、暖色核球、半透明盘层和倾角的程序示意旋涡星系。",
+    "use_cases": [
+      "深空观察与回看时间",
+      "引力透镜背景源与前景群",
+      "星系视角比较"
+    ],
+    "limitations": [
+      "不是实际天体的测光或形态复原",
+      "inclination 是轴比投影系数，非角度；不模拟透镜变形"
+    ],
+    "related": [
+      "components.astronomy.rim_stars"
+    ],
+    "example": "projects/gravitational-lens-images-illustrated/scenes/art.py",
+    "preview": "docs/components/spiral_galaxy.png",
+    "art_styles": [
+      "立体插画"
+    ],
+    "parameters": [
+      "x",
+      "y",
+      "r",
+      "inclination",
+      "rotation",
+      "color",
+      "seed"
+    ]
+  },
+  {
+    "id": "components.comet_art.tail_bundle",
+    "name": "彗星离子尾与尘埃尾",
+    "category": "太阳系",
+    "aliases": [
+      "彗星双尾",
+      "离子尾",
+      "尘埃尾"
+    ],
+    "tags": [
+      "彗星",
+      "太阳风",
+      "辐射压",
+      "尾流"
+    ],
+    "description": "按锚点和相对太阳方向绘制分层离子尾及可选的弯曲尘埃尾。",
+    "use_cases": [
+      "比较双尾的方向和形态",
+      "彗星越过近日点的相对几何",
+      "单集封面"
+    ],
+    "limitations": [
+      "示意曲率，不是给定轨道求出的形状",
+      "彗核和真实尘埃分布由课程提供"
+    ],
+    "related": [
+      "components.astronomy.rim_stars"
+    ],
+    "example": "projects/comet-tail-illustrated/scenes/art.py",
+    "preview": "docs/components/tail_bundle.png",
+    "art_styles": [
+      "立体插画"
+    ],
+    "parameters": [
+      "x",
+      "y",
+      "angle",
+      "size",
+      "dust",
+      "ion_color",
+      "dust_color"
+    ]
+  },
+  {
+    "id": "components.reentry_capsule.capsule",
+    "name": "带隔热盾的返回舱",
+    "category": "航天器",
+    "aliases": [
+      "再入舱",
+      "锥形返回舱",
+      "隔热盾"
+    ],
+    "tags": [
+      "航天",
+      "飞船",
+      "返航",
+      "大气层",
+      "再入"
+    ],
+    "description": "以侧光表现返回舱金属壳、舷窗和面向再入方向的厚隔热盾；可设置位置、大小和倾角。",
+    "use_cases": [
+      "返回舱再入的视角示意",
+      "比较飞船与空间站外形",
+      "返回课封面"
+    ],
+    "limitations": [
+      "通用示意，不代表某一实物型号",
+      "不模拟热流、姿态控制或结构物理"
+    ],
+    "related": [
+      "components.orbital_art.winged_lab"
+    ],
+    "example": "projects/spacecraft-deorbit-illustrated/scenes/episode.py",
+    "preview": "docs/components/capsule.png",
+    "art_styles": [
+      "立体插画"
+    ],
+    "parameters": [
+      "x",
+      "y",
+      "s",
+      "tilt"
+    ]
+  },
+  {
+    "id": "components.space_view.star_point",
+    "name": "带光晕的星点",
+    "category": "恒星观测",
+    "aliases": [
+      "星座",
+      "亮星"
+    ],
+    "tags": [
+      "恒星观测",
+      "星座",
+      "亮星"
+    ],
+    "description": "以中心位置、大小和光色标出恒星",
+    "use_cases": [
+      "天球北极"
+    ],
+    "limitations": [
+      "光晕不表示恒星半径"
+    ],
+    "related": [],
+    "example": "projects/polaris-trails-illustrated/scenes/art.py",
+    "preview": "docs/components/star_point.png",
+    "parameters": [
+      "x",
+      "y",
+      "r",
+      "color"
+    ]
+  },
+  {
+    "id": "components.space_view.crater_profile",
+    "name": "撞击坑剖面",
+    "category": "月球地貌",
+    "aliases": [
+      "环形坑",
+      "坑缘"
+    ],
+    "tags": [
+      "月球地貌",
+      "环形坑",
+      "坑缘"
+    ],
+    "description": "以水平基线调整凹坑深度和坑缘高度",
+    "use_cases": [
+      "撞击与地表更新"
+    ],
+    "limitations": [
+      "只作定性比较，不模拟撞击动力学"
+    ],
+    "related": [],
+    "example": "projects/lunar-crater-record-illustrated/scenes/art.py",
+    "preview": "docs/components/crater_profile.png",
+    "parameters": [
+      "x",
+      "y",
+      "r",
+      "depth",
+      "rim",
+      "color"
+    ]
   }
 ]

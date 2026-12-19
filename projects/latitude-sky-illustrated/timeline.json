@@ -1,0 +1,560 @@
+{
+  "$schema": "../../schemas/timeline.schema.json",
+  "version": "0.1.0",
+  "project_id": "latitude-sky-illustrated",
+  "timing": "estimated",
+  "scenes": [
+    {
+      "scene_id": "scene_01",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 4530,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 240
+            },
+            {
+              "action_id": "show",
+              "start_ms": 270,
+              "duration_ms": 2654
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 4350
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 4350,
+              "text": "两位朋友，一位在北纬四十度，另一位在南纬四十度。"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 5068,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 240
+            },
+            {
+              "action_id": "show",
+              "start_ms": 270,
+              "duration_ms": 2982
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 4888
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 4888,
+              "text": "他们都觉得自己站得笔直，可头顶指向的方向并不一样。"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 5843,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 240
+            },
+            {
+              "action_id": "show",
+              "start_ms": 270,
+              "duration_ms": 3200
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 5663
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 2629,
+              "text": "在两人脚下各画一条水平线。"
+            },
+            {
+              "narration_id": "voice",
+              "start_ms": 2689,
+              "duration_ms": 3034,
+              "text": "它们分别垂直于当地的竖直方向。"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_4",
+          "duration_ms": 5493,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 240
+            },
+            {
+              "action_id": "show",
+              "start_ms": 270,
+              "duration_ms": 3200
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 5313
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 3795,
+              "text": "忽略山和楼房，星星要在各自的地平线上方，"
+            },
+            {
+              "narration_id": "voice",
+              "start_ms": 3855,
+              "duration_ms": 1518,
+              "text": "才有机会被看见。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_02",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 5493,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 240
+            },
+            {
+              "action_id": "show",
+              "start_ms": 270,
+              "duration_ms": 3200
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 5313
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 2165,
+              "text": "把两人的地平线都摆平，"
+            },
+            {
+              "narration_id": "voice",
+              "start_ms": 2225,
+              "duration_ms": 3148,
+              "text": "面向北方，看看地轴往北指的方向。"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 5055,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 240
+            },
+            {
+              "action_id": "show",
+              "start_ms": 270,
+              "duration_ms": 2974
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 4875
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 4875,
+              "text": "在北纬四十度，天球北极就在北方地平线上方四十度左右。"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 4633,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 240
+            },
+            {
+              "action_id": "show",
+              "start_ms": 270,
+              "duration_ms": 2716
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 4453
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 4453,
+              "text": "到了南纬四十度，同一个方向却在地平线以下四十度。"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_4",
+          "duration_ms": 5530,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 240
+            },
+            {
+              "action_id": "show",
+              "start_ms": 270,
+              "duration_ms": 3200
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 5350
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 1981,
+              "text": "所以住在这里的朋友，"
+            },
+            {
+              "narration_id": "voice",
+              "start_ms": 2041,
+              "duration_ms": 3369,
+              "text": "无论等到夜里几点，也看不到北极星。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_03",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 4718,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 240
+            },
+            {
+              "action_id": "show",
+              "start_ms": 270,
+              "duration_ms": 2768
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 4538
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 4538,
+              "text": "再挑一颗离天球北极十度的星，让地球自转一圈。"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 5255,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 240
+            },
+            {
+              "action_id": "show",
+              "start_ms": 270,
+              "duration_ms": 3096
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 5075
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 5075,
+              "text": "在北边的站点，它降到最低时，也还在地平线上方三十度。"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 5355,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 240
+            },
+            {
+              "action_id": "show",
+              "start_ms": 270,
+              "duration_ms": 3157
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 5175
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 5175,
+              "text": "在南边的站点，它升到最高时，离钻出地平线还差三十度。"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_4",
+          "duration_ms": 4643,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 240
+            },
+            {
+              "action_id": "show",
+              "start_ms": 270,
+              "duration_ms": 2722
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 4463
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 4463,
+              "text": "换成南天极附近的星，两个站点的情况就反过来了。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_04",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 6205,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 240
+            },
+            {
+              "action_id": "show",
+              "start_ms": 270,
+              "duration_ms": 3200
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6025
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 2367,
+              "text": "把地球赤道向天空延伸，"
+            },
+            {
+              "narration_id": "voice",
+              "start_ms": 2427,
+              "duration_ms": 3658,
+              "text": "得到天赤道。这次选它上面的一颗星。"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 5530,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 240
+            },
+            {
+              "action_id": "show",
+              "start_ms": 270,
+              "duration_ms": 3200
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 5350
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 5350,
+              "text": "让两位朋友站在同一条经线上，等这颗星升到当天最高处。"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 2480,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 240
+            },
+            {
+              "action_id": "show",
+              "start_ms": 270,
+              "duration_ms": 1312
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 2150
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 2150,
+              "text": "两个人都有机会看见吗？"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_4",
+          "duration_ms": 7980,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 240
+            },
+            {
+              "action_id": "show",
+              "start_ms": 270,
+              "duration_ms": 3200
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 7800
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 2982,
+              "text": "有！两地的仰角都是五十度。"
+            },
+            {
+              "narration_id": "voice",
+              "start_ms": 3042,
+              "duration_ms": 4818,
+              "text": "南北的星空各有独特的部分，也有共同的部分。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

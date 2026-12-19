@@ -1,0 +1,362 @@
+{
+  "$schema": "../../schemas/storyboard.schema.json",
+  "version": "0.1.0",
+  "project_id": "earth-moon-barycenter-illustrated",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "title": "放大地球附近，谁在转？",
+      "objective": "放大地球附近，谁在转？",
+      "estimated_duration_ms": 19400,
+      "parameters": {
+        "view": "忽略地球自转 · 只跟踪球心"
+      },
+      "shots": [
+        {
+          "id": "beat_01",
+          "visual": "双球及球心点，背景星固定。",
+          "assets": [
+            "components.orbital_art.relief_earth",
+            "components.astronomy.rim_stars"
+          ],
+          "actions": [
+            {
+              "id": "demonstrate",
+              "text": "双球及球心点，背景星固定。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line",
+              "text": "我们常说月球绕地球转，好像地球完全不动。"
+            }
+          ]
+        },
+        {
+          "id": "beat_02",
+          "visual": "显示两球之间连线。",
+          "assets": [
+            "components.orbital_art.relief_earth",
+            "components.astronomy.rim_stars"
+          ],
+          "actions": [
+            {
+              "id": "demonstrate",
+              "text": "显示两球之间连线。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line",
+              "text": "设想把镜头钉在远方星空，两颗球的中心都标出来。"
+            }
+          ]
+        },
+        {
+          "id": "beat_03",
+          "visual": "蓝球和灰球沿质心旋转一段。",
+          "assets": [
+            "components.orbital_art.relief_earth",
+            "components.astronomy.rim_stars"
+          ],
+          "actions": [
+            {
+              "id": "demonstrate",
+              "text": "蓝球和灰球沿质心旋转一段。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line",
+              "text": "慢放时，蓝色地球的球心也在挪位置。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_02",
+      "title": "不是两股大小不同的拉力",
+      "objective": "不是两股大小不同的拉力",
+      "estimated_duration_ms": 19400,
+      "parameters": {
+        "view": "同一时刻 · 相互引力"
+      },
+      "shots": [
+        {
+          "id": "beat_01",
+          "visual": "固定两个球，显示地球指向月球的箭头。",
+          "assets": [
+            "components.orbital_art.relief_earth",
+            "components.astronomy.rim_stars"
+          ],
+          "actions": [
+            {
+              "id": "demonstrate",
+              "text": "固定两个球，显示地球指向月球的箭头。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line",
+              "text": "月球受地球引力，地球也受月球的引力。"
+            }
+          ]
+        },
+        {
+          "id": "beat_02",
+          "visual": "加上等长反方向箭头。",
+          "assets": [
+            "components.orbital_art.relief_earth",
+            "components.astronomy.rim_stars"
+          ],
+          "actions": [
+            {
+              "id": "demonstrate",
+              "text": "加上等长反方向箭头。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line",
+              "text": "两股力大小一样、方向相反，分别作用在两个天体上。"
+            }
+          ]
+        },
+        {
+          "id": "beat_03",
+          "visual": "保留力矢量长度相同与两体质量差。",
+          "assets": [
+            "components.orbital_art.relief_earth",
+            "components.astronomy.rim_stars"
+          ],
+          "actions": [
+            {
+              "id": "demonstrate",
+              "text": "保留力矢量长度相同与两体质量差。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line",
+              "text": "月球质量小，在同样大小的力下更容易改变速度。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_03",
+      "title": "找到固定的共同质心",
+      "objective": "找到固定的共同质心",
+      "estimated_duration_ms": 19400,
+      "parameters": {
+        "view": "近圆轨道模型 · 非等比"
+      },
+      "shots": [
+        {
+          "id": "beat_01",
+          "visual": "画固定质心与远近两个半径。",
+          "assets": [
+            "components.orbital_art.relief_earth",
+            "components.astronomy.rim_stars"
+          ],
+          "actions": [
+            {
+              "id": "demonstrate",
+              "text": "画固定质心与远近两个半径。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line",
+              "text": "把画面里的十字固定，地球和月球分在两侧。"
+            }
+          ]
+        },
+        {
+          "id": "beat_02",
+          "visual": "两个球相位锁定，走同一角度。",
+          "assets": [
+            "components.orbital_art.relief_earth",
+            "components.astronomy.rim_stars"
+          ],
+          "actions": [
+            {
+              "id": "demonstrate",
+              "text": "两个球相位锁定，走同一角度。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line",
+              "text": "它们用同样的时间，绕这个共同的点走一圈。"
+            }
+          ]
+        },
+        {
+          "id": "beat_03",
+          "visual": "高亮地球球心的小轨迹。",
+          "assets": [
+            "components.orbital_art.relief_earth",
+            "components.astronomy.rim_stars"
+          ],
+          "actions": [
+            {
+              "id": "demonstrate",
+              "text": "高亮地球球心的小轨迹。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line",
+              "text": "地球更重，所以它的球心只绕一个小圈。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_04",
+      "title": "为什么看着像月球单独绕？",
+      "objective": "为什么看着像月球单独绕？",
+      "estimated_duration_ms": 19400,
+      "parameters": {
+        "view": "局部剖面 · 质心在地球内部"
+      },
+      "shots": [
+        {
+          "id": "beat_01",
+          "visual": "放大地球半径标尺。",
+          "assets": [
+            "components.orbital_art.relief_earth",
+            "components.astronomy.rim_stars"
+          ],
+          "actions": [
+            {
+              "id": "demonstrate",
+              "text": "放大地球半径标尺。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line",
+              "text": "在平均距离下，质心离地球中心大约四千七百公里。"
+            }
+          ]
+        },
+        {
+          "id": "beat_02",
+          "visual": "在较短位置标明质心半径。",
+          "assets": [
+            "components.orbital_art.relief_earth",
+            "components.astronomy.rim_stars"
+          ],
+          "actions": [
+            {
+              "id": "demonstrate",
+              "text": "在较短位置标明质心半径。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line",
+              "text": "地球平均半径却有六千四百公里左右。"
+            }
+          ]
+        },
+        {
+          "id": "beat_03",
+          "visual": "用小轨道圈保留球心运动关系。",
+          "assets": [
+            "components.orbital_art.relief_earth",
+            "components.astronomy.rim_stars"
+          ],
+          "actions": [
+            {
+              "id": "demonstrate",
+              "text": "用小轨道圈保留球心运动关系。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line",
+              "text": "这个点通常在地球里面，所以地球的挪动很不显眼。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_05",
+      "title": "如果两颗球一样重？",
+      "objective": "如果两颗球一样重？",
+      "estimated_duration_ms": 19400,
+      "parameters": {
+        "view": "用新质量检验"
+      },
+      "shots": [
+        {
+          "id": "beat_01",
+          "visual": "两球换为等质量示意。",
+          "assets": [
+            "components.orbital_art.relief_earth",
+            "components.astronomy.rim_stars"
+          ],
+          "actions": [
+            {
+              "id": "demonstrate",
+              "text": "两球换为等质量示意。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line",
+              "text": "假想两颗球一样重，共同质心就正好在中间。"
+            }
+          ]
+        },
+        {
+          "id": "beat_02",
+          "visual": "等半径同周期同步旋转。",
+          "assets": [
+            "components.orbital_art.relief_earth",
+            "components.astronomy.rim_stars"
+          ],
+          "actions": [
+            {
+              "id": "demonstrate",
+              "text": "等半径同周期同步旋转。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line",
+              "text": "这时，两个球心走的一大一小就变成等大的轨道。"
+            }
+          ]
+        },
+        {
+          "id": "beat_03",
+          "visual": "返回地月质量差导致两条圈大小不同。",
+          "assets": [
+            "components.orbital_art.relief_earth",
+            "components.astronomy.rim_stars"
+          ],
+          "actions": [
+            {
+              "id": "demonstrate",
+              "text": "返回地月质量差导致两条圈大小不同。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line",
+              "text": "真实地月质量不同，但共同绕质心的规则没有变。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,536 @@
+{
+  "$schema": "../../schemas/timeline.schema.json",
+  "version": "0.1.0",
+  "project_id": "jupiter-shadow-transit-illustrated",
+  "timing": "estimated",
+  "scenes": [
+    {
+      "scene_id": "scene_01",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 4568,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 240
+            },
+            {
+              "action_id": "show",
+              "start_ms": 270,
+              "duration_ms": 2677
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 4388
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 4388,
+              "text": "望远镜里，木星的条纹之间，怎么多了一颗小黑点？"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 4855,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 240
+            },
+            {
+              "action_id": "show",
+              "start_ms": 270,
+              "duration_ms": 2852
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 4675
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 4675,
+              "text": "盯着同一条云带看，黑点会慢慢从这头走向那头。"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 4243,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 240
+            },
+            {
+              "action_id": "show",
+              "start_ms": 270,
+              "duration_ms": 2478
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 4063
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 4063,
+              "text": "仔细看旁边，有时还能找到一颗亮一些的小圆点。"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_4",
+          "duration_ms": 4243,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 240
+            },
+            {
+              "action_id": "show",
+              "start_ms": 270,
+              "duration_ms": 2478
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 4063
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 4063,
+              "text": "两个点一起移动，为什么一个亮，一个却这么暗？"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_02",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 5993,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 240
+            },
+            {
+              "action_id": "show",
+              "start_ms": 270,
+              "duration_ms": 3200
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 5813
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 5813,
+              "text": "换到侧面。左边是太阳，右边是木星，阳光从左往右走。"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 4318,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 240
+            },
+            {
+              "action_id": "show",
+              "start_ms": 270,
+              "duration_ms": 2524
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 4138
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 4138,
+              "text": "当一颗卫星转到它们中间，就会挡住一部分阳光。"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 4499,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 240
+            },
+            {
+              "action_id": "show",
+              "start_ms": 270,
+              "duration_ms": 2635
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 4319
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 4319,
+              "text": "沿着光来的方向往后看，卫星背后就有了一段阴影。"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_4",
+          "duration_ms": 4530,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 240
+            },
+            {
+              "action_id": "show",
+              "start_ms": 270,
+              "duration_ms": 2654
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 4350
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 4350,
+              "text": "阴影扫过木星的云顶，那里接到的直射阳光就少了。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_03",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 5426,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 240
+            },
+            {
+              "action_id": "show",
+              "start_ms": 270,
+              "duration_ms": 3200
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 5246
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 5246,
+              "text": "如果正好顺着阳光看，前面的卫星可能会遮住自己的影子。"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 5143,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 240
+            },
+            {
+              "action_id": "show",
+              "start_ms": 270,
+              "duration_ms": 3027
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 4963
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 4963,
+              "text": "从地球上观察时，我们的视线跟阳光的方向可以有个夹角。"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 6093,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 240
+            },
+            {
+              "action_id": "show",
+              "start_ms": 270,
+              "duration_ms": 3200
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 5913
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 2190,
+              "text": "这时两个点就分开了。"
+            },
+            {
+              "narration_id": "voice",
+              "start_ms": 2250,
+              "duration_ms": 3723,
+              "text": "卫星朝向我们的一面，还能反射阳光。"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_4",
+          "duration_ms": 5580,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 240
+            },
+            {
+              "action_id": "show",
+              "start_ms": 270,
+              "duration_ms": 3200
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 5400
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 5400,
+              "text": "黑点却贴在云顶上。那片云暂时躲进了卫星的影子里。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_04",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 3955,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 240
+            },
+            {
+              "action_id": "show",
+              "start_ms": 270,
+              "duration_ms": 2303
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 3775
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 3775,
+              "text": "设想有一台相机，恰好漂在这片阴影的中心。"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 4543,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 240
+            },
+            {
+              "action_id": "show",
+              "start_ms": 270,
+              "duration_ms": 2661
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 4363
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 4363,
+              "text": "让镜头朝向太阳，卫星正从太阳前方经过。"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 2468,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 240
+            },
+            {
+              "action_id": "show",
+              "start_ms": 270,
+              "duration_ms": 1304
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 2138
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 2138,
+              "text": "这台相机会拍到什么？"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_4",
+          "duration_ms": 6655,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 240
+            },
+            {
+              "action_id": "show",
+              "start_ms": 270,
+              "duration_ms": 3200
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6475
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 3349,
+              "text": "一次日食！从远处看到的小黑点，"
+            },
+            {
+              "narration_id": "voice",
+              "start_ms": 3409,
+              "duration_ms": 3126,
+              "text": "就是这场日食投在云顶的影子。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

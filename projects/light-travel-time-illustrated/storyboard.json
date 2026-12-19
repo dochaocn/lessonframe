@@ -1,0 +1,379 @@
+{
+  "version": "0.1.0",
+  "project_id": "light-travel-time-illustrated",
+  "$schema": "../../schemas/storyboard.schema.json",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "title": "同一张观测记录，不同的过去",
+      "objective": "在地球一侧固定接收台，画面展示月球与近邻恒星的旧光。",
+      "estimated_duration_ms": 25000,
+      "shots": [
+        {
+          "id": "evidence_1",
+          "visual": "在地球一侧固定接收台，画面展示月球与近邻恒星的旧光。 本镜观察：同一接收时刻",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.orbital_art.relief_earth"
+          ],
+          "actions": [
+            {
+              "id": "show",
+              "text": "同一接收时刻"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "今夜望向天空，月亮和恒星的光几乎同时进入眼睛。"
+            }
+          ]
+        },
+        {
+          "id": "evidence_2",
+          "visual": "在地球一侧固定接收台，画面展示月球与近邻恒星的旧光。 本镜观察：不是同一发光时刻",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.orbital_art.relief_earth"
+          ],
+          "actions": [
+            {
+              "id": "show",
+              "text": "不是同一发光时刻"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "但我们看到的并不是同一个时刻发生的事。"
+            }
+          ]
+        },
+        {
+          "id": "evidence_3",
+          "visual": "在地球一侧固定接收台，画面展示月球与近邻恒星的旧光。 本镜观察：月亮：约 1.3 秒前",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.orbital_art.relief_earth"
+          ],
+          "actions": [
+            {
+              "id": "show",
+              "text": "月亮：约 1.3 秒前"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "你看到的月光，大约在一点三秒前离开月面。"
+            }
+          ]
+        },
+        {
+          "id": "evidence_4",
+          "visual": "在地球一侧固定接收台，画面展示月球与近邻恒星的旧光。 本镜观察：四光年外：约 4 年前",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.orbital_art.relief_earth"
+          ],
+          "actions": [
+            {
+              "id": "show",
+              "text": "四光年外：约 4 年前"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "而四光年外一颗恒星的光，在大约四年前就已出发。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_02",
+      "title": "路越长，光在途中花的时间越久",
+      "objective": "两条同速灯带并行对齐，同一接收点比较距离；发射标记置于对应起点。",
+      "estimated_duration_ms": 25000,
+      "shots": [
+        {
+          "id": "evidence_1",
+          "visual": "两条同速灯带并行对齐，同一接收点比较距离；发射标记置于对应起点。 本镜观察：同一接收台",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.orbital_art.relief_earth"
+          ],
+          "actions": [
+            {
+              "id": "show",
+              "text": "同一接收台"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "先把两个发光点和同一个接收台，画在一张图里。"
+            }
+          ]
+        },
+        {
+          "id": "evidence_2",
+          "visual": "两条同速灯带并行对齐，同一接收点比较距离；发射标记置于对应起点。 本镜观察：真空光速相同",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.orbital_art.relief_earth"
+          ],
+          "actions": [
+            {
+              "id": "show",
+              "text": "真空光速相同"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "光不是瞬间传到的。在真空里，它们的速度相同。"
+            }
+          ]
+        },
+        {
+          "id": "evidence_3",
+          "visual": "两条同速灯带并行对齐，同一接收点比较距离；发射标记置于对应起点。 本镜观察：距离不同",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.orbital_art.relief_earth"
+          ],
+          "actions": [
+            {
+              "id": "show",
+              "text": "距离不同"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "近处的光走一段就到，远处的光还有更多路要走。"
+            }
+          ]
+        },
+        {
+          "id": "evidence_4",
+          "visual": "两条同速灯带并行对齐，同一接收点比较距离；发射标记置于对应起点。 本镜观察：远光必须先出发",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.orbital_art.relief_earth"
+          ],
+          "actions": [
+            {
+              "id": "show",
+              "text": "远光必须先出发"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "如果要同时抵达，走远路的那束就必须更早出发。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_03",
+      "title": "沿同一接收时刻，向过去倒推",
+      "objective": "观看固定右缘的回看时间层级：现在、较近过去、较远过去。",
+      "estimated_duration_ms": 25000,
+      "shots": [
+        {
+          "id": "evidence_1",
+          "visual": "观看固定右缘的回看时间层级：现在、较近过去、较远过去。 本镜观察：现在：共同接收时刻",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.orbital_art.relief_earth"
+          ],
+          "actions": [
+            {
+              "id": "show",
+              "text": "现在：共同接收时刻"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "把接收时刻标为现在，再沿两条光路倒着找起点。"
+            }
+          ]
+        },
+        {
+          "id": "evidence_2",
+          "visual": "观看固定右缘的回看时间层级：现在、较近过去、较远过去。 本镜观察：近：较晚出发",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.orbital_art.relief_earth"
+          ],
+          "actions": [
+            {
+              "id": "show",
+              "text": "近：较晚出发"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "走得短的光，只能把我们带回较近的过去。"
+            }
+          ]
+        },
+        {
+          "id": "evidence_3",
+          "visual": "观看固定右缘的回看时间层级：现在、较近过去、较远过去。 本镜观察：远：较早出发",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.orbital_art.relief_earth"
+          ],
+          "actions": [
+            {
+              "id": "show",
+              "text": "远：较早出发"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "走得长的光，则保留了更早出发时的信息。"
+            }
+          ]
+        },
+        {
+          "id": "evidence_4",
+          "visual": "观看固定右缘的回看时间层级：现在、较近过去、较远过去。 本镜观察：回看过去 ≠ 时间倒流",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.orbital_art.relief_earth"
+          ],
+          "actions": [
+            {
+              "id": "show",
+              "text": "回看过去 ≠ 时间倒流"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "这里倒回去的是观察时间，不是望远镜让时间倒流。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_04",
+      "title": "望远镜收集的是迟到的历史",
+      "objective": "返回星系接收画面，早期星系用非实拍的体积光绘制。",
+      "estimated_duration_ms": 25000,
+      "shots": [
+        {
+          "id": "evidence_1",
+          "visual": "返回星系接收画面，早期星系用非实拍的体积光绘制。 本镜观察：一张图，多个年代",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.orbital_art.relief_earth",
+            "components.galaxy_art.spiral_galaxy"
+          ],
+          "actions": [
+            {
+              "id": "show",
+              "text": "一张图，多个年代"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "这也解释了为什么深空图里，会同时有不同年代的星系。"
+            }
+          ]
+        },
+        {
+          "id": "evidence_2",
+          "visual": "返回星系接收画面，早期星系用非实拍的体积光绘制。 本镜观察：早期宇宙的光",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.orbital_art.relief_earth",
+            "components.galaxy_art.spiral_galaxy"
+          ],
+          "actions": [
+            {
+              "id": "show",
+              "text": "早期宇宙的光"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "越遥远的星系，传来的光常常已经走了几十亿年。"
+            }
+          ]
+        },
+        {
+          "id": "evidence_3",
+          "visual": "返回星系接收画面，早期星系用非实拍的体积光绘制。 本镜观察：宇宙尺度：距离定义需区分",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.orbital_art.relief_earth",
+            "components.galaxy_art.spiral_galaxy"
+          ],
+          "actions": [
+            {
+              "id": "show",
+              "text": "宇宙尺度：距离定义需区分"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "在膨胀的宇宙里，不能简单用今天的距离直接去除以光速。"
+            }
+          ]
+        },
+        {
+          "id": "evidence_4",
+          "visual": "返回星系接收画面，早期星系用非实拍的体积光绘制。 本镜观察：看到的是发光时的模样",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.orbital_art.relief_earth",
+            "components.galaxy_art.spiral_galaxy"
+          ],
+          "actions": [
+            {
+              "id": "show",
+              "text": "看到的是发光时的模样"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "核心没有变。我们看到的，是光离开那里时的样子。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

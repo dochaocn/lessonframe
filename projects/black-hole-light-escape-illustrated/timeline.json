@@ -1,0 +1,444 @@
+{
+  "version": "0.1.0",
+  "project_id": "black-hole-light-escape-illustrated",
+  "$schema": "../../schemas/timeline.schema.json",
+  "timing": "estimated",
+  "scenes": [
+    {
+      "scene_id": "scene_01",
+      "shots": [
+        {
+          "shot_id": "evidence_1",
+          "duration_ms": 6300,
+          "actions": [
+            {
+              "action_id": "show",
+              "start_ms": 130,
+              "duration_ms": 900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160,
+              "text": "我们可以看见黑洞附近的发光物质，却收不到里面发出来的光。"
+            }
+          ]
+        },
+        {
+          "shot_id": "evidence_2",
+          "duration_ms": 6100,
+          "actions": [
+            {
+              "action_id": "show",
+              "start_ms": 130,
+              "duration_ms": 900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 5960
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 5960,
+              "text": "把这条不能向外传信号的边界，叫作事件视界。"
+            }
+          ]
+        },
+        {
+          "shot_id": "evidence_3",
+          "duration_ms": 6300,
+          "actions": [
+            {
+              "action_id": "show",
+              "start_ms": 130,
+              "duration_ms": 900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160,
+              "text": "它不是挡光的实体墙，也不是那圈发亮的物质。"
+            }
+          ]
+        },
+        {
+          "shot_id": "evidence_4",
+          "duration_ms": 6300,
+          "actions": [
+            {
+              "action_id": "show",
+              "start_ms": 130,
+              "duration_ms": 900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160,
+              "text": "要看出理由，换一张能同时画位置和未来的图。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_02",
+      "shots": [
+        {
+          "shot_id": "evidence_1",
+          "duration_ms": 6300,
+          "actions": [
+            {
+              "action_id": "show",
+              "start_ms": 130,
+              "duration_ms": 900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160,
+              "text": "在图上，右边离中心更远，向上表示走向未来。"
+            }
+          ]
+        },
+        {
+          "shot_id": "evidence_2",
+          "duration_ms": 6100,
+          "actions": [
+            {
+              "action_id": "show",
+              "start_ms": 130,
+              "duration_ms": 900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 5960
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 5960,
+              "text": "这条金线标出事件视界，右边是视界外。"
+            }
+          ]
+        },
+        {
+          "shot_id": "evidence_3",
+          "duration_ms": 6300,
+          "actions": [
+            {
+              "action_id": "show",
+              "start_ms": 130,
+              "duration_ms": 900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160,
+              "text": "同一个起点，向外发的光可以去到更大的半径。"
+            }
+          ]
+        },
+        {
+          "shot_id": "evidence_4",
+          "duration_ms": 6300,
+          "actions": [
+            {
+              "action_id": "show",
+              "start_ms": 130,
+              "duration_ms": 900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160,
+              "text": "也可以把光向内发出，让它朝较小的半径传播。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_03",
+      "shots": [
+        {
+          "shot_id": "evidence_1",
+          "duration_ms": 6300,
+          "actions": [
+            {
+              "action_id": "show",
+              "start_ms": 130,
+              "duration_ms": 900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160,
+              "text": "如果从视界上，正好向外发一束光，会怎样？"
+            }
+          ]
+        },
+        {
+          "shot_id": "evidence_2",
+          "duration_ms": 6100,
+          "actions": [
+            {
+              "action_id": "show",
+              "start_ms": 130,
+              "duration_ms": 900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 5960
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 5960,
+              "text": "它的路径沿着视界向未来走，却不会跑到外面。"
+            }
+          ]
+        },
+        {
+          "shot_id": "evidence_3",
+          "duration_ms": 6300,
+          "actions": [
+            {
+              "action_id": "show",
+              "start_ms": 130,
+              "duration_ms": 900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160,
+              "text": "而从视界里面再向外发光，半径也只会继续减小。"
+            }
+          ]
+        },
+        {
+          "shot_id": "evidence_4",
+          "duration_ms": 6300,
+          "actions": [
+            {
+              "action_id": "show",
+              "start_ms": 130,
+              "duration_ms": 900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160,
+              "text": "这不是光突然变慢了，而是能通往的未来方向变了。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_04",
+      "shots": [
+        {
+          "shot_id": "evidence_1",
+          "duration_ms": 6300,
+          "actions": [
+            {
+              "action_id": "show",
+              "start_ms": 130,
+              "duration_ms": 900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160,
+              "text": "站在光附近测量，它在真空里仍以正常的光速传播。"
+            }
+          ]
+        },
+        {
+          "shot_id": "evidence_2",
+          "duration_ms": 6100,
+          "actions": [
+            {
+              "action_id": "show",
+              "start_ms": 130,
+              "duration_ms": 900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 5960
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 5960,
+              "text": "但是逃出去需要一条能一直通向外部的未来路径。"
+            }
+          ]
+        },
+        {
+          "shot_id": "evidence_3",
+          "duration_ms": 6300,
+          "actions": [
+            {
+              "action_id": "show",
+              "start_ms": 130,
+              "duration_ms": 900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160,
+              "text": "视界内没有这样的路，所以连光也逃不出去。"
+            }
+          ]
+        },
+        {
+          "shot_id": "evidence_4",
+          "duration_ms": 6300,
+          "actions": [
+            {
+              "action_id": "show",
+              "start_ms": 130,
+              "duration_ms": 900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160,
+              "text": "这就是事件视界的含义。它挡住的是因果联系，不是把光拦下来。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

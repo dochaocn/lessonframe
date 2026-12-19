@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/project.schema.json",
+  "version": "0.1.0",
+  "project_id": "star-colors-illustrated",
+  "title": "为什么恒星有红色，也有蓝色？",
+  "subject": "太空篇 · 从太阳系看星空",
+  "audience": "初中生和普通观众",
+  "language": "zh-CN",
+  "objectives": [
+    "辨认不同本色的恒星",
+    "用连续谱比较较热和较冷模型",
+    "判断峰移不等于颜色只剩一种"
+  ],
+  "renderer": "manimgx",
+  "style": "dark",
+  "art_style": "立体插画",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "duration_basis": "playback",
+    "target_duration_ms": 97900,
+    "tolerance_ms": 3500
+  }
+}

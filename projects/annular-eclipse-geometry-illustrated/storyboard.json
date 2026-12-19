@@ -1,0 +1,207 @@
+{
+  "$schema": "../../schemas/storyboard.schema.json",
+  "version": "0.1.0",
+  "project_id": "annular-eclipse-geometry-illustrated",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "title": "露出来的一圈是什么",
+      "objective": "想知道哪一圈会露出来，先分清真实大小和看起来的大小。",
+      "estimated_duration_ms": 24000,
+      "shots": [
+        {
+          "id": "main",
+          "visual": "露出来的一圈是什么。按本集照明关系确定空间位置、近远和遮挡，低对比装饰不遮画面证据与字幕。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.lunar_art.lunar_globe",
+            "components.orbital_art.relief_earth"
+          ],
+          "actions": [
+            {
+              "id": "open",
+              "text": "中央暗下去，太阳边缘却亮成一圈，这就是日环食。"
+            },
+            {
+              "id": "sample",
+              "text": "亮环不是月球在发光，也不是平时看不见的日冕。"
+            },
+            {
+              "id": "explain",
+              "text": "它就是没有被月球盖住的那部分太阳表面。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "vo_0",
+              "text": "中央暗下去，太阳边缘却亮成一圈，这就是日环食。"
+            },
+            {
+              "id": "vo_1",
+              "text": "亮环不是月球在发光，也不是平时看不见的日冕。"
+            },
+            {
+              "id": "vo_2",
+              "text": "它就是没有被月球盖住的那部分太阳表面。"
+            },
+            {
+              "id": "vo_3",
+              "text": "想知道哪一圈会露出来，先分清真实大小和看起来的大小。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_02",
+      "title": "同一个圆，拉远就显小",
+      "objective": "太阳的视大小也会变，所以比较的是那一刻的两个视圆面。",
+      "estimated_duration_ms": 24000,
+      "shots": [
+        {
+          "id": "main",
+          "visual": "同一个圆，拉远就显小。按本集照明关系确定空间位置、近远和遮挡，低对比装饰不遮画面证据与字幕。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.lunar_art.lunar_globe",
+            "components.orbital_art.relief_earth"
+          ],
+          "actions": [
+            {
+              "id": "open",
+              "text": "观察点不动，把同一个圆分别放在近处和远处。"
+            },
+            {
+              "id": "sample",
+              "text": "远处的圆实际没缩小，但是两条视线张开的角更小。"
+            },
+            {
+              "id": "explain",
+              "text": "月地距离会变化，月球较远时，看起来往往更小。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "vo_0",
+              "text": "观察点不动，把同一个圆分别放在近处和远处。"
+            },
+            {
+              "id": "vo_1",
+              "text": "远处的圆实际没缩小，但是两条视线张开的角更小。"
+            },
+            {
+              "id": "vo_2",
+              "text": "月地距离会变化，月球较远时，看起来往往更小。"
+            },
+            {
+              "id": "vo_3",
+              "text": "太阳的视大小也会变，所以比较的是那一刻的两个视圆面。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_03",
+      "title": "让视觉边界正面对比",
+      "objective": "不在中央带的观察者，可能只见到太阳被遮去一部分。",
+      "estimated_duration_ms": 24000,
+      "shots": [
+        {
+          "id": "main",
+          "visual": "让视觉边界正面对比。按本集照明关系确定空间位置、近远和遮挡，低对比装饰不遮画面证据与字幕。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.lunar_art.lunar_globe",
+            "components.orbital_art.relief_earth"
+          ],
+          "actions": [
+            {
+              "id": "open",
+              "text": "日月对准时，先把两个太阳圆面设为一样大，做对照。"
+            },
+            {
+              "id": "sample",
+              "text": "左边月球视圆面足够大，能把整块太阳光球遮住。"
+            },
+            {
+              "id": "explain",
+              "text": "右边月球视圆面较小，只能盖住中心，露出外面一圈。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "vo_0",
+              "text": "日月对准时，先把两个太阳圆面设为一样大，做对照。"
+            },
+            {
+              "id": "vo_1",
+              "text": "左边月球视圆面足够大，能把整块太阳光球遮住。"
+            },
+            {
+              "id": "vo_2",
+              "text": "右边月球视圆面较小，只能盖住中心，露出外面一圈。"
+            },
+            {
+              "id": "vo_3",
+              "text": "不在中央带的观察者，可能只见到太阳被遮去一部分。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_04",
+      "title": "亮环不是安全光线",
+      "objective": "一句话记住：对得准，月面还偏小，太阳就会露出亮环。",
+      "estimated_duration_ms": 24000,
+      "shots": [
+        {
+          "id": "main",
+          "visual": "亮环不是安全光线。按本集照明关系确定空间位置、近远和遮挡，低对比装饰不遮画面证据与字幕。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.lunar_art.lunar_globe",
+            "components.orbital_art.relief_earth"
+          ],
+          "actions": [
+            {
+              "id": "open",
+              "text": "日环食全过程都有部分太阳光球露在外面。"
+            },
+            {
+              "id": "sample",
+              "text": "留在图里的这个环，依然是危险的直射阳光。"
+            },
+            {
+              "id": "explain",
+              "text": "因此没有可以安全裸眼直视的阶段。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "vo_0",
+              "text": "日环食全过程都有部分太阳光球露在外面。"
+            },
+            {
+              "id": "vo_1",
+              "text": "留在图里的这个环，依然是危险的直射阳光。"
+            },
+            {
+              "id": "vo_2",
+              "text": "因此没有可以安全裸眼直视的阶段。"
+            },
+            {
+              "id": "vo_3",
+              "text": "一句话记住：对得准，月面还偏小，太阳就会露出亮环。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/project.schema.json",
+  "version": "0.1.0",
+  "project_id": "annular-eclipse-geometry-illustrated",
+  "title": "为什么日食有时会留下一个亮环？",
+  "subject": "天文",
+  "audience": "初中生及普通科普观众",
+  "language": "zh-CN",
+  "objectives": [
+    "露出来的一圈是什么",
+    "同一个圆，拉远就显小",
+    "让视觉边界正面对比",
+    "亮环不是安全光线"
+  ],
+  "renderer": "manimgx",
+  "style": "dark",
+  "art_style": "立体插画",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "duration_basis": "playback",
+    "target_duration_ms": 99900,
+    "tolerance_ms": 0
+  }
+}

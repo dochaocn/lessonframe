@@ -1,0 +1,304 @@
+{
+  "$schema": "../../schemas/timeline.schema.json",
+  "version": "0.1.0",
+  "project_id": "venus-hotter-than-mercury-illustrated",
+  "timing": "estimated",
+  "scenes": [
+    {
+      "scene_id": "scene_01",
+      "shots": [
+        {
+          "shot_id": "explain",
+          "duration_ms": 24800,
+          "actions": [
+            {
+              "action_id": "step1",
+              "start_ms": 2700,
+              "duration_ms": 1000
+            },
+            {
+              "action_id": "step2",
+              "start_ms": 9200,
+              "duration_ms": 1000
+            },
+            {
+              "action_id": "step3",
+              "start_ms": 16000,
+              "duration_ms": 1000
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "v1",
+              "start_ms": 0,
+              "duration_ms": 6030
+            },
+            {
+              "narration_id": "v2",
+              "start_ms": 6200,
+              "duration_ms": 6030
+            },
+            {
+              "narration_id": "v3",
+              "start_ms": 12400,
+              "duration_ms": 6030
+            },
+            {
+              "narration_id": "v4",
+              "start_ms": 18600,
+              "duration_ms": 6030
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "v1",
+              "start_ms": 0,
+              "duration_ms": 6030,
+              "text": "水星离太阳更近；金星的轨道在它外面。"
+            },
+            {
+              "narration_id": "v2",
+              "start_ms": 6200,
+              "duration_ms": 6030,
+              "text": "但全球平均表面温度，金星远高于水星。"
+            },
+            {
+              "narration_id": "v3",
+              "start_ms": 12400,
+              "duration_ms": 6030,
+              "text": "水星白昼有些地方可达约四百三十摄氏度。"
+            },
+            {
+              "narration_id": "v4",
+              "start_ms": 18600,
+              "duration_ms": 6030,
+              "text": "这仍低于金星约四百六十四摄氏度的平均表面温度。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_02",
+      "shots": [
+        {
+          "shot_id": "explain",
+          "duration_ms": 24800,
+          "actions": [
+            {
+              "action_id": "step1",
+              "start_ms": 2700,
+              "duration_ms": 1000
+            },
+            {
+              "action_id": "step2",
+              "start_ms": 9200,
+              "duration_ms": 1000
+            },
+            {
+              "action_id": "step3",
+              "start_ms": 16000,
+              "duration_ms": 1000
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "v1",
+              "start_ms": 0,
+              "duration_ms": 6030
+            },
+            {
+              "narration_id": "v2",
+              "start_ms": 6200,
+              "duration_ms": 6030
+            },
+            {
+              "narration_id": "v3",
+              "start_ms": 12400,
+              "duration_ms": 6030
+            },
+            {
+              "narration_id": "v4",
+              "start_ms": 18600,
+              "duration_ms": 6030
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "v1",
+              "start_ms": 0,
+              "duration_ms": 6030,
+              "text": "入射太阳光以短波为主。有一部分被金星的云反射。"
+            },
+            {
+              "narration_id": "v2",
+              "start_ms": 6200,
+              "duration_ms": 6030,
+              "text": "一部分到达地表，被吸收。地表升温后放出热红外。"
+            },
+            {
+              "narration_id": "v3",
+              "start_ms": 12400,
+              "duration_ms": 6030,
+              "text": "水星几乎没有稠密大气，热红外能较直接地进入太空。"
+            },
+            {
+              "narration_id": "v4",
+              "start_ms": 18600,
+              "duration_ms": 6030,
+              "text": "金星上，地表发出的许多热红外，先遇到厚厚的大气。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_03",
+      "shots": [
+        {
+          "shot_id": "explain",
+          "duration_ms": 24800,
+          "actions": [
+            {
+              "action_id": "step1",
+              "start_ms": 2700,
+              "duration_ms": 1000
+            },
+            {
+              "action_id": "step2",
+              "start_ms": 9200,
+              "duration_ms": 1000
+            },
+            {
+              "action_id": "step3",
+              "start_ms": 16000,
+              "duration_ms": 1000
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "v1",
+              "start_ms": 0,
+              "duration_ms": 6030
+            },
+            {
+              "narration_id": "v2",
+              "start_ms": 6200,
+              "duration_ms": 6030
+            },
+            {
+              "narration_id": "v3",
+              "start_ms": 12400,
+              "duration_ms": 6030
+            },
+            {
+              "narration_id": "v4",
+              "start_ms": 18600,
+              "duration_ms": 6030
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "v1",
+              "start_ms": 0,
+              "duration_ms": 6030,
+              "text": "金星大气主要是二氧化碳，能吸收许多热红外。"
+            },
+            {
+              "narration_id": "v2",
+              "start_ms": 6200,
+              "duration_ms": 6030,
+              "text": "吸收能量的大气也会放出热红外，方向可以朝上或朝下。"
+            },
+            {
+              "narration_id": "v3",
+              "start_ms": 12400,
+              "duration_ms": 6030,
+              "text": "真正逃向太空的许多热红外，来自更高也更冷的大气层。"
+            },
+            {
+              "narration_id": "v4",
+              "start_ms": 18600,
+              "duration_ms": 6030,
+              "text": "同样的地表温度下，这种厚大气让热更难散出去。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_04",
+      "shots": [
+        {
+          "shot_id": "explain",
+          "duration_ms": 24800,
+          "actions": [
+            {
+              "action_id": "step1",
+              "start_ms": 2700,
+              "duration_ms": 1000
+            },
+            {
+              "action_id": "step2",
+              "start_ms": 9200,
+              "duration_ms": 1000
+            },
+            {
+              "action_id": "step3",
+              "start_ms": 16000,
+              "duration_ms": 1000
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "v1",
+              "start_ms": 0,
+              "duration_ms": 6030
+            },
+            {
+              "narration_id": "v2",
+              "start_ms": 6200,
+              "duration_ms": 6030
+            },
+            {
+              "narration_id": "v3",
+              "start_ms": 12400,
+              "duration_ms": 6030
+            },
+            {
+              "narration_id": "v4",
+              "start_ms": 18600,
+              "duration_ms": 6030
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "v1",
+              "start_ms": 0,
+              "duration_ms": 6030,
+              "text": "吸收的短波能量比散出太空的热红外多，行星就升温。"
+            },
+            {
+              "narration_id": "v2",
+              "start_ms": 6200,
+              "duration_ms": 6030,
+              "text": "整体升温以后，向太空放出的热红外也会变多。"
+            },
+            {
+              "narration_id": "v3",
+              "start_ms": 12400,
+              "duration_ms": 6030,
+              "text": "当两边收支重新相等，长期平均来看就不再持续升温。"
+            },
+            {
+              "narration_id": "v4",
+              "start_ms": 18600,
+              "duration_ms": 6030,
+              "text": "所以金星不是获得更多阳光，而是要更热才能散出足够的热。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

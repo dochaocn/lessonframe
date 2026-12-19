@@ -1,0 +1,223 @@
+{
+  "$schema": "../../schemas/storyboard.schema.json",
+  "version": "0.1.0",
+  "project_id": "meteor-radiant-illustrated",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "title": "亮痕看似从同一个点散开",
+      "objective": "区分亮痕和反向延长",
+      "estimated_duration_ms": 23500,
+      "parameters": {
+        "edge_rate": "+5%",
+        "schematic": true
+      },
+      "shots": [
+        {
+          "id": "view",
+          "visual": "深色星空上分层短光痕，实际发光段不触碰中心，虚线后补。",
+          "assets": [
+            "components.classroom.watermark",
+            "components.astronomy.rim_stars",
+            "components.drawing.line"
+          ],
+          "actions": [
+            {
+              "id": "a1",
+              "text": "分次让暖金流星段显现。"
+            },
+            {
+              "id": "a2",
+              "text": "让青色反向延长线聚到一点。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line_1",
+              "text": "为什么流星雨看起来从同一个点飞出来？"
+            },
+            {
+              "id": "line_2",
+              "text": "这些流星在视野的不同地方亮起来。"
+            },
+            {
+              "id": "line_3",
+              "text": "真正发光的段，并没有互相碰到。"
+            },
+            {
+              "id": "line_4",
+              "text": "往回延长，它们却大致指到同一个方向。"
+            },
+            {
+              "id": "line_5",
+              "text": "这就是辐射点。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_02",
+      "title": "切换到侧面，路径是近乎平行的",
+      "objective": "固定观察装置，展示横向分隔和同速",
+      "estimated_duration_ms": 23500,
+      "parameters": {
+        "edge_rate": "+5%",
+        "schematic": true
+      },
+      "shots": [
+        {
+          "id": "view",
+          "visual": "保留浮雕地球，侧面多条平行浅线，四颗流星体一起推过各自路径。",
+          "assets": [
+            "components.classroom.watermark",
+            "components.astronomy.rim_stars",
+            "components.drawing.line"
+          ],
+          "actions": [
+            {
+              "id": "a1",
+              "text": "铅球般发光颗粒沿近乎平行的路径同步前进。"
+            },
+            {
+              "id": "a2",
+              "text": "对照它们位置分开但方向相同。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line_1",
+              "text": "先换到侧面，看看真实路径。"
+            },
+            {
+              "id": "line_2",
+              "text": "同一群颗粒在太阳系走相似的轨道。"
+            },
+            {
+              "id": "line_3",
+              "text": "从地球看来，它们近乎沿同一方向飞来。"
+            },
+            {
+              "id": "line_4",
+              "text": "它们的真实路径是分开的。"
+            },
+            {
+              "id": "line_5",
+              "text": "可地面上的我们，看不到这个侧面。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_03",
+      "title": "迎面看，距离越短，投影越外张",
+      "objective": "固定观察者和焦距，显示视线投影",
+      "estimated_duration_ms": 23500,
+      "parameters": {
+        "edge_rate": "+5%",
+        "schematic": true
+      },
+      "shots": [
+        {
+          "id": "view",
+          "visual": "左面侧看束带，右面观察者视平面。用每个偏移向量除以同一距离更新发光点。",
+          "assets": [
+            "components.classroom.watermark",
+            "components.astronomy.rim_stars",
+            "components.drawing.line"
+          ],
+          "actions": [
+            {
+              "id": "a1",
+              "text": "建立两个视角同一时刻。"
+            },
+            {
+              "id": "a2",
+              "text": "随距离减小实算并绘制向外的投影。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line_1",
+              "text": "想象迎面看一条双轨铁路。"
+            },
+            {
+              "id": "line_2",
+              "text": "平行的铁轨，远处看似靠在一起。"
+            },
+            {
+              "id": "line_3",
+              "text": "迎面看这群流星，远处的视方向也靠近。"
+            },
+            {
+              "id": "line_4",
+              "text": "它们飞得越来越近，投影便向四周展开。"
+            },
+            {
+              "id": "line_5",
+              "text": "从尾迹回推，就知道那股流星从哪边来了。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_04",
+      "title": "辐射点标的是方向，不是发射点",
+      "objective": "用一条外来流星检验是否共同来向",
+      "estimated_duration_ms": 23500,
+      "parameters": {
+        "edge_rate": "+5%",
+        "schematic": true
+      },
+      "shots": [
+        {
+          "id": "view",
+          "visual": "对照同群的六段与一条异向橙色流星。两类反向虚线只有同群聚合。",
+          "assets": [
+            "components.classroom.watermark",
+            "components.astronomy.rim_stars",
+            "components.drawing.line"
+          ],
+          "actions": [
+            {
+              "id": "a1",
+              "text": "出现反向延长线和圈定辐射。"
+            },
+            {
+              "id": "a2",
+              "text": "叠加异向流星及自身延长线。"
+            },
+            {
+              "id": "a3",
+              "text": "结论保留。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line_1",
+              "text": "那来向不一样的流星呢？"
+            },
+            {
+              "id": "line_2",
+              "text": "这几条回推后，大致指到青色圈。"
+            },
+            {
+              "id": "line_3",
+              "text": "橙色这一条不指向它，可能是偶发流星。"
+            },
+            {
+              "id": "line_4",
+              "text": "这一点只是我们的观察方向。"
+            },
+            {
+              "id": "line_5",
+              "text": "并不是天空中真的有东西在那里炸开。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

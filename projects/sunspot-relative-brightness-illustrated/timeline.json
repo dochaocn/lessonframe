@@ -1,0 +1,304 @@
+{
+  "$schema": "../../schemas/timeline.schema.json",
+  "version": "0.1.0",
+  "project_id": "sunspot-relative-brightness-illustrated",
+  "timing": "estimated",
+  "scenes": [
+    {
+      "scene_id": "scene_01",
+      "shots": [
+        {
+          "shot_id": "explain",
+          "duration_ms": 24800,
+          "actions": [
+            {
+              "action_id": "step1",
+              "start_ms": 2700,
+              "duration_ms": 1000
+            },
+            {
+              "action_id": "step2",
+              "start_ms": 9200,
+              "duration_ms": 1000
+            },
+            {
+              "action_id": "step3",
+              "start_ms": 16000,
+              "duration_ms": 1000
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "v1",
+              "start_ms": 0,
+              "duration_ms": 6030
+            },
+            {
+              "narration_id": "v2",
+              "start_ms": 6200,
+              "duration_ms": 6030
+            },
+            {
+              "narration_id": "v3",
+              "start_ms": 12400,
+              "duration_ms": 6030
+            },
+            {
+              "narration_id": "v4",
+              "start_ms": 18600,
+              "duration_ms": 6030
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "v1",
+              "start_ms": 0,
+              "duration_ms": 6030,
+              "text": "太阳表面有时有一团不规则暗斑，这就是黑子。"
+            },
+            {
+              "narration_id": "v2",
+              "start_ms": 6200,
+              "duration_ms": 6030,
+              "text": "中央更暗的部分叫本影，外围稍亮的一圈叫半影。"
+            },
+            {
+              "narration_id": "v3",
+              "start_ms": 12400,
+              "duration_ms": 6030,
+              "text": "它不是挖掉了一块表面；暗处仍是很热的等离子体。"
+            },
+            {
+              "narration_id": "v4",
+              "start_ms": 18600,
+              "duration_ms": 6030,
+              "text": "想看清亮不亮，先把同一个色块换个背景。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_02",
+      "shots": [
+        {
+          "shot_id": "explain",
+          "duration_ms": 24800,
+          "actions": [
+            {
+              "action_id": "step1",
+              "start_ms": 2700,
+              "duration_ms": 1000
+            },
+            {
+              "action_id": "step2",
+              "start_ms": 9200,
+              "duration_ms": 1000
+            },
+            {
+              "action_id": "step3",
+              "start_ms": 16000,
+              "duration_ms": 1000
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "v1",
+              "start_ms": 0,
+              "duration_ms": 6030
+            },
+            {
+              "narration_id": "v2",
+              "start_ms": 6200,
+              "duration_ms": 6030
+            },
+            {
+              "narration_id": "v3",
+              "start_ms": 12400,
+              "duration_ms": 6030
+            },
+            {
+              "narration_id": "v4",
+              "start_ms": 18600,
+              "duration_ms": 6030
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "v1",
+              "start_ms": 0,
+              "duration_ms": 6030,
+              "text": "这两个中央色块的颜色和尺寸都相同。"
+            },
+            {
+              "narration_id": "v2",
+              "start_ms": 6200,
+              "duration_ms": 6030,
+              "text": "左边有明亮的背景，中央看起来比较暗。"
+            },
+            {
+              "narration_id": "v3",
+              "start_ms": 12400,
+              "duration_ms": 6030,
+              "text": "右边只有深色背景，同样那个色块就显得很亮。"
+            },
+            {
+              "narration_id": "v4",
+              "start_ms": 18600,
+              "duration_ms": 6030,
+              "text": "太阳黑子仍然发光，只是在邻近光球旁边显得暗。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_03",
+      "shots": [
+        {
+          "shot_id": "explain",
+          "duration_ms": 24800,
+          "actions": [
+            {
+              "action_id": "step1",
+              "start_ms": 2700,
+              "duration_ms": 1000
+            },
+            {
+              "action_id": "step2",
+              "start_ms": 9200,
+              "duration_ms": 1000
+            },
+            {
+              "action_id": "step3",
+              "start_ms": 16000,
+              "duration_ms": 1000
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "v1",
+              "start_ms": 0,
+              "duration_ms": 6030
+            },
+            {
+              "narration_id": "v2",
+              "start_ms": 6200,
+              "duration_ms": 6030
+            },
+            {
+              "narration_id": "v3",
+              "start_ms": 12400,
+              "duration_ms": 6030
+            },
+            {
+              "narration_id": "v4",
+              "start_ms": 18600,
+              "duration_ms": 6030
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "v1",
+              "start_ms": 0,
+              "duration_ms": 6030,
+              "text": "通常，热等离子体会上升，将能量送到太阳表面。"
+            },
+            {
+              "narration_id": "v2",
+              "start_ms": 6200,
+              "duration_ms": 6030,
+              "text": "黑子区域聚集了强磁场。等离子体由带电粒子组成。"
+            },
+            {
+              "narration_id": "v3",
+              "start_ms": 12400,
+              "duration_ms": 6030,
+              "text": "强磁场会压制一部分翻滚对流，送到表面的热就较少。"
+            },
+            {
+              "narration_id": "v4",
+              "start_ms": 18600,
+              "duration_ms": 6030,
+              "text": "这块区域温度下降，单位面积发出的光比周围弱。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_04",
+      "shots": [
+        {
+          "shot_id": "explain",
+          "duration_ms": 24800,
+          "actions": [
+            {
+              "action_id": "step1",
+              "start_ms": 2700,
+              "duration_ms": 1000
+            },
+            {
+              "action_id": "step2",
+              "start_ms": 9200,
+              "duration_ms": 1000
+            },
+            {
+              "action_id": "step3",
+              "start_ms": 16000,
+              "duration_ms": 1000
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "v1",
+              "start_ms": 0,
+              "duration_ms": 6030
+            },
+            {
+              "narration_id": "v2",
+              "start_ms": 6200,
+              "duration_ms": 6030
+            },
+            {
+              "narration_id": "v3",
+              "start_ms": 12400,
+              "duration_ms": 6030
+            },
+            {
+              "narration_id": "v4",
+              "start_ms": 18600,
+              "duration_ms": 6030
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "v1",
+              "start_ms": 0,
+              "duration_ms": 6030,
+              "text": "普通光球约五千八百开尔文；黑子中央可约四千开尔文。"
+            },
+            {
+              "narration_id": "v2",
+              "start_ms": 6200,
+              "duration_ms": 6030,
+              "text": "四千开尔文仍非常热。黑，不等于停止发光。"
+            },
+            {
+              "narration_id": "v3",
+              "start_ms": 12400,
+              "duration_ms": 6030,
+              "text": "顺着这条链就能解释：强磁场，对流减弱，温度更低。"
+            },
+            {
+              "narration_id": "v4",
+              "start_ms": 18600,
+              "duration_ms": 6030,
+              "text": "切勿裸眼直视太阳。要用专门的太阳观测设备。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

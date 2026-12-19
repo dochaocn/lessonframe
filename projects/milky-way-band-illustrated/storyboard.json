@@ -1,0 +1,507 @@
+{
+  "$schema": "../../schemas/storyboard.schema.json",
+  "version": "0.1.0",
+  "project_id": "milky-way-band-illustrated",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "title": "横过夜空的一条光带",
+      "objective": "指出光带与星点的关系",
+      "parameters": {
+        "thickness": 0.48,
+        "cues": [
+          "先让眼睛适应黑暗",
+          "许多星星挤在一起",
+          "微弱的光叠在一起",
+          "为什么偏偏是一条带子？"
+        ]
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定山脊，在深色夜空累积微弱星光。稀疏亮星周围出现微光，下方提示“先让眼睛适应黑暗”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.galaxy_art.spiral_galaxy",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“先让眼睛适应黑暗”"
+            },
+            {
+              "id": "show",
+              "text": "稀疏亮星周围出现微光"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "离开城市的灯光，在晴朗的夜晚，你可能看到一条淡淡的光带。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定山脊，在深色夜空累积微弱星光。光带上增加密集的星点，下方提示“许多星星挤在一起”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.galaxy_art.spiral_galaxy",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“许多星星挤在一起”"
+            },
+            {
+              "id": "show",
+              "text": "光带上增加密集的星点"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "用望远镜对准它，原本模糊的一片，能分辨出许许多多的星星。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定山脊，在深色夜空累积微弱星光。在光带里圈出密集区域，下方提示“微弱的光叠在一起”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.galaxy_art.spiral_galaxy",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“微弱的光叠在一起”"
+            },
+            {
+              "id": "show",
+              "text": "在光带里圈出密集区域"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "还有更多的星，单独看太暗，它们的微光却能叠在一起。"
+            }
+          ]
+        },
+        {
+          "id": "step_4",
+          "visual": "固定山脊，在深色夜空累积微弱星光。用两段线标出光带走向，下方提示“为什么偏偏是一条带子？”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.galaxy_art.spiral_galaxy",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“为什么偏偏是一条带子？”"
+            },
+            {
+              "id": "show",
+              "text": "用两段线标出光带走向"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "可是天空这么大，为什么朝着这一带看，星光格外密集呢？"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 22046
+    },
+    {
+      "id": "scene_02",
+      "title": "把银河系从外面看",
+      "objective": "指出太阳在盘中的位置",
+      "parameters": {
+        "thickness": 0.48,
+        "cues": [
+          "从上方看旋臂",
+          "从侧面看银盘",
+          "太阳在盘里，偏离中心",
+          "我们从里面往外看"
+        ]
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "并排展示近俯视和近侧视星系示意。突出左侧旋涡，下方提示“从上方看旋臂”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.galaxy_art.spiral_galaxy",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“从上方看旋臂”"
+            },
+            {
+              "id": "show",
+              "text": "突出左侧旋涡"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "想象我们能飞到银河系外面。从上面看，能看见向外伸展的旋臂。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "并排展示近俯视和近侧视星系示意。突出右侧扁盘，下方提示“从侧面看银盘”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.galaxy_art.spiral_galaxy",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“从侧面看银盘”"
+            },
+            {
+              "id": "show",
+              "text": "突出右侧扁盘"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "换到侧面，许多恒星集中在一张又宽又薄的盘里，叫作银盘。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "并排展示近俯视和近侧视星系示意。两图同侧标出太阳，下方提示“太阳在盘里，偏离中心”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.galaxy_art.spiral_galaxy",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“太阳在盘里，偏离中心”"
+            },
+            {
+              "id": "show",
+              "text": "两图同侧标出太阳"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "太阳也在这张盘里，离银河系中心还有很长一段距离。"
+            }
+          ]
+        },
+        {
+          "id": "step_4",
+          "visual": "并排展示近俯视和近侧视星系示意。以太阳为起点分出两个方向，下方提示“我们从里面往外看”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.galaxy_art.spiral_galaxy",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“我们从里面往外看”"
+            },
+            {
+              "id": "show",
+              "text": "以太阳为起点分出两个方向"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "我们跟着太阳一起住在盘里，所以平常看不到完整的旋涡。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 22446
+    },
+    {
+      "id": "scene_03",
+      "title": "从太阳出发的两条视线",
+      "objective": "指出哪条视线穿过更多恒星密集区",
+      "parameters": {
+        "thickness": 0.48,
+        "cues": [
+          "用同样大小的视野",
+          "朝盘面上方看",
+          "顺着盘面看",
+          "更多星光汇在一起"
+        ]
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定银盘侧视剖面，比较沿盘和垂直盘面的路程。在太阳位置放置两个等角视野，下方提示“用同样大小的视野”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.galaxy_art.spiral_galaxy",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“用同样大小的视野”"
+            },
+            {
+              "id": "show",
+              "text": "在太阳位置放置两个等角视野"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "现在从太阳出发，用同样大小的视野，分别看两个方向。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定银盘侧视剖面，比较沿盘和垂直盘面的路程。垂直视线很快离开亮层，下方提示“朝盘面上方看”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.galaxy_art.spiral_galaxy",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“朝盘面上方看”"
+            },
+            {
+              "id": "show",
+              "text": "垂直视线很快离开亮层"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "朝银盘上方看，视线很快就穿出了恒星密集的薄层。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定银盘侧视剖面，比较沿盘和垂直盘面的路程。水平视线在亮层内延长，下方提示“顺着盘面看”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.galaxy_art.spiral_galaxy",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“顺着盘面看”"
+            },
+            {
+              "id": "show",
+              "text": "水平视线在亮层内延长"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "如果顺着盘面看，视线能在这片密集区里走上很长一段。"
+            }
+          ]
+        },
+        {
+          "id": "step_4",
+          "visual": "固定银盘侧视剖面，比较沿盘和垂直盘面的路程。点亮沿线星群，下方提示“更多星光汇在一起”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.galaxy_art.spiral_galaxy",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“更多星光汇在一起”"
+            },
+            {
+              "id": "show",
+              "text": "点亮沿线星群"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "通常，这个方向能收集到更多恒星的光，于是天空显得更亮。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 20659
+    },
+    {
+      "id": "scene_04",
+      "title": "顺着盘面转一圈",
+      "objective": "预测相反方向是否仍然位于盘面",
+      "parameters": {
+        "thickness": 0.48,
+        "cues": [
+          "先朝盘内一个方向看",
+          "转身看背后",
+          "视线还在盘里吗？",
+          "盘面在天空中围成一圈"
+        ]
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "从俯视盘内视线回到山脊上的天空。从太阳向左延长一束视线，下方提示“先朝盘内一个方向看”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.galaxy_art.spiral_galaxy",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“先朝盘内一个方向看”"
+            },
+            {
+              "id": "show",
+              "text": "从太阳向左延长一束视线"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "刚才我们沿着盘面，朝银河系中心的方向看了一眼。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "从俯视盘内视线回到山脊上的天空。在盘内将视线旋转半圈，下方提示“转身看背后”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.galaxy_art.spiral_galaxy",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“转身看背后”"
+            },
+            {
+              "id": "show",
+              "text": "在盘内将视线旋转半圈"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "想象你转过身，沿着相反的方向看过去。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "从俯视盘内视线回到山脊上的天空。保留终点方向和太阳位置，下方提示“视线还在盘里吗？”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.galaxy_art.spiral_galaxy",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“视线还在盘里吗？”"
+            },
+            {
+              "id": "show",
+              "text": "保留终点方向和太阳位置"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "这条视线还在银盘里吗？"
+            }
+          ]
+        },
+        {
+          "id": "step_4",
+          "visual": "从俯视盘内视线回到山脊上的天空。画出各方向并回到带状夜空，下方提示“盘面在天空中围成一圈”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.galaxy_art.spiral_galaxy",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“盘面在天空中围成一圈”"
+            },
+            {
+              "id": "show",
+              "text": "画出各方向并回到带状夜空"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "还在。顺着盘面看一圈，就有了环绕天空的银河。地平线只让我们看到其中一段。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 19121
+    }
+  ]
+}

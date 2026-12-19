@@ -1,0 +1,444 @@
+{
+  "version": "0.1.0",
+  "project_id": "stellar-parallax-illustrated",
+  "$schema": "../../schemas/timeline.schema.json",
+  "timing": "estimated",
+  "scenes": [
+    {
+      "scene_id": "scene_01",
+      "shots": [
+        {
+          "shot_id": "evidence_1",
+          "duration_ms": 6300,
+          "actions": [
+            {
+              "action_id": "show",
+              "start_ms": 130,
+              "duration_ms": 900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160,
+              "text": "把同一片天空拍两次，两次间隔大约半年。"
+            }
+          ]
+        },
+        {
+          "shot_id": "evidence_2",
+          "duration_ms": 6100,
+          "actions": [
+            {
+              "action_id": "show",
+              "start_ms": 130,
+              "duration_ms": 900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 5960
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 5960,
+              "text": "把照片上更远的背景星对齐，留意中间那颗近星。"
+            }
+          ]
+        },
+        {
+          "shot_id": "evidence_3",
+          "duration_ms": 6300,
+          "actions": [
+            {
+              "action_id": "show",
+              "start_ms": 130,
+              "duration_ms": 900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160,
+              "text": "它的位置会相对背景发生一点偏移。"
+            }
+          ]
+        },
+        {
+          "shot_id": "evidence_4",
+          "duration_ms": 6300,
+          "actions": [
+            {
+              "action_id": "show",
+              "start_ms": 130,
+              "duration_ms": 900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160,
+              "text": "并不是它突然横着跳了一下，而是我们换了观察位置。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_02",
+      "shots": [
+        {
+          "shot_id": "evidence_1",
+          "duration_ms": 6300,
+          "actions": [
+            {
+              "action_id": "show",
+              "start_ms": 130,
+              "duration_ms": 900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160,
+              "text": "从太阳系上方看，地球绕太阳转了一圈。"
+            }
+          ]
+        },
+        {
+          "shot_id": "evidence_2",
+          "duration_ms": 6100,
+          "actions": [
+            {
+              "action_id": "show",
+              "start_ms": 130,
+              "duration_ms": 900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 5960
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 5960,
+              "text": "约半年后，相比第一次观测，地球到了轨道另一侧。"
+            }
+          ]
+        },
+        {
+          "shot_id": "evidence_3",
+          "duration_ms": 6300,
+          "actions": [
+            {
+              "action_id": "show",
+              "start_ms": 130,
+              "duration_ms": 900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160,
+              "text": "从两个地方看同一颗星，指向它的方向略有不同。"
+            }
+          ]
+        },
+        {
+          "shot_id": "evidence_4",
+          "duration_ms": 6300,
+          "actions": [
+            {
+              "action_id": "show",
+              "start_ms": 130,
+              "duration_ms": 900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160,
+              "text": "让视线继续指向同一片远背景，就能读出这个方向差。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_03",
+      "shots": [
+        {
+          "shot_id": "evidence_1",
+          "duration_ms": 6300,
+          "actions": [
+            {
+              "action_id": "show",
+              "start_ms": 130,
+              "duration_ms": 900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160,
+              "text": "现在让两个观测点保持不变，换成更远的一颗星。"
+            }
+          ]
+        },
+        {
+          "shot_id": "evidence_2",
+          "duration_ms": 6100,
+          "actions": [
+            {
+              "action_id": "show",
+              "start_ms": 130,
+              "duration_ms": 900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 5960
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 5960,
+              "text": "它的两条观测方向更接近平行，方向差就更小。"
+            }
+          ]
+        },
+        {
+          "shot_id": "evidence_3",
+          "duration_ms": 6300,
+          "actions": [
+            {
+              "action_id": "show",
+              "start_ms": 130,
+              "duration_ms": 900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160,
+              "text": "反过来，近星的两条观测方向分开得更明显。"
+            }
+          ]
+        },
+        {
+          "shot_id": "evidence_4",
+          "duration_ms": 6300,
+          "actions": [
+            {
+              "action_id": "show",
+              "start_ms": 130,
+              "duration_ms": 900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160,
+              "text": "因此，只要知道基线和这个角，就能用三角关系算距离。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_04",
+      "shots": [
+        {
+          "shot_id": "evidence_1",
+          "duration_ms": 6300,
+          "actions": [
+            {
+              "action_id": "show",
+              "start_ms": 130,
+              "duration_ms": 900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160,
+              "text": "在这个简化图里，通常所说的周年视差，只取总偏移的一半。"
+            }
+          ]
+        },
+        {
+          "shot_id": "evidence_2",
+          "duration_ms": 6100,
+          "actions": [
+            {
+              "action_id": "show",
+              "start_ms": 130,
+              "duration_ms": 900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 5960
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 5960,
+              "text": "因为对应的是太阳到地球的距离，而不是轨道的整个直径。"
+            }
+          ]
+        },
+        {
+          "shot_id": "evidence_3",
+          "duration_ms": 6300,
+          "actions": [
+            {
+              "action_id": "show",
+              "start_ms": 130,
+              "duration_ms": 900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160,
+              "text": "视差越小就越难量，盖亚要用精密的定位反复观测。"
+            }
+          ]
+        },
+        {
+          "shot_id": "evidence_4",
+          "duration_ms": 6300,
+          "actions": [
+            {
+              "action_id": "show",
+              "start_ms": 130,
+              "duration_ms": 900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160,
+              "text": "测星星的距离，就是用地球轨道做一把特别长的尺。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,543 @@
+{
+  "$schema": "../../schemas/storyboard.schema.json",
+  "version": "0.1.0",
+  "project_id": "stellar-fingerprints-illustrated",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "title": "星光里藏着什么",
+      "objective": "在连续颜色中找到暗线",
+      "parameters": {
+        "hydrogen_nm": [
+          434.0,
+          486.1,
+          656.3
+        ],
+        "foil_nm": [
+          472,
+          547,
+          656.3
+        ],
+        "cues": [
+          "只收到一束光",
+          "把光按波长排开",
+          "这里少了一点光",
+          "线的位置就是线索"
+        ]
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "左侧恒星，右侧按波长展开可见光。让光从恒星射进狭缝，下方提示“只收到一束光”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.solar_art.photosphere",
+            "components.spectrum.visible_band"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“只收到一束光”"
+            },
+            {
+              "id": "show",
+              "text": "让光从恒星射进狭缝"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "恒星远得没法去取样。只凭它送来的一束光，能知道里面有什么吗？"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "左侧恒星，右侧按波长展开可见光。从狭缝展开彩色光谱，下方提示“把光按波长排开”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.solar_art.photosphere",
+            "components.spectrum.visible_band"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“把光按波长排开”"
+            },
+            {
+              "id": "show",
+              "text": "从狭缝展开彩色光谱"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "用光谱仪把星光按波长排开，就得到一条彩色的光谱。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "左侧恒星，右侧按波长展开可见光。在色带上标出三处暗线，下方提示“这里少了一点光”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.solar_art.photosphere",
+            "components.spectrum.visible_band"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“这里少了一点光”"
+            },
+            {
+              "id": "show",
+              "text": "在色带上标出三处暗线"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "仔细看，色带里夹着一道道暗线，这几个地方的光比旁边弱。"
+            }
+          ]
+        },
+        {
+          "id": "step_4",
+          "visual": "左侧恒星，右侧按波长展开可见光。给暗线加位置指针，下方提示“线的位置就是线索”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.solar_art.photosphere",
+            "components.spectrum.visible_band"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“线的位置就是线索”"
+            },
+            {
+              "id": "show",
+              "text": "给暗线加位置指针"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "科学家认元素，靠的一个重要线索，就是这些暗线落在什么位置。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 23010
+    },
+    {
+      "id": "scene_02",
+      "title": "光穿过恒星大气",
+      "objective": "解释特定波长为什么减弱",
+      "parameters": {
+        "hydrogen_nm": [
+          434.0,
+          486.1,
+          656.3
+        ],
+        "foil_nm": [
+          472,
+          547,
+          656.3
+        ],
+        "cues": [
+          "深层发出许多波长的光",
+          "外层气体里的原子",
+          "只有合适的能量才被吸收",
+          "朝我们来的光变弱"
+        ]
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "左边热而亮的深层，右侧较冷气体，追踪不同颜色。三种颜色沿平行路径射向气体，下方提示“深层发出许多波长的光”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.solar_art.photosphere",
+            "components.spectrum.visible_band"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“深层发出许多波长的光”"
+            },
+            {
+              "id": "show",
+              "text": "三种颜色沿平行路径射向气体"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "恒星明亮的深层，发出包含许多不同波长的光。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "左边热而亮的深层，右侧较冷气体，追踪不同颜色。放大一处气体并标出原子，下方提示“外层气体里的原子”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.solar_art.photosphere",
+            "components.spectrum.visible_band"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“外层气体里的原子”"
+            },
+            {
+              "id": "show",
+              "text": "放大一处气体并标出原子"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "光穿过上方较冷的气体时，会遇到许许多多的原子。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "左边热而亮的深层，右侧较冷气体，追踪不同颜色。两束光通过，中间一束止于原子，下方提示“只有合适的能量才被吸收”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.solar_art.photosphere",
+            "components.spectrum.visible_band"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“只有合适的能量才被吸收”"
+            },
+            {
+              "id": "show",
+              "text": "两束光通过，中间一束止于原子"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "原子里的电子只能在特定能级之间跳转，需要吸收能量刚好合适的光。"
+            }
+          ]
+        },
+        {
+          "id": "step_4",
+          "visual": "左边热而亮的深层，右侧较冷气体，追踪不同颜色。从原子分出其他方向的光，下方提示“朝我们来的光变弱”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.solar_art.photosphere",
+            "components.spectrum.visible_band"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“朝我们来的光变弱”"
+            },
+            {
+              "id": "show",
+              "text": "从原子分出其他方向的光"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "光还可能被重新发往别的方向。朝我们来的光里，某些波长就弱了。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 21720
+    },
+    {
+      "id": "scene_03",
+      "title": "拿实验室里的氢来比",
+      "objective": "核对多条氢线的位置",
+      "parameters": {
+        "hydrogen_nm": [
+          434.0,
+          486.1,
+          656.3
+        ],
+        "foil_nm": [
+          472,
+          547,
+          656.3
+        ],
+        "cues": [
+          "两排共用波长刻度",
+          "上面是恒星，下面是氢",
+          "先对准红光里的一条",
+          "再对另外两条"
+        ]
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "上排模拟恒星暗线，下排氢参考亮线，共用四百到七百纳米刻度。画出公共刻度与上排光谱，下方提示“两排共用波长刻度”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.solar_art.photosphere",
+            "components.spectrum.visible_band"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“两排共用波长刻度”"
+            },
+            {
+              "id": "show",
+              "text": "画出公共刻度与上排光谱"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "每种元素都有自己的谱线组合。把两排光谱放在同一把波长尺上。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "上排模拟恒星暗线，下排氢参考亮线，共用四百到七百纳米刻度。在下排画出三条参考亮线，下方提示“上面是恒星，下面是氢”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.solar_art.photosphere",
+            "components.spectrum.visible_band"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“上面是恒星，下面是氢”"
+            },
+            {
+              "id": "show",
+              "text": "在下排画出三条参考亮线"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "上面是模拟的恒星光谱。下面是实验室里，发光的氢留下的几条亮线。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "上排模拟恒星暗线，下排氢参考亮线，共用四百到七百纳米刻度。用竖线连接红端的暗线与亮线，下方提示“先对准红光里的一条”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.solar_art.photosphere",
+            "components.spectrum.visible_band"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“先对准红光里的一条”"
+            },
+            {
+              "id": "show",
+              "text": "用竖线连接红端的暗线与亮线"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "先看红光这一端。大约六百五十六纳米的地方，一亮一暗，位置正好对上。"
+            }
+          ]
+        },
+        {
+          "id": "step_4",
+          "visual": "上排模拟恒星暗线，下排氢参考亮线，共用四百到七百纳米刻度。同时连接蓝绿和紫端的两对谱线，下方提示“再对另外两条”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.solar_art.photosphere",
+            "components.spectrum.visible_band"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“再对另外两条”"
+            },
+            {
+              "id": "show",
+              "text": "同时连接蓝绿和紫端的两对谱线"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "再看另外两条，位置也对上了。这一组吻合，就是恒星大气里有氢的证据。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 27758
+    },
+    {
+      "id": "scene_04",
+      "title": "只有一条对得上呢",
+      "objective": "判断单条吻合能否支持结论",
+      "parameters": {
+        "hydrogen_nm": [
+          434.0,
+          486.1,
+          656.3
+        ],
+        "foil_nm": [
+          472,
+          547,
+          656.3
+        ],
+        "cues": [
+          "换一组假设的参考线",
+          "红端重合，另外两条错开",
+          "这样就能认定吗？",
+          "看一组线，还要校正运动"
+        ]
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "保持上排光谱，更换下排参考组合。显示另一组教学用参考线，下方提示“换一组假设的参考线”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.solar_art.photosphere",
+            "components.spectrum.visible_band"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“换一组假设的参考线”"
+            },
+            {
+              "id": "show",
+              "text": "显示另一组教学用参考线"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "再拿一组假想的参考线来试试。两排光谱仍然用同一把尺。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "保持上排光谱，更换下排参考组合。画红端连线并在另外两处示出偏差，下方提示“红端重合，另外两条错开”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.solar_art.photosphere",
+            "components.spectrum.visible_band"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“红端重合，另外两条错开”"
+            },
+            {
+              "id": "show",
+              "text": "画红端连线并在另外两处示出偏差"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "红光里的这条碰巧对上了，可另外两条都错开了。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "保持上排光谱，更换下排参考组合。保留三处对照结果，下方提示“这样就能认定吗？”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.solar_art.photosphere",
+            "components.spectrum.visible_band"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“这样就能认定吗？”"
+            },
+            {
+              "id": "show",
+              "text": "保留三处对照结果"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "只凭这一条就能认定吗？"
+            }
+          ]
+        },
+        {
+          "id": "step_4",
+          "visual": "保持上排光谱，更换下排参考组合。换回氢的匹配组合，下方提示“看一组线，还要校正运动”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.solar_art.photosphere",
+            "components.spectrum.visible_band"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“看一组线，还要校正运动”"
+            },
+            {
+              "id": "show",
+              "text": "换回氢的匹配组合"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "还不够。实际研究还要校正天体运动引起的谱线偏移，再用多条线相互印证。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 20996
+    }
+  ]
+}

@@ -1,0 +1,507 @@
+{
+  "$schema": "../../schemas/storyboard.schema.json",
+  "version": "0.1.0",
+  "project_id": "polaris-trails-illustrated",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "title": "一夜星空留下的弧线",
+      "objective": "找出转动中心",
+      "parameters": {
+        "turn_deg": 110,
+        "cues": [
+          "相机固定，镜头朝北",
+          "让星光在照片上累积",
+          "星星画出了弧线",
+          "圆心附近有颗亮星"
+        ]
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "北半球中纬度向北，地景固定，星轨延长。显示地景和分散的星点，下方提示“相机固定，镜头朝北”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.orbital_art.relief_earth",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“相机固定，镜头朝北”"
+            },
+            {
+              "id": "show",
+              "text": "显示地景和分散的星点"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "在北半球，选个晴夜，把相机架好，对准北方的天空。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "北半球中纬度向北，地景固定，星轨延长。群星同步画出一小段弧，下方提示“让星光在照片上累积”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.orbital_art.relief_earth",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“让星光在照片上累积”"
+            },
+            {
+              "id": "show",
+              "text": "群星同步画出一小段弧"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "相机一动不动，让星光在照片上一点点累积起来。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "北半球中纬度向北，地景固定，星轨延长。所有弧线向同一方向延长，下方提示“星星画出了弧线”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.orbital_art.relief_earth",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“星星画出了弧线”"
+            },
+            {
+              "id": "show",
+              "text": "所有弧线向同一方向延长"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "过了几个小时，许多星星都画出了长长的弧线。"
+            }
+          ]
+        },
+        {
+          "id": "step_4",
+          "visual": "北半球中纬度向北，地景固定，星轨延长。标出中心附近的星点，下方提示“圆心附近有颗亮星”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.orbital_art.relief_earth",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“圆心附近有颗亮星”"
+            },
+            {
+              "id": "show",
+              "text": "标出中心附近的星点"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "可在这些弧线的中心附近，北极星看起来几乎没挪地方。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 18709
+    },
+    {
+      "id": "scene_02",
+      "title": "把地轴延伸到天空",
+      "objective": "区分天球北极与北极星",
+      "parameters": {
+        "turn_deg": 110,
+        "cues": [
+          "地球自西向东转",
+          "转动的是我们的观测台",
+          "地轴指向天球北极",
+          "北极星在它旁边"
+        ]
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "左侧地球向上延伸地轴，右侧放大北天极附近。沿赤道方向画自转箭头，下方提示“地球自西向东转”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.orbital_art.relief_earth",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“地球自西向东转”"
+            },
+            {
+              "id": "show",
+              "text": "沿赤道方向画自转箭头"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "想想坐在旋转木马上，周围的景物是不是像在反着转？"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "左侧地球向上延伸地轴，右侧放大北天极附近。标出地球表面的观测点，下方提示“转动的是我们的观测台”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.orbital_art.relief_earth",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“转动的是我们的观测台”"
+            },
+            {
+              "id": "show",
+              "text": "标出地球表面的观测点"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "我们站在自西向东转的地球上，看远处的星空，也有类似的感觉。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "左侧地球向上延伸地轴，右侧放大北天极附近。向北延长自转轴，下方提示“地轴指向天球北极”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.orbital_art.relief_earth",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“地轴指向天球北极”"
+            },
+            {
+              "id": "show",
+              "text": "向北延长自转轴"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "沿着地轴往北，一直延伸到想象中的天球，指到的地方叫天球北极。"
+            }
+          ]
+        },
+        {
+          "id": "step_4",
+          "visual": "左侧地球向上延伸地轴，右侧放大北天极附近。在放大图中标记十字中心和偏离的星点，下方提示“北极星在它旁边”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.orbital_art.relief_earth",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“北极星在它旁边”"
+            },
+            {
+              "id": "show",
+              "text": "在放大图中标记十字中心和偏离的星点"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "今天的北极星离这个方向很近，却没有恰好压在这个点上。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 22121
+    },
+    {
+      "id": "scene_03",
+      "title": "转过相同的角度",
+      "objective": "比较转角和弧长",
+      "parameters": {
+        "turn_deg": 110,
+        "cues": [
+          "让两颗星同时出发",
+          "同一段时间",
+          "外圈走过长弧",
+          "内圈只留短弧"
+        ]
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "以十字为中心，同步旋转内外两个星点。标出同一方向的两个起点，下方提示“让两颗星同时出发”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.orbital_art.relief_earth",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“让两颗星同时出发”"
+            },
+            {
+              "id": "show",
+              "text": "标出同一方向的两个起点"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "把镜头对准天球北极，选一颗离中心近的星，再选一颗远的。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "以十字为中心，同步旋转内外两个星点。内外星点同步扫过相同角度，下方提示“同一段时间”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.orbital_art.relief_earth",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“同一段时间”"
+            },
+            {
+              "id": "show",
+              "text": "内外星点同步扫过相同角度"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "让相同的时间过去。两颗星绕中心扫过的角度一样大。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "以十字为中心，同步旋转内外两个星点。加粗外圈轨迹，下方提示“外圈走过长弧”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.orbital_art.relief_earth",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“外圈走过长弧”"
+            },
+            {
+              "id": "show",
+              "text": "加粗外圈轨迹"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "外面那颗星，离转动中心远，在照片上划出的弧就长。"
+            }
+          ]
+        },
+        {
+          "id": "step_4",
+          "visual": "以十字为中心，同步旋转内外两个星点。加粗内圈轨迹，下方提示“内圈只留短弧”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.orbital_art.relief_earth",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“内圈只留短弧”"
+            },
+            {
+              "id": "show",
+              "text": "加粗内圈轨迹"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "靠近中心的这颗星，只留下短短的一笔，很容易被当成没动。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 21541
+    },
+    {
+      "id": "scene_04",
+      "title": "把中心放大看",
+      "objective": "预测长曝光里的星迹",
+      "parameters": {
+        "turn_deg": 110,
+        "cues": [
+          "十字是天球北极",
+          "星点和十字有间隔",
+          "曝光更久，会留下什么？",
+          "很小的一段圆弧"
+        ]
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "保持天极十字不动，放大北极星的周日视运动。强调固定十字，下方提示“十字是天球北极”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.orbital_art.relief_earth",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“十字是天球北极”"
+            },
+            {
+              "id": "show",
+              "text": "强调固定十字"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "现在把画面正中间放大。记住，十字标的是地轴指向的方向。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "保持天极十字不动，放大北极星的周日视运动。标出星点至十字的间隔，下方提示“星点和十字有间隔”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.orbital_art.relief_earth",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“星点和十字有间隔”"
+            },
+            {
+              "id": "show",
+              "text": "标出星点至十字的间隔"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "北极星在旁边，离这个十字还有一小段距离。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "保持天极十字不动，放大北极星的周日视运动。保留起点并显示弧线起始切向，下方提示“曝光更久，会留下什么？”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.orbital_art.relief_earth",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“曝光更久，会留下什么？”"
+            },
+            {
+              "id": "show",
+              "text": "保留起点并显示弧线起始切向"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "曝光时间再长些，会拍到什么？"
+            }
+          ]
+        },
+        {
+          "id": "step_4",
+          "visual": "保持天极十字不动，放大北极星的周日视运动。星点沿小圆画弧，下方提示“很小的一段圆弧”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.orbital_art.relief_earth",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“很小的一段圆弧”"
+            },
+            {
+              "id": "show",
+              "text": "星点沿小圆画弧"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "一小段圆弧。北极星也在绕着天极画圈，只是这个圈特别小。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 19523
+    }
+  ]
+}

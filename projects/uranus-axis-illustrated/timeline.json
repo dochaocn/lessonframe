@@ -1,0 +1,536 @@
+{
+  "$schema": "../../schemas/timeline.schema.json",
+  "version": "0.1.0",
+  "project_id": "uranus-axis-illustrated",
+  "timing": "estimated",
+  "scenes": [
+    {
+      "scene_id": "scene_01",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 4782,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 240
+            },
+            {
+              "action_id": "show",
+              "start_ms": 270,
+              "duration_ms": 2807
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 4602
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 4602,
+              "text": "把地球和天王星放在一起，看一看它们各自的赤道。"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 4930,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 240
+            },
+            {
+              "action_id": "show",
+              "start_ms": 270,
+              "duration_ms": 2898
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 4750
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 4750,
+              "text": "想象用一根细杆穿过南北两极，让星球绕着杆子转。"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 4493,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 240
+            },
+            {
+              "action_id": "show",
+              "start_ms": 270,
+              "duration_ms": 2631
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 4313
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 4313,
+              "text": "地球的杆子有点歪，天王星的杆子却几乎横了过来。"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_4",
+          "duration_ms": 3493,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 240
+            },
+            {
+              "action_id": "show",
+              "start_ms": 270,
+              "duration_ms": 2021
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 3313
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 3313,
+              "text": "说它躺着转，究竟是跟什么方向比呢？"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_02",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 4730,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 240
+            },
+            {
+              "action_id": "show",
+              "start_ms": 270,
+              "duration_ms": 2776
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 4550
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 4550,
+              "text": "把每颗行星的轨道面都摆平，垂直向上画一条虚线。"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 4993,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 240
+            },
+            {
+              "action_id": "show",
+              "start_ms": 270,
+              "duration_ms": 2936
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 4813
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 4813,
+              "text": "从虚线量起，地球的自转轴倾斜了大约二十三点四度。"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 5318,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 240
+            },
+            {
+              "action_id": "show",
+              "start_ms": 270,
+              "duration_ms": 3134
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 5138
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 5138,
+              "text": "如果把右边的轴转到九十度，它就恰好平躺在轨道面里。"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_4",
+          "duration_ms": 4368,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 240
+            },
+            {
+              "action_id": "show",
+              "start_ms": 270,
+              "duration_ms": 2555
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 4188
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 4188,
+              "text": "天王星还要再多转大约八度，倾角接近九十八度。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_03",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 5380,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 240
+            },
+            {
+              "action_id": "show",
+              "start_ms": 270,
+              "duration_ms": 3172
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 5200
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 5200,
+              "text": "在公转轨道的某个位置，天王星的一极几乎正对着太阳。"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 5393,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 240
+            },
+            {
+              "action_id": "show",
+              "start_ms": 270,
+              "duration_ms": 3180
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 5213
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 5213,
+              "text": "绕太阳公转时，它的自转轴在空间里的朝向大致不变。"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 4805,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 240
+            },
+            {
+              "action_id": "show",
+              "start_ms": 270,
+              "duration_ms": 2821
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 4625
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 4625,
+              "text": "绕过半圈，太阳就从行星的一侧，换到了另一侧。"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_4",
+          "duration_ms": 5618,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 240
+            },
+            {
+              "action_id": "show",
+              "start_ms": 270,
+              "duration_ms": 3200
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 5438
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 3496,
+              "text": "原先背光的那一极，现在几乎正对太阳，"
+            },
+            {
+              "narration_id": "voice",
+              "start_ms": 3556,
+              "duration_ms": 1942,
+              "text": "两个极区交换了季节。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_04",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 4518,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 240
+            },
+            {
+              "action_id": "show",
+              "start_ms": 270,
+              "duration_ms": 2646
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 4338
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 4338,
+              "text": "天王星绕太阳一圈，要花大约八十四个地球年。"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 4768,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 240
+            },
+            {
+              "action_id": "show",
+              "start_ms": 270,
+              "duration_ms": 2799
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 4588
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 4588,
+              "text": "公转只走了一点点的时候，天王星自己已经转过许多圈。"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 3143,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 240
+            },
+            {
+              "action_id": "show",
+              "start_ms": 270,
+              "duration_ms": 1716
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 2813
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 2813,
+              "text": "向阳的极点每圈都会天黑吗？"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_4",
+          "duration_ms": 7643,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 240
+            },
+            {
+              "action_id": "show",
+              "start_ms": 270,
+              "duration_ms": 3200
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 7463
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 4297,
+              "text": "不会。极点就在轴上，会长时间朝着太阳。"
+            },
+            {
+              "narration_id": "voice",
+              "start_ms": 4357,
+              "duration_ms": 3166,
+              "text": "这正是躺着转带来的特别季节。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "$schema": "../../schemas/storyboard.schema.json",
+  "version": "0.1.0",
+  "project_id": "sun-fusion-longevity-illustrated",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "title": "太阳靠什么亮了这么久？",
+      "objective": "太阳靠什么亮了这么久？",
+      "estimated_duration_ms": 24800,
+      "shots": [
+        {
+          "id": "explain",
+          "visual": "明暗有层次的太阳主体与量化对照；保持主光、暗面和参照稳定，按旁白揭示证据。",
+          "assets": [
+            "components.classroom.watermark",
+            "components.drawing.panel",
+            "components.drawing.arrow",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "step1",
+              "text": "亮出可见证据"
+            },
+            {
+              "id": "step2",
+              "text": "连出关键过程"
+            },
+            {
+              "id": "step3",
+              "text": "显示因果结果"
+            }
+          ],
+          "narration": [
+            {
+              "id": "v1",
+              "text": "太阳已经发光约四十六亿年。火能烧那么久吗？"
+            },
+            {
+              "id": "v2",
+              "text": "它不是靠化学燃烧。真正的能量源在太阳深处。"
+            },
+            {
+              "id": "v3",
+              "text": "核心约一千五百万摄氏度。这里能发生核聚变。"
+            },
+            {
+              "id": "v4",
+              "text": "我们看见的是表面发光，给它供能的却是核心。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_02",
+      "title": "少掉的质量，成了能量",
+      "objective": "少掉的质量，成了能量",
+      "estimated_duration_ms": 24800,
+      "shots": [
+        {
+          "id": "explain",
+          "visual": "明暗有层次的太阳主体与量化对照；保持主光、暗面和参照稳定，按旁白揭示证据。",
+          "assets": [
+            "components.classroom.watermark",
+            "components.drawing.panel",
+            "components.drawing.arrow"
+          ],
+          "actions": [
+            {
+              "id": "step1",
+              "text": "亮出可见证据"
+            },
+            {
+              "id": "step2",
+              "text": "连出关键过程"
+            },
+            {
+              "id": "step3",
+              "text": "显示因果结果"
+            }
+          ],
+          "narration": [
+            {
+              "id": "v1",
+              "text": "核心里氢的原子核经一连串反应，最终形成氦。"
+            },
+            {
+              "id": "v2",
+              "text": "比较净结果：反应产物的静质量，比原料略小。"
+            },
+            {
+              "id": "v3",
+              "text": "这点质量差对应巨大的能量，还伴随有粒子带走能量。"
+            },
+            {
+              "id": "v4",
+              "text": "大量反应不断发生，产生的热和辐射维持太阳发光。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_03",
+      "title": "能量沿什么路线到表面？",
+      "objective": "能量沿什么路线到表面？",
+      "estimated_duration_ms": 24800,
+      "shots": [
+        {
+          "id": "explain",
+          "visual": "明暗有层次的太阳主体与量化对照；保持主光、暗面和参照稳定，按旁白揭示证据。",
+          "assets": [
+            "components.classroom.watermark",
+            "components.drawing.panel",
+            "components.drawing.arrow",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "step1",
+              "text": "亮出可见证据"
+            },
+            {
+              "id": "step2",
+              "text": "连出关键过程"
+            },
+            {
+              "id": "step3",
+              "text": "显示因果结果"
+            }
+          ],
+          "narration": [
+            {
+              "id": "v1",
+              "text": "核心产生的能量并不会直接变成眼前这束阳光。"
+            },
+            {
+              "id": "v2",
+              "text": "在辐射区，能量通过反复吸收和重新发射慢慢向外传。"
+            },
+            {
+              "id": "v3",
+              "text": "更外面的对流区，热等离子体上升，较冷的物质下沉。"
+            },
+            {
+              "id": "v4",
+              "text": "到达光球后，一部分能量以可见光射入太空。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_04",
+      "title": "燃料够多，输出也会自我调节",
+      "objective": "燃料够多，输出也会自我调节",
+      "estimated_duration_ms": 24800,
+      "shots": [
+        {
+          "id": "explain",
+          "visual": "明暗有层次的太阳主体与量化对照；保持主光、暗面和参照稳定，按旁白揭示证据。",
+          "assets": [
+            "components.classroom.watermark",
+            "components.drawing.panel",
+            "components.drawing.arrow",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "step1",
+              "text": "亮出可见证据"
+            },
+            {
+              "id": "step2",
+              "text": "连出关键过程"
+            },
+            {
+              "id": "step3",
+              "text": "显示因果结果"
+            }
+          ],
+          "narration": [
+            {
+              "id": "v1",
+              "text": "质子聚变虽然常在发生，每一颗质子却不容易参与。"
+            },
+            {
+              "id": "v2",
+              "text": "给定能参与的燃料和输出，主序阶段约有一百亿年。"
+            },
+            {
+              "id": "v3",
+              "text": "核心稍热时会膨胀，膨胀又让它冷下来，抑制反应过快。"
+            },
+            {
+              "id": "v4",
+              "text": "所以太阳能长期稳定发光，但燃料不是无限的。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

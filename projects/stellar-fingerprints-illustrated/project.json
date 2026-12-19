@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/project.schema.json",
+  "version": "0.1.0",
+  "project_id": "stellar-fingerprints-illustrated",
+  "title": "为什么科学家能从星光里认出元素？",
+  "subject": "天文",
+  "audience": "初中生和普通科普观众",
+  "language": "zh-CN",
+  "objectives": [
+    "根据多条暗线的位置识别示例中的氢",
+    "在连续颜色中找到暗线",
+    "解释特定波长为什么减弱",
+    "核对多条氢线的位置",
+    "判断单条吻合能否支持结论"
+  ],
+  "renderer": "manimgx",
+  "art_style": "立体插画",
+  "style": "dark",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "duration_basis": "playback",
+    "target_duration_ms": 97384,
+    "tolerance_ms": 500
+  }
+}

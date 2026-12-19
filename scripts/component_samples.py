@@ -6,6 +6,12 @@ import os
 import manimgx as m
 
 from components import orbital_art, cabin_art, cabin_flat
+from components import lunar_art
+from components import solar_art
+from components import planet_art, space_view, spectrum
+from components import galaxy_art
+from components import comet_art
+from components import reentry_capsule
 from components import astronomy as space
 from components import black_hole as bh
 from components import buoyancy as boat
@@ -14,6 +20,7 @@ from components import classroom as ui
 from components import drawing as draw
 from components.cover import frames, heading
 from components.fractions import strip
+from styles.art import DIMENSIONAL
 
 MINT, GOLD, WHITE = ui.THEME.primary, ui.THEME.accent, ui.THEME.ink
 
@@ -97,8 +104,32 @@ def shapes():
     )
 
 
+def capsule_sample():
+    """图鉴展示返回舱的立体金属层次，且不改变其他图例的画风。"""
+    key = "VIDEO_ART_STYLE"
+    previous = os.environ.get(key)
+    os.environ[key] = DIMENSIONAL
+    try:
+        return reentry_capsule.capsule(0, 0, s=2.10, tilt=0.20)
+    finally:
+        if previous is None:
+            os.environ.pop(key, None)
+        else:
+            os.environ[key] = previous
+
+
 # 每个工厂返回一个可独立缩放的对象。复合组件在此演示如何解包和叠放。
 SAMPLES = {
+    "capsule": capsule_sample,
+    "tail_bundle": lambda: comet_art.tail_bundle(-1.0,0.0,0.18,0.9,dust=True),
+    "spiral_galaxy": lambda: galaxy_art.spiral_galaxy(0,0,1.92,inclination=.60,rotation=-.26),
+    "planet_surface": lambda: m.Group(*(planet_art.planet_surface(x,0,.80,kind=kind) for x,kind in zip((-1.8,0,1.8),("mars","jupiter","uranus")))),
+    "twilight": lambda: space_view.twilight(0,0,5,2.6),
+    "crater_profile": lambda: space_view.crater_profile(0,0,1.4),
+    "star_point": lambda: space_view.star_point(0,0,.42),
+    "visible_band": lambda: spectrum.visible_band(0,0,5,.88,[434,486,656]),
+    "photosphere": lambda: solar_art.photosphere(0,0,1.64,spot=True),
+    "lunar_globe": lambda: lunar_art.lunar_globe(0,0,1.65,.34,.29),
     "flat_capsule": cabin_flat.capsule,
     "flat_amber_ball": cabin_flat.amber_ball,
     "flat_palm": cabin_flat.palm_up,

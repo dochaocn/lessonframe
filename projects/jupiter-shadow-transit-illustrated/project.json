@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/project.schema.json",
+  "version": "0.1.0",
+  "project_id": "jupiter-shadow-transit-illustrated",
+  "title": "为什么木星的卫星会在木星表面投下黑点？",
+  "subject": "天文",
+  "audience": "初中生和普通科普观众",
+  "language": "zh-CN",
+  "objectives": [
+    "用光路和观察方向区分卫星及其投影",
+    "找出沿云顶移动的黑点",
+    "指出哪一束光被挡住",
+    "解释卫星为何能和影子分开",
+    "预测影子里能看到什么"
+  ],
+  "renderer": "manimgx",
+  "art_style": "立体插画",
+  "style": "dark",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "duration_basis": "playback",
+    "target_duration_ms": 81012,
+    "tolerance_ms": 500
+  }
+}

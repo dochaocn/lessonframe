@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/project.schema.json",
+  "version": "0.1.0",
+  "project_id": "black-space-sunlight-illustrated",
+  "title": "为什么有阳光的太空看起来还是黑的？",
+  "subject": "太空篇 · 从太阳系看星空",
+  "audience": "初中生和普通观众",
+  "language": "zh-CN",
+  "objectives": [
+    "解释为什么侧视近真空黑暗",
+    "保持光源和眼睛位置不变比较大气散射",
+    "区分受阳光照射物体和背景"
+  ],
+  "renderer": "manimgx",
+  "style": "dark",
+  "art_style": "立体插画",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "duration_basis": "playback",
+    "target_duration_ms": 97900,
+    "tolerance_ms": 3500
+  }
+}

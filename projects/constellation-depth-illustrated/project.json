@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/project.schema.json",
+  "version": "0.1.0",
+  "project_id": "constellation-depth-illustrated",
+  "title": "为什么同一星座的星星可能离得很远？",
+  "subject": "天文",
+  "audience": "初中生和普通科普观众",
+  "language": "zh-CN",
+  "objectives": [
+    "用投影解释相邻星点为何可能相距很远",
+    "区分星图和空间距离",
+    "指出转动视角后显示的纵深",
+    "比较两颗示例星的距离",
+    "判断深度改变后星图是否变化"
+  ],
+  "renderer": "manimgx",
+  "art_style": "立体插画",
+  "style": "dark",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "duration_basis": "playback",
+    "target_duration_ms": 89788,
+    "tolerance_ms": 500
+  }
+}

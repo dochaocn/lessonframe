@@ -1,0 +1,206 @@
+{
+  "$schema": "../../schemas/storyboard.schema.json",
+  "version": "0.1.0",
+  "project_id": "sunspot-relative-brightness-illustrated",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "title": "为什么同一颗太阳上有暗斑？",
+      "objective": "为什么同一颗太阳上有暗斑？",
+      "estimated_duration_ms": 24800,
+      "shots": [
+        {
+          "id": "explain",
+          "visual": "明暗有层次的太阳主体与量化对照；保持主光、暗面和参照稳定，按旁白揭示证据。",
+          "assets": [
+            "components.classroom.watermark",
+            "components.drawing.panel",
+            "components.drawing.arrow",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "step1",
+              "text": "亮出可见证据"
+            },
+            {
+              "id": "step2",
+              "text": "连出关键过程"
+            },
+            {
+              "id": "step3",
+              "text": "显示因果结果"
+            }
+          ],
+          "narration": [
+            {
+              "id": "v1",
+              "text": "太阳表面有时有一团不规则暗斑，这就是黑子。"
+            },
+            {
+              "id": "v2",
+              "text": "中央更暗的部分叫本影，外围稍亮的一圈叫半影。"
+            },
+            {
+              "id": "v3",
+              "text": "它不是挖掉了一块表面；暗处仍是很热的等离子体。"
+            },
+            {
+              "id": "v4",
+              "text": "想看清亮不亮，先把同一个色块换个背景。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_02",
+      "title": "颜色一样，背景一变就不同",
+      "objective": "颜色一样，背景一变就不同",
+      "estimated_duration_ms": 24800,
+      "shots": [
+        {
+          "id": "explain",
+          "visual": "明暗有层次的太阳主体与量化对照；保持主光、暗面和参照稳定，按旁白揭示证据。",
+          "assets": [
+            "components.classroom.watermark",
+            "components.drawing.panel",
+            "components.drawing.arrow",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "step1",
+              "text": "亮出可见证据"
+            },
+            {
+              "id": "step2",
+              "text": "连出关键过程"
+            },
+            {
+              "id": "step3",
+              "text": "显示因果结果"
+            }
+          ],
+          "narration": [
+            {
+              "id": "v1",
+              "text": "这两个中央色块的颜色和尺寸都相同。"
+            },
+            {
+              "id": "v2",
+              "text": "左边有明亮的背景，中央看起来比较暗。"
+            },
+            {
+              "id": "v3",
+              "text": "右边只有深色背景，同样那个色块就显得很亮。"
+            },
+            {
+              "id": "v4",
+              "text": "太阳黑子仍然发光，只是在邻近光球旁边显得暗。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_03",
+      "title": "强磁场，让表面少收到一部分热",
+      "objective": "强磁场，让表面少收到一部分热",
+      "estimated_duration_ms": 24800,
+      "shots": [
+        {
+          "id": "explain",
+          "visual": "明暗有层次的太阳主体与量化对照；保持主光、暗面和参照稳定，按旁白揭示证据。",
+          "assets": [
+            "components.classroom.watermark",
+            "components.drawing.panel",
+            "components.drawing.arrow"
+          ],
+          "actions": [
+            {
+              "id": "step1",
+              "text": "亮出可见证据"
+            },
+            {
+              "id": "step2",
+              "text": "连出关键过程"
+            },
+            {
+              "id": "step3",
+              "text": "显示因果结果"
+            }
+          ],
+          "narration": [
+            {
+              "id": "v1",
+              "text": "通常，热等离子体会上升，将能量送到太阳表面。"
+            },
+            {
+              "id": "v2",
+              "text": "黑子区域聚集了强磁场。等离子体由带电粒子组成。"
+            },
+            {
+              "id": "v3",
+              "text": "强磁场会压制一部分翻滚对流，送到表面的热就较少。"
+            },
+            {
+              "id": "v4",
+              "text": "这块区域温度下降，单位面积发出的光比周围弱。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_04",
+      "title": "仍然炽热，只是比周围暗",
+      "objective": "仍然炽热，只是比周围暗",
+      "estimated_duration_ms": 24800,
+      "shots": [
+        {
+          "id": "explain",
+          "visual": "明暗有层次的太阳主体与量化对照；保持主光、暗面和参照稳定，按旁白揭示证据。",
+          "assets": [
+            "components.classroom.watermark",
+            "components.drawing.panel",
+            "components.drawing.arrow",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "step1",
+              "text": "亮出可见证据"
+            },
+            {
+              "id": "step2",
+              "text": "连出关键过程"
+            },
+            {
+              "id": "step3",
+              "text": "显示因果结果"
+            }
+          ],
+          "narration": [
+            {
+              "id": "v1",
+              "text": "普通光球约五千八百开尔文；黑子中央可约四千开尔文。"
+            },
+            {
+              "id": "v2",
+              "text": "四千开尔文仍非常热。黑，不等于停止发光。"
+            },
+            {
+              "id": "v3",
+              "text": "顺着这条链就能解释：强磁场，对流减弱，温度更低。"
+            },
+            {
+              "id": "v4",
+              "text": "切勿裸眼直视太阳。要用专门的太阳观测设备。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

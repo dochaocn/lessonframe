@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/project.schema.json",
+  "version": "0.1.0",
+  "project_id": "lunar-synchronous-rotation-illustrated",
+  "title": "为什么我们总能看到月球大致相同的一面？",
+  "subject": "太空科学",
+  "audience": "初中生和普通科普观众",
+  "language": "zh-CN",
+  "objectives": [
+    "月球总把这一面朝着我们",
+    "假如月球真的不自转",
+    "真实月球会同时自转",
+    "自转一圈和绕行一圈一样久",
+    "相同的一面，不等于永远同样亮"
+  ],
+  "renderer": "manimgx",
+  "art_style": "立体插画",
+  "style": "dark",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "duration_basis": "playback",
+    "target_duration_ms": 102200,
+    "tolerance_ms": 500
+  }
+}

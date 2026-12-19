@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/project.schema.json",
+  "version": "0.1.0",
+  "project_id": "comet-tail-illustrated",
+  "title": "为什么彗星的尾巴不总是拖在身后？",
+  "subject": "太空篇 · 从太阳系看星空",
+  "audience": "初中生和普通观众",
+  "language": "zh-CN",
+  "objectives": [
+    "区分运动方向和反日方向",
+    "两位置对照离子尾",
+    "读出弯曲尘尾和较直离子尾"
+  ],
+  "renderer": "manimgx",
+  "style": "dark",
+  "art_style": "立体插画",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "duration_basis": "playback",
+    "target_duration_ms": 97900,
+    "tolerance_ms": 3500
+  }
+}

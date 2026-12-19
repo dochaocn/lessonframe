@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/project.schema.json",
+  "version": "0.1.0",
+  "project_id": "meteor-radiant-illustrated",
+  "title": "为什么流星雨看起来从同一个点飞出来？",
+  "subject": "太空篇 · 从太阳系看星空",
+  "audience": "初中生和普通观众",
+  "language": "zh-CN",
+  "objectives": [
+    "区分真实近似平行轨迹和天空方向",
+    "验证透视投影使流星尾迹向外展开",
+    "用反向延长识别共同来向"
+  ],
+  "renderer": "manimgx",
+  "style": "dark",
+  "art_style": "立体插画",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "duration_basis": "playback",
+    "target_duration_ms": 97900,
+    "tolerance_ms": 3500
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/project.schema.json",
+  "version": "0.1.0",
+  "project_id": "polaris-trails-illustrated",
+  "title": "为什么北极星看起来几乎不动？",
+  "subject": "天文",
+  "audience": "初中生和普通科普观众",
+  "language": "zh-CN",
+  "objectives": [
+    "比较同一晚不同星轨的长度",
+    "找出转动中心",
+    "区分天球北极与北极星",
+    "比较转角和弧长",
+    "预测长曝光里的星迹"
+  ],
+  "renderer": "manimgx",
+  "art_style": "立体插画",
+  "style": "dark",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "duration_basis": "playback",
+    "target_duration_ms": 85794,
+    "tolerance_ms": 500
+  }
+}

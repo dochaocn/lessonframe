@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/project.schema.json",
+  "version": "0.1.0",
+  "project_id": "stellar-parallax-illustrated",
+  "title": "为什么地球绕太阳转能帮我们测量星星的距离？",
+  "subject": "天文",
+  "audience": "初中生和普通科普观众",
+  "language": "zh-CN",
+  "objectives": [
+    "固定远背景，在两张星图上对齐参照星，让近星出现位置差。",
+    "俯视轨道示意；地球 A B 与同一近星连接，后方放置背景参照。",
+    "固定两个观测点，同步对照远、近星视线夹角。",
+    "对齐太阳居中参照，再从双边夹角指向半角 p。"
+  ],
+  "renderer": "manimgx",
+  "art_style": "立体插画",
+  "style": "dark",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "duration_basis": "playback",
+    "target_duration_ms": 103900,
+    "tolerance_ms": 500
+  }
+}

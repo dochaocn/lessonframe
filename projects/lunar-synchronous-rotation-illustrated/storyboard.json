@@ -1,0 +1,362 @@
+{
+  "$schema": "../../schemas/storyboard.schema.json",
+  "version": "0.1.0",
+  "project_id": "lunar-synchronous-rotation-illustrated",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "title": "月球总把这一面朝着我们",
+      "objective": "月球总把这一面朝着我们",
+      "estimated_duration_ms": 19400,
+      "parameters": {
+        "view": "蓝球是地球 · 黄点是月面标记"
+      },
+      "shots": [
+        {
+          "id": "beat_01",
+          "visual": "标记月面与地球对照。",
+          "assets": [
+            "components.orbital_art.relief_earth",
+            "components.astronomy.rim_stars"
+          ],
+          "actions": [
+            {
+              "id": "demonstrate",
+              "text": "标记月面与地球对照。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line",
+              "text": "把月面的一个地标贴上金色标记，看看它朝哪里。"
+            }
+          ]
+        },
+        {
+          "id": "beat_02",
+          "visual": "公转四分之一圈，保持同一面朝地球。",
+          "assets": [
+            "components.orbital_art.relief_earth",
+            "components.astronomy.rim_stars"
+          ],
+          "actions": [
+            {
+              "id": "demonstrate",
+              "text": "公转四分之一圈，保持同一面朝地球。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line",
+              "text": "月球在不同位置时，金点总大致朝着地球。"
+            }
+          ]
+        },
+        {
+          "id": "beat_03",
+          "visual": "星空固定，说明将检验不自转假设。",
+          "assets": [
+            "components.orbital_art.relief_earth",
+            "components.astronomy.rim_stars"
+          ],
+          "actions": [
+            {
+              "id": "demonstrate",
+              "text": "星空固定，说明将检验不自转假设。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line",
+              "text": "难道月球根本没自转？用下一张图试一试。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_02",
+      "title": "假如月球真的不自转",
+      "objective": "假如月球真的不自转",
+      "estimated_duration_ms": 19400,
+      "parameters": {
+        "view": "固定远处星空作为参照"
+      },
+      "shots": [
+        {
+          "id": "beat_01",
+          "visual": "明确两体起点，月面标记朝地球。",
+          "assets": [
+            "components.orbital_art.relief_earth",
+            "components.astronomy.rim_stars"
+          ],
+          "actions": [
+            {
+              "id": "demonstrate",
+              "text": "明确两体起点，月面标记朝地球。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line",
+              "text": "让月球绕地球走，但金点始终朝画面左边。"
+            }
+          ]
+        },
+        {
+          "id": "beat_02",
+          "visual": "月球移动四分之一圈，标记方向固定。",
+          "assets": [
+            "components.orbital_art.relief_earth",
+            "components.astronomy.rim_stars"
+          ],
+          "actions": [
+            {
+              "id": "demonstrate",
+              "text": "月球移动四分之一圈，标记方向固定。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line",
+              "text": "到了地球上方，金点已经不正对地球了。"
+            }
+          ]
+        },
+        {
+          "id": "beat_03",
+          "visual": "走到半圈对面，验证地球看见另一面。",
+          "assets": [
+            "components.orbital_art.relief_earth",
+            "components.astronomy.rim_stars"
+          ],
+          "actions": [
+            {
+              "id": "demonstrate",
+              "text": "走到半圈对面，验证地球看见另一面。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line",
+              "text": "从起点算，走到半圈时，就换另一面朝向地球。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_03",
+      "title": "真实月球会同时自转",
+      "objective": "真实月球会同时自转",
+      "estimated_duration_ms": 19400,
+      "parameters": {
+        "view": "公转与自转同向"
+      },
+      "shots": [
+        {
+          "id": "beat_01",
+          "visual": "显示第一个四分之一圈，标记转向地球。",
+          "assets": [
+            "components.orbital_art.relief_earth",
+            "components.astronomy.rim_stars"
+          ],
+          "actions": [
+            {
+              "id": "demonstrate",
+              "text": "显示第一个四分之一圈，标记转向地球。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line",
+              "text": "真的月球从右边走到上面时，自己也转四分之一圈。"
+            }
+          ]
+        },
+        {
+          "id": "beat_02",
+          "visual": "显示第二个四分之一圈，标记仍朝地球。",
+          "assets": [
+            "components.orbital_art.relief_earth",
+            "components.astronomy.rim_stars"
+          ],
+          "actions": [
+            {
+              "id": "demonstrate",
+              "text": "显示第二个四分之一圈，标记仍朝地球。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line",
+              "text": "它走到左边时，两种转动都累计了半圈。"
+            }
+          ]
+        },
+        {
+          "id": "beat_03",
+          "visual": "继续同步转剩下半圈。",
+          "assets": [
+            "components.orbital_art.relief_earth",
+            "components.astronomy.rim_stars"
+          ],
+          "actions": [
+            {
+              "id": "demonstrate",
+              "text": "继续同步转剩下半圈。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line",
+              "text": "走完一圈，它自己也转完一圈，金点始终朝向地球。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_04",
+      "title": "自转一圈和绕行一圈一样久",
+      "objective": "自转一圈和绕行一圈一样久",
+      "estimated_duration_ms": 19400,
+      "parameters": {
+        "view": "都相对于远处星空计时"
+      },
+      "shots": [
+        {
+          "id": "beat_01",
+          "visual": "月球地球分层插画与时间读数。",
+          "assets": [
+            "components.orbital_art.relief_earth",
+            "components.astronomy.rim_stars"
+          ],
+          "actions": [
+            {
+              "id": "demonstrate",
+              "text": "月球地球分层插画与时间读数。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line",
+              "text": "月球绕地球一圈大约二十七点三天。"
+            }
+          ]
+        },
+        {
+          "id": "beat_02",
+          "visual": "比对公转与自转同周期。",
+          "assets": [
+            "components.orbital_art.relief_earth",
+            "components.astronomy.rim_stars"
+          ],
+          "actions": [
+            {
+              "id": "demonstrate",
+              "text": "比对公转与自转同周期。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line",
+              "text": "它自己转一圈大致也是这个时间，方向也一样。"
+            }
+          ]
+        },
+        {
+          "id": "beat_03",
+          "visual": "用结论卡标记潮汐锁定，不把比喻当成模型。",
+          "assets": [
+            "components.orbital_art.relief_earth",
+            "components.astronomy.rim_stars"
+          ],
+          "actions": [
+            {
+              "id": "demonstrate",
+              "text": "用结论卡标记潮汐锁定，不把比喻当成模型。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line",
+              "text": "潮汐作用让月球长期演化，最终锁定了这样的节奏。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_05",
+      "title": "相同的一面，不等于永远同样亮",
+      "objective": "相同的一面，不等于永远同样亮",
+      "estimated_duration_ms": 19400,
+      "parameters": {
+        "view": "朝向与光照是两件事"
+      },
+      "shots": [
+        {
+          "id": "beat_01",
+          "visual": "两侧从同一光照方向绘制日照示意。",
+          "assets": [
+            "components.orbital_art.relief_earth",
+            "components.astronomy.rim_stars"
+          ],
+          "actions": [
+            {
+              "id": "demonstrate",
+              "text": "两侧从同一光照方向绘制日照示意。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line",
+              "text": "月球背面同样会被太阳照亮，这和朝向地球是两回事。"
+            }
+          ]
+        },
+        {
+          "id": "beat_02",
+          "visual": "标记边缘的轻微额外可见范围。",
+          "assets": [
+            "components.orbital_art.relief_earth",
+            "components.astronomy.rim_stars"
+          ],
+          "actions": [
+            {
+              "id": "demonstrate",
+              "text": "标记边缘的轻微额外可见范围。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line",
+              "text": "细看时，月球会轻轻摇摆，边缘还能多露出一点。"
+            }
+          ]
+        },
+        {
+          "id": "beat_03",
+          "visual": "最后回看始终大致朝地球的标记。",
+          "assets": [
+            "components.orbital_art.relief_earth",
+            "components.astronomy.rim_stars"
+          ],
+          "actions": [
+            {
+              "id": "demonstrate",
+              "text": "最后回看始终大致朝地球的标记。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line",
+              "text": "所以我们看到的是大致相同的一面，不是完全不变。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

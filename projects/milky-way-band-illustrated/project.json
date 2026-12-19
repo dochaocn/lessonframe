@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/project.schema.json",
+  "version": "0.1.0",
+  "project_id": "milky-way-band-illustrated",
+  "title": "为什么银河看起来像一条带子？",
+  "subject": "天文",
+  "audience": "初中生和普通科普观众",
+  "language": "zh-CN",
+  "objectives": [
+    "从盘内两条视线解释银河的带状外观",
+    "指出光带与星点的关系",
+    "指出太阳在盘中的位置",
+    "指出哪条视线穿过更多恒星密集区",
+    "预测相反方向是否仍然位于盘面"
+  ],
+  "renderer": "manimgx",
+  "art_style": "立体插画",
+  "style": "dark",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "duration_basis": "playback",
+    "target_duration_ms": 88172,
+    "tolerance_ms": 500
+  }
+}

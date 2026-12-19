@@ -1,0 +1,253 @@
+{
+  "$schema": "../../schemas/storyboard.schema.json",
+  "version": "0.1.0",
+  "project_id": "mars-retrograde-illustrated",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "title": "火星掉头了？",
+      "objective": "用固定星座对照标出火星位置的变化。",
+      "estimated_duration_ms": 18000,
+      "parameters": {},
+      "shots": [
+        {
+          "id": "explain",
+          "visual": "用固定星座对照标出火星位置的变化。按本幕动作标记呈现。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.astronomy.shaded_earth",
+            "components.planet_art.planet_surface"
+          ],
+          "actions": [
+            {
+              "id": "track",
+              "text": "先描背景星参照后的顺行"
+            },
+            {
+              "id": "back",
+              "text": "再画逆方向轨迹"
+            },
+            {
+              "id": "return",
+              "text": "恢复顺行"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line_1",
+              "text": "几晚都朝同一片天空看，火星的位置会慢慢变。"
+            },
+            {
+              "id": "line_2",
+              "text": "奇怪的是，有一阵它会反着走，之后又恢复原方向。"
+            },
+            {
+              "id": "line_3",
+              "text": "恒星没有跟着倒退。先记住这排不会跟着动的星。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_02",
+      "title": "两颗行星都没掉头",
+      "objective": "用内外轨及共同时间定位地球赶上火星。",
+      "estimated_duration_ms": 19000,
+      "parameters": {},
+      "shots": [
+        {
+          "id": "explain",
+          "visual": "用内外轨及共同时间定位地球赶上火星。按本幕动作标记呈现。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.astronomy.shaded_earth",
+            "components.planet_art.planet_surface",
+            "components.optics.sun"
+          ],
+          "actions": [
+            {
+              "id": "orbits",
+              "text": "显示地球和火星的两条圆轨道"
+            },
+            {
+              "id": "catch",
+              "text": "让两颗星运动到地球赶上的位置"
+            },
+            {
+              "id": "compare",
+              "text": "对比内外轨的同向公转"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line_1",
+              "text": "把视角挪到太阳系上方，看地球和火星绕太阳。"
+            },
+            {
+              "id": "line_2",
+              "text": "地球在内圈，绕得更快，会从里面赶上火星。"
+            },
+            {
+              "id": "line_3",
+              "text": "两颗行星都一直朝同方向绕行，没有一颗倒转。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_03",
+      "title": "把同一刻的视线画出来",
+      "objective": "比较超越前中后的三条从地球出发的方向。",
+      "estimated_duration_ms": 22000,
+      "parameters": {},
+      "shots": [
+        {
+          "id": "explain",
+          "visual": "比较超越前中后的三条从地球出发的方向。按本幕动作标记呈现。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.astronomy.shaded_earth",
+            "components.planet_art.planet_surface",
+            "components.optics.sun"
+          ],
+          "actions": [
+            {
+              "id": "first",
+              "text": "初始时刻建立地球至火星视线"
+            },
+            {
+              "id": "pre",
+              "text": "改变日期，地面视线向右转"
+            },
+            {
+              "id": "reverse",
+              "text": "在赶上的区间视线向左扫"
+            },
+            {
+              "id": "link",
+              "text": "将星空角位置和视点联系"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line_1",
+              "text": "每到一个日期，就从地球朝火星连一条线。"
+            },
+            {
+              "id": "line_2",
+              "text": "超越之前，这条视线从零度附近慢慢往右。"
+            },
+            {
+              "id": "line_3",
+              "text": "到地球赶上的一段，视线却从右往左扫。"
+            },
+            {
+              "id": "line_4",
+              "text": "朝着远处的恒星看，火星的位置也就跟着向左移。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_04",
+      "title": "把星空里的点按日期连起来",
+      "objective": "从角度模拟图读转向而不是火星轨道反转。",
+      "estimated_duration_ms": 21000,
+      "parameters": {},
+      "shots": [
+        {
+          "id": "explain",
+          "visual": "从角度模拟图读转向而不是火星轨道反转。按本幕动作标记呈现。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.astronomy.shaded_earth"
+          ],
+          "actions": [
+            {
+              "id": "before",
+              "text": "描绘赶上前的上升段"
+            },
+            {
+              "id": "middle",
+              "text": "描绘中间逆行下降段"
+            },
+            {
+              "id": "after",
+              "text": "描绘超越后的重新上升"
+            },
+            {
+              "id": "note",
+              "text": "显示提示标注"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line_1",
+              "text": "现在把每个日期的视线方向，标到同一张图上。"
+            },
+            {
+              "id": "line_2",
+              "text": "横轴是日期，竖轴是火星相对恒星的角位置。"
+            },
+            {
+              "id": "line_3",
+              "text": "先上升，再下降，又上升。下降一段就是逆行。"
+            },
+            {
+              "id": "line_4",
+              "text": "这个圆轨道模型只画经度，真实星空还有上下偏移。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_05",
+      "title": "后退的是视位置",
+      "objective": "回到原观察参照解释谁在动。",
+      "estimated_duration_ms": 17000,
+      "parameters": {},
+      "shots": [
+        {
+          "id": "explain",
+          "visual": "回到原观察参照解释谁在动。按本幕动作标记呈现。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.astronomy.shaded_earth"
+          ],
+          "actions": [
+            {
+              "id": "pass",
+              "text": "内侧车速度更快并超过外侧车"
+            },
+            {
+              "id": "tie",
+              "text": "明确相对位置向后"
+            },
+            {
+              "id": "close",
+              "text": "给出公转与视位置的区别"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line_1",
+              "text": "想象从更快的车窗看出去，外侧的车会暂时向后。"
+            },
+            {
+              "id": "line_2",
+              "text": "火星也没掉头。移动的地球，改变了我们的视线。"
+            },
+            {
+              "id": "line_3",
+              "text": "所以看到的是火星相对远星倒退，不是火星公转倒退。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

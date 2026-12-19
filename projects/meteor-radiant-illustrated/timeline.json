@@ -1,0 +1,333 @@
+{
+  "$schema": "../../schemas/timeline.schema.json",
+  "version": "0.1.0",
+  "project_id": "meteor-radiant-illustrated",
+  "timing": "estimated",
+  "scenes": [
+    {
+      "scene_id": "scene_01",
+      "shots": [
+        {
+          "shot_id": "view",
+          "duration_ms": 23500,
+          "actions": [
+            {
+              "action_id": "a1",
+              "start_ms": 1800,
+              "duration_ms": 4400
+            },
+            {
+              "action_id": "a2",
+              "start_ms": 10700,
+              "duration_ms": 1300
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "line_1",
+              "start_ms": 0,
+              "duration_ms": 4450
+            },
+            {
+              "narration_id": "line_2",
+              "start_ms": 4650,
+              "duration_ms": 4450
+            },
+            {
+              "narration_id": "line_3",
+              "start_ms": 9300,
+              "duration_ms": 4450
+            },
+            {
+              "narration_id": "line_4",
+              "start_ms": 13950,
+              "duration_ms": 4450
+            },
+            {
+              "narration_id": "line_5",
+              "start_ms": 18600,
+              "duration_ms": 4450
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "line_1",
+              "start_ms": 0,
+              "duration_ms": 4450,
+              "text": "为什么流星雨看起来从同一个点飞出来？"
+            },
+            {
+              "narration_id": "line_2",
+              "start_ms": 4650,
+              "duration_ms": 4450,
+              "text": "这些流星在视野的不同地方亮起来。"
+            },
+            {
+              "narration_id": "line_3",
+              "start_ms": 9300,
+              "duration_ms": 4450,
+              "text": "真正发光的段，并没有互相碰到。"
+            },
+            {
+              "narration_id": "line_4",
+              "start_ms": 13950,
+              "duration_ms": 4450,
+              "text": "往回延长，它们却大致指到同一个方向。"
+            },
+            {
+              "narration_id": "line_5",
+              "start_ms": 18600,
+              "duration_ms": 4450,
+              "text": "这就是辐射点。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_02",
+      "shots": [
+        {
+          "shot_id": "view",
+          "duration_ms": 23500,
+          "actions": [
+            {
+              "action_id": "a1",
+              "start_ms": 3800,
+              "duration_ms": 7900
+            },
+            {
+              "action_id": "a2",
+              "start_ms": 15900,
+              "duration_ms": 900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "line_1",
+              "start_ms": 0,
+              "duration_ms": 4450
+            },
+            {
+              "narration_id": "line_2",
+              "start_ms": 4650,
+              "duration_ms": 4450
+            },
+            {
+              "narration_id": "line_3",
+              "start_ms": 9300,
+              "duration_ms": 4450
+            },
+            {
+              "narration_id": "line_4",
+              "start_ms": 13950,
+              "duration_ms": 4450
+            },
+            {
+              "narration_id": "line_5",
+              "start_ms": 18600,
+              "duration_ms": 4450
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "line_1",
+              "start_ms": 0,
+              "duration_ms": 4450,
+              "text": "先换到侧面，看看真实路径。"
+            },
+            {
+              "narration_id": "line_2",
+              "start_ms": 4650,
+              "duration_ms": 4450,
+              "text": "同一群颗粒在太阳系走相似的轨道。"
+            },
+            {
+              "narration_id": "line_3",
+              "start_ms": 9300,
+              "duration_ms": 4450,
+              "text": "从地球看来，它们近乎沿同一方向飞来。"
+            },
+            {
+              "narration_id": "line_4",
+              "start_ms": 13950,
+              "duration_ms": 4450,
+              "text": "它们的真实路径是分开的。"
+            },
+            {
+              "narration_id": "line_5",
+              "start_ms": 18600,
+              "duration_ms": 4450,
+              "text": "可地面上的我们，看不到这个侧面。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_03",
+      "shots": [
+        {
+          "shot_id": "view",
+          "duration_ms": 23500,
+          "actions": [
+            {
+              "action_id": "a1",
+              "start_ms": 3000,
+              "duration_ms": 1300
+            },
+            {
+              "action_id": "a2",
+              "start_ms": 8050,
+              "duration_ms": 11300
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "line_1",
+              "start_ms": 0,
+              "duration_ms": 4450
+            },
+            {
+              "narration_id": "line_2",
+              "start_ms": 4650,
+              "duration_ms": 4450
+            },
+            {
+              "narration_id": "line_3",
+              "start_ms": 9300,
+              "duration_ms": 4450
+            },
+            {
+              "narration_id": "line_4",
+              "start_ms": 13950,
+              "duration_ms": 4450
+            },
+            {
+              "narration_id": "line_5",
+              "start_ms": 18600,
+              "duration_ms": 4450
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "line_1",
+              "start_ms": 0,
+              "duration_ms": 4450,
+              "text": "想象迎面看一条双轨铁路。"
+            },
+            {
+              "narration_id": "line_2",
+              "start_ms": 4650,
+              "duration_ms": 4450,
+              "text": "平行的铁轨，远处看似靠在一起。"
+            },
+            {
+              "narration_id": "line_3",
+              "start_ms": 9300,
+              "duration_ms": 4450,
+              "text": "迎面看这群流星，远处的视方向也靠近。"
+            },
+            {
+              "narration_id": "line_4",
+              "start_ms": 13950,
+              "duration_ms": 4450,
+              "text": "它们飞得越来越近，投影便向四周展开。"
+            },
+            {
+              "narration_id": "line_5",
+              "start_ms": 18600,
+              "duration_ms": 4450,
+              "text": "从尾迹回推，就知道那股流星从哪边来了。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_04",
+      "shots": [
+        {
+          "shot_id": "view",
+          "duration_ms": 23500,
+          "actions": [
+            {
+              "action_id": "a1",
+              "start_ms": 5100,
+              "duration_ms": 1250
+            },
+            {
+              "action_id": "a2",
+              "start_ms": 11200,
+              "duration_ms": 1200
+            },
+            {
+              "action_id": "a3",
+              "start_ms": 16800,
+              "duration_ms": 500
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "line_1",
+              "start_ms": 0,
+              "duration_ms": 4450
+            },
+            {
+              "narration_id": "line_2",
+              "start_ms": 4650,
+              "duration_ms": 4450
+            },
+            {
+              "narration_id": "line_3",
+              "start_ms": 9300,
+              "duration_ms": 4450
+            },
+            {
+              "narration_id": "line_4",
+              "start_ms": 13950,
+              "duration_ms": 4450
+            },
+            {
+              "narration_id": "line_5",
+              "start_ms": 18600,
+              "duration_ms": 4450
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "line_1",
+              "start_ms": 0,
+              "duration_ms": 4450,
+              "text": "那来向不一样的流星呢？"
+            },
+            {
+              "narration_id": "line_2",
+              "start_ms": 4650,
+              "duration_ms": 4450,
+              "text": "这几条回推后，大致指到青色圈。"
+            },
+            {
+              "narration_id": "line_3",
+              "start_ms": 9300,
+              "duration_ms": 4450,
+              "text": "橙色这一条不指向它，可能是偶发流星。"
+            },
+            {
+              "narration_id": "line_4",
+              "start_ms": 13950,
+              "duration_ms": 4450,
+              "text": "这一点只是我们的观察方向。"
+            },
+            {
+              "narration_id": "line_5",
+              "start_ms": 18600,
+              "duration_ms": 4450,
+              "text": "并不是天空中真的有东西在那里炸开。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,333 @@
+{
+  "$schema": "../../schemas/timeline.schema.json",
+  "version": "0.1.0",
+  "project_id": "comet-tail-illustrated",
+  "timing": "estimated",
+  "scenes": [
+    {
+      "scene_id": "scene_01",
+      "shots": [
+        {
+          "shot_id": "view",
+          "duration_ms": 23500,
+          "actions": [
+            {
+              "action_id": "a1",
+              "start_ms": 3600,
+              "duration_ms": 1100
+            },
+            {
+              "action_id": "a2",
+              "start_ms": 13900,
+              "duration_ms": 900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "line_1",
+              "start_ms": 0,
+              "duration_ms": 4450
+            },
+            {
+              "narration_id": "line_2",
+              "start_ms": 4650,
+              "duration_ms": 4450
+            },
+            {
+              "narration_id": "line_3",
+              "start_ms": 9300,
+              "duration_ms": 4450
+            },
+            {
+              "narration_id": "line_4",
+              "start_ms": 13950,
+              "duration_ms": 4450
+            },
+            {
+              "narration_id": "line_5",
+              "start_ms": 18600,
+              "duration_ms": 4450
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "line_1",
+              "start_ms": 0,
+              "duration_ms": 4450,
+              "text": "为什么彗星的尾巴不总是拖在身后？"
+            },
+            {
+              "narration_id": "line_2",
+              "start_ms": 4650,
+              "duration_ms": 4450,
+              "text": "先认这颗亮核，还有细细的尾巴。"
+            },
+            {
+              "narration_id": "line_3",
+              "start_ms": 9300,
+              "duration_ms": 4450,
+              "text": "紫色箭头画的是它的运动方向。"
+            },
+            {
+              "narration_id": "line_4",
+              "start_ms": 13950,
+              "duration_ms": 4450,
+              "text": "离子尾没有沿着箭头的正后方。"
+            },
+            {
+              "narration_id": "line_5",
+              "start_ms": 18600,
+              "duration_ms": 4450,
+              "text": "要解释这条尾巴，先找到太阳。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_02",
+      "shots": [
+        {
+          "shot_id": "view",
+          "duration_ms": 23500,
+          "actions": [
+            {
+              "action_id": "a1",
+              "start_ms": 4500,
+              "duration_ms": 1100
+            },
+            {
+              "action_id": "a2",
+              "start_ms": 9200,
+              "duration_ms": 1200
+            },
+            {
+              "action_id": "a3",
+              "start_ms": 14300,
+              "duration_ms": 1050
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "line_1",
+              "start_ms": 0,
+              "duration_ms": 4450
+            },
+            {
+              "narration_id": "line_2",
+              "start_ms": 4650,
+              "duration_ms": 4450
+            },
+            {
+              "narration_id": "line_3",
+              "start_ms": 9300,
+              "duration_ms": 4450
+            },
+            {
+              "narration_id": "line_4",
+              "start_ms": 13950,
+              "duration_ms": 4450
+            },
+            {
+              "narration_id": "line_5",
+              "start_ms": 18600,
+              "duration_ms": 4450
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "line_1",
+              "start_ms": 0,
+              "duration_ms": 4450,
+              "text": "接近太阳，彗核里的冰受热释放气体。"
+            },
+            {
+              "narration_id": "line_2",
+              "start_ms": 4650,
+              "duration_ms": 4450,
+              "text": "气体和尘粒一起从彗核附近出来。"
+            },
+            {
+              "narration_id": "line_3",
+              "start_ms": 9300,
+              "duration_ms": 4450,
+              "text": "带电的气体受太阳风影响，形成离子尾。"
+            },
+            {
+              "narration_id": "line_4",
+              "start_ms": 13950,
+              "duration_ms": 4450,
+              "text": "尘粒也被阳光推开，却还沿自己的轨道走。"
+            },
+            {
+              "narration_id": "line_5",
+              "start_ms": 18600,
+              "duration_ms": 4450,
+              "text": "所以尘尾经常比离子尾更弯。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_03",
+      "shots": [
+        {
+          "shot_id": "view",
+          "duration_ms": 23500,
+          "actions": [
+            {
+              "action_id": "a1",
+              "start_ms": 4900,
+              "duration_ms": 8700
+            },
+            {
+              "action_id": "a2",
+              "start_ms": 15100,
+              "duration_ms": 850
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "line_1",
+              "start_ms": 0,
+              "duration_ms": 4450
+            },
+            {
+              "narration_id": "line_2",
+              "start_ms": 4650,
+              "duration_ms": 4450
+            },
+            {
+              "narration_id": "line_3",
+              "start_ms": 9300,
+              "duration_ms": 4450
+            },
+            {
+              "narration_id": "line_4",
+              "start_ms": 13950,
+              "duration_ms": 4450
+            },
+            {
+              "narration_id": "line_5",
+              "start_ms": 18600,
+              "duration_ms": 4450
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "line_1",
+              "start_ms": 0,
+              "duration_ms": 4450,
+              "text": "把它放回轨道，保留左下的太阳。"
+            },
+            {
+              "narration_id": "line_2",
+              "start_ms": 4650,
+              "duration_ms": 4450,
+              "text": "跟着彗核看，它先绕到这边。"
+            },
+            {
+              "narration_id": "line_3",
+              "start_ms": 9300,
+              "duration_ms": 4450,
+              "text": "离子尾的方向也会变，但始终大致朝外。"
+            },
+            {
+              "narration_id": "line_4",
+              "start_ms": 13950,
+              "duration_ms": 4450,
+              "text": "紫箭头沿轨道，青尾大致背向太阳。"
+            },
+            {
+              "narration_id": "line_5",
+              "start_ms": 18600,
+              "duration_ms": 4450,
+              "text": "这两个方向取决于不同的参照。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_04",
+      "shots": [
+        {
+          "shot_id": "view",
+          "duration_ms": 23500,
+          "actions": [
+            {
+              "action_id": "a1",
+              "start_ms": 5400,
+              "duration_ms": 1050
+            },
+            {
+              "action_id": "a2",
+              "start_ms": 13800,
+              "duration_ms": 1000
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "line_1",
+              "start_ms": 0,
+              "duration_ms": 4450
+            },
+            {
+              "narration_id": "line_2",
+              "start_ms": 4650,
+              "duration_ms": 4450
+            },
+            {
+              "narration_id": "line_3",
+              "start_ms": 9300,
+              "duration_ms": 4450
+            },
+            {
+              "narration_id": "line_4",
+              "start_ms": 13950,
+              "duration_ms": 4450
+            },
+            {
+              "narration_id": "line_5",
+              "start_ms": 18600,
+              "duration_ms": 4450
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "line_1",
+              "start_ms": 0,
+              "duration_ms": 4450,
+              "text": "再对比一遍：接近时，箭头朝向太阳。"
+            },
+            {
+              "narration_id": "line_2",
+              "start_ms": 4650,
+              "duration_ms": 4450,
+              "text": "离开时，运动箭头反过来了。"
+            },
+            {
+              "narration_id": "line_3",
+              "start_ms": 9300,
+              "duration_ms": 4450,
+              "text": "但离子尾都大致背向太阳。"
+            },
+            {
+              "narration_id": "line_4",
+              "start_ms": 13950,
+              "duration_ms": 4450,
+              "text": "所以离子尾有时甚至伸到运动前方。"
+            },
+            {
+              "narration_id": "line_5",
+              "start_ms": 18600,
+              "duration_ms": 4450,
+              "text": "记住：彗尾不是阻力留下的尾气。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,444 @@
+{
+  "version": "0.1.0",
+  "project_id": "gravitational-lens-images-illustrated",
+  "$schema": "../../schemas/timeline.schema.json",
+  "timing": "estimated",
+  "scenes": [
+    {
+      "scene_id": "scene_01",
+      "shots": [
+        {
+          "shot_id": "evidence_1",
+          "duration_ms": 6300,
+          "actions": [
+            {
+              "action_id": "show",
+              "start_ms": 130,
+              "duration_ms": 900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160,
+              "text": "这是一张模型图。前面有一个星系团，周围有几段蓝色弧。"
+            }
+          ]
+        },
+        {
+          "shot_id": "evidence_2",
+          "duration_ms": 6100,
+          "actions": [
+            {
+              "action_id": "show",
+              "start_ms": 130,
+              "duration_ms": 900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 5960
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 5960,
+              "text": "它们不一定是几座不同的星系，也可能是同一个星系。"
+            }
+          ]
+        },
+        {
+          "shot_id": "evidence_3",
+          "duration_ms": 6300,
+          "actions": [
+            {
+              "action_id": "show",
+              "start_ms": 130,
+              "duration_ms": 900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160,
+              "text": "关键不是相机拍了几次，而是光能从不同方向到达相机。"
+            }
+          ]
+        },
+        {
+          "shot_id": "evidence_4",
+          "duration_ms": 6300,
+          "actions": [
+            {
+              "action_id": "show",
+              "start_ms": 130,
+              "duration_ms": 900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160,
+              "text": "要看出原因，我们把视角转到光路侧面。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_02",
+      "shots": [
+        {
+          "shot_id": "evidence_1",
+          "duration_ms": 6300,
+          "actions": [
+            {
+              "action_id": "show",
+              "start_ms": 130,
+              "duration_ms": 900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160,
+              "text": "左边是远处的星系，右边是观察者。"
+            }
+          ]
+        },
+        {
+          "shot_id": "evidence_2",
+          "duration_ms": 6100,
+          "actions": [
+            {
+              "action_id": "show",
+              "start_ms": 130,
+              "duration_ms": 900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 5960
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 5960,
+              "text": "中间大质量的星系团，让附近的时空弯曲。"
+            }
+          ]
+        },
+        {
+          "shot_id": "evidence_3",
+          "duration_ms": 6300,
+          "actions": [
+            {
+              "action_id": "show",
+              "start_ms": 130,
+              "duration_ms": 900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160,
+              "text": "来自同一个星系的光，可以经星系团一侧绕到我们这里。"
+            }
+          ]
+        },
+        {
+          "shot_id": "evidence_4",
+          "duration_ms": 6300,
+          "actions": [
+            {
+              "action_id": "show",
+              "start_ms": 130,
+              "duration_ms": 900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160,
+              "text": "在合适的排列下，另一边的光也能到达同一个地方。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_03",
+      "shots": [
+        {
+          "shot_id": "evidence_1",
+          "duration_ms": 6300,
+          "actions": [
+            {
+              "action_id": "show",
+              "start_ms": 130,
+              "duration_ms": 900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160,
+              "text": "望远镜收到光时，可以测出光从哪个方向来。"
+            }
+          ]
+        },
+        {
+          "shot_id": "evidence_2",
+          "duration_ms": 6100,
+          "actions": [
+            {
+              "action_id": "show",
+              "start_ms": 130,
+              "duration_ms": 900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 5960
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 5960,
+              "text": "按第一条光的到达方向反推，会在天空中标出第一个像。"
+            }
+          ]
+        },
+        {
+          "shot_id": "evidence_3",
+          "duration_ms": 6300,
+          "actions": [
+            {
+              "action_id": "show",
+              "start_ms": 130,
+              "duration_ms": 900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160,
+              "text": "第二束光来的方向不同，就标出第二个像。"
+            }
+          ]
+        },
+        {
+          "shot_id": "evidence_4",
+          "duration_ms": 6300,
+          "actions": [
+            {
+              "action_id": "show",
+              "start_ms": 130,
+              "duration_ms": 900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160,
+              "text": "虚线只是反推方向，实际走的路线仍是那些弯曲的实线。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_04",
+      "shots": [
+        {
+          "shot_id": "evidence_1",
+          "duration_ms": 6300,
+          "actions": [
+            {
+              "action_id": "show",
+              "start_ms": 130,
+              "duration_ms": 900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160,
+              "text": "若背景源与近似对称的透镜对得很准，就可能看到一个环。"
+            }
+          ]
+        },
+        {
+          "shot_id": "evidence_2",
+          "duration_ms": 6100,
+          "actions": [
+            {
+              "action_id": "show",
+              "start_ms": 130,
+              "duration_ms": 900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 5960
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 5960,
+              "text": "排列不一样，拉长的像就可能分成几段弧。"
+            }
+          ]
+        },
+        {
+          "shot_id": "evidence_3",
+          "duration_ms": 6300,
+          "actions": [
+            {
+              "action_id": "show",
+              "start_ms": 130,
+              "duration_ms": 900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160,
+              "text": "天文学家也会比较各个像的光谱，看看是不是来自同一个源。"
+            }
+          ]
+        },
+        {
+          "shot_id": "evidence_4",
+          "duration_ms": 6300,
+          "actions": [
+            {
+              "action_id": "show",
+              "start_ms": 130,
+              "duration_ms": 900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160,
+              "text": "所以照片里重复的，有时是同一个星系留下的几条光路。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

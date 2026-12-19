@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/project.schema.json",
+  "version": "0.1.0",
+  "project_id": "lunar-crater-record-illustrated",
+  "title": "为什么月球上有那么多保存完好的环形坑？",
+  "subject": "天文",
+  "audience": "初中生和普通科普观众",
+  "language": "zh-CN",
+  "objectives": [
+    "从形成和保存两个过程解释月球的环形坑",
+    "指出坑底和隆起的边缘",
+    "解释撞击和坑缘的联系",
+    "对比环境改变坑形的过程",
+    "判断老坑会不会永远保留"
+  ],
+  "renderer": "manimgx",
+  "art_style": "立体插画",
+  "style": "dark",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "duration_basis": "playback",
+    "target_duration_ms": 85565,
+    "tolerance_ms": 500
+  }
+}

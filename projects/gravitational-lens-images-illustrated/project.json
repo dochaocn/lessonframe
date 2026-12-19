@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/project.schema.json",
+  "version": "0.1.0",
+  "project_id": "gravitational-lens-images-illustrated",
+  "title": "为什么同一个星系会在照片里出现好几次？",
+  "subject": "天文",
+  "audience": "初中生和普通科普观众",
+  "language": "zh-CN",
+  "objectives": [
+    "使用虚构星系团和蓝色弧像，不冒充真实照片，也不与爱因斯坦十字混淆。",
+    "用倾斜立体透镜星系与位置固定的源、望远镜，绘出两条定性的光线。",
+    "侧视保持静止，虚线沿不同到达方向向源侧反延，不能混入真实光路。",
+    "回到像平面，比对不同轴对齐程度，补充用光谱检验。"
+  ],
+  "renderer": "manimgx",
+  "art_style": "立体插画",
+  "style": "dark",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "duration_basis": "playback",
+    "target_duration_ms": 103900,
+    "tolerance_ms": 500
+  }
+}

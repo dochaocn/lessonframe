@@ -258,5 +258,68 @@
     "parameters": [
       "n"
     ]
+  },
+  {
+    "id": "components.space_view.twilight",
+    "name": "行星落日",
+    "category": "大气光学",
+    "aliases": [
+      "火星蓝色日落",
+      "地球晚霞"
+    ],
+    "tags": [
+      "大气光学",
+      "火星蓝色日落",
+      "地球晚霞"
+    ],
+    "description": "按画幅生成太阳周围的光晕和三层山脊",
+    "use_cases": [
+      "尘埃散射"
+    ],
+    "limitations": [
+      "色彩示意，不可用于测光"
+    ],
+    "related": [],
+    "example": "projects/mars-blue-sunset-illustrated/scenes/art.py",
+    "preview": "docs/components/twilight.png",
+    "parameters": [
+      "x",
+      "y",
+      "w",
+      "h",
+      "mars"
+    ]
+  },
+  {
+    "id": "components.spectrum.visible_band",
+    "name": "可见光谱带",
+    "category": "光谱",
+    "aliases": [
+      "吸收光谱",
+      "发射光谱"
+    ],
+    "tags": [
+      "光谱",
+      "吸收光谱",
+      "发射光谱"
+    ],
+    "description": "在四百至七百纳米内线性定位谱线",
+    "use_cases": [
+      "吸收光谱"
+    ],
+    "limitations": [
+      "示意色和线宽，不作光度分析"
+    ],
+    "related": [],
+    "example": "projects/stellar-fingerprints-illustrated/scenes/art.py",
+    "preview": "docs/components/visible_band.png",
+    "parameters": [
+      "x",
+      "y",
+      "w",
+      "h",
+      "lines",
+      "emission"
+    ]
   }
 ]

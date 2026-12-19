@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/project.schema.json",
+  "version": "0.1.0",
+  "project_id": "red-lunar-eclipse-illustrated",
+  "title": "为什么月全食时月亮会变红？",
+  "subject": "天文",
+  "audience": "初中生及普通科普观众",
+  "language": "zh-CN",
+  "objectives": [
+    "月球进了影子，却没有全黑",
+    "从大气边缘走一段弯路",
+    "绕过来的阳光颜色已经变了",
+    "不是月球自己发出红光"
+  ],
+  "renderer": "manimgx",
+  "style": "dark",
+  "art_style": "立体插画",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "duration_basis": "playback",
+    "target_duration_ms": 99900,
+    "tolerance_ms": 0
+  }
+}

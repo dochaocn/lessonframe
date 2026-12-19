@@ -1,0 +1,423 @@
+{
+  "$schema": "../../schemas/timeline.schema.json",
+  "version": "0.1.0",
+  "project_id": "geostationary-satellite-illustrated",
+  "timing": "estimated",
+  "scenes": [
+    {
+      "scene_id": "scene_01",
+      "shots": [
+        {
+          "shot_id": "beat_01",
+          "duration_ms": 6600,
+          "actions": [
+            {
+              "action_id": "demonstrate",
+              "start_ms": 350,
+              "duration_ms": 5700
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 6300
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 6300,
+              "text": "有些卫星不但没掉下来，还总在天空同一个方向。"
+            }
+          ]
+        },
+        {
+          "shot_id": "beat_02",
+          "duration_ms": 6800,
+          "actions": [
+            {
+              "action_id": "demonstrate",
+              "start_ms": 350,
+              "duration_ms": 5900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 6500
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 6500,
+              "text": "地面的天线不用一直转，就能对准它。"
+            }
+          ]
+        },
+        {
+          "shot_id": "beat_03",
+          "duration_ms": 6000,
+          "actions": [
+            {
+              "action_id": "demonstrate",
+              "start_ms": 350,
+              "duration_ms": 5100
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 5700
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 5700,
+              "text": "但从太空看，这颗卫星其实在飞。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_02",
+      "shots": [
+        {
+          "shot_id": "beat_01",
+          "duration_ms": 6600,
+          "actions": [
+            {
+              "action_id": "demonstrate",
+              "start_ms": 350,
+              "duration_ms": 5700
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 6300
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 6300,
+              "text": "从北极上空看，青色标记是赤道上的一座地面站。"
+            }
+          ]
+        },
+        {
+          "shot_id": "beat_02",
+          "duration_ms": 6800,
+          "actions": [
+            {
+              "action_id": "demonstrate",
+              "start_ms": 350,
+              "duration_ms": 5900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 6500
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 6500,
+              "text": "地球自转，地面站向东移动。金色卫星也向东绕。"
+            }
+          ]
+        },
+        {
+          "shot_id": "beat_03",
+          "duration_ms": 6000,
+          "actions": [
+            {
+              "action_id": "demonstrate",
+              "start_ms": 350,
+              "duration_ms": 5100
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 5700
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 5700,
+              "text": "跑过四分之一圈，它们仍在同一条地心射线上。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_03",
+      "shots": [
+        {
+          "shot_id": "beat_01",
+          "duration_ms": 6600,
+          "actions": [
+            {
+              "action_id": "demonstrate",
+              "start_ms": 350,
+              "duration_ms": 5700
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 6300
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 6300,
+              "text": "地球对着远处恒星转一圈，约二十三小时五十六分。"
+            }
+          ]
+        },
+        {
+          "shot_id": "beat_02",
+          "duration_ms": 6800,
+          "actions": [
+            {
+              "action_id": "demonstrate",
+              "start_ms": 350,
+              "duration_ms": 5900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 6500
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 6500,
+              "text": "让卫星用同样的时间向东绕一圈，它就不会超前或落后。"
+            }
+          ]
+        },
+        {
+          "shot_id": "beat_03",
+          "duration_ms": 6000,
+          "actions": [
+            {
+              "action_id": "demonstrate",
+              "start_ms": 350,
+              "duration_ms": 5100
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 5700
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 5700,
+              "text": "这种轨道离赤道地面约三万五千八百公里。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_04",
+      "shots": [
+        {
+          "shot_id": "beat_01",
+          "duration_ms": 6600,
+          "actions": [
+            {
+              "action_id": "demonstrate",
+              "start_ms": 350,
+              "duration_ms": 5700
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 6300
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 6300,
+              "text": "换一颗低些、绕行周期更短的卫星。"
+            }
+          ]
+        },
+        {
+          "shot_id": "beat_02",
+          "duration_ms": 6800,
+          "actions": [
+            {
+              "action_id": "demonstrate",
+              "start_ms": 350,
+              "duration_ms": 5900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 6500
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 6500,
+              "text": "同样一段时间，金色卫星扫过的角度更大。"
+            }
+          ]
+        },
+        {
+          "shot_id": "beat_03",
+          "duration_ms": 6000,
+          "actions": [
+            {
+              "action_id": "demonstrate",
+              "start_ms": 350,
+              "duration_ms": 5100
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 5700
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 5700,
+              "text": "卫星跑到地面站前方，天线就不能只守一个方向。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_05",
+      "shots": [
+        {
+          "shot_id": "beat_01",
+          "duration_ms": 6600,
+          "actions": [
+            {
+              "action_id": "demonstrate",
+              "start_ms": 350,
+              "duration_ms": 5700
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 6300
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 6300,
+              "text": "静止轨道要是赤道上空的圆轨道，还要与地球同向。"
+            }
+          ]
+        },
+        {
+          "shot_id": "beat_02",
+          "duration_ms": 6800,
+          "actions": [
+            {
+              "action_id": "demonstrate",
+              "start_ms": 350,
+              "duration_ms": 5900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 6500
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 6500,
+              "text": "只把周期凑到一样，若轨道倾斜，卫星仍会南北摆动。"
+            }
+          ]
+        },
+        {
+          "shot_id": "beat_03",
+          "duration_ms": 6000,
+          "actions": [
+            {
+              "action_id": "demonstrate",
+              "start_ms": 350,
+              "duration_ms": 5100
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 5700
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 5700,
+              "text": "所以停住的是天空里的方向，不是卫星本身。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

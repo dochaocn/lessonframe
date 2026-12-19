@@ -1,0 +1,560 @@
+{
+  "$schema": "../../schemas/timeline.schema.json",
+  "version": "0.1.0",
+  "project_id": "milky-way-band-illustrated",
+  "timing": "estimated",
+  "scenes": [
+    {
+      "scene_id": "scene_01",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 5693,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 240
+            },
+            {
+              "action_id": "show",
+              "start_ms": 270,
+              "duration_ms": 3200
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 5513
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 2953,
+              "text": "离开城市的灯光，在晴朗的夜晚，"
+            },
+            {
+              "narration_id": "voice",
+              "start_ms": 3013,
+              "duration_ms": 2560,
+              "text": "你可能看到一条淡淡的光带。"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 5705,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 240
+            },
+            {
+              "action_id": "show",
+              "start_ms": 270,
+              "duration_ms": 3200
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 5525
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 3157,
+              "text": "用望远镜对准它，原本模糊的一片，"
+            },
+            {
+              "narration_id": "voice",
+              "start_ms": 3217,
+              "duration_ms": 2368,
+              "text": "能分辨出许许多多的星星。"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 5418,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 240
+            },
+            {
+              "action_id": "show",
+              "start_ms": 270,
+              "duration_ms": 3195
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 5238
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 5238,
+              "text": "还有更多的星，单独看太暗，它们的微光却能叠在一起。"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_4",
+          "duration_ms": 5230,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 240
+            },
+            {
+              "action_id": "show",
+              "start_ms": 270,
+              "duration_ms": 3080
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 5050
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 5050,
+              "text": "可是天空这么大，为什么朝着这一带看，星光格外密集呢？"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_02",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 6468,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 240
+            },
+            {
+              "action_id": "show",
+              "start_ms": 270,
+              "duration_ms": 3200
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6288
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 2819,
+              "text": "想象我们能飞到银河系外面。"
+            },
+            {
+              "narration_id": "voice",
+              "start_ms": 2879,
+              "duration_ms": 3469,
+              "text": "从上面看，能看见向外伸展的旋臂。"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 5768,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 240
+            },
+            {
+              "action_id": "show",
+              "start_ms": 270,
+              "duration_ms": 3200
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 5588
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 1035,
+              "text": "换到侧面，"
+            },
+            {
+              "narration_id": "voice",
+              "start_ms": 1095,
+              "duration_ms": 4553,
+              "text": "许多恒星集中在一张又宽又薄的盘里，叫作银盘。"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 5105,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 240
+            },
+            {
+              "action_id": "show",
+              "start_ms": 270,
+              "duration_ms": 3004
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 4925
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 4925,
+              "text": "太阳也在这张盘里，离银河系中心还有很长一段距离。"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_4",
+          "duration_ms": 5105,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 240
+            },
+            {
+              "action_id": "show",
+              "start_ms": 270,
+              "duration_ms": 3004
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 4925
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 4925,
+              "text": "我们跟着太阳一起住在盘里，所以平常看不到完整的旋涡。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_03",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 5093,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 240
+            },
+            {
+              "action_id": "show",
+              "start_ms": 270,
+              "duration_ms": 2997
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 4913
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 4913,
+              "text": "现在从太阳出发，用同样大小的视野，分别看两个方向。"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 4843,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 240
+            },
+            {
+              "action_id": "show",
+              "start_ms": 270,
+              "duration_ms": 2844
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 4663
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 4663,
+              "text": "朝银盘上方看，视线很快就穿出了恒星密集的薄层。"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 5280,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 240
+            },
+            {
+              "action_id": "show",
+              "start_ms": 270,
+              "duration_ms": 3111
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 5100
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 5100,
+              "text": "如果顺着盘面看，视线能在这片密集区里走上很长一段。"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_4",
+          "duration_ms": 5443,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 240
+            },
+            {
+              "action_id": "show",
+              "start_ms": 270,
+              "duration_ms": 3200
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 5263
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 3509,
+              "text": "通常，这个方向能收集到更多恒星的光，"
+            },
+            {
+              "narration_id": "voice",
+              "start_ms": 3569,
+              "duration_ms": 1754,
+              "text": "于是天空显得更亮。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_04",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 4443,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 240
+            },
+            {
+              "action_id": "show",
+              "start_ms": 270,
+              "duration_ms": 2600
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 4263
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 4263,
+              "text": "刚才我们沿着盘面，朝银河系中心的方向看了一眼。"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 3705,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 240
+            },
+            {
+              "action_id": "show",
+              "start_ms": 270,
+              "duration_ms": 2150
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 3525
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 3525,
+              "text": "想象你转过身，沿着相反的方向看过去。"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 2718,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 240
+            },
+            {
+              "action_id": "show",
+              "start_ms": 270,
+              "duration_ms": 1457
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 2388
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 2388,
+              "text": "这条视线还在银盘里吗？"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_4",
+          "duration_ms": 8255,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 240
+            },
+            {
+              "action_id": "show",
+              "start_ms": 270,
+              "duration_ms": 3200
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 8075
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 4935,
+              "text": "还在。顺着盘面看一圈，就有了环绕天空的银河。"
+            },
+            {
+              "narration_id": "voice",
+              "start_ms": 4995,
+              "duration_ms": 3140,
+              "text": "地平线只让我们看到其中一段。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

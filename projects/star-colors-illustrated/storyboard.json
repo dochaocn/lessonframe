@@ -1,0 +1,227 @@
+{
+  "$schema": "../../schemas/storyboard.schema.json",
+  "version": "0.1.0",
+  "project_id": "star-colors-illustrated",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "title": "同是恒星，颜色却不一样",
+      "objective": "把温度线索与视角大小分开",
+      "estimated_duration_ms": 23500,
+      "parameters": {
+        "edge_rate": "+5%",
+        "schematic": true
+      },
+      "shots": [
+        {
+          "id": "view",
+          "visual": "画面同等尺寸的红和蓝白恒星，用程序表面纹理展示各自的辐射体。",
+          "assets": [
+            "components.classroom.watermark",
+            "components.astronomy.rim_stars",
+            "components.drawing.line"
+          ],
+          "actions": [
+            {
+              "id": "a1",
+              "text": "标明两颗星各自的本色。"
+            },
+            {
+              "id": "a2",
+              "text": "用较热较冷标示结论，随后展示证据。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line_1",
+              "text": "为什么恒星有红色，也有蓝色？"
+            },
+            {
+              "id": "line_2",
+              "text": "这两颗星的视角大小先画成一样。"
+            },
+            {
+              "id": "line_3",
+              "text": "左边偏红，右边偏蓝白。"
+            },
+            {
+              "id": "line_4",
+              "text": "在恒星这里，通常蓝白的表面更热。"
+            },
+            {
+              "id": "line_5",
+              "text": "先把它们的光展开，再看为什么。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_02",
+      "title": "展开星光，比较的是成分比例",
+      "objective": "展示两颗恒星都发出多种波长",
+      "estimated_duration_ms": 23500,
+      "parameters": {
+        "edge_rate": "+5%",
+        "schematic": true
+      },
+      "shots": [
+        {
+          "id": "view",
+          "visual": "同款光学试板、两者连续颜色带均存在但各色相对亮度不同。",
+          "assets": [
+            "components.classroom.watermark",
+            "components.astronomy.rim_stars",
+            "components.drawing.line"
+          ],
+          "actions": [
+            {
+              "id": "a1",
+              "text": "冷色谱连续，红恒星仍有短波成分。"
+            },
+            {
+              "id": "a2",
+              "text": "热谱连续，蓝白恒星仍有红光。"
+            },
+            {
+              "id": "a3",
+              "text": "回归第四色比例混合。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line_1",
+              "text": "用光谱把星光按波长排开。"
+            },
+            {
+              "id": "line_2",
+              "text": "偏红的恒星并不是只发红光。"
+            },
+            {
+              "id": "line_3",
+              "text": "偏蓝白的恒星也还有红端。"
+            },
+            {
+              "id": "line_4",
+              "text": "两边都是许多颜色一起发出，但比例不同。"
+            },
+            {
+              "id": "line_5",
+              "text": "眼睛得到的是整段可见光混合后的色调。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_03",
+      "title": "温度升高，强的部分向短波移动",
+      "objective": "用 3500K 与 10000K 比较归一化黑体",
+      "estimated_duration_ms": 23500,
+      "parameters": {
+        "edge_rate": "+5%",
+        "schematic": true
+      },
+      "shots": [
+        {
+          "id": "view",
+          "visual": "同一波长轴带可见区和两条黑体曲线，逐条加入，有归一化说明。",
+          "assets": [
+            "components.classroom.watermark",
+            "components.astronomy.rim_stars",
+            "components.drawing.line"
+          ],
+          "actions": [
+            {
+              "id": "a1",
+              "text": "逐步显示三千五百开尔文曲线。"
+            },
+            {
+              "id": "a2",
+              "text": "加入一万开尔文曲线。"
+            },
+            {
+              "id": "a3",
+              "text": "对齐各自峰与可见波段。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line_1",
+              "text": "用理想热辐射近似恒星的连续光谱。"
+            },
+            {
+              "id": "line_2",
+              "text": "三千五百开尔文，亮的部分更靠长波。"
+            },
+            {
+              "id": "line_3",
+              "text": "一万开尔文，峰移到明显更短的波长。"
+            },
+            {
+              "id": "line_4",
+              "text": "峰在可见光外，也并非没有可见光。"
+            },
+            {
+              "id": "line_5",
+              "text": "更热时，可见光中短波的比例通常更大。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_04",
+      "title": "蓝白通常更热，但颜色不是完整温度计",
+      "objective": "按表面温度回到三个本色",
+      "estimated_duration_ms": 23500,
+      "parameters": {
+        "edge_rate": "+5%",
+        "schematic": true
+      },
+      "shots": [
+        {
+          "id": "view",
+          "visual": "三颗不同表面色和光照细节的体积恒星，保持箭头方向和温度关系。",
+          "assets": [
+            "components.classroom.watermark",
+            "components.astronomy.rim_stars",
+            "components.drawing.line"
+          ],
+          "actions": [
+            {
+              "id": "a1",
+              "text": "标出偏红到偏蓝白对应温度升高。"
+            },
+            {
+              "id": "a2",
+              "text": "区分本色线索和精确测量。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line_1",
+              "text": "回到开头：要比较表面温度，先看本色。"
+            },
+            {
+              "id": "line_2",
+              "text": "通常偏红的更冷，偏蓝白的更热。"
+            },
+            {
+              "id": "line_3",
+              "text": "这不是说蓝白恒星只发出蓝色光。"
+            },
+            {
+              "id": "line_4",
+              "text": "真正测温还要结合光谱，排除其他影响。"
+            },
+            {
+              "id": "line_5",
+              "text": "这就是为什么恒星的颜色可以各不相同。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

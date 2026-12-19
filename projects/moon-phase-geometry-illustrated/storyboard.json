@@ -1,0 +1,207 @@
+{
+  "$schema": "../../schemas/storyboard.schema.json",
+  "version": "0.1.0",
+  "project_id": "moon-phase-geometry-illustrated",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "title": "同一个月球，三种亮面",
+      "objective": "它所处的位置变了，我们能看见的受光面就变了。",
+      "estimated_duration_ms": 24000,
+      "shots": [
+        {
+          "id": "main",
+          "visual": "同一个月球，三种亮面。按本集照明关系确定空间位置、近远和遮挡，低对比装饰不遮画面证据与字幕。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.lunar_art.lunar_globe",
+            "components.orbital_art.relief_earth"
+          ],
+          "actions": [
+            {
+              "id": "open",
+              "text": "细细的蛾眉月，半面亮的弦月，还有几乎整个都亮的满月。"
+            },
+            {
+              "id": "sample",
+              "text": "这三个轮廓看起来不同，仔细看，背后的球其实一样大。"
+            },
+            {
+              "id": "explain",
+              "text": "月球不会把自己点亮，明亮的部分是反射了阳光。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "vo_0",
+              "text": "细细的蛾眉月，半面亮的弦月，还有几乎整个都亮的满月。"
+            },
+            {
+              "id": "vo_1",
+              "text": "这三个轮廓看起来不同，仔细看，背后的球其实一样大。"
+            },
+            {
+              "id": "vo_2",
+              "text": "月球不会把自己点亮，明亮的部分是反射了阳光。"
+            },
+            {
+              "id": "vo_3",
+              "text": "它所处的位置变了，我们能看见的受光面就变了。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_02",
+      "title": "先把阳光方向固定",
+      "objective": "但地球看向三个位置的方向不一样，接下来换视角。",
+      "estimated_duration_ms": 24000,
+      "shots": [
+        {
+          "id": "main",
+          "visual": "先把阳光方向固定。按本集照明关系确定空间位置、近远和遮挡，低对比装饰不遮画面证据与字幕。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.lunar_art.lunar_globe",
+            "components.orbital_art.relief_earth"
+          ],
+          "actions": [
+            {
+              "id": "open",
+              "text": "这张轨道俯视图里，让太阳始终在画面的右边。"
+            },
+            {
+              "id": "sample",
+              "text": "这些月球表示同一个月球先后经过的几个位置。"
+            },
+            {
+              "id": "explain",
+              "text": "每次都是朝太阳的一半受光，俯视图里都是右侧亮。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "vo_0",
+              "text": "这张轨道俯视图里，让太阳始终在画面的右边。"
+            },
+            {
+              "id": "vo_1",
+              "text": "这些月球表示同一个月球先后经过的几个位置。"
+            },
+            {
+              "id": "vo_2",
+              "text": "每次都是朝太阳的一半受光，俯视图里都是右侧亮。"
+            },
+            {
+              "id": "vo_3",
+              "text": "但地球看向三个位置的方向不一样，接下来换视角。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_03",
+      "title": "再站回地球看",
+      "objective": "亮面的比例能从几乎为零，连续变化到接近全部。",
+      "estimated_duration_ms": 24000,
+      "shots": [
+        {
+          "id": "main",
+          "visual": "再站回地球看。按本集照明关系确定空间位置、近远和遮挡，低对比装饰不遮画面证据与字幕。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.lunar_art.lunar_globe",
+            "components.orbital_art.relief_earth"
+          ],
+          "actions": [
+            {
+              "id": "open",
+              "text": "月亮离太阳方向很近时，我们主要看见它背光的一面。"
+            },
+            {
+              "id": "sample",
+              "text": "当月球位于一侧，我们能看见一半亮面和一半暗面。"
+            },
+            {
+              "id": "explain",
+              "text": "背向太阳时，月球被照亮的一面朝着我们，接近满月。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "vo_0",
+              "text": "月亮离太阳方向很近时，我们主要看见它背光的一面。"
+            },
+            {
+              "id": "vo_1",
+              "text": "当月球位于一侧，我们能看见一半亮面和一半暗面。"
+            },
+            {
+              "id": "vo_2",
+              "text": "背向太阳时，月球被照亮的一面朝着我们，接近满月。"
+            },
+            {
+              "id": "vo_3",
+              "text": "亮面的比例能从几乎为零，连续变化到接近全部。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_04",
+      "title": "月相并不是地影遮挡",
+      "objective": "所以球还是同一个球，变的是看它受光半球的角度。",
+      "estimated_duration_ms": 24000,
+      "shots": [
+        {
+          "id": "main",
+          "visual": "月相并不是地影遮挡。按本集照明关系确定空间位置、近远和遮挡，低对比装饰不遮画面证据与字幕。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.lunar_art.lunar_globe",
+            "components.orbital_art.relief_earth"
+          ],
+          "actions": [
+            {
+              "id": "open",
+              "text": "普通满月虽然大致背对太阳，却通常从地影上方或下方经过。"
+            },
+            {
+              "id": "sample",
+              "text": "只有满足月食几何条件，地球的影子才遮到月球。"
+            },
+            {
+              "id": "explain",
+              "text": "平常月相不是哪里被地球遮住，而是我们看到的亮面不同。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "vo_0",
+              "text": "普通满月虽然大致背对太阳，却通常从地影上方或下方经过。"
+            },
+            {
+              "id": "vo_1",
+              "text": "只有满足月食几何条件，地球的影子才遮到月球。"
+            },
+            {
+              "id": "vo_2",
+              "text": "平常月相不是哪里被地球遮住，而是我们看到的亮面不同。"
+            },
+            {
+              "id": "vo_3",
+              "text": "所以球还是同一个球，变的是看它受光半球的角度。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

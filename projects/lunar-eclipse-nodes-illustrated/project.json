@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/project.schema.json",
+  "version": "0.1.0",
+  "project_id": "lunar-eclipse-nodes-illustrated",
+  "title": "为什么月食不会每个月都发生？",
+  "subject": "天文",
+  "audience": "初中生及普通科普观众",
+  "language": "zh-CN",
+  "objectives": [
+    "俯视看齐，侧视可能错开",
+    "两张倾斜平面有交会",
+    "三次满月，三条不同路线",
+    "必须同时满足两个条件"
+  ],
+  "renderer": "manimgx",
+  "style": "dark",
+  "art_style": "立体插画",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "duration_basis": "playback",
+    "target_duration_ms": 99900,
+    "tolerance_ms": 0
+  }
+}

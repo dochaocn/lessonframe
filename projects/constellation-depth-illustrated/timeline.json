@@ -1,0 +1,554 @@
+{
+  "$schema": "../../schemas/timeline.schema.json",
+  "version": "0.1.0",
+  "project_id": "constellation-depth-illustrated",
+  "timing": "estimated",
+  "scenes": [
+    {
+      "scene_id": "scene_01",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 4472,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 240
+            },
+            {
+              "action_id": "show",
+              "start_ms": 270,
+              "duration_ms": 2618
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 4292
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 4292,
+              "text": "抬头看这五颗星，试着把它们连成一个熟悉的形状。"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 5705,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 240
+            },
+            {
+              "action_id": "show",
+              "start_ms": 270,
+              "duration_ms": 3200
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 5525
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 5525,
+              "text": "连起来，很像一个英文字母。这样的连线能帮我们认星。"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 5355,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 240
+            },
+            {
+              "action_id": "show",
+              "start_ms": 270,
+              "duration_ms": 3157
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 5175
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 5175,
+              "text": "挑出挨在一起的这两颗。它们在太空里也住得这么近吗？"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_4",
+          "duration_ms": 4518,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 240
+            },
+            {
+              "action_id": "show",
+              "start_ms": 270,
+              "duration_ms": 2646
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 4338
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 4338,
+              "text": "这幅自制星图只告诉我们，朝哪儿看能找到每颗星。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_02",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 4130,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 240
+            },
+            {
+              "action_id": "show",
+              "start_ms": 270,
+              "duration_ms": 2410
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 3950
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 3950,
+              "text": "记住金色和青色的两颗星，接下来别跟丢了。"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 6155,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 240
+            },
+            {
+              "action_id": "show",
+              "start_ms": 270,
+              "duration_ms": 3200
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 5975
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 5975,
+              "text": "想象我们能绕到星群侧面。随着视角改变，图案慢慢散开。"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 5630,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 240
+            },
+            {
+              "action_id": "show",
+              "start_ms": 270,
+              "duration_ms": 3200
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 5450
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 5450,
+              "text": "从侧面看，金色这颗离我们近，青色那颗却在很远的后方。"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_4",
+          "duration_ms": 5618,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 240
+            },
+            {
+              "action_id": "show",
+              "start_ms": 270,
+              "duration_ms": 3200
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 5438
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 2063,
+              "text": "原来的连线画在星图上，"
+            },
+            {
+              "narration_id": "voice",
+              "start_ms": 2123,
+              "duration_ms": 3375,
+              "text": "太空中并没有一根绳子把它们绑在一起。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_03",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 5593,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 240
+            },
+            {
+              "action_id": "show",
+              "start_ms": 270,
+              "duration_ms": 3200
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 5413
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 5413,
+              "text": "回到地球。假设有两颗星，朝它们看的方向只差一点点。"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 6118,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 240
+            },
+            {
+              "action_id": "show",
+              "start_ms": 270,
+              "duration_ms": 3200
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 5938
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 2177,
+              "text": "第一颗星离我们十光年。"
+            },
+            {
+              "narration_id": "voice",
+              "start_ms": 2237,
+              "duration_ms": 3761,
+              "text": "光年是距离单位，表示光一年走过的路程。"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 5043,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 240
+            },
+            {
+              "action_id": "show",
+              "start_ms": 270,
+              "duration_ms": 2966
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 4863
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 4863,
+              "text": "第二颗星离我们一百光年，光走到这里就得花上一百年。"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_4",
+          "duration_ms": 6330,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 240
+            },
+            {
+              "action_id": "show",
+              "start_ms": 270,
+              "duration_ms": 3200
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6150
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 3459,
+              "text": "光是它们到地球的距离就相差九十光年，"
+            },
+            {
+              "narration_id": "voice",
+              "start_ms": 3519,
+              "duration_ms": 2691,
+              "text": "两颗星之间至少也隔了这么远。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_04",
+      "shots": [
+        {
+          "shot_id": "step_1",
+          "duration_ms": 6368,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 240
+            },
+            {
+              "action_id": "show",
+              "start_ms": 270,
+              "duration_ms": 3200
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6188
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 3315,
+              "text": "再做个小实验。固定地球的位置，"
+            },
+            {
+              "narration_id": "voice",
+              "start_ms": 3375,
+              "duration_ms": 2873,
+              "text": "只看星图上的两个点在哪里。"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_2",
+          "duration_ms": 4305,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 240
+            },
+            {
+              "action_id": "show",
+              "start_ms": 270,
+              "duration_ms": 2516
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 4125
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 4125,
+              "text": "把金色的星沿着原来的视线，往更远的地方推。"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_3",
+          "duration_ms": 2718,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 240
+            },
+            {
+              "action_id": "show",
+              "start_ms": 270,
+              "duration_ms": 1457
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 2388
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 2388,
+              "text": "它在星图上会挪位置吗？"
+            }
+          ]
+        },
+        {
+          "shot_id": "step_4",
+          "duration_ms": 7830,
+          "actions": [
+            {
+              "action_id": "cue",
+              "start_ms": 0,
+              "duration_ms": 240
+            },
+            {
+              "action_id": "show",
+              "start_ms": 270,
+              "duration_ms": 3200
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 7650
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 4500,
+              "text": "不会。星图上看起来相邻，只说明方向接近。"
+            },
+            {
+              "narration_id": "voice",
+              "start_ms": 4560,
+              "duration_ms": 3150,
+              "text": "要知道相隔多远，还得测距离。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

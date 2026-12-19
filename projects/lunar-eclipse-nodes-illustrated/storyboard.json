@@ -1,0 +1,207 @@
+{
+  "$schema": "../../schemas/storyboard.schema.json",
+  "version": "0.1.0",
+  "project_id": "lunar-eclipse-nodes-illustrated",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "title": "俯视看齐，侧视可能错开",
+      "objective": "从侧面看，月球完全可能从影子的边缘之外经过。",
+      "estimated_duration_ms": 24000,
+      "shots": [
+        {
+          "id": "main",
+          "visual": "俯视看齐，侧视可能错开。按本集照明关系确定空间位置、近远和遮挡，低对比装饰不遮画面证据与字幕。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.lunar_art.lunar_globe",
+            "components.orbital_art.relief_earth"
+          ],
+          "actions": [
+            {
+              "id": "open",
+              "text": "满月时月球大致在背离太阳的一边，但这还不是月食。"
+            },
+            {
+              "id": "sample",
+              "text": "把三个天体放到同一张俯视图里，看起来确实排得很整齐。"
+            },
+            {
+              "id": "explain",
+              "text": "问题是，俯视抹掉了上和下，两个方向还要再检查。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "vo_0",
+              "text": "满月时月球大致在背离太阳的一边，但这还不是月食。"
+            },
+            {
+              "id": "vo_1",
+              "text": "把三个天体放到同一张俯视图里，看起来确实排得很整齐。"
+            },
+            {
+              "id": "vo_2",
+              "text": "问题是，俯视抹掉了上和下，两个方向还要再检查。"
+            },
+            {
+              "id": "vo_3",
+              "text": "从侧面看，月球完全可能从影子的边缘之外经过。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_02",
+      "title": "两张倾斜平面有交会",
+      "objective": "图里的倾斜特意放大了，实际倾角比看起来的小。",
+      "estimated_duration_ms": 24000,
+      "shots": [
+        {
+          "id": "main",
+          "visual": "两张倾斜平面有交会。按本集照明关系确定空间位置、近远和遮挡，低对比装饰不遮画面证据与字幕。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.lunar_art.lunar_globe",
+            "components.orbital_art.relief_earth"
+          ],
+          "actions": [
+            {
+              "id": "open",
+              "text": "月球轨道相对地球绕太阳的平面，倾斜大约五度。"
+            },
+            {
+              "id": "sample",
+              "text": "这两个平面相交，月球每绕一圈，会有两次穿过基准面。"
+            },
+            {
+              "id": "explain",
+              "text": "轨道穿过基准面的位置叫交点。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "vo_0",
+              "text": "月球轨道相对地球绕太阳的平面，倾斜大约五度。"
+            },
+            {
+              "id": "vo_1",
+              "text": "这两个平面相交，月球每绕一圈，会有两次穿过基准面。"
+            },
+            {
+              "id": "vo_2",
+              "text": "轨道穿过基准面的位置叫交点。"
+            },
+            {
+              "id": "vo_3",
+              "text": "图里的倾斜特意放大了，实际倾角比看起来的小。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_03",
+      "title": "三次满月，三条不同路线",
+      "objective": "靠近交点时，本影才可能盖住一部分或整个月面。",
+      "estimated_duration_ms": 24000,
+      "shots": [
+        {
+          "id": "main",
+          "visual": "三次满月，三条不同路线。按本集照明关系确定空间位置、近远和遮挡，低对比装饰不遮画面证据与字幕。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.lunar_art.lunar_globe",
+            "components.orbital_art.relief_earth"
+          ],
+          "actions": [
+            {
+              "id": "open",
+              "text": "地球背着太阳的一侧有影子，最暗的部分叫本影。"
+            },
+            {
+              "id": "sample",
+              "text": "这次月球从本影上方经过，整个圆面依然在影子外面。"
+            },
+            {
+              "id": "explain",
+              "text": "另一次从下面过去，也不会进入本影。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "vo_0",
+              "text": "地球背着太阳的一侧有影子，最暗的部分叫本影。"
+            },
+            {
+              "id": "vo_1",
+              "text": "这次月球从本影上方经过，整个圆面依然在影子外面。"
+            },
+            {
+              "id": "vo_2",
+              "text": "另一次从下面过去，也不会进入本影。"
+            },
+            {
+              "id": "vo_3",
+              "text": "靠近交点时，本影才可能盖住一部分或整个月面。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_04",
+      "title": "必须同时满足两个条件",
+      "objective": "每个月能等到满月，但两件事不是每个月都会碰在一起。",
+      "estimated_duration_ms": 24000,
+      "shots": [
+        {
+          "id": "main",
+          "visual": "必须同时满足两个条件。按本集照明关系确定空间位置、近远和遮挡，低对比装饰不遮画面证据与字幕。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.lunar_art.lunar_globe",
+            "components.orbital_art.relief_earth"
+          ],
+          "actions": [
+            {
+              "id": "open",
+              "text": "第一，是满月，月球要来到地球的背日一侧。"
+            },
+            {
+              "id": "sample",
+              "text": "第二，满月要够靠近交点，才会撞上地球的影子。"
+            },
+            {
+              "id": "explain",
+              "text": "月球没必要穿过影子的正中心，也可能发生偏食。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "vo_0",
+              "text": "第一，是满月，月球要来到地球的背日一侧。"
+            },
+            {
+              "id": "vo_1",
+              "text": "第二，满月要够靠近交点，才会撞上地球的影子。"
+            },
+            {
+              "id": "vo_2",
+              "text": "月球没必要穿过影子的正中心，也可能发生偏食。"
+            },
+            {
+              "id": "vo_3",
+              "text": "每个月能等到满月，但两件事不是每个月都会碰在一起。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

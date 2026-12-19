@@ -1,0 +1,338 @@
+{
+  "$schema": "../../schemas/timeline.schema.json",
+  "version": "0.1.0",
+  "project_id": "star-colors-illustrated",
+  "timing": "estimated",
+  "scenes": [
+    {
+      "scene_id": "scene_01",
+      "shots": [
+        {
+          "shot_id": "view",
+          "duration_ms": 23500,
+          "actions": [
+            {
+              "action_id": "a1",
+              "start_ms": 3800,
+              "duration_ms": 950
+            },
+            {
+              "action_id": "a2",
+              "start_ms": 13600,
+              "duration_ms": 1050
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "line_1",
+              "start_ms": 0,
+              "duration_ms": 4450
+            },
+            {
+              "narration_id": "line_2",
+              "start_ms": 4650,
+              "duration_ms": 4450
+            },
+            {
+              "narration_id": "line_3",
+              "start_ms": 9300,
+              "duration_ms": 4450
+            },
+            {
+              "narration_id": "line_4",
+              "start_ms": 13950,
+              "duration_ms": 4450
+            },
+            {
+              "narration_id": "line_5",
+              "start_ms": 18600,
+              "duration_ms": 4450
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "line_1",
+              "start_ms": 0,
+              "duration_ms": 4450,
+              "text": "为什么恒星有红色，也有蓝色？"
+            },
+            {
+              "narration_id": "line_2",
+              "start_ms": 4650,
+              "duration_ms": 4450,
+              "text": "这两颗星的视角大小先画成一样。"
+            },
+            {
+              "narration_id": "line_3",
+              "start_ms": 9300,
+              "duration_ms": 4450,
+              "text": "左边偏红，右边偏蓝白。"
+            },
+            {
+              "narration_id": "line_4",
+              "start_ms": 13950,
+              "duration_ms": 4450,
+              "text": "在恒星这里，通常蓝白的表面更热。"
+            },
+            {
+              "narration_id": "line_5",
+              "start_ms": 18600,
+              "duration_ms": 4450,
+              "text": "先把它们的光展开，再看为什么。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_02",
+      "shots": [
+        {
+          "shot_id": "view",
+          "duration_ms": 23500,
+          "actions": [
+            {
+              "action_id": "a1",
+              "start_ms": 4100,
+              "duration_ms": 870
+            },
+            {
+              "action_id": "a2",
+              "start_ms": 9200,
+              "duration_ms": 830
+            },
+            {
+              "action_id": "a3",
+              "start_ms": 15400,
+              "duration_ms": 780
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "line_1",
+              "start_ms": 0,
+              "duration_ms": 4450
+            },
+            {
+              "narration_id": "line_2",
+              "start_ms": 4650,
+              "duration_ms": 4450
+            },
+            {
+              "narration_id": "line_3",
+              "start_ms": 9300,
+              "duration_ms": 4450
+            },
+            {
+              "narration_id": "line_4",
+              "start_ms": 13950,
+              "duration_ms": 4450
+            },
+            {
+              "narration_id": "line_5",
+              "start_ms": 18600,
+              "duration_ms": 4450
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "line_1",
+              "start_ms": 0,
+              "duration_ms": 4450,
+              "text": "用光谱把星光按波长排开。"
+            },
+            {
+              "narration_id": "line_2",
+              "start_ms": 4650,
+              "duration_ms": 4450,
+              "text": "偏红的恒星并不是只发红光。"
+            },
+            {
+              "narration_id": "line_3",
+              "start_ms": 9300,
+              "duration_ms": 4450,
+              "text": "偏蓝白的恒星也还有红端。"
+            },
+            {
+              "narration_id": "line_4",
+              "start_ms": 13950,
+              "duration_ms": 4450,
+              "text": "两边都是许多颜色一起发出，但比例不同。"
+            },
+            {
+              "narration_id": "line_5",
+              "start_ms": 18600,
+              "duration_ms": 4450,
+              "text": "眼睛得到的是整段可见光混合后的色调。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_03",
+      "shots": [
+        {
+          "shot_id": "view",
+          "duration_ms": 23500,
+          "actions": [
+            {
+              "action_id": "a1",
+              "start_ms": 3900,
+              "duration_ms": 1440
+            },
+            {
+              "action_id": "a2",
+              "start_ms": 9450,
+              "duration_ms": 1380
+            },
+            {
+              "action_id": "a3",
+              "start_ms": 15800,
+              "duration_ms": 1020
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "line_1",
+              "start_ms": 0,
+              "duration_ms": 4450
+            },
+            {
+              "narration_id": "line_2",
+              "start_ms": 4650,
+              "duration_ms": 4450
+            },
+            {
+              "narration_id": "line_3",
+              "start_ms": 9300,
+              "duration_ms": 4450
+            },
+            {
+              "narration_id": "line_4",
+              "start_ms": 13950,
+              "duration_ms": 4450
+            },
+            {
+              "narration_id": "line_5",
+              "start_ms": 18600,
+              "duration_ms": 4450
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "line_1",
+              "start_ms": 0,
+              "duration_ms": 4450,
+              "text": "用理想热辐射近似恒星的连续光谱。"
+            },
+            {
+              "narration_id": "line_2",
+              "start_ms": 4650,
+              "duration_ms": 4450,
+              "text": "三千五百开尔文，亮的部分更靠长波。"
+            },
+            {
+              "narration_id": "line_3",
+              "start_ms": 9300,
+              "duration_ms": 4450,
+              "text": "一万开尔文，峰移到明显更短的波长。"
+            },
+            {
+              "narration_id": "line_4",
+              "start_ms": 13950,
+              "duration_ms": 4450,
+              "text": "峰在可见光外，也并非没有可见光。"
+            },
+            {
+              "narration_id": "line_5",
+              "start_ms": 18600,
+              "duration_ms": 4450,
+              "text": "更热时，可见光中短波的比例通常更大。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_04",
+      "shots": [
+        {
+          "shot_id": "view",
+          "duration_ms": 23500,
+          "actions": [
+            {
+              "action_id": "a1",
+              "start_ms": 4450,
+              "duration_ms": 1100
+            },
+            {
+              "action_id": "a2",
+              "start_ms": 14600,
+              "duration_ms": 800
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "line_1",
+              "start_ms": 0,
+              "duration_ms": 4450
+            },
+            {
+              "narration_id": "line_2",
+              "start_ms": 4650,
+              "duration_ms": 4450
+            },
+            {
+              "narration_id": "line_3",
+              "start_ms": 9300,
+              "duration_ms": 4450
+            },
+            {
+              "narration_id": "line_4",
+              "start_ms": 13950,
+              "duration_ms": 4450
+            },
+            {
+              "narration_id": "line_5",
+              "start_ms": 18600,
+              "duration_ms": 4450
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "line_1",
+              "start_ms": 0,
+              "duration_ms": 4450,
+              "text": "回到开头：要比较表面温度，先看本色。"
+            },
+            {
+              "narration_id": "line_2",
+              "start_ms": 4650,
+              "duration_ms": 4450,
+              "text": "通常偏红的更冷，偏蓝白的更热。"
+            },
+            {
+              "narration_id": "line_3",
+              "start_ms": 9300,
+              "duration_ms": 4450,
+              "text": "这不是说蓝白恒星只发出蓝色光。"
+            },
+            {
+              "narration_id": "line_4",
+              "start_ms": 13950,
+              "duration_ms": 4450,
+              "text": "真正测温还要结合光谱，排除其他影响。"
+            },
+            {
+              "narration_id": "line_5",
+              "start_ms": 18600,
+              "duration_ms": 4450,
+              "text": "这就是为什么恒星的颜色可以各不相同。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

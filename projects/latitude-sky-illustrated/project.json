@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/project.schema.json",
+  "version": "0.1.0",
+  "project_id": "latitude-sky-illustrated",
+  "title": "为什么南北半球看到的星空不完全一样？",
+  "subject": "天文",
+  "audience": "初中生和普通科普观众",
+  "language": "zh-CN",
+  "objectives": [
+    "用当地地平线判断同一颗星能否看到",
+    "确定当地的上方",
+    "比较同一方向在两地的高度",
+    "判断周日运动能否改变可见性",
+    "判断两地能否共享一颗星"
+  ],
+  "renderer": "manimgx",
+  "art_style": "立体插画",
+  "style": "dark",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "duration_basis": "playback",
+    "target_duration_ms": 87711,
+    "tolerance_ms": 500
+  }
+}

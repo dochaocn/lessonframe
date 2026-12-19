@@ -1,0 +1,356 @@
+{
+  "$schema": "../../schemas/timeline.schema.json",
+  "version": "0.1.0",
+  "project_id": "saturn-ring-illustrated",
+  "scenes": [
+    {
+      "scene_id": "scene_01",
+      "shots": [
+        {
+          "shot_id": "explain",
+          "duration_ms": 18000,
+          "actions": [
+            {
+              "action_id": "other",
+              "start_ms": 4200,
+              "duration_ms": 2200
+            },
+            {
+              "action_id": "mark",
+              "start_ms": 12300,
+              "duration_ms": 1800
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "line_1",
+              "start_ms": 0,
+              "duration_ms": 5845
+            },
+            {
+              "narration_id": "line_2",
+              "start_ms": 5960,
+              "duration_ms": 5845
+            },
+            {
+              "narration_id": "line_3",
+              "start_ms": 11920,
+              "duration_ms": 5845
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "line_1",
+              "start_ms": 0,
+              "duration_ms": 5845,
+              "text": "同一颗土星，有时像戴着一顶宽帽，有时只剩细线。"
+            },
+            {
+              "narration_id": "line_2",
+              "start_ms": 5960,
+              "duration_ms": 5845,
+              "text": "变薄的真是土星环吗？先对比两个观察方向。"
+            },
+            {
+              "narration_id": "line_3",
+              "start_ms": 11920,
+              "duration_ms": 5845,
+              "text": "环没有折起来，更没有消失。变的是我们看它的角度。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_02",
+      "shots": [
+        {
+          "shot_id": "explain",
+          "duration_ms": 22000,
+          "actions": [
+            {
+              "action_id": "tilt",
+              "start_ms": 2100,
+              "duration_ms": 5000
+            },
+            {
+              "action_id": "narrow",
+              "start_ms": 8000,
+              "duration_ms": 5000
+            },
+            {
+              "action_id": "length",
+              "start_ms": 14100,
+              "duration_ms": 1700
+            },
+            {
+              "action_id": "edge",
+              "start_ms": 17000,
+              "duration_ms": 3500
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "line_1",
+              "start_ms": 0,
+              "duration_ms": 5355
+            },
+            {
+              "narration_id": "line_2",
+              "start_ms": 5470,
+              "duration_ms": 5355
+            },
+            {
+              "narration_id": "line_3",
+              "start_ms": 10940,
+              "duration_ms": 5355
+            },
+            {
+              "narration_id": "line_4",
+              "start_ms": 16410,
+              "duration_ms": 5355
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "line_1",
+              "start_ms": 0,
+              "duration_ms": 5355,
+              "text": "想象一个薄薄的圆环，斜着看，轮廓会像椭圆。"
+            },
+            {
+              "narration_id": "line_2",
+              "start_ms": 5470,
+              "duration_ms": 5355,
+              "text": "视线越贴近环面，椭圆上下的间距越小。"
+            },
+            {
+              "narration_id": "line_3",
+              "start_ms": 10940,
+              "duration_ms": 5355,
+              "text": "左右的长度几乎不改，因为沿环面的跨度没有变。"
+            },
+            {
+              "narration_id": "line_4",
+              "start_ms": 16410,
+              "duration_ms": 5355,
+              "text": "看得几乎正好侧对时，原来的宽环堆成一条线。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_03",
+      "shots": [
+        {
+          "shot_id": "explain",
+          "duration_ms": 19000,
+          "actions": [
+            {
+              "action_id": "width",
+              "start_ms": 5000,
+              "duration_ms": 1700
+            },
+            {
+              "action_id": "height",
+              "start_ms": 9700,
+              "duration_ms": 1800
+            },
+            {
+              "action_id": "compare",
+              "start_ms": 14000,
+              "duration_ms": 2000
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "line_1",
+              "start_ms": 0,
+              "duration_ms": 4605
+            },
+            {
+              "narration_id": "line_2",
+              "start_ms": 4720,
+              "duration_ms": 4605
+            },
+            {
+              "narration_id": "line_3",
+              "start_ms": 9440,
+              "duration_ms": 4605
+            },
+            {
+              "narration_id": "line_4",
+              "start_ms": 14160,
+              "duration_ms": 4605
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "line_1",
+              "start_ms": 0,
+              "duration_ms": 4605,
+              "text": "土星环主要是无数冰块和碎屑，在各自的轨道上跑。"
+            },
+            {
+              "narration_id": "line_2",
+              "start_ms": 4720,
+              "duration_ms": 4605,
+              "text": "环带横向的跨度有数万公里。"
+            },
+            {
+              "narration_id": "line_3",
+              "start_ms": 9440,
+              "duration_ms": 4605,
+              "text": "但其中的主要环，典型厚度只在十米左右。"
+            },
+            {
+              "narration_id": "line_4",
+              "start_ms": 14160,
+              "duration_ms": 4605,
+              "text": "所以从侧边看，薄得几乎分辨不出上下两边。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_04",
+      "shots": [
+        {
+          "shot_id": "explain",
+          "duration_ms": 21000,
+          "actions": [
+            {
+              "action_id": "above",
+              "start_ms": 1000,
+              "duration_ms": 2600
+            },
+            {
+              "action_id": "below",
+              "start_ms": 6500,
+              "duration_ms": 4200
+            },
+            {
+              "action_id": "cross",
+              "start_ms": 12000,
+              "duration_ms": 3800
+            },
+            {
+              "action_id": "note",
+              "start_ms": 17000,
+              "duration_ms": 1400
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "line_1",
+              "start_ms": 0,
+              "duration_ms": 5105
+            },
+            {
+              "narration_id": "line_2",
+              "start_ms": 5220,
+              "duration_ms": 5105
+            },
+            {
+              "narration_id": "line_3",
+              "start_ms": 10440,
+              "duration_ms": 5105
+            },
+            {
+              "narration_id": "line_4",
+              "start_ms": 15660,
+              "duration_ms": 5105
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "line_1",
+              "start_ms": 0,
+              "duration_ms": 5105,
+              "text": "土星绕太阳走，地球跟它的相对位置也一直在变。"
+            },
+            {
+              "narration_id": "line_2",
+              "start_ms": 5220,
+              "duration_ms": 5105,
+              "text": "有时地球看得到环的上面，有时看到环的下面。"
+            },
+            {
+              "narration_id": "line_3",
+              "start_ms": 10440,
+              "duration_ms": 5105,
+              "text": "如果从地球望去的视线刚好穿过环面，就最像一条线。"
+            },
+            {
+              "narration_id": "line_4",
+              "start_ms": 15660,
+              "duration_ms": 5105,
+              "text": "确切日期由两颗行星的位置决定，不是每年都一样。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_05",
+      "shots": [
+        {
+          "shot_id": "explain",
+          "duration_ms": 17000,
+          "actions": [
+            {
+              "action_id": "open",
+              "start_ms": 6000,
+              "duration_ms": 4500
+            },
+            {
+              "action_id": "resolve",
+              "start_ms": 12000,
+              "duration_ms": 2000
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "line_1",
+              "start_ms": 0,
+              "duration_ms": 5512
+            },
+            {
+              "narration_id": "line_2",
+              "start_ms": 5627,
+              "duration_ms": 5511
+            },
+            {
+              "narration_id": "line_3",
+              "start_ms": 11253,
+              "duration_ms": 5512
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "line_1",
+              "start_ms": 0,
+              "duration_ms": 5512,
+              "text": "刚才那条细线，左右仍伸出土星的圆盘。"
+            },
+            {
+              "narration_id": "line_2",
+              "start_ms": 5627,
+              "duration_ms": 5511,
+              "text": "如果视线重新离开环面，环就会慢慢展开。"
+            },
+            {
+              "narration_id": "line_3",
+              "start_ms": 11253,
+              "duration_ms": 5512,
+              "text": "因此变窄的是看到的投影，土星环本身一直在那里。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "timing": "estimated"
+}

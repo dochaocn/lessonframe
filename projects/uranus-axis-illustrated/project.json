@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/project.schema.json",
+  "version": "0.1.0",
+  "project_id": "uranus-axis-illustrated",
+  "title": "为什么天王星像是躺着绕太阳转？",
+  "subject": "天文",
+  "audience": "初中生和普通科普观众",
+  "language": "zh-CN",
+  "objectives": [
+    "用轨道面法线比较地球和天王星的自转轴",
+    "区分自转和公转",
+    "读出两颗行星的倾角",
+    "比较两端朝向太阳的极点",
+    "判断向阳极点是否每转一圈必然入夜"
+  ],
+  "renderer": "manimgx",
+  "art_style": "立体插画",
+  "style": "dark",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "duration_basis": "playback",
+    "target_duration_ms": 82275,
+    "tolerance_ms": 500
+  }
+}

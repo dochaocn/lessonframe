@@ -1,0 +1,355 @@
+{
+  "$schema": "../../schemas/timeline.schema.json",
+  "version": "0.1.0",
+  "project_id": "mars-retrograde-illustrated",
+  "scenes": [
+    {
+      "scene_id": "scene_01",
+      "shots": [
+        {
+          "shot_id": "explain",
+          "duration_ms": 18000,
+          "actions": [
+            {
+              "action_id": "track",
+              "start_ms": 500,
+              "duration_ms": 3000
+            },
+            {
+              "action_id": "back",
+              "start_ms": 7000,
+              "duration_ms": 3000
+            },
+            {
+              "action_id": "return",
+              "start_ms": 13000,
+              "duration_ms": 2800
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "line_1",
+              "start_ms": 0,
+              "duration_ms": 5845
+            },
+            {
+              "narration_id": "line_2",
+              "start_ms": 5960,
+              "duration_ms": 5845
+            },
+            {
+              "narration_id": "line_3",
+              "start_ms": 11920,
+              "duration_ms": 5845
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "line_1",
+              "start_ms": 0,
+              "duration_ms": 5845,
+              "text": "几晚都朝同一片天空看，火星的位置会慢慢变。"
+            },
+            {
+              "narration_id": "line_2",
+              "start_ms": 5960,
+              "duration_ms": 5845,
+              "text": "奇怪的是，有一阵它会反着走，之后又恢复原方向。"
+            },
+            {
+              "narration_id": "line_3",
+              "start_ms": 11920,
+              "duration_ms": 5845,
+              "text": "恒星没有跟着倒退。先记住这排不会跟着动的星。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_02",
+      "shots": [
+        {
+          "shot_id": "explain",
+          "duration_ms": 19000,
+          "actions": [
+            {
+              "action_id": "orbits",
+              "start_ms": 500,
+              "duration_ms": 2000
+            },
+            {
+              "action_id": "catch",
+              "start_ms": 6100,
+              "duration_ms": 6000
+            },
+            {
+              "action_id": "compare",
+              "start_ms": 13000,
+              "duration_ms": 2700
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "line_1",
+              "start_ms": 0,
+              "duration_ms": 6178
+            },
+            {
+              "narration_id": "line_2",
+              "start_ms": 6293,
+              "duration_ms": 6179
+            },
+            {
+              "narration_id": "line_3",
+              "start_ms": 12587,
+              "duration_ms": 6178
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "line_1",
+              "start_ms": 0,
+              "duration_ms": 6178,
+              "text": "把视角挪到太阳系上方，看地球和火星绕太阳。"
+            },
+            {
+              "narration_id": "line_2",
+              "start_ms": 6293,
+              "duration_ms": 6179,
+              "text": "地球在内圈，绕得更快，会从里面赶上火星。"
+            },
+            {
+              "narration_id": "line_3",
+              "start_ms": 12587,
+              "duration_ms": 6178,
+              "text": "两颗行星都一直朝同方向绕行，没有一颗倒转。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_03",
+      "shots": [
+        {
+          "shot_id": "explain",
+          "duration_ms": 22000,
+          "actions": [
+            {
+              "action_id": "first",
+              "start_ms": 1000,
+              "duration_ms": 3400
+            },
+            {
+              "action_id": "pre",
+              "start_ms": 6000,
+              "duration_ms": 3200
+            },
+            {
+              "action_id": "reverse",
+              "start_ms": 11000,
+              "duration_ms": 4600
+            },
+            {
+              "action_id": "link",
+              "start_ms": 17000,
+              "duration_ms": 2900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "line_1",
+              "start_ms": 0,
+              "duration_ms": 5355
+            },
+            {
+              "narration_id": "line_2",
+              "start_ms": 5470,
+              "duration_ms": 5355
+            },
+            {
+              "narration_id": "line_3",
+              "start_ms": 10940,
+              "duration_ms": 5355
+            },
+            {
+              "narration_id": "line_4",
+              "start_ms": 16410,
+              "duration_ms": 5355
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "line_1",
+              "start_ms": 0,
+              "duration_ms": 5355,
+              "text": "每到一个日期，就从地球朝火星连一条线。"
+            },
+            {
+              "narration_id": "line_2",
+              "start_ms": 5470,
+              "duration_ms": 5355,
+              "text": "超越之前，这条视线从零度附近慢慢往右。"
+            },
+            {
+              "narration_id": "line_3",
+              "start_ms": 10940,
+              "duration_ms": 5355,
+              "text": "到地球赶上的一段，视线却从右往左扫。"
+            },
+            {
+              "narration_id": "line_4",
+              "start_ms": 16410,
+              "duration_ms": 5355,
+              "text": "朝着远处的恒星看，火星的位置也就跟着向左移。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_04",
+      "shots": [
+        {
+          "shot_id": "explain",
+          "duration_ms": 21000,
+          "actions": [
+            {
+              "action_id": "before",
+              "start_ms": 800,
+              "duration_ms": 3300
+            },
+            {
+              "action_id": "middle",
+              "start_ms": 10600,
+              "duration_ms": 3300
+            },
+            {
+              "action_id": "after",
+              "start_ms": 14300,
+              "duration_ms": 2600
+            },
+            {
+              "action_id": "note",
+              "start_ms": 17000,
+              "duration_ms": 2100
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "line_1",
+              "start_ms": 0,
+              "duration_ms": 5105
+            },
+            {
+              "narration_id": "line_2",
+              "start_ms": 5220,
+              "duration_ms": 5105
+            },
+            {
+              "narration_id": "line_3",
+              "start_ms": 10440,
+              "duration_ms": 5105
+            },
+            {
+              "narration_id": "line_4",
+              "start_ms": 15660,
+              "duration_ms": 5105
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "line_1",
+              "start_ms": 0,
+              "duration_ms": 5105,
+              "text": "现在把每个日期的视线方向，标到同一张图上。"
+            },
+            {
+              "narration_id": "line_2",
+              "start_ms": 5220,
+              "duration_ms": 5105,
+              "text": "横轴是日期，竖轴是火星相对恒星的角位置。"
+            },
+            {
+              "narration_id": "line_3",
+              "start_ms": 10440,
+              "duration_ms": 5105,
+              "text": "先上升，再下降，又上升。下降一段就是逆行。"
+            },
+            {
+              "narration_id": "line_4",
+              "start_ms": 15660,
+              "duration_ms": 5105,
+              "text": "这个圆轨道模型只画经度，真实星空还有上下偏移。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_05",
+      "shots": [
+        {
+          "shot_id": "explain",
+          "duration_ms": 17000,
+          "actions": [
+            {
+              "action_id": "pass",
+              "start_ms": 1000,
+              "duration_ms": 4500
+            },
+            {
+              "action_id": "tie",
+              "start_ms": 7000,
+              "duration_ms": 2500
+            },
+            {
+              "action_id": "close",
+              "start_ms": 12600,
+              "duration_ms": 1500
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "line_1",
+              "start_ms": 0,
+              "duration_ms": 5512
+            },
+            {
+              "narration_id": "line_2",
+              "start_ms": 5627,
+              "duration_ms": 5511
+            },
+            {
+              "narration_id": "line_3",
+              "start_ms": 11253,
+              "duration_ms": 5512
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "line_1",
+              "start_ms": 0,
+              "duration_ms": 5512,
+              "text": "想象从更快的车窗看出去，外侧的车会暂时向后。"
+            },
+            {
+              "narration_id": "line_2",
+              "start_ms": 5627,
+              "duration_ms": 5511,
+              "text": "火星也没掉头。移动的地球，改变了我们的视线。"
+            },
+            {
+              "narration_id": "line_3",
+              "start_ms": 11253,
+              "duration_ms": 5512,
+              "text": "所以看到的是火星相对远星倒退，不是火星公转倒退。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "timing": "estimated"
+}

@@ -1,0 +1,511 @@
+{
+  "$schema": "../../schemas/storyboard.schema.json",
+  "version": "0.1.0",
+  "project_id": "constellation-depth-illustrated",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "title": "在天空中连点成线",
+      "objective": "区分星图和空间距离",
+      "parameters": {
+        "near": 10,
+        "far": 100,
+        "cues": [
+          "五颗星，一个图案",
+          "看起来像个字母",
+          "把相邻两颗圈出来",
+          "星图只记录方向"
+        ]
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定一幅虚构星图，五个星点形成折线。点亮五个位置，下方提示“五颗星，一个图案”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.orbital_art.relief_earth",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“五颗星，一个图案”"
+            },
+            {
+              "id": "show",
+              "text": "点亮五个位置"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "抬头看这五颗星，试着把它们连成一个熟悉的形状。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定一幅虚构星图，五个星点形成折线。从左到右连接星点，下方提示“看起来像个字母”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.orbital_art.relief_earth",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“看起来像个字母”"
+            },
+            {
+              "id": "show",
+              "text": "从左到右连接星点"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "连起来，很像一个英文字母。这样的连线能帮我们认星。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定一幅虚构星图，五个星点形成折线。圈出中央相邻星点，下方提示“把相邻两颗圈出来”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.orbital_art.relief_earth",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“把相邻两颗圈出来”"
+            },
+            {
+              "id": "show",
+              "text": "圈出中央相邻星点"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "挑出挨在一起的这两颗。它们在太空里也住得这么近吗？"
+            }
+          ]
+        },
+        {
+          "id": "step_4",
+          "visual": "固定一幅虚构星图，五个星点形成折线。沿两点间标出图上间隔，下方提示“星图只记录方向”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.orbital_art.relief_earth",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“星图只记录方向”"
+            },
+            {
+              "id": "show",
+              "text": "沿两点间标出图上间隔"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "这幅自制星图只告诉我们，朝哪儿看能找到每颗星。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 20050
+    },
+    {
+      "id": "scene_02",
+      "title": "把星图转到侧面",
+      "objective": "指出转动视角后显示的纵深",
+      "parameters": {
+        "near": 10,
+        "far": 100,
+        "cues": [
+          "先记住金色和青色",
+          "把视角转到侧面",
+          "金色近，青色远",
+          "连线只是认星的帮手"
+        ]
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "用相同五个颜色标记，旋转三维示意点列。突出中间金色和青色星点，下方提示“先记住金色和青色”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.orbital_art.relief_earth",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“先记住金色和青色”"
+            },
+            {
+              "id": "show",
+              "text": "突出中间金色和青色星点"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "记住金色和青色的两颗星，接下来别跟丢了。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "用相同五个颜色标记，旋转三维示意点列。五点按各自深度绕竖直轴转动，下方提示“把视角转到侧面”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.orbital_art.relief_earth",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“把视角转到侧面”"
+            },
+            {
+              "id": "show",
+              "text": "五点按各自深度绕竖直轴转动"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "想象我们能绕到星群侧面。随着视角改变，图案慢慢散开。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "用相同五个颜色标记，旋转三维示意点列。在两点下方连出深度标尺，下方提示“金色近，青色远”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.orbital_art.relief_earth",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“金色近，青色远”"
+            },
+            {
+              "id": "show",
+              "text": "在两点下方连出深度标尺"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "从侧面看，金色这颗离我们近，青色那颗却在很远的后方。"
+            }
+          ]
+        },
+        {
+          "id": "step_4",
+          "visual": "用相同五个颜色标记，旋转三维示意点列。标出从地球向外的远近方向，下方提示“连线只是认星的帮手”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.orbital_art.relief_earth",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“连线只是认星的帮手”"
+            },
+            {
+              "id": "show",
+              "text": "标出从地球向外的远近方向"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "原来的连线画在星图上，太空中并没有一根绳子把它们绑在一起。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 21533
+    },
+    {
+      "id": "scene_03",
+      "title": "同一束视线能有多深",
+      "objective": "比较两颗示例星的距离",
+      "parameters": {
+        "near": 10,
+        "far": 100,
+        "cues": [
+          "沿着两条接近的方向看",
+          "一颗离我们十光年",
+          "另一颗离我们一百光年",
+          "两星相距至少九十光年"
+        ]
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "左端地球固定，画两束夹角很小的视线。从地球引出两条接近的射线，下方提示“沿着两条接近的方向看”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.orbital_art.relief_earth",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“沿着两条接近的方向看”"
+            },
+            {
+              "id": "show",
+              "text": "从地球引出两条接近的射线"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "回到地球。假设有两颗星，朝它们看的方向只差一点点。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "左端地球固定，画两束夹角很小的视线。近处标出第一颗星，下方提示“一颗离我们十光年”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.orbital_art.relief_earth",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“一颗离我们十光年”"
+            },
+            {
+              "id": "show",
+              "text": "近处标出第一颗星"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "第一颗星离我们十光年。光年是距离单位，表示光一年走过的路程。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "左端地球固定，画两束夹角很小的视线。在另一条射线远端标出第二颗星，下方提示“另一颗离我们一百光年”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.orbital_art.relief_earth",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“另一颗离我们一百光年”"
+            },
+            {
+              "id": "show",
+              "text": "在另一条射线远端标出第二颗星"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "第二颗星离我们一百光年，光走到这里就得花上一百年。"
+            }
+          ]
+        },
+        {
+          "id": "step_4",
+          "visual": "左端地球固定，画两束夹角很小的视线。标出两个距离之差，下方提示“两星相距至少九十光年”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.orbital_art.relief_earth",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“两星相距至少九十光年”"
+            },
+            {
+              "id": "show",
+              "text": "标出两个距离之差"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "光是它们到地球的距离就相差九十光年，两颗星之间至少也隔了这么远。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 23084
+    },
+    {
+      "id": "scene_04",
+      "title": "沿原方向往后移",
+      "objective": "判断深度改变后星图是否变化",
+      "parameters": {
+        "near": 10,
+        "far": 100,
+        "cues": [
+          "固定地球和观察方向",
+          "沿原来的视线推远",
+          "它在星图上会移位吗？",
+          "方向没变，位置就没变"
+        ]
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "左侧地球固定，右侧小星图同步显示方向。标出星图上对应的两个点，下方提示“固定地球和观察方向”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.orbital_art.relief_earth",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“固定地球和观察方向”"
+            },
+            {
+              "id": "show",
+              "text": "标出星图上对应的两个点"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "再做个小实验。固定地球的位置，只看星图上的两个点在哪里。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "左侧地球固定，右侧小星图同步显示方向。将近星沿射线移向远处，下方提示“沿原来的视线推远”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.orbital_art.relief_earth",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“沿原来的视线推远”"
+            },
+            {
+              "id": "show",
+              "text": "将近星沿射线移向远处"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "把金色的星沿着原来的视线，往更远的地方推。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "左侧地球固定，右侧小星图同步显示方向。保持右侧星点位置不动，下方提示“它在星图上会移位吗？”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.orbital_art.relief_earth",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“它在星图上会移位吗？”"
+            },
+            {
+              "id": "show",
+              "text": "保持右侧星点位置不动"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "它在星图上会挪位置吗？"
+            }
+          ]
+        },
+        {
+          "id": "step_4",
+          "visual": "左侧地球固定，右侧小星图同步显示方向。突出星图上原位的金点，下方提示“方向没变，位置就没变”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.orbital_art.relief_earth",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“方向没变，位置就没变”"
+            },
+            {
+              "id": "show",
+              "text": "突出星图上原位的金点"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "不会。星图上看起来相邻，只说明方向接近。要知道相隔多远，还得测距离。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 21221
+    }
+  ]
+}

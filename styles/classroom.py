@@ -22,7 +22,7 @@ class Theme:
 
 LIGHT = Theme("#F8FAFC", "#172B43", "#475569", "#115E59", "#9A3412", "#DCE6ED", "#BDCEDC",
               "#23978D", "#CEF8EF")
-DARK = Theme("#0B1220", "#F1F5F9", "#B6C5D8", "#5EEAD4", "#FCD34D", "#16344A", "#425D75",
+DARK = Theme("#000000", "#F1F5F9", "#B6C5D8", "#5EEAD4", "#FCD34D", "#16344A", "#425D75",
              "#2C9D9A", "#115E59")
 
 

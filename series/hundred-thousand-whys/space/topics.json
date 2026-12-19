@@ -89,14 +89,16 @@
     "title": "为什么有的卫星看起来停在空中？",
     "focus": "地球静止轨道",
     "level": 2,
-    "status": "待制作",
+    "status": "已成片",
     "visual": "让赤道地标和卫星一起转动，再改动公转周期",
     "season": 1,
     "episode": 6,
     "related": [
       "space-005",
       "space-007"
-    ]
+    ],
+    "project": "geostationary-satellite-illustrated",
+    "movie": "projects/geostationary-satellite-illustrated/output/narration-music/geostationary-satellite-illustrated.mp4"
   },
   {
     "id": "space-007",
@@ -104,14 +106,16 @@
     "title": "为什么高轨道上的卫星绕一圈更久？",
     "focus": "轨道半径与周期",
     "level": 2,
-    "status": "待制作",
+    "status": "已成片",
     "visual": "比较两条圆轨道上卫星一小时扫过的角度",
     "season": 1,
     "episode": 7,
     "related": [
       "space-006",
       "space-008"
-    ]
+    ],
+    "project": "orbital-period-altitude-illustrated",
+    "movie": "projects/orbital-period-altitude-illustrated/output/narration-music/orbital-period-altitude-illustrated.mp4"
   },
   {
     "id": "space-008",
@@ -119,14 +123,16 @@
     "title": "为什么绕地球飞行的飞船要减速才能回来？",
     "focus": "离轨与近地点",
     "level": 2,
-    "status": "待制作",
+    "status": "已成片",
     "visual": "叠加减速前后轨迹，观察近地点与大气层的位置",
     "season": 1,
     "episode": 8,
     "related": [
       "space-007",
       "space-009"
-    ]
+    ],
+    "project": "spacecraft-deorbit-illustrated",
+    "movie": "projects/spacecraft-deorbit-illustrated/output/narration-music/spacecraft-deorbit-illustrated.mp4"
   },
   {
     "id": "space-009",
@@ -134,14 +140,16 @@
     "title": "为什么月球绕着地球转，地球也在动？",
     "focus": "地月质心",
     "level": 2,
-    "status": "待制作",
+    "status": "已成片",
     "visual": "固定共同质心，描出两个球心的轨迹",
     "season": 1,
     "episode": 9,
     "related": [
       "space-008",
       "space-010"
-    ]
+    ],
+    "project": "earth-moon-barycenter-illustrated",
+    "movie": "projects/earth-moon-barycenter-illustrated/output/narration-music/earth-moon-barycenter-illustrated.mp4"
   },
   {
     "id": "space-010",
@@ -149,14 +157,16 @@
     "title": "为什么我们总能看到月球大致相同的一面？",
     "focus": "同步自转",
     "level": 1,
-    "status": "待制作",
+    "status": "已成片",
     "visual": "给月面做标记，对照自转一周和不自转",
     "season": 1,
     "episode": 10,
     "related": [
       "space-009",
       "space-011"
-    ]
+    ],
+    "project": "lunar-synchronous-rotation-illustrated",
+    "movie": "projects/lunar-synchronous-rotation-illustrated/output/narration-music/lunar-synchronous-rotation-illustrated.mp4"
   },
   {
     "id": "space-011",
@@ -164,14 +174,16 @@
     "title": "为什么月亮有时像弯钩，有时像圆盘？",
     "focus": "月相",
     "level": 1,
-    "status": "待制作",
+    "status": "已成片",
     "visual": "并排显示俯视光照和地面所见的亮面",
     "season": 1,
     "episode": 11,
     "related": [
       "space-010",
       "space-012"
-    ]
+    ],
+    "project": "moon-phase-geometry-illustrated",
+    "movie": "projects/moon-phase-geometry-illustrated/output/narration-music/moon-phase-geometry-illustrated.mp4"
   },
   {
     "id": "space-012",
@@ -179,14 +191,16 @@
     "title": "为什么白天也能看到月亮？",
     "focus": "月球与太阳的角距离",
     "level": 1,
-    "status": "待制作",
+    "status": "已成片",
     "visual": "转动观察者的地平线，寻找日月同时在天空的时段",
     "season": 1,
     "episode": 12,
     "related": [
       "space-011",
       "space-013"
-    ]
+    ],
+    "project": "daytime-moon-illustrated",
+    "movie": "projects/daytime-moon-illustrated/output/narration-music/daytime-moon-illustrated.mp4"
   },
   {
     "id": "space-013",
@@ -194,14 +208,16 @@
     "title": "为什么月食不会每个月都发生？",
     "focus": "轨道倾角",
     "level": 2,
-    "status": "待制作",
+    "status": "已成片",
     "visual": "侧视月球在满月时从地影上方或下方掠过的情形",
     "season": 1,
     "episode": 13,
     "related": [
       "space-012",
       "space-014"
-    ]
+    ],
+    "project": "lunar-eclipse-nodes-illustrated",
+    "movie": "projects/lunar-eclipse-nodes-illustrated/output/narration-music/lunar-eclipse-nodes-illustrated.mp4"
   },
   {
     "id": "space-014",
@@ -209,14 +225,16 @@
     "title": "为什么日食有时会留下一个亮环？",
     "focus": "日月视直径",
     "level": 1,
-    "status": "待制作",
+    "status": "已成片",
     "visual": "固定太阳，改变月地距离并叠合视圆面",
     "season": 1,
     "episode": 14,
     "related": [
       "space-013",
       "space-015"
-    ]
+    ],
+    "project": "annular-eclipse-geometry-illustrated",
+    "movie": "projects/annular-eclipse-geometry-illustrated/output/narration-music/annular-eclipse-geometry-illustrated.mp4"
   },
   {
     "id": "space-015",
@@ -224,14 +242,16 @@
     "title": "为什么月全食时月亮会变红？",
     "focus": "地球大气与月食",
     "level": 2,
-    "status": "待制作",
+    "status": "已成片",
     "visual": "从地球边缘跟随折射的阳光走到月面",
     "season": 1,
     "episode": 15,
     "related": [
       "space-014",
       "space-016"
-    ]
+    ],
+    "project": "red-lunar-eclipse-illustrated",
+    "movie": "projects/red-lunar-eclipse-illustrated/output/narration-music/red-lunar-eclipse-illustrated.mp4"
   },
   {
     "id": "space-016",
@@ -239,14 +259,16 @@
     "title": "为什么太阳能发光几十亿年？",
     "focus": "恒星能源",
     "level": 2,
-    "status": "待制作",
+    "status": "已成片",
     "visual": "从太阳表面推到核心，用粒子示意核聚变前后",
     "season": 1,
     "episode": 16,
     "related": [
       "space-015",
       "space-017"
-    ]
+    ],
+    "project": "sun-fusion-longevity-illustrated",
+    "movie": "projects/sun-fusion-longevity-illustrated/output/narration-music/sun-fusion-longevity-illustrated.mp4"
   },
   {
     "id": "space-017",
@@ -254,14 +276,16 @@
     "title": "为什么太阳黑子看起来是黑的？",
     "focus": "亮度对比",
     "level": 1,
-    "status": "待制作",
+    "status": "已成片",
     "visual": "保持黑子亮度，遮住再恢复周围的明亮光球",
     "season": 1,
     "episode": 17,
     "related": [
       "space-016",
       "space-018"
-    ]
+    ],
+    "project": "sunspot-relative-brightness-illustrated",
+    "movie": "projects/sunspot-relative-brightness-illustrated/output/narration-music/sunspot-relative-brightness-illustrated.mp4"
   },
   {
     "id": "space-018",
@@ -269,14 +293,16 @@
     "title": "为什么金星比水星离太阳远，表面却更热？",
     "focus": "行星大气与温室效应",
     "level": 2,
-    "status": "待制作",
+    "status": "已成片",
     "visual": "并列两个行星剖面，追踪能量进出",
     "season": 1,
     "episode": 18,
     "related": [
       "space-017",
       "space-019"
-    ]
+    ],
+    "project": "venus-hotter-than-mercury-illustrated",
+    "movie": "projects/venus-hotter-than-mercury-illustrated/output/narration-music/venus-hotter-than-mercury-illustrated.mp4"
   },
   {
     "id": "space-019",
@@ -284,14 +310,16 @@
     "title": "为什么火星有时会在星空中倒着走？",
     "focus": "视运动与逆行",
     "level": 2,
-    "status": "待制作",
+    "status": "已成片",
     "visual": "从地球向火星连线，在背景星图上逐日描点",
     "season": 1,
     "episode": 19,
     "related": [
       "space-018",
       "space-020"
-    ]
+    ],
+    "project": "mars-retrograde-illustrated",
+    "movie": "projects/mars-retrograde-illustrated/output/narration-music/mars-retrograde-illustrated.mp4"
   },
   {
     "id": "space-020",
@@ -299,14 +327,16 @@
     "title": "为什么土星环有时看起来像一条线？",
     "focus": "环面投影",
     "level": 1,
-    "status": "待制作",
+    "status": "已成片",
     "visual": "让观察视线逐渐接近环面，保持环的形状不变",
     "season": 1,
     "episode": 20,
     "related": [
       "space-019",
       "space-021"
-    ]
+    ],
+    "project": "saturn-ring-illustrated",
+    "movie": "projects/saturn-ring-illustrated/output/narration-music/saturn-ring-illustrated.mp4"
   },
   {
     "id": "space-021",
@@ -314,14 +344,16 @@
     "title": "为什么彗星的尾巴不总是拖在身后？",
     "focus": "彗尾方向",
     "level": 2,
-    "status": "待制作",
+    "status": "已成片",
     "visual": "比较彗星接近和远离太阳时离子尾与速度的方向",
     "season": 1,
     "episode": 21,
     "related": [
       "space-020",
       "space-022"
-    ]
+    ],
+    "project": "comet-tail-illustrated",
+    "movie": "projects/comet-tail-illustrated/output/narration-music/comet-tail-illustrated.mp4"
   },
   {
     "id": "space-022",
@@ -329,14 +361,16 @@
     "title": "为什么流星雨看起来从同一个点飞出来？",
     "focus": "辐射点与透视",
     "level": 1,
-    "status": "待制作",
+    "status": "已成片",
     "visual": "将一组近乎平行的轨迹切换到地面仰视图",
     "season": 1,
     "episode": 22,
     "related": [
       "space-021",
       "space-023"
-    ]
+    ],
+    "project": "meteor-radiant-illustrated",
+    "movie": "projects/meteor-radiant-illustrated/output/narration-music/meteor-radiant-illustrated.mp4"
   },
   {
     "id": "space-023",
@@ -344,14 +378,16 @@
     "title": "为什么有阳光的太空看起来还是黑的？",
     "focus": "光的散射",
     "level": 1,
-    "status": "待制作",
+    "status": "已成片",
     "visual": "固定侧面观察位置，对照有无大气时进入眼睛的光",
     "season": 1,
     "episode": 23,
     "related": [
       "space-022",
       "space-024"
-    ]
+    ],
+    "project": "black-space-sunlight-illustrated",
+    "movie": "projects/black-space-sunlight-illustrated/output/narration-music/black-space-sunlight-illustrated.mp4"
   },
   {
     "id": "space-024",
@@ -359,14 +395,16 @@
     "title": "为什么星星看起来会眨眼？",
     "focus": "大气闪烁",
     "level": 2,
-    "status": "待制作",
+    "status": "已成片",
     "visual": "让星光穿过变化的空气层，比较接收到的亮度",
     "season": 1,
     "episode": 24,
     "related": [
       "space-023",
       "space-025"
-    ]
+    ],
+    "project": "star-scintillation-illustrated",
+    "movie": "projects/star-scintillation-illustrated/output/narration-music/star-scintillation-illustrated.mp4"
   },
   {
     "id": "space-025",
@@ -374,14 +412,16 @@
     "title": "为什么恒星有红色，也有蓝色？",
     "focus": "恒星颜色与温度",
     "level": 2,
-    "status": "待制作",
+    "status": "已成片",
     "visual": "并排显示不同温度恒星的可见光谱和综合色",
     "season": 1,
     "episode": 25,
     "related": [
       "space-024",
       "space-026"
-    ]
+    ],
+    "project": "star-colors-illustrated",
+    "movie": "projects/star-colors-illustrated/output/narration-music/star-colors-illustrated.mp4"
   },
   {
     "id": "space-026",
@@ -389,14 +429,16 @@
     "title": "为什么看得越远，就能看到越久以前的宇宙？",
     "focus": "光行时",
     "level": 1,
-    "status": "待制作",
+    "status": "已成片",
     "visual": "同一接收时刻，沿不同距离的光路反推发光时刻",
     "season": 1,
     "episode": 26,
     "related": [
       "space-025",
       "space-027"
-    ]
+    ],
+    "project": "light-travel-time-illustrated",
+    "movie": "projects/light-travel-time-illustrated/output/narration-music/light-travel-time-illustrated.mp4"
   },
   {
     "id": "space-027",
@@ -404,14 +446,16 @@
     "title": "为什么地球绕太阳转能帮我们测量星星的距离？",
     "focus": "周年视差",
     "level": 2,
-    "status": "待制作",
+    "status": "已成片",
     "visual": "相隔半年从两处观测，比较近星和远星的偏移",
     "season": 1,
     "episode": 27,
     "related": [
       "space-026",
       "space-028"
-    ]
+    ],
+    "project": "stellar-parallax-illustrated",
+    "movie": "projects/stellar-parallax-illustrated/output/narration-music/stellar-parallax-illustrated.mp4"
   },
   {
     "id": "space-028",
@@ -419,14 +463,16 @@
     "title": "为什么有些星星会有规律地变暗？",
     "focus": "凌星法",
     "level": 2,
-    "status": "待制作",
+    "status": "已成片",
     "visual": "同步显示行星遮挡恒星的面积和亮度曲线",
     "season": 1,
     "episode": 28,
     "related": [
       "space-027",
       "space-029"
-    ]
+    ],
+    "project": "exoplanet-transit-illustrated",
+    "movie": "projects/exoplanet-transit-illustrated/output/narration-music/exoplanet-transit-illustrated.mp4"
   },
   {
     "id": "space-029",
@@ -434,14 +480,16 @@
     "title": "为什么同一个星系会在照片里出现好几次？",
     "focus": "强引力透镜",
     "level": 3,
-    "status": "待制作",
+    "status": "已成片",
     "visual": "从同一光源沿不同路径到达望远镜，反推像的位置",
     "season": 1,
     "episode": 29,
     "related": [
       "space-028",
       "space-030"
-    ]
+    ],
+    "project": "gravitational-lens-images-illustrated",
+    "movie": "projects/gravitational-lens-images-illustrated/output/narration-music/gravitational-lens-images-illustrated.mp4"
   },
   {
     "id": "space-030",
@@ -449,13 +497,15 @@
     "title": "为什么连光也逃不出黑洞？",
     "focus": "事件视界",
     "level": 3,
-    "status": "待制作",
+    "status": "已成片",
     "visual": "在标明坐标的时空图里比较视界内外向外发出的光",
     "season": 1,
     "episode": 30,
     "related": [
       "space-029"
-    ]
+    ],
+    "project": "black-hole-light-escape-illustrated",
+    "movie": "projects/black-hole-light-escape-illustrated/output/narration-music/black-hole-light-escape-illustrated.mp4"
   },
   {
     "id": "space-031",
@@ -463,11 +513,15 @@
     "title": "为什么行星大多在同一个平面附近绕太阳转？",
     "focus": "原行星盘",
     "level": 2,
-    "status": "候选",
+    "status": "已成片",
     "visual": "从倾斜侧面展示盘面和行星轨道",
     "related": [
       "space-032"
-    ]
+    ],
+    "season": 1,
+    "episode": 31,
+    "project": "planet-birth-disk-illustrated",
+    "movie": "projects/planet-birth-disk-illustrated/output/narration-music/planet-birth-disk-illustrated.mp4"
   },
   {
     "id": "space-032",
@@ -475,12 +529,16 @@
     "title": "为什么火星上的日落有时呈蓝色？",
     "focus": "尘埃散射",
     "level": 2,
-    "status": "候选",
+    "status": "已成片",
     "visual": "并排比较火星和地球落日附近的光分布",
     "related": [
       "space-031",
       "space-033"
-    ]
+    ],
+    "season": 1,
+    "episode": 32,
+    "project": "mars-blue-sunset-illustrated",
+    "movie": "projects/mars-blue-sunset-illustrated/output/narration-music/mars-blue-sunset-illustrated.mp4"
   },
   {
     "id": "space-033",
@@ -488,12 +546,16 @@
     "title": "为什么木星的卫星会在木星表面投下黑点？",
     "focus": "卫星影子",
     "level": 1,
-    "status": "候选",
+    "status": "已成片",
     "visual": "在太阳方向与地球视角之间切换，区分卫星和影子",
     "related": [
       "space-032",
       "space-034"
-    ]
+    ],
+    "season": 1,
+    "episode": 33,
+    "project": "jupiter-shadow-transit-illustrated",
+    "movie": "projects/jupiter-shadow-transit-illustrated/output/narration-music/jupiter-shadow-transit-illustrated.mp4"
   },
   {
     "id": "space-034",
@@ -501,12 +563,16 @@
     "title": "为什么月球上有那么多保存完好的环形坑？",
     "focus": "撞击与地表更新",
     "level": 1,
-    "status": "候选",
+    "status": "已成片",
     "visual": "让相似的撞击坑分别经历两种地表环境",
     "related": [
       "space-033",
       "space-035"
-    ]
+    ],
+    "season": 1,
+    "episode": 34,
+    "project": "lunar-crater-record-illustrated",
+    "movie": "projects/lunar-crater-record-illustrated/output/narration-music/lunar-crater-record-illustrated.mp4"
   },
   {
     "id": "space-035",
@@ -514,11 +580,15 @@
     "title": "为什么天王星像是躺着绕太阳转？",
     "focus": "自转轴倾角",
     "level": 1,
-    "status": "候选",
+    "status": "已成片",
     "visual": "固定轨道面，对照地球和天王星两极的朝向",
     "related": [
       "space-034"
-    ]
+    ],
+    "season": 1,
+    "episode": 35,
+    "project": "uranus-axis-illustrated",
+    "movie": "projects/uranus-axis-illustrated/output/narration-music/uranus-axis-illustrated.mp4"
   },
   {
     "id": "space-036",
@@ -526,11 +596,15 @@
     "title": "为什么北极星看起来几乎不动？",
     "focus": "天球北极",
     "level": 1,
-    "status": "候选",
+    "status": "已成片",
     "visual": "延长地轴，叠加一夜星轨",
     "related": [
       "space-037"
-    ]
+    ],
+    "season": 1,
+    "episode": 36,
+    "project": "polaris-trails-illustrated",
+    "movie": "projects/polaris-trails-illustrated/output/narration-music/polaris-trails-illustrated.mp4"
   },
   {
     "id": "space-037",
@@ -538,12 +612,16 @@
     "title": "为什么南北半球看到的星空不完全一样？",
     "focus": "纬度与可见天区",
     "level": 1,
-    "status": "候选",
-    "visual": "同时转动两个不同纬度的地平面",
+    "status": "已成片",
+    "visual": "并排比较南北纬四十度的地平线和同一颗星的高度",
     "related": [
       "space-036",
       "space-038"
-    ]
+    ],
+    "season": 1,
+    "episode": 37,
+    "project": "latitude-sky-illustrated",
+    "movie": "projects/latitude-sky-illustrated/output/narration-music/latitude-sky-illustrated.mp4"
   },
   {
     "id": "space-038",
@@ -551,12 +629,16 @@
     "title": "为什么同一星座的星星可能离得很远？",
     "focus": "星座投影",
     "level": 1,
-    "status": "候选",
+    "status": "已成片",
     "visual": "把平面星图旋转成有深度的星点分布",
     "related": [
       "space-037",
       "space-039"
-    ]
+    ],
+    "season": 1,
+    "episode": 38,
+    "project": "constellation-depth-illustrated",
+    "movie": "projects/constellation-depth-illustrated/output/narration-music/constellation-depth-illustrated.mp4"
   },
   {
     "id": "space-039",
@@ -564,12 +646,16 @@
     "title": "为什么银河看起来像一条带子？",
     "focus": "银河系盘面",
     "level": 2,
-    "status": "候选",
+    "status": "已成片",
     "visual": "从盘内比较沿盘面和垂直盘面两条视线",
     "related": [
       "space-038",
       "space-040"
-    ]
+    ],
+    "season": 1,
+    "episode": 39,
+    "project": "milky-way-band-illustrated",
+    "movie": "projects/milky-way-band-illustrated/output/narration-music/milky-way-band-illustrated.mp4"
   },
   {
     "id": "space-040",
@@ -577,10 +663,634 @@
     "title": "为什么科学家能从星光里认出元素？",
     "focus": "吸收光谱",
     "level": 2,
-    "status": "候选",
+    "status": "已成片",
     "visual": "对齐恒星暗线和实验室参考谱线",
     "related": [
       "space-039"
-    ]
+    ],
+    "season": 1,
+    "episode": 40,
+    "project": "stellar-fingerprints-illustrated",
+    "movie": "projects/stellar-fingerprints-illustrated/output/narration-music/stellar-fingerprints-illustrated.mp4"
+  },
+  {
+    "id": "space-041",
+    "group": "给看不见的行星称重",
+    "title": "为什么恒星的整组谱线会一起左右移动？",
+    "focus": "多普勒效应与视向速度，比较多条谱线的相对波长变化",
+    "level": 2,
+    "status": "待制作",
+    "visual": "固定实验室谱线，让光源交替靠近和远离，跟踪三条暗线的偏移方向",
+    "related": [
+      "space-040",
+      "space-042"
+    ],
+    "season": 2,
+    "episode": 1
+  },
+  {
+    "id": "space-042",
+    "group": "给看不见的行星称重",
+    "title": "为什么看不见行星，也能从恒星的摆动发现它？",
+    "focus": "恒星与行星绕共同质心运动，视向速度的周期信号",
+    "level": 2,
+    "status": "待制作",
+    "visual": "遮住行星，先从速度曲线读出周期，再显示恒星和行星绕质心的运动",
+    "related": [
+      "space-009",
+      "space-041",
+      "space-043"
+    ],
+    "season": 2,
+    "episode": 2
+  },
+  {
+    "id": "space-043",
+    "group": "给看不见的行星称重",
+    "title": "为什么只靠恒星的视向速度，通常只能算出行星质量的下限？",
+    "focus": "已知恒星质量时，轨道倾角与行星质量的简并",
+    "level": 3,
+    "status": "待制作",
+    "visual": "将侧视的轨道倾斜四十五度，保持周期不变，增大行星质量直到速度曲线重合",
+    "related": [
+      "space-042",
+      "space-044"
+    ],
+    "season": 2,
+    "episode": 3
+  },
+  {
+    "id": "space-044",
+    "group": "给看不见的行星称重",
+    "title": "为什么把凌日和恒星摆动放在一起看，就能估算行星的密度？",
+    "focus": "已知恒星质量和半径时，用凌日约束半径比和倾角，再由视向速度估质量",
+    "level": 3,
+    "status": "待制作",
+    "visual": "并排画出凌日和速度曲线，给两颗同样大的行星称重，比较平均密度",
+    "related": [
+      "space-028",
+      "space-043",
+      "space-045"
+    ],
+    "season": 2,
+    "episode": 4
+  },
+  {
+    "id": "space-045",
+    "group": "给看不见的行星称重",
+    "title": "为什么用不同颜色的光观测凌日，行星的大小看起来会变？",
+    "focus": "透射光谱与行星大气在不同波长上的有效遮挡半径",
+    "level": 3,
+    "status": "待制作",
+    "visual": "叠合两个波段的凌日曲线，沿掠过大气的光路标出多挡住的一圈星光",
+    "related": [
+      "space-028",
+      "space-040",
+      "space-044"
+    ],
+    "season": 2,
+    "episode": 5
+  },
+  {
+    "id": "space-046",
+    "group": "飞船借力与轨道共振",
+    "title": "为什么飞船离开木星时也被往回拉，却还能借它加速？",
+    "focus": "无动力飞掠中相对行星的渐近速率与日心系的能量交换",
+    "level": 3,
+    "status": "待制作",
+    "visual": "先在木星参考系转动速度箭头，再加上木星的公转速度，比较飞掠前后箭头长度",
+    "related": [
+      "space-003",
+      "space-047"
+    ],
+    "season": 2,
+    "episode": 6
+  },
+  {
+    "id": "space-047",
+    "group": "飞船借力与轨道共振",
+    "title": "为什么同样提速，在近地点点火能增加更多轨道能量？",
+    "focus": "奥伯特效应，同一椭圆轨道上等量顺行脉冲带来的比轨道能变化",
+    "level": 3,
+    "status": "待制作",
+    "visual": "在近地点和远地点分别沿速度方向点火，用速度平方的增量比较能量收益",
+    "related": [
+      "space-005",
+      "space-046"
+    ],
+    "season": 2,
+    "episode": 7
+  },
+  {
+    "id": "space-048",
+    "group": "飞船借力与轨道共振",
+    "title": "为什么韦布望远镜绕着拉格朗日点飞，还得定期修正轨道？",
+    "focus": "日地第二拉格朗日点附近晕轨道的不稳定性与轨道维持",
+    "level": 3,
+    "status": "待制作",
+    "visual": "在日地共转图上叠加韦布的两条模拟轨迹，比较同一微小偏差有无修正的结果",
+    "related": [
+      "space-006",
+      "space-047"
+    ],
+    "season": 2,
+    "episode": 8
+  },
+  {
+    "id": "space-049",
+    "group": "飞船借力与轨道共振",
+    "title": "为什么冥王星有时比海王星更靠近太阳，却能避开它？",
+    "focus": "冥王星与海王星的轨道共振和相位保护",
+    "level": 2,
+    "status": "待制作",
+    "visual": "让冥王星走两圈、海王星走三圈，每次冥王星过近日点都标出海王星的位置",
+    "related": [
+      "space-007",
+      "space-050"
+    ],
+    "season": 2,
+    "episode": 9
+  },
+  {
+    "id": "space-050",
+    "group": "飞船借力与轨道共振",
+    "title": "为什么木卫一离太阳那么远，火山却那么活跃？",
+    "focus": "轨道共振维持偏心率，周期性潮汐形变在内部耗散能量",
+    "level": 3,
+    "status": "待制作",
+    "visual": "对照同步自转的圆轨道和偏心轨道，放大木卫一每圈反复伸缩的幅度",
+    "related": [
+      "space-010",
+      "space-033",
+      "space-049"
+    ],
+    "season": 2,
+    "episode": 10
+  },
+  {
+    "id": "space-051",
+    "group": "恒星的燃料与寿命",
+    "title": "为什么一团气体向外散热，中心反而能越来越热？",
+    "focus": "原恒星准静态收缩时引力势能的释放与负热容",
+    "level": 3,
+    "status": "待制作",
+    "visual": "跟踪收缩中的气体云，将释放的引力能分给向外的辐射和粒子的热运动",
+    "related": [
+      "space-016",
+      "space-052"
+    ],
+    "season": 2,
+    "episode": 11
+  },
+  {
+    "id": "space-052",
+    "group": "恒星的燃料与寿命",
+    "title": "为什么太阳核心的聚变稍一加快，就会给自己降温？",
+    "focus": "主序星的热调节，升温引起膨胀、冷却和聚变减弱",
+    "level": 3,
+    "status": "待制作",
+    "visual": "轻微调高核心温度，依次跟踪产能率、核心半径和温度如何回调",
+    "related": [
+      "space-016",
+      "space-051",
+      "space-053"
+    ],
+    "season": 2,
+    "episode": 12
+  },
+  {
+    "id": "space-053",
+    "group": "恒星的燃料与寿命",
+    "title": "为什么大质量恒星的燃料更多，寿命反而更短？",
+    "focus": "主序寿命取决于可用核燃料与光度的比值",
+    "level": 2,
+    "status": "待制作",
+    "visual": "让两颗主序星共用一只时钟，对照可用燃料总量和每秒消耗量",
+    "related": [
+      "space-016",
+      "space-052",
+      "space-054"
+    ],
+    "season": 2,
+    "episode": 13
+  },
+  {
+    "id": "space-054",
+    "group": "恒星的燃料与寿命",
+    "title": "为什么看哪些恒星已经离开主序，就能估计星团的年龄？",
+    "focus": "同龄星团的主序转折点与恒星演化时标",
+    "level": 2,
+    "status": "待制作",
+    "visual": "在颜色与光度图上推进同一星团的年龄，圈出恒星陆续离开主序的位置",
+    "related": [
+      "space-025",
+      "space-053"
+    ],
+    "season": 2,
+    "episode": 14
+  },
+  {
+    "id": "space-055",
+    "group": "恒星的燃料与寿命",
+    "title": "为什么白矮星越重，个头反而越小？",
+    "focus": "冷白矮星中电子简并压与自引力平衡下的质量半径关系",
+    "level": 3,
+    "status": "待制作",
+    "visual": "对照两颗成分相同的冷白矮星，在同一比例尺下标出平衡半径与内部密度",
+    "related": [
+      "space-051",
+      "space-056"
+    ],
+    "season": 2,
+    "episode": 15
+  },
+  {
+    "id": "space-056",
+    "group": "从恒星坍缩到引力波",
+    "title": "为什么大质量恒星的核心聚变到铁，供能就遇到了难关？",
+    "focus": "每个核子的平均结合能在铁族附近达到峰值",
+    "level": 3,
+    "status": "待制作",
+    "visual": "沿结合能曲线移动两组反应前后的标记，比较轻核和铁族核继续融合的能量收支",
+    "related": [
+      "space-016",
+      "space-055",
+      "space-057"
+    ],
+    "season": 2,
+    "episode": 16
+  },
+  {
+    "id": "space-057",
+    "group": "从恒星坍缩到引力波",
+    "title": "为什么 1987 年那次超新星爆发，中微子比亮光先到？",
+    "focus": "超新星 SN 1987A 核心坍缩后的中微子逃逸与激波抵达星表的时间差",
+    "level": 2,
+    "status": "待制作",
+    "visual": "从坍缩时刻同时计时，跟踪中微子穿出星体和激波冲出星表的先后",
+    "related": [
+      "space-056",
+      "space-058"
+    ],
+    "season": 2,
+    "episode": 17
+  },
+  {
+    "id": "space-058",
+    "group": "从恒星坍缩到引力波",
+    "title": "为什么中子星持续发出电波，我们收到的却是一串脉冲？",
+    "focus": "自转轴和磁轴不重合时的脉冲星灯塔模型",
+    "level": 2,
+    "status": "待制作",
+    "visual": "固定接收方向，转动倾斜的辐射束，每次扫过视线就在下方记一个脉冲",
+    "related": [
+      "space-057",
+      "space-059"
+    ],
+    "season": 2,
+    "episode": 18
+  },
+  {
+    "id": "space-059",
+    "group": "从恒星坍缩到引力波",
+    "title": "为什么给脉冲星计时，能发现双星的轨道正在缩小？",
+    "focus": "双星脉冲到达时刻的周期调制与近星点时刻的长期提前",
+    "level": 3,
+    "status": "待制作",
+    "visual": "从脉冲到达的早晚标出每圈的近星点，对比固定周期预报与多年计时记录",
+    "related": [
+      "space-058",
+      "space-060"
+    ],
+    "season": 2,
+    "episode": 19
+  },
+  {
+    "id": "space-060",
+    "group": "从恒星坍缩到引力波",
+    "title": "为什么两个黑洞合并前，引力波的音调会越来越高？",
+    "focus": "引力波带走轨道能量，近圆轨道收缩带来啁啾信号",
+    "level": 3,
+    "status": "待制作",
+    "visual": "同步缩小双黑洞间距并记录波峰，比较相等时间内的公转圈数和波峰数",
+    "related": [
+      "space-007",
+      "space-059",
+      "space-061"
+    ],
+    "season": 2,
+    "episode": 20
+  },
+  {
+    "id": "space-061",
+    "group": "黑洞附近的时空",
+    "title": "为什么追踪一颗恒星，就能给银河系中心的黑洞称重？",
+    "focus": "用银河系中心距离、S2 的真实轨道尺度与周期估算中心质量",
+    "level": 2,
+    "status": "待制作",
+    "visual": "将天球上的投影轨道还原到轨道平面，固定长轴，比较不同中心质量下的绕行时间",
+    "related": [
+      "space-007",
+      "space-027",
+      "space-062"
+    ],
+    "season": 2,
+    "episode": 21
+  },
+  {
+    "id": "space-062",
+    "group": "黑洞附近的时空",
+    "title": "为什么银河系中心的恒星 S2 每绕一圈，椭圆轨道就转一点？",
+    "focus": "S2 的史瓦西进动与牛顿点质量轨道的比较",
+    "level": 3,
+    "status": "待制作",
+    "visual": "固定黑洞位置，叠加相邻两圈轨迹，放大显示相对论模型中椭圆长轴转过的角度",
+    "related": [
+      "space-002",
+      "space-061"
+    ],
+    "season": 2,
+    "episode": 22
+  },
+  {
+    "id": "space-063",
+    "group": "黑洞附近的时空",
+    "title": "为什么黑洞质量越大，视界处的潮汐力反而越弱？",
+    "focus": "比较不同质量的无自转黑洞在各自视界处的潮汐梯度",
+    "level": 3,
+    "status": "待制作",
+    "visual": "让两对间距相同的小球分别落过两个黑洞的视界，比较球间距离增大的快慢",
+    "related": [
+      "space-002",
+      "space-030",
+      "space-050"
+    ],
+    "season": 2,
+    "episode": 23
+  },
+  {
+    "id": "space-064",
+    "group": "黑洞附近的时空",
+    "title": "为什么从黑洞上方看，竟能看见吸积盘的底面？",
+    "focus": "强引力弯曲光线形成薄吸积盘底面的高阶像",
+    "level": 3,
+    "status": "待制作",
+    "visual": "把薄盘上下两面涂成不同颜色，追踪从底面绕过黑洞抵达相机的光线",
+    "related": [
+      "space-001",
+      "space-029",
+      "space-065"
+    ],
+    "season": 2,
+    "episode": 24
+  },
+  {
+    "id": "space-065",
+    "group": "黑洞附近的时空",
+    "title": "为什么均匀发光的黑洞吸积盘，拍出来却一边亮一边暗？",
+    "focus": "倾斜视角下高速公转物质的相对论性多普勒增亮",
+    "level": 3,
+    "status": "待制作",
+    "visual": "固定环上各处的本地亮度，将视角从正面转向斜侧，比较迎面与背离两侧",
+    "related": [
+      "space-001",
+      "space-041",
+      "space-064"
+    ],
+    "season": 2,
+    "episode": 25
+  },
+  {
+    "id": "space-066",
+    "group": "寻找看不见的质量",
+    "title": "为什么许多星系外围的气体，转得比预想中快？",
+    "focus": "用可见物质分布预测圆周速度，与观测到的平坦旋转曲线比较",
+    "level": 2,
+    "status": "待制作",
+    "visual": "沿星系盘逐圈取样，在同一张速度图上叠加可见物质模型与观测点",
+    "related": [
+      "space-007",
+      "space-039",
+      "space-061"
+    ],
+    "season": 2,
+    "episode": 26
+  },
+  {
+    "id": "space-067",
+    "group": "寻找看不见的质量",
+    "title": "为什么星系团里的星系跑得那么快，却没有四散飞走？",
+    "focus": "近似平衡星系团的速度弥散、尺度与维里质量估计",
+    "level": 3,
+    "status": "待制作",
+    "visual": "固定星系团大小，先按发光物质估计速度范围，再叠加成员星系的视向速度分布",
+    "related": [
+      "space-041",
+      "space-051",
+      "space-066"
+    ],
+    "season": 2,
+    "episode": 27
+  },
+  {
+    "id": "space-068",
+    "group": "寻找看不见的质量",
+    "title": "为什么看远方星系朝哪边拉长，就能推测前方的质量分布？",
+    "focus": "弱引力透镜的相干剪切与投影质量重建",
+    "level": 3,
+    "status": "待制作",
+    "visual": "从随机朝向的背景星系中分区求平均形变，逐步显出前景团块周围的切向排列",
+    "related": [
+      "space-029",
+      "space-069"
+    ],
+    "season": 2,
+    "episode": 28
+  },
+  {
+    "id": "space-069",
+    "group": "寻找看不见的质量",
+    "title": "为什么子弹星系团里，质量最集中的地方偏离了最亮的热气体？",
+    "focus": "碰撞中热气体受阻，X 射线亮度峰与透镜推算的投影质量峰分离",
+    "level": 3,
+    "status": "待制作",
+    "visual": "对齐星系位置、热气体的 X 射线图与透镜质量图，逐层标出峰值的位置",
+    "related": [
+      "space-067",
+      "space-068"
+    ],
+    "season": 2,
+    "episode": 29
+  },
+  {
+    "id": "space-070",
+    "group": "寻找看不见的质量",
+    "title": "为什么超新星只爆炸一次，天文学家却能预报它何时再次出现？",
+    "focus": "超新星 Refsdal多重像的几何时延与引力时延",
+    "level": 3,
+    "status": "待制作",
+    "visual": "从同一次爆发沿不同光路计时，用透镜模型预报下一幅像出现的位置和时间",
+    "related": [
+      "space-026",
+      "space-029",
+      "space-068"
+    ],
+    "season": 2,
+    "episode": 30
+  },
+  {
+    "id": "space-071",
+    "group": "量出宇宙的膨胀",
+    "title": "为什么知道造父变星的亮度和变亮周期，就能估计它有多远？",
+    "focus": "用近邻造父变星标定周光关系，再从校正消光后的亮度估距",
+    "level": 2,
+    "status": "待制作",
+    "visual": "用已知视差的近星标定曲线，为一颗远星读出周期和光度，再与观测亮度比较",
+    "related": [
+      "space-027",
+      "space-072"
+    ],
+    "season": 2,
+    "episode": 31
+  },
+  {
+    "id": "space-072",
+    "group": "量出宇宙的膨胀",
+    "title": "为什么 Ia 型超新星亮度不一，却能用来测距离？",
+    "focus": "Ia 型超新星的光变曲线宽度与峰值光度关系及颜色校正",
+    "level": 3,
+    "status": "待制作",
+    "visual": "叠加已知距离的两次爆发，比较按光变宽度和颜色校正前后的峰值差异",
+    "related": [
+      "space-071",
+      "space-075"
+    ],
+    "season": 2,
+    "episode": 32
+  },
+  {
+    "id": "space-073",
+    "group": "量出宇宙的膨胀",
+    "title": "为什么宇宙膨胀会让远方星系的光发生红移？",
+    "focus": "共动光源和观测者之间的宇宙学红移与尺度因子之比",
+    "level": 2,
+    "status": "待制作",
+    "visual": "在膨胀网格上追踪相邻两道波峰，将接收光谱与发射光谱按波长比对齐",
+    "related": [
+      "space-026",
+      "space-041",
+      "space-074"
+    ],
+    "season": 2,
+    "episode": 33
+  },
+  {
+    "id": "space-074",
+    "group": "量出宇宙的膨胀",
+    "title": "为什么换个星系看，自己好像也在宇宙膨胀的中心？",
+    "focus": "均匀膨胀模型中共动观测者测得的距离与退行速度关系",
+    "level": 2,
+    "status": "待制作",
+    "visual": "把同一组星系的两张快照分别对齐两个观测点，各画一次距离与退行速度图",
+    "related": [
+      "space-073",
+      "space-075"
+    ],
+    "season": 2,
+    "episode": 34
+  },
+  {
+    "id": "space-075",
+    "group": "量出宇宙的膨胀",
+    "title": "为什么远处的超新星比预期更暗，提示宇宙正在加速膨胀？",
+    "focus": "在相同红移下比较标准化超新星的亮度与不同膨胀历史的预测",
+    "level": 3,
+    "status": "待制作",
+    "visual": "先用近处超新星校准刻度，再叠加远处数据，比较减速与加速模型的偏差",
+    "related": [
+      "space-072",
+      "space-073",
+      "space-074"
+    ],
+    "season": 2,
+    "episode": 35
+  },
+  {
+    "id": "space-076",
+    "group": "宇宙的余辉与视界",
+    "title": "为什么望远镜看得再远，也很难用光看穿早期宇宙的浓雾？",
+    "focus": "氢复合使自由电子减少，光子从频繁散射过渡到自由传播",
+    "level": 2,
+    "status": "待制作",
+    "visual": "在同一尺度下减少自由电子，比较光子连续两次散射之间走过的距离",
+    "related": [
+      "space-026",
+      "space-077"
+    ],
+    "season": 2,
+    "episode": 36
+  },
+  {
+    "id": "space-077",
+    "group": "宇宙的余辉与视界",
+    "title": "为什么早期宇宙那么热，留下的光如今却成了微波？",
+    "focus": "宇宙膨胀使黑体辐射的波长伸长、温度降低",
+    "level": 2,
+    "status": "待制作",
+    "visual": "用同一条对数波长轴追踪热辐射谱峰从近红外区移到微波区",
+    "related": [
+      "space-073",
+      "space-076",
+      "space-078"
+    ],
+    "season": 2,
+    "episode": 37
+  },
+  {
+    "id": "space-078",
+    "group": "宇宙的余辉与视界",
+    "title": "为什么宇宙微波背景的冷热斑里，藏着早期宇宙的声波？",
+    "focus": "光子与重子流体的声学振荡在最后散射时留下特征尺度",
+    "level": 3,
+    "status": "待制作",
+    "visual": "让不同波长的密度波同时起振，在光子脱离时定格，比较各尺度的压缩与稀疏程度",
+    "related": [
+      "space-076",
+      "space-077",
+      "space-079"
+    ],
+    "season": 2,
+    "episode": 38
+  },
+  {
+    "id": "space-079",
+    "group": "宇宙的余辉与视界",
+    "title": "为什么从今天的星系分布里，还能量出早期宇宙声波传播的尺度？",
+    "focus": "重子声学振荡在星系两点相关函数中留下的特征尺度",
+    "level": 3,
+    "status": "待制作",
+    "visual": "从一个初始密度峰跟踪向外扩散的声波壳，按间距统计星系对，找出比随机分布多出的峰",
+    "related": [
+      "space-074",
+      "space-078"
+    ],
+    "season": 2,
+    "episode": 39
+  },
+  {
+    "id": "space-080",
+    "group": "宇宙的余辉与视界",
+    "title": "为什么宇宙才约 138 亿岁，可观测宇宙的半径却约有 460 亿光年？",
+    "focus": "标准宇宙学模型中粒子视界的今天距离与光行时间的区别",
+    "level": 3,
+    "status": "待制作",
+    "visual": "在膨胀网格中逐段追踪向我们传播的光，把每段路换算到今天的尺度再累加",
+    "related": [
+      "space-026",
+      "space-073",
+      "space-076"
+    ],
+    "season": 2,
+    "episode": 40
   }
 ]

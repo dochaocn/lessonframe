@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/project.schema.json",
+  "version": "0.1.0",
+  "project_id": "black-hole-light-escape-illustrated",
+  "title": "为什么连光也逃不出黑洞？",
+  "subject": "天文",
+  "audience": "初中生和普通科普观众",
+  "language": "zh-CN",
+  "objectives": [
+    "从外部吸积盘示意切到独立视界截面，明确两种图像的定义不同。",
+    "时空屏横向面积半径，纵向未来，外侧外向和内向路径分离。",
+    "保持坐标，以同一个外向发射比较视界上与内侧。",
+    "便于对比的空间化小窗与坐标示意共同支撑回顾。"
+  ],
+  "renderer": "manimgx",
+  "art_style": "立体插画",
+  "style": "dark",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "duration_basis": "playback",
+    "target_duration_ms": 103900,
+    "tolerance_ms": 500
+  }
+}

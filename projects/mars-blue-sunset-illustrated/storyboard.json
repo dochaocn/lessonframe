@@ -1,0 +1,491 @@
+{
+  "$schema": "../../schemas/storyboard.schema.json",
+  "version": "0.1.0",
+  "project_id": "mars-blue-sunset-illustrated",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "title": "两颗行星的傍晚",
+      "objective": "区分太阳附近和远处天空的颜色",
+      "parameters": {
+        "sun_height": 0.12,
+        "cues": [
+          "左边是地球",
+          "右边是火星",
+          "同一个太阳",
+          "沿着光路看大气"
+        ]
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "等高地平线，左地球右火星。圈出左侧日轮附近，下方提示“左边是地球”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.space_view.twilight"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“左边是地球”"
+            },
+            {
+              "id": "show",
+              "text": "圈出左侧日轮附近"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "看左边的落日。太阳快碰到地平线时，天边泛起了橙红色。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "等高地平线，左地球右火星。圈出右侧日轮附近，下方提示“右边是火星”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.space_view.twilight"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“右边是火星”"
+            },
+            {
+              "id": "show",
+              "text": "圈出右侧日轮附近"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "再看火星，落日旁边有时却泛着一圈蓝光。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "等高地平线，左地球右火星。在两侧日轮上方添加对应标记，下方提示“同一个太阳”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.space_view.twilight"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“同一个太阳”"
+            },
+            {
+              "id": "show",
+              "text": "在两侧日轮上方添加对应标记"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "两颗行星看的是同一个太阳，差别出在哪里？"
+            }
+          ]
+        },
+        {
+          "id": "step_4",
+          "visual": "等高地平线，左地球右火星。分别指向两边日轮外的天空，下方提示“沿着光路看大气”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.space_view.twilight"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“沿着光路看大气”"
+            },
+            {
+              "id": "show",
+              "text": "分别指向两边日轮外的天空"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "先把注意力从太阳本身，移到阳光穿过的大气上。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 19046
+    },
+    {
+      "id": "scene_02",
+      "title": "地球的斜阳走得更远",
+      "objective": "比较斜穿与直穿的路程",
+      "parameters": {
+        "sun_height": 0.12,
+        "cues": [
+          "正午，太阳在头顶附近",
+          "日落，阳光斜着来",
+          "蓝光更容易被散开",
+          "直达眼睛的光偏暖"
+        ]
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "侧看同一层大气，比较两条入射光路。垂直光线抵达地面观察点，下方提示“正午，太阳在头顶附近”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.space_view.twilight"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“正午，太阳在头顶附近”"
+            },
+            {
+              "id": "show",
+              "text": "垂直光线抵达地面观察点"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "假设正午太阳接近头顶，阳光穿过大气的路比较短。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "侧看同一层大气，比较两条入射光路。斜射光线落到同一点，下方提示“日落，阳光斜着来”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.space_view.twilight"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“日落，阳光斜着来”"
+            },
+            {
+              "id": "show",
+              "text": "斜射光线落到同一点"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "到了傍晚，阳光斜着穿过大气，要走更远的路。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "侧看同一层大气，比较两条入射光路。从斜光路分出蓝色箭头，下方提示“蓝光更容易被散开”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.space_view.twilight"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“蓝光更容易被散开”"
+            },
+            {
+              "id": "show",
+              "text": "从斜光路分出蓝色箭头"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "空气分子散射短波蓝光的本领，比散射红光强。"
+            }
+          ]
+        },
+        {
+          "id": "step_4",
+          "visual": "侧看同一层大气，比较两条入射光路。把剩余直射段标成橙红色，下方提示“直达眼睛的光偏暖”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.space_view.twilight"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“直达眼睛的光偏暖”"
+            },
+            {
+              "id": "show",
+              "text": "把剩余直射段标成橙红色"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "一路下来，直达眼睛的阳光里，红光和橙光的比例就高了。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 19346
+    },
+    {
+      "id": "scene_03",
+      "title": "火星的细尘改变了方向",
+      "objective": "指出蓝光更集中的角度范围",
+      "parameters": {
+        "sun_height": 0.12,
+        "cues": [
+          "把一粒浮尘放大",
+          "看光偏转了多少",
+          "蓝光更多聚在前方",
+          "偏转小，离日轮近"
+        ]
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定尘粒，比较相对入射方向的散射角。照亮左侧入射光和中央尘粒，下方提示“把一粒浮尘放大”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.space_view.twilight"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“把一粒浮尘放大”"
+            },
+            {
+              "id": "show",
+              "text": "照亮左侧入射光和中央尘粒"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "在火星上，还得看悬浮在大气里的细小尘粒。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定尘粒，比较相对入射方向的散射角。沿入射方向延长虚线，下方提示“看光偏转了多少”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.space_view.twilight"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“看光偏转了多少”"
+            },
+            {
+              "id": "show",
+              "text": "沿入射方向延长虚线"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "阳光遇到尘粒，会向许多方向散开。看这条直行的虚线。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定尘粒，比较相对入射方向的散射角。在虚线两侧画窄角蓝色光束，下方提示“蓝光更多聚在前方”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.space_view.twilight"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“蓝光更多聚在前方”"
+            },
+            {
+              "id": "show",
+              "text": "在虚线两侧画窄角蓝色光束"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "经过这些尘粒散射，蓝光比其他颜色更集中在原来的前进方向附近。"
+            }
+          ]
+        },
+        {
+          "id": "step_4",
+          "visual": "固定尘粒，比较相对入射方向的散射角。叠加偏转较大的暖色光束，下方提示“偏转小，离日轮近”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.space_view.twilight"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“偏转小，离日轮近”"
+            },
+            {
+              "id": "show",
+              "text": "叠加偏转较大的暖色光束"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "所以朝太阳附近的天空看，进入眼睛的散射光里，蓝色格外显眼。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 22121
+    },
+    {
+      "id": "scene_04",
+      "title": "把目光移开一点",
+      "objective": "预测远离日轮的天空颜色",
+      "parameters": {
+        "sun_height": 0.12,
+        "cues": [
+          "日轮周围的蓝晕",
+          "看向旁边的天空",
+          "整个天空都会变蓝吗？",
+          "蓝色集中在太阳附近"
+        ]
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "放大火星傍晚的地平线，固定日轮。金环定位蓝色区域，下方提示“日轮周围的蓝晕”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.space_view.twilight"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“日轮周围的蓝晕”"
+            },
+            {
+              "id": "show",
+              "text": "金环定位蓝色区域"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "太阳快落下时，阳光穿过的含尘大气更长，蓝晕会更醒目。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "放大火星傍晚的地平线，固定日轮。把取景框移到远离太阳的区域，下方提示“看向旁边的天空”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.space_view.twilight"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“看向旁边的天空”"
+            },
+            {
+              "id": "show",
+              "text": "把取景框移到远离太阳的区域"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "现在，沿着地平线，把视线往旁边移一些。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "放大火星傍晚的地平线，固定日轮。取景框停在外围天空，下方提示“整个天空都会变蓝吗？”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.space_view.twilight"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“整个天空都会变蓝吗？”"
+            },
+            {
+              "id": "show",
+              "text": "取景框停在外围天空"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "整片天空都会变蓝吗？"
+            }
+          ]
+        },
+        {
+          "id": "step_4",
+          "visual": "放大火星傍晚的地平线，固定日轮。并列标注局部蓝晕及暖色外围，下方提示“蓝色集中在太阳附近”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.space_view.twilight"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“蓝色集中在太阳附近”"
+            },
+            {
+              "id": "show",
+              "text": "并列标注局部蓝晕及暖色外围"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "不会。离太阳远些，天空仍可能泛着火星特有的黄褐色。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 18097
+    }
+  ]
+}

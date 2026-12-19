@@ -1,0 +1,423 @@
+{
+  "$schema": "../../schemas/timeline.schema.json",
+  "version": "0.1.0",
+  "project_id": "earth-moon-barycenter-illustrated",
+  "timing": "estimated",
+  "scenes": [
+    {
+      "scene_id": "scene_01",
+      "shots": [
+        {
+          "shot_id": "beat_01",
+          "duration_ms": 6600,
+          "actions": [
+            {
+              "action_id": "demonstrate",
+              "start_ms": 350,
+              "duration_ms": 5700
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 6300
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 6300,
+              "text": "我们常说月球绕地球转，好像地球完全不动。"
+            }
+          ]
+        },
+        {
+          "shot_id": "beat_02",
+          "duration_ms": 6800,
+          "actions": [
+            {
+              "action_id": "demonstrate",
+              "start_ms": 350,
+              "duration_ms": 5900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 6500
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 6500,
+              "text": "设想把镜头钉在远方星空，两颗球的中心都标出来。"
+            }
+          ]
+        },
+        {
+          "shot_id": "beat_03",
+          "duration_ms": 6000,
+          "actions": [
+            {
+              "action_id": "demonstrate",
+              "start_ms": 350,
+              "duration_ms": 5100
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 5700
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 5700,
+              "text": "慢放时，蓝色地球的球心也在挪位置。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_02",
+      "shots": [
+        {
+          "shot_id": "beat_01",
+          "duration_ms": 6600,
+          "actions": [
+            {
+              "action_id": "demonstrate",
+              "start_ms": 350,
+              "duration_ms": 5700
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 6300
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 6300,
+              "text": "月球受地球引力，地球也受月球的引力。"
+            }
+          ]
+        },
+        {
+          "shot_id": "beat_02",
+          "duration_ms": 6800,
+          "actions": [
+            {
+              "action_id": "demonstrate",
+              "start_ms": 350,
+              "duration_ms": 5900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 6500
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 6500,
+              "text": "两股力大小一样、方向相反，分别作用在两个天体上。"
+            }
+          ]
+        },
+        {
+          "shot_id": "beat_03",
+          "duration_ms": 6000,
+          "actions": [
+            {
+              "action_id": "demonstrate",
+              "start_ms": 350,
+              "duration_ms": 5100
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 5700
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 5700,
+              "text": "月球质量小，在同样大小的力下更容易改变速度。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_03",
+      "shots": [
+        {
+          "shot_id": "beat_01",
+          "duration_ms": 6600,
+          "actions": [
+            {
+              "action_id": "demonstrate",
+              "start_ms": 350,
+              "duration_ms": 5700
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 6300
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 6300,
+              "text": "把画面里的十字固定，地球和月球分在两侧。"
+            }
+          ]
+        },
+        {
+          "shot_id": "beat_02",
+          "duration_ms": 6800,
+          "actions": [
+            {
+              "action_id": "demonstrate",
+              "start_ms": 350,
+              "duration_ms": 5900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 6500
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 6500,
+              "text": "它们用同样的时间，绕这个共同的点走一圈。"
+            }
+          ]
+        },
+        {
+          "shot_id": "beat_03",
+          "duration_ms": 6000,
+          "actions": [
+            {
+              "action_id": "demonstrate",
+              "start_ms": 350,
+              "duration_ms": 5100
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 5700
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 5700,
+              "text": "地球更重，所以它的球心只绕一个小圈。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_04",
+      "shots": [
+        {
+          "shot_id": "beat_01",
+          "duration_ms": 6600,
+          "actions": [
+            {
+              "action_id": "demonstrate",
+              "start_ms": 350,
+              "duration_ms": 5700
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 6300
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 6300,
+              "text": "在平均距离下，质心离地球中心大约四千七百公里。"
+            }
+          ]
+        },
+        {
+          "shot_id": "beat_02",
+          "duration_ms": 6800,
+          "actions": [
+            {
+              "action_id": "demonstrate",
+              "start_ms": 350,
+              "duration_ms": 5900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 6500
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 6500,
+              "text": "地球平均半径却有六千四百公里左右。"
+            }
+          ]
+        },
+        {
+          "shot_id": "beat_03",
+          "duration_ms": 6000,
+          "actions": [
+            {
+              "action_id": "demonstrate",
+              "start_ms": 350,
+              "duration_ms": 5100
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 5700
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 5700,
+              "text": "这个点通常在地球里面，所以地球的挪动很不显眼。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_05",
+      "shots": [
+        {
+          "shot_id": "beat_01",
+          "duration_ms": 6600,
+          "actions": [
+            {
+              "action_id": "demonstrate",
+              "start_ms": 350,
+              "duration_ms": 5700
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 6300
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 6300,
+              "text": "假想两颗球一样重，共同质心就正好在中间。"
+            }
+          ]
+        },
+        {
+          "shot_id": "beat_02",
+          "duration_ms": 6800,
+          "actions": [
+            {
+              "action_id": "demonstrate",
+              "start_ms": 350,
+              "duration_ms": 5900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 6500
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 6500,
+              "text": "这时，两个球心走的一大一小就变成等大的轨道。"
+            }
+          ]
+        },
+        {
+          "shot_id": "beat_03",
+          "duration_ms": 6000,
+          "actions": [
+            {
+              "action_id": "demonstrate",
+              "start_ms": 350,
+              "duration_ms": 5100
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 5700
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 5700,
+              "text": "真实地月质量不同，但共同绕质心的规则没有变。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

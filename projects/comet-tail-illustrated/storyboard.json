@@ -1,0 +1,231 @@
+{
+  "$schema": "../../schemas/storyboard.schema.json",
+  "version": "0.1.0",
+  "project_id": "comet-tail-illustrated",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "title": "尾巴也能伸到前方吗？",
+      "objective": "先辨认亮彗核、尾巴、太阳三层",
+      "estimated_duration_ms": 23500,
+      "parameters": {
+        "edge_rate": "+5%",
+        "schematic": true
+      },
+      "shots": [
+        {
+          "id": "view",
+          "visual": "星云中用青色粒束连接近景彗核；太阳与运动箭头明确彼此不在一条线上。",
+          "assets": [
+            "components.classroom.watermark",
+            "components.astronomy.rim_stars",
+            "components.drawing.line",
+            "components.comet_art.tail_bundle",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "a1",
+              "text": "叠加切向速度箭头。"
+            },
+            {
+              "id": "a2",
+              "text": "示意标出尾巴相对太阳。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line_1",
+              "text": "为什么彗星的尾巴不总是拖在身后？"
+            },
+            {
+              "id": "line_2",
+              "text": "先认这颗亮核，还有细细的尾巴。"
+            },
+            {
+              "id": "line_3",
+              "text": "紫色箭头画的是它的运动方向。"
+            },
+            {
+              "id": "line_4",
+              "text": "离子尾没有沿着箭头的正后方。"
+            },
+            {
+              "id": "line_5",
+              "text": "要解释这条尾巴，先找到太阳。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_02",
+      "title": "彗核里有什么东西被带走？",
+      "objective": "气体和尘埃对应两种尾",
+      "estimated_duration_ms": 23500,
+      "parameters": {
+        "edge_rate": "+5%",
+        "schematic": true
+      },
+      "shots": [
+        {
+          "id": "view",
+          "visual": "近景不规则岩核具有凹凸阴影，从日照侧喷出，青色离子尾与金棕尘尾逐层加入。",
+          "assets": [
+            "components.classroom.watermark",
+            "components.astronomy.rim_stars",
+            "components.drawing.line",
+            "components.comet_art.tail_bundle",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "a1",
+              "text": "出现加热后释放物质。"
+            },
+            {
+              "id": "a2",
+              "text": "出现青色离子尾。"
+            },
+            {
+              "id": "a3",
+              "text": "出现偏转尘尾。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line_1",
+              "text": "接近太阳，彗核里的冰受热释放气体。"
+            },
+            {
+              "id": "line_2",
+              "text": "气体和尘粒一起从彗核附近出来。"
+            },
+            {
+              "id": "line_3",
+              "text": "带电的气体受太阳风影响，形成离子尾。"
+            },
+            {
+              "id": "line_4",
+              "text": "尘粒也被阳光推开，却还沿自己的轨道走。"
+            },
+            {
+              "id": "line_5",
+              "text": "所以尘尾经常比离子尾更弯。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_03",
+      "title": "跟着彗星绕过太阳",
+      "objective": "同时观察沿轨迹与离日的方向变化",
+      "estimated_duration_ms": 23500,
+      "parameters": {
+        "edge_rate": "+5%",
+        "schematic": true
+      },
+      "shots": [
+        {
+          "id": "view",
+          "visual": "固定太阳；近至远的彗核跟着裁剪弧运动，紫速度箭头切向，细青尾持续背日。",
+          "assets": [
+            "components.classroom.watermark",
+            "components.astronomy.rim_stars",
+            "components.drawing.line",
+            "components.comet_art.tail_bundle",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "a1",
+              "text": "同步旋转位置、彗尾和切向箭头。"
+            },
+            {
+              "id": "a2",
+              "text": "总结径向背日、速度切向。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line_1",
+              "text": "把它放回轨道，保留左下的太阳。"
+            },
+            {
+              "id": "line_2",
+              "text": "跟着彗核看，它先绕到这边。"
+            },
+            {
+              "id": "line_3",
+              "text": "离子尾的方向也会变，但始终大致朝外。"
+            },
+            {
+              "id": "line_4",
+              "text": "紫箭头沿轨道，青尾大致背向太阳。"
+            },
+            {
+              "id": "line_5",
+              "text": "这两个方向取决于不同的参照。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_04",
+      "title": "尾巴的方向看太阳，不看谁在身后",
+      "objective": "用接近日与远离日比较结论",
+      "estimated_duration_ms": 23500,
+      "parameters": {
+        "edge_rate": "+5%",
+        "schematic": true
+      },
+      "shots": [
+        {
+          "id": "view",
+          "visual": "左右定格同一物理模型在两时刻，分别显示相近或不同运动和尾向。",
+          "assets": [
+            "components.classroom.watermark",
+            "components.astronomy.rim_stars",
+            "components.drawing.line",
+            "components.comet_art.tail_bundle",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "a1",
+              "text": "插入两套方向箭头。"
+            },
+            {
+              "id": "a2",
+              "text": "亮起共享结论。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line_1",
+              "text": "再对比一遍：接近时，箭头朝向太阳。"
+            },
+            {
+              "id": "line_2",
+              "text": "离开时，运动箭头反过来了。"
+            },
+            {
+              "id": "line_3",
+              "text": "但离子尾都大致背向太阳。"
+            },
+            {
+              "id": "line_4",
+              "text": "所以离子尾有时甚至伸到运动前方。"
+            },
+            {
+              "id": "line_5",
+              "text": "记住：彗尾不是阻力留下的尾气。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

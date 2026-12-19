@@ -1,0 +1,223 @@
+{
+  "$schema": "../../schemas/storyboard.schema.json",
+  "version": "0.1.0",
+  "project_id": "star-scintillation-illustrated",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "title": "星星眨眼，变的是哪一端？",
+      "objective": "建立稳定光源和变化接收器",
+      "estimated_duration_ms": 23500,
+      "parameters": {
+        "edge_rate": "+5%",
+        "schematic": true
+      },
+      "shots": [
+        {
+          "id": "view",
+          "visual": "浮雕地球作界面，金星与金线保持不变，深色实物镜筒端读数渐动。",
+          "assets": [
+            "components.classroom.watermark",
+            "components.astronomy.rim_stars",
+            "components.drawing.line"
+          ],
+          "actions": [
+            {
+              "id": "a1",
+              "text": "沿星光推进视线。"
+            },
+            {
+              "id": "a2",
+              "text": "保持源亮度，改变接收条。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line_1",
+              "text": "为什么星星看起来会眨眼？"
+            },
+            {
+              "id": "line_2",
+              "text": "先假定这颗星短时间里稳定发光。"
+            },
+            {
+              "id": "line_3",
+              "text": "它的光穿过大气，到望远镜。"
+            },
+            {
+              "id": "line_4",
+              "text": "底下的条才是镜口实际接收的光量。"
+            },
+            {
+              "id": "line_5",
+              "text": "有变化的是收光，并不一定是星星在闪。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_02",
+      "title": "同一个源、同样的镜口",
+      "objective": "真空和有扰动空气的对照",
+      "estimated_duration_ms": 23500,
+      "parameters": {
+        "edge_rate": "+5%",
+        "schematic": true
+      },
+      "shots": [
+        {
+          "id": "view",
+          "visual": "并两套立体光学实验，左端无空气右端透明气层；同量尺。",
+          "assets": [
+            "components.classroom.watermark",
+            "components.astronomy.rim_stars",
+            "components.drawing.line"
+          ],
+          "actions": [
+            {
+              "id": "a1",
+              "text": "显出右侧那层扰动空气。"
+            },
+            {
+              "id": "a2",
+              "text": "右侧收光缓慢改变量，左保持稳定。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line_1",
+              "text": "想象让两支一样的镜子看同一颗星。"
+            },
+            {
+              "id": "line_2",
+              "text": "左边不穿大气，接到的光相对稳定。"
+            },
+            {
+              "id": "line_3",
+              "text": "右边加入不时变动的空气。"
+            },
+            {
+              "id": "line_4",
+              "text": "同样的镜口，收到的光却忽多忽少。"
+            },
+            {
+              "id": "line_5",
+              "text": "接下来看看光束穿过空气时怎么走。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_03",
+      "title": "动荡空气，让光有时聚有时散",
+      "objective": "用固定小镜口辨认入射分布",
+      "estimated_duration_ms": 23500,
+      "parameters": {
+        "edge_rate": "+5%",
+        "schematic": true
+      },
+      "shots": [
+        {
+          "id": "view",
+          "visual": "蓝紫层模拟不同折射指数；入射五条线等强，出层折角随时间而变。",
+          "assets": [
+            "components.classroom.watermark",
+            "components.astronomy.rim_stars",
+            "components.drawing.line"
+          ],
+          "actions": [
+            {
+              "id": "a1",
+              "text": "标出折射率不均。"
+            },
+            {
+              "id": "a2",
+              "text": "气层图保持不变，更新射线和镜口读数。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line_1",
+              "text": "温度和密度不同，空气的折射率就略有差别。"
+            },
+            {
+              "id": "line_2",
+              "text": "空气一动，光被折弯的方式也跟着变。"
+            },
+            {
+              "id": "line_3",
+              "text": "有时光往镜口聚，收进去的就多。"
+            },
+            {
+              "id": "line_4",
+              "text": "有时较多光偏离镜口，收进去的就少。"
+            },
+            {
+              "id": "line_5",
+              "text": "这种快速的亮暗起伏，叫大气闪烁。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_04",
+      "title": "行星为什么通常更稳？",
+      "objective": "区分角尺寸与盘面空间平均",
+      "estimated_duration_ms": 23500,
+      "parameters": {
+        "edge_rate": "+5%",
+        "schematic": true
+      },
+      "shots": [
+        {
+          "id": "view",
+          "visual": "左点状恒星，右放大行星盘，标三处光束及同一尺度输出。",
+          "assets": [
+            "components.classroom.watermark",
+            "components.astronomy.rim_stars",
+            "components.drawing.line"
+          ],
+          "actions": [
+            {
+              "id": "a1",
+              "text": "标出扩展视盘的三处见光位置。"
+            },
+            {
+              "id": "a2",
+              "text": "并排变化两组收光条，行星盘面逐点亮暗。"
+            },
+            {
+              "id": "a3",
+              "text": "补出低仰角例外。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line_1",
+              "text": "多数恒星太远，视角上近似一个点。"
+            },
+            {
+              "id": "line_2",
+              "text": "行星的视圆盘稍大，光来自好几个区域。"
+            },
+            {
+              "id": "line_3",
+              "text": "不同位置的光不是一起变亮或变暗。"
+            },
+            {
+              "id": "line_4",
+              "text": "放到一起平均，整个行星通常更稳定。"
+            },
+            {
+              "id": "line_5",
+              "text": "但靠近地平线，行星也可能轻微闪烁。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

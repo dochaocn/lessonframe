@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/project.schema.json",
+  "version": "0.1.0",
+  "project_id": "spacecraft-deorbit-illustrated",
+  "title": "为什么绕地球飞行的飞船要减速才能回来？",
+  "subject": "太空科学",
+  "audience": "初中生和普通科普观众",
+  "language": "zh-CN",
+  "objectives": [
+    "它一直在自由落下，为什么回不来？",
+    "减速是在原来的位置做的",
+    "原来的圆，变成低下去的椭圆",
+    "减得少，不一定就回来",
+    "发动机改路线，大气继续减速"
+  ],
+  "renderer": "manimgx",
+  "art_style": "立体插画",
+  "style": "dark",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "duration_basis": "playback",
+    "target_duration_ms": 102200,
+    "tolerance_ms": 500
+  }
+}

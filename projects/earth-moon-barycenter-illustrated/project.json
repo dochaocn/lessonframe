@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/project.schema.json",
+  "version": "0.1.0",
+  "project_id": "earth-moon-barycenter-illustrated",
+  "title": "为什么月球绕着地球转，地球也在动？",
+  "subject": "太空科学",
+  "audience": "初中生和普通科普观众",
+  "language": "zh-CN",
+  "objectives": [
+    "放大地球附近，谁在转？",
+    "不是两股大小不同的拉力",
+    "找到固定的共同质心",
+    "为什么看着像月球单独绕？",
+    "如果两颗球一样重？"
+  ],
+  "renderer": "manimgx",
+  "art_style": "立体插画",
+  "style": "dark",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "duration_basis": "playback",
+    "target_duration_ms": 102200,
+    "tolerance_ms": 500
+  }
+}

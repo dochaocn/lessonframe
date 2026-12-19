@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/project.schema.json",
+  "version": "0.1.0",
+  "project_id": "mars-blue-sunset-illustrated",
+  "title": "为什么火星上的日落有时呈蓝色？",
+  "subject": "天文",
+  "audience": "初中生和普通科普观众",
+  "language": "zh-CN",
+  "objectives": [
+    "比较两种日落中蓝光集中的方向",
+    "区分太阳附近和远处天空的颜色",
+    "比较斜穿与直穿的路程",
+    "指出蓝光更集中的角度范围",
+    "预测远离日轮的天空颜色"
+  ],
+  "renderer": "manimgx",
+  "art_style": "立体插画",
+  "style": "dark",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "duration_basis": "playback",
+    "target_duration_ms": 82510,
+    "tolerance_ms": 500
+  }
+}

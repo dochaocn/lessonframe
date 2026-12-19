@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/project.schema.json",
+  "version": "0.1.0",
+  "project_id": "light-travel-time-illustrated",
+  "title": "为什么看得越远，就能看到越久以前的宇宙？",
+  "subject": "天文",
+  "audience": "初中生和普通科普观众",
+  "language": "zh-CN",
+  "objectives": [
+    "在地球一侧固定接收台，画面展示月球与近邻恒星的旧光。",
+    "两条同速灯带并行对齐，同一接收点比较距离；发射标记置于对应起点。",
+    "观看固定右缘的回看时间层级：现在、较近过去、较远过去。",
+    "返回星系接收画面，早期星系用非实拍的体积光绘制。"
+  ],
+  "renderer": "manimgx",
+  "art_style": "立体插画",
+  "style": "dark",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "duration_basis": "playback",
+    "target_duration_ms": 103900,
+    "tolerance_ms": 500
+  }
+}

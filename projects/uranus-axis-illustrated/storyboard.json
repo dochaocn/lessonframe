@@ -1,0 +1,531 @@
+{
+  "$schema": "../../schemas/storyboard.schema.json",
+  "version": "0.1.0",
+  "project_id": "uranus-axis-illustrated",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "title": "到底是哪儿躺下了",
+      "objective": "区分自转和公转",
+      "parameters": {
+        "earth": 23.4,
+        "uranus": 97.77,
+        "year": 84,
+        "cues": [
+          "一颗直些，一颗横些",
+          "想象穿过球心的轴",
+          "轴指向哪里",
+          "先找一条共同的基准"
+        ]
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "地球和天王星并排，细线表示各自的轨道面。标亮两个星球的赤道，下方提示“一颗直些，一颗横些”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.planet_art.planet_surface",
+            "components.orbital_art.relief_earth",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“一颗直些，一颗横些”"
+            },
+            {
+              "id": "show",
+              "text": "标亮两个星球的赤道"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "把地球和天王星放在一起，看一看它们各自的赤道。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "地球和天王星并排，细线表示各自的轨道面。从两球中心穿出自转轴，下方提示“想象穿过球心的轴”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.planet_art.planet_surface",
+            "components.orbital_art.relief_earth",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“想象穿过球心的轴”"
+            },
+            {
+              "id": "show",
+              "text": "从两球中心穿出自转轴"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "想象用一根细杆穿过南北两极，让星球绕着杆子转。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "地球和天王星并排，细线表示各自的轨道面。点亮两根轴的端点，下方提示“轴指向哪里”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.planet_art.planet_surface",
+            "components.orbital_art.relief_earth",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“轴指向哪里”"
+            },
+            {
+              "id": "show",
+              "text": "点亮两根轴的端点"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "地球的杆子有点歪，天王星的杆子却几乎横了过来。"
+            }
+          ]
+        },
+        {
+          "id": "step_4",
+          "visual": "地球和天王星并排，细线表示各自的轨道面。描亮两条平行的轨道面侧视线，下方提示“先找一条共同的基准”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.planet_art.planet_surface",
+            "components.orbital_art.relief_earth",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“先找一条共同的基准”"
+            },
+            {
+              "id": "show",
+              "text": "描亮两条平行的轨道面侧视线"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "说它躺着转，究竟是跟什么方向比呢？"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 17698
+    },
+    {
+      "id": "scene_02",
+      "title": "从垂直方向开始量",
+      "objective": "读出两颗行星的倾角",
+      "parameters": {
+        "earth": 23.4,
+        "uranus": 97.77,
+        "year": 84,
+        "cues": [
+          "垂直轨道面，记作零度",
+          "地球约二十三点四度",
+          "转到九十度，恰好横平",
+          "天王星约九十八度"
+        ]
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "两条轨道面水平放置，固定向上的法线。竖起两条垂直参考虚线，下方提示“垂直轨道面，记作零度”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.planet_art.planet_surface",
+            "components.orbital_art.relief_earth",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“垂直轨道面，记作零度”"
+            },
+            {
+              "id": "show",
+              "text": "竖起两条垂直参考虚线"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "把每颗行星的轨道面都摆平，垂直向上画一条虚线。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "两条轨道面水平放置，固定向上的法线。左轴从竖直转到地球倾角，下方提示“地球约二十三点四度”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.planet_art.planet_surface",
+            "components.orbital_art.relief_earth",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“地球约二十三点四度”"
+            },
+            {
+              "id": "show",
+              "text": "左轴从竖直转到地球倾角"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "从虚线量起，地球的自转轴倾斜了大约二十三点四度。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "两条轨道面水平放置，固定向上的法线。右轴转至水平，下方提示“转到九十度，恰好横平”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.planet_art.planet_surface",
+            "components.orbital_art.relief_earth",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“转到九十度，恰好横平”"
+            },
+            {
+              "id": "show",
+              "text": "右轴转至水平"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "如果把右边的轴转到九十度，它就恰好平躺在轨道面里。"
+            }
+          ]
+        },
+        {
+          "id": "step_4",
+          "visual": "两条轨道面水平放置，固定向上的法线。右轴再转过约八度，下方提示“天王星约九十八度”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.planet_art.planet_surface",
+            "components.orbital_art.relief_earth",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“天王星约九十八度”"
+            },
+            {
+              "id": "show",
+              "text": "右轴再转过约八度"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "天王星还要再多转大约八度，倾角接近九十八度。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 19409
+    },
+    {
+      "id": "scene_03",
+      "title": "沿轨道走到另一边",
+      "objective": "比较两端朝向太阳的极点",
+      "parameters": {
+        "earth": 23.4,
+        "uranus": 97.77,
+        "year": 84,
+        "cues": [
+          "先看左侧的位置",
+          "自转轴方向大致不变",
+          "走过半圈",
+          "换成另一极向阳"
+        ]
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "太阳居中，两端是相隔半圈的天王星，轴向近似平行。标出左侧朝阳的金色极点，下方提示“先看左侧的位置”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.planet_art.planet_surface",
+            "components.orbital_art.relief_earth",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“先看左侧的位置”"
+            },
+            {
+              "id": "show",
+              "text": "标出左侧朝阳的金色极点"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "在公转轨道的某个位置，天王星的一极几乎正对着太阳。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "太阳居中，两端是相隔半圈的天王星，轴向近似平行。从左向右画出平行轴向参照，下方提示“自转轴方向大致不变”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.planet_art.planet_surface",
+            "components.orbital_art.relief_earth",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“自转轴方向大致不变”"
+            },
+            {
+              "id": "show",
+              "text": "从左向右画出平行轴向参照"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "绕太阳公转时，它的自转轴在空间里的朝向大致不变。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "太阳居中，两端是相隔半圈的天王星，轴向近似平行。沿半圈投影描出到右侧的路径，下方提示“走过半圈”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.planet_art.planet_surface",
+            "components.orbital_art.relief_earth",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“走过半圈”"
+            },
+            {
+              "id": "show",
+              "text": "沿半圈投影描出到右侧的路径"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "绕过半圈，太阳就从行星的一侧，换到了另一侧。"
+            }
+          ]
+        },
+        {
+          "id": "step_4",
+          "visual": "太阳居中，两端是相隔半圈的天王星，轴向近似平行。在右球内侧突出另一极，下方提示“换成另一极向阳”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.planet_art.planet_surface",
+            "components.orbital_art.relief_earth",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“换成另一极向阳”"
+            },
+            {
+              "id": "show",
+              "text": "在右球内侧突出另一极"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "原先背光的那一极，现在几乎正对太阳，两个极区交换了季节。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 21196
+    },
+    {
+      "id": "scene_04",
+      "title": "一场很长的白昼",
+      "objective": "判断向阳极点是否每转一圈必然入夜",
+      "parameters": {
+        "earth": 23.4,
+        "uranus": 97.77,
+        "year": 84,
+        "cues": [
+          "公转一圈约八十四个地球年",
+          "先让它自转一圈",
+          "向阳的极点会转进黑夜吗？",
+          "极点仍然朝着太阳"
+        ]
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "标记向阳极点与赤道上的一点，追踪一次自转。标出阳光方向和靠近日照方向的一极，下方提示“公转一圈约八十四个地球年”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.planet_art.planet_surface",
+            "components.orbital_art.relief_earth",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“公转一圈约八十四个地球年”"
+            },
+            {
+              "id": "show",
+              "text": "标出阳光方向和靠近日照方向的一极"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "天王星绕太阳一圈，要花大约八十四个地球年。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "标记向阳极点与赤道上的一点，追踪一次自转。赤道点绕轴转动，极点留在原位，下方提示“先让它自转一圈”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.planet_art.planet_surface",
+            "components.orbital_art.relief_earth",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“先让它自转一圈”"
+            },
+            {
+              "id": "show",
+              "text": "赤道点绕轴转动，极点留在原位"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "公转只走了一点点的时候，天王星自己已经转过许多圈。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "标记向阳极点与赤道上的一点，追踪一次自转。圈出迎光极点，下方提示“向阳的极点会转进黑夜吗？”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.planet_art.planet_surface",
+            "components.orbital_art.relief_earth",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“向阳的极点会转进黑夜吗？”"
+            },
+            {
+              "id": "show",
+              "text": "圈出迎光极点"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "向阳的极点每圈都会天黑吗？"
+            }
+          ]
+        },
+        {
+          "id": "step_4",
+          "visual": "标记向阳极点与赤道上的一点，追踪一次自转。从太阳向极点延长光线，下方提示“极点仍然朝着太阳”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.planet_art.planet_surface",
+            "components.orbital_art.relief_earth",
+            "components.solar_art.photosphere"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“极点仍然朝着太阳”"
+            },
+            {
+              "id": "show",
+              "text": "从太阳向极点延长光线"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "不会。极点就在轴上，会长时间朝着太阳。这正是躺着转带来的特别季节。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 20072
+    }
+  ]
+}

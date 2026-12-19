@@ -1,0 +1,523 @@
+{
+  "$schema": "../../schemas/storyboard.schema.json",
+  "version": "0.1.0",
+  "project_id": "planet-birth-disk-illustrated",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "title": "轨道有多厚",
+      "objective": "比较轨道在侧视图里的高度",
+      "parameters": {
+        "radii": [
+          1.9,
+          3.5,
+          5.2
+        ],
+        "cues": [
+          "沿着轨道找行星",
+          "从斜上方看",
+          "把视线降到盘边",
+          "大致排成一条线"
+        ]
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "太阳居中，斜看三条轨道。沿三条椭圆依次描线，下方提示“沿着轨道找行星”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.solar_art.photosphere",
+            "components.planet_art.planet_surface"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“沿着轨道找行星”"
+            },
+            {
+              "id": "show",
+              "text": "沿三条椭圆依次描线"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "把太阳系缩到桌面上，你会怎么摆这几颗行星？"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "太阳居中，斜看三条轨道。三颗行星绕同一中心移动，下方提示“从斜上方看”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.solar_art.photosphere",
+            "components.planet_art.planet_surface"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“从斜上方看”"
+            },
+            {
+              "id": "show",
+              "text": "三颗行星绕同一中心移动"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "从斜上方看，每颗行星都走在自己的轨道上。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "太阳居中，斜看三条轨道。轨道投影向中央基准线收拢，下方提示“把视线降到盘边”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.solar_art.photosphere",
+            "components.planet_art.planet_surface"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“把视线降到盘边”"
+            },
+            {
+              "id": "show",
+              "text": "轨道投影向中央基准线收拢"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "现在，慢慢把眼睛降到桌面那么高，再看一次。"
+            }
+          ]
+        },
+        {
+          "id": "step_4",
+          "visual": "太阳居中，斜看三条轨道。加水平参照线，下方提示“大致排成一条线”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.solar_art.photosphere",
+            "components.planet_art.planet_surface"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“大致排成一条线”"
+            },
+            {
+              "id": "show",
+              "text": "加水平参照线"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "好几圈轨道，竟然几乎叠成了一条细线。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 16346
+    },
+    {
+      "id": "scene_02",
+      "title": "把时间倒回太阳诞生前",
+      "objective": "指出收缩和旋转同时存在",
+      "parameters": {
+        "radii": [
+          1.9,
+          3.5,
+          5.2
+        ],
+        "cues": [
+          "气体和尘埃",
+          "引力让云团收缩",
+          "云团原本就在旋转",
+          "中心逐渐变亮"
+        ]
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定云团中心，侧看气体运动。点亮稀疏云团内部的物质，下方提示“气体和尘埃”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.solar_art.photosphere",
+            "components.planet_art.planet_surface"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“气体和尘埃”"
+            },
+            {
+              "id": "show",
+              "text": "点亮稀疏云团内部的物质"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "太阳还没诞生时，这里有一大片气体和尘埃。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定云团中心，侧看气体运动。外围粒子向中心收拢，下方提示“引力让云团收缩”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.solar_art.photosphere",
+            "components.planet_art.planet_surface"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“引力让云团收缩”"
+            },
+            {
+              "id": "show",
+              "text": "外围粒子向中心收拢"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "引力把物质往里拉，云团逐渐收缩。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定云团中心，侧看气体运动。沿腰部描出环绕方向，下方提示“云团原本就在旋转”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.solar_art.photosphere",
+            "components.planet_art.planet_surface"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“云团原本就在旋转”"
+            },
+            {
+              "id": "show",
+              "text": "沿腰部描出环绕方向"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "这团物质本来就有一点整体旋转，收缩时转得更快。"
+            }
+          ]
+        },
+        {
+          "id": "step_4",
+          "visual": "固定云团中心，侧看气体运动。让中心恒星显现，保留外围粒子，下方提示“中心逐渐变亮”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.solar_art.photosphere",
+            "components.planet_art.planet_surface"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“中心逐渐变亮”"
+            },
+            {
+              "id": "show",
+              "text": "让中心恒星显现，保留外围粒子"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "中央逐渐形成了太阳，外围还有许多物质绕着它转。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 17078
+    },
+    {
+      "id": "scene_03",
+      "title": "一团云怎样变成盘",
+      "objective": "解释上下运动为何减弱",
+      "parameters": {
+        "radii": [
+          1.9,
+          3.5,
+          5.2
+        ],
+        "cues": [
+          "有的向上，有的向下",
+          "相遇后，乱动减弱",
+          "热量可以辐射出去",
+          "旋转留下，云层变薄"
+        ]
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "以旋转中面为参照，上下分布的粒子逐渐变薄。在中面两侧标出相对运动，下方提示“有的向上，有的向下”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.solar_art.photosphere",
+            "components.planet_art.planet_surface"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“有的向上，有的向下”"
+            },
+            {
+              "id": "show",
+              "text": "在中面两侧标出相对运动"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "起初，气体除了绕着中心转，还会上下乱跑。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "以旋转中面为参照，上下分布的粒子逐渐变薄。两股气流朝中面汇合，下方提示“相遇后，乱动减弱”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.solar_art.photosphere",
+            "components.planet_art.planet_surface"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“相遇后，乱动减弱”"
+            },
+            {
+              "id": "show",
+              "text": "两股气流朝中面汇合"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "气流相遇时，上下相反的运动能互相抵消一部分。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "以旋转中面为参照，上下分布的粒子逐渐变薄。向两侧画出散热方向，下方提示“热量可以辐射出去”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.solar_art.photosphere",
+            "components.planet_art.planet_surface"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“热量可以辐射出去”"
+            },
+            {
+              "id": "show",
+              "text": "向两侧画出散热方向"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "乱动的能量变成热，热量又能随着辐射散出去。"
+            }
+          ]
+        },
+        {
+          "id": "step_4",
+          "visual": "以旋转中面为参照，上下分布的粒子逐渐变薄。压薄粒子层并留下环绕弧，下方提示“旋转留下，云层变薄”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.solar_art.photosphere",
+            "components.planet_art.planet_surface"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“旋转留下，云层变薄”"
+            },
+            {
+              "id": "show",
+              "text": "压薄粒子层并留下环绕弧"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "整体旋转却保留下来，物质逐渐铺成了原行星盘。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 17983
+    },
+    {
+      "id": "scene_04",
+      "title": "在同一张盘里长大",
+      "objective": "判断稍微倾斜的轨道能否来自同一张盘",
+      "parameters": {
+        "radii": [
+          1.9,
+          3.5,
+          5.2
+        ],
+        "cues": [
+          "从小颗粒到大天体",
+          "沿用原料的运动方向",
+          "轨道一定完全齐平吗？",
+          "同一张盘，允许小倾角"
+        ]
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "固定盘中心，对照盘内原料和成熟轨道。在盘内标出三处聚集点，下方提示“从小颗粒到大天体”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.solar_art.photosphere",
+            "components.planet_art.planet_surface"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“从小颗粒到大天体”"
+            },
+            {
+              "id": "show",
+              "text": "在盘内标出三处聚集点"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "尘埃在盘里聚集，经过漫长的碰撞和合并，长成更大的天体。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "固定盘中心，对照盘内原料和成熟轨道。行星沿近共面的轨迹移动，下方提示“沿用原料的运动方向”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.solar_art.photosphere",
+            "components.planet_art.planet_surface"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“沿用原料的运动方向”"
+            },
+            {
+              "id": "show",
+              "text": "行星沿近共面的轨迹移动"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "行星长大以后，依然大致沿着原料绕太阳的方向运行。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "固定盘中心，对照盘内原料和成熟轨道。保留水平基准与重叠的轨道，下方提示“轨道一定完全齐平吗？”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.solar_art.photosphere",
+            "components.planet_art.planet_surface"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“轨道一定完全齐平吗？”"
+            },
+            {
+              "id": "show",
+              "text": "保留水平基准与重叠的轨道"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "那轨道一定完全齐平吗？"
+            }
+          ]
+        },
+        {
+          "id": "step_4",
+          "visual": "固定盘中心，对照盘内原料和成熟轨道。突出略倾斜的外轨道，下方提示“同一张盘，允许小倾角”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.solar_art.photosphere",
+            "components.planet_art.planet_surface"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“同一张盘，允许小倾角”"
+            },
+            {
+              "id": "show",
+              "text": "突出略倾斜的外轨道"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "不一定。后来天体间的引力拉扯，还能让轨道稍稍倾斜。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 18658
+    }
+  ]
+}

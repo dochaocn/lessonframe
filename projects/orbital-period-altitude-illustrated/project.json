@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/project.schema.json",
+  "version": "0.1.0",
+  "project_id": "orbital-period-altitude-illustrated",
+  "title": "为什么高轨道上的卫星绕一圈更久？",
+  "subject": "太空科学",
+  "audience": "初中生和普通科普观众",
+  "language": "zh-CN",
+  "objectives": [
+    "两颗卫星的太空赛道",
+    "同一小时，高轨少走一大段",
+    "外圈的一圈，本来就更长",
+    "但它走得还更慢",
+    "绕得远，又飞得慢"
+  ],
+  "renderer": "manimgx",
+  "art_style": "立体插画",
+  "style": "dark",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "duration_basis": "playback",
+    "target_duration_ms": 102200,
+    "tolerance_ms": 500
+  }
+}

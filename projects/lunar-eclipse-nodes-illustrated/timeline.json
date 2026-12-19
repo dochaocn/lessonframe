@@ -1,0 +1,304 @@
+{
+  "$schema": "../../schemas/timeline.schema.json",
+  "version": "0.1.0",
+  "project_id": "lunar-eclipse-nodes-illustrated",
+  "timing": "estimated",
+  "scenes": [
+    {
+      "scene_id": "scene_01",
+      "shots": [
+        {
+          "shot_id": "main",
+          "duration_ms": 24000,
+          "actions": [
+            {
+              "action_id": "open",
+              "start_ms": 80,
+              "duration_ms": 1350
+            },
+            {
+              "action_id": "sample",
+              "start_ms": 5800,
+              "duration_ms": 2200
+            },
+            {
+              "action_id": "explain",
+              "start_ms": 11900,
+              "duration_ms": 2200
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "vo_0",
+              "start_ms": 130,
+              "duration_ms": 5770
+            },
+            {
+              "narration_id": "vo_1",
+              "start_ms": 6060,
+              "duration_ms": 5770
+            },
+            {
+              "narration_id": "vo_2",
+              "start_ms": 11990,
+              "duration_ms": 5770
+            },
+            {
+              "narration_id": "vo_3",
+              "start_ms": 17920,
+              "duration_ms": 5770
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "vo_0",
+              "start_ms": 130,
+              "duration_ms": 5770,
+              "text": "满月时月球大致在背离太阳的一边，但这还不是月食。"
+            },
+            {
+              "narration_id": "vo_1",
+              "start_ms": 6060,
+              "duration_ms": 5770,
+              "text": "把三个天体放到同一张俯视图里，看起来确实排得很整齐。"
+            },
+            {
+              "narration_id": "vo_2",
+              "start_ms": 11990,
+              "duration_ms": 5770,
+              "text": "问题是，俯视抹掉了上和下，两个方向还要再检查。"
+            },
+            {
+              "narration_id": "vo_3",
+              "start_ms": 17920,
+              "duration_ms": 5770,
+              "text": "从侧面看，月球完全可能从影子的边缘之外经过。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_02",
+      "shots": [
+        {
+          "shot_id": "main",
+          "duration_ms": 24000,
+          "actions": [
+            {
+              "action_id": "open",
+              "start_ms": 80,
+              "duration_ms": 1350
+            },
+            {
+              "action_id": "sample",
+              "start_ms": 5800,
+              "duration_ms": 2200
+            },
+            {
+              "action_id": "explain",
+              "start_ms": 11900,
+              "duration_ms": 2200
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "vo_0",
+              "start_ms": 130,
+              "duration_ms": 5770
+            },
+            {
+              "narration_id": "vo_1",
+              "start_ms": 6060,
+              "duration_ms": 5770
+            },
+            {
+              "narration_id": "vo_2",
+              "start_ms": 11990,
+              "duration_ms": 5770
+            },
+            {
+              "narration_id": "vo_3",
+              "start_ms": 17920,
+              "duration_ms": 5770
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "vo_0",
+              "start_ms": 130,
+              "duration_ms": 5770,
+              "text": "月球轨道相对地球绕太阳的平面，倾斜大约五度。"
+            },
+            {
+              "narration_id": "vo_1",
+              "start_ms": 6060,
+              "duration_ms": 5770,
+              "text": "这两个平面相交，月球每绕一圈，会有两次穿过基准面。"
+            },
+            {
+              "narration_id": "vo_2",
+              "start_ms": 11990,
+              "duration_ms": 5770,
+              "text": "轨道穿过基准面的位置叫交点。"
+            },
+            {
+              "narration_id": "vo_3",
+              "start_ms": 17920,
+              "duration_ms": 5770,
+              "text": "图里的倾斜特意放大了，实际倾角比看起来的小。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_03",
+      "shots": [
+        {
+          "shot_id": "main",
+          "duration_ms": 24000,
+          "actions": [
+            {
+              "action_id": "open",
+              "start_ms": 80,
+              "duration_ms": 1350
+            },
+            {
+              "action_id": "sample",
+              "start_ms": 5800,
+              "duration_ms": 2200
+            },
+            {
+              "action_id": "explain",
+              "start_ms": 11900,
+              "duration_ms": 2200
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "vo_0",
+              "start_ms": 130,
+              "duration_ms": 5770
+            },
+            {
+              "narration_id": "vo_1",
+              "start_ms": 6060,
+              "duration_ms": 5770
+            },
+            {
+              "narration_id": "vo_2",
+              "start_ms": 11990,
+              "duration_ms": 5770
+            },
+            {
+              "narration_id": "vo_3",
+              "start_ms": 17920,
+              "duration_ms": 5770
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "vo_0",
+              "start_ms": 130,
+              "duration_ms": 5770,
+              "text": "地球背着太阳的一侧有影子，最暗的部分叫本影。"
+            },
+            {
+              "narration_id": "vo_1",
+              "start_ms": 6060,
+              "duration_ms": 5770,
+              "text": "这次月球从本影上方经过，整个圆面依然在影子外面。"
+            },
+            {
+              "narration_id": "vo_2",
+              "start_ms": 11990,
+              "duration_ms": 5770,
+              "text": "另一次从下面过去，也不会进入本影。"
+            },
+            {
+              "narration_id": "vo_3",
+              "start_ms": 17920,
+              "duration_ms": 5770,
+              "text": "靠近交点时，本影才可能盖住一部分或整个月面。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_04",
+      "shots": [
+        {
+          "shot_id": "main",
+          "duration_ms": 24000,
+          "actions": [
+            {
+              "action_id": "open",
+              "start_ms": 80,
+              "duration_ms": 1350
+            },
+            {
+              "action_id": "sample",
+              "start_ms": 5800,
+              "duration_ms": 2200
+            },
+            {
+              "action_id": "explain",
+              "start_ms": 11900,
+              "duration_ms": 2200
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "vo_0",
+              "start_ms": 130,
+              "duration_ms": 5770
+            },
+            {
+              "narration_id": "vo_1",
+              "start_ms": 6060,
+              "duration_ms": 5770
+            },
+            {
+              "narration_id": "vo_2",
+              "start_ms": 11990,
+              "duration_ms": 5770
+            },
+            {
+              "narration_id": "vo_3",
+              "start_ms": 17920,
+              "duration_ms": 5770
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "vo_0",
+              "start_ms": 130,
+              "duration_ms": 5770,
+              "text": "第一，是满月，月球要来到地球的背日一侧。"
+            },
+            {
+              "narration_id": "vo_1",
+              "start_ms": 6060,
+              "duration_ms": 5770,
+              "text": "第二，满月要够靠近交点，才会撞上地球的影子。"
+            },
+            {
+              "narration_id": "vo_2",
+              "start_ms": 11990,
+              "duration_ms": 5770,
+              "text": "月球没必要穿过影子的正中心，也可能发生偏食。"
+            },
+            {
+              "narration_id": "vo_3",
+              "start_ms": 17920,
+              "duration_ms": 5770,
+              "text": "每个月能等到满月，但两件事不是每个月都会碰在一起。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

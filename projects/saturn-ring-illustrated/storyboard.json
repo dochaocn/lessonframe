@@ -1,0 +1,245 @@
+{
+  "$schema": "../../schemas/storyboard.schema.json",
+  "version": "0.1.0",
+  "project_id": "saturn-ring-illustrated",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "title": "同一组环，两种样子",
+      "objective": "对照张开和侧看的环，固定环面本身。",
+      "estimated_duration_ms": 18000,
+      "parameters": {},
+      "shots": [
+        {
+          "id": "explain",
+          "visual": "对照张开和侧看的环，固定环面本身。按本幕动作标记呈现。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.planet_art.planet_surface"
+          ],
+          "actions": [
+            {
+              "id": "other",
+              "text": "显现近乎侧视的同一个土星环"
+            },
+            {
+              "id": "mark",
+              "text": "标注保持同一个土星"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line_1",
+              "text": "同一颗土星，有时像戴着一顶宽帽，有时只剩细线。"
+            },
+            {
+              "id": "line_2",
+              "text": "变薄的真是土星环吗？先对比两个观察方向。"
+            },
+            {
+              "id": "line_3",
+              "text": "环没有折起来，更没有消失。变的是我们看它的角度。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_02",
+      "title": "圆环不变，投影在变",
+      "objective": "只改变视线离环面的夹角，观察投影短轴。",
+      "estimated_duration_ms": 22000,
+      "parameters": {},
+      "shots": [
+        {
+          "id": "explain",
+          "visual": "只改变视线离环面的夹角，观察投影短轴。按本幕动作标记呈现。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.planet_art.planet_surface"
+          ],
+          "actions": [
+            {
+              "id": "tilt",
+              "text": "减小视线相对环面的夹角"
+            },
+            {
+              "id": "narrow",
+              "text": "进一步压低短轴，长轴不改"
+            },
+            {
+              "id": "length",
+              "text": "提示左右跨度近似不变"
+            },
+            {
+              "id": "edge",
+              "text": "视线接近环面，保留极薄边缘"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line_1",
+              "text": "想象一个薄薄的圆环，斜着看，轮廓会像椭圆。"
+            },
+            {
+              "id": "line_2",
+              "text": "视线越贴近环面，椭圆上下的间距越小。"
+            },
+            {
+              "id": "line_3",
+              "text": "左右的长度几乎不改，因为沿环面的跨度没有变。"
+            },
+            {
+              "id": "line_4",
+              "text": "看得几乎正好侧对时，原来的宽环堆成一条线。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_03",
+      "title": "它宽得惊人，却真的很薄",
+      "objective": "比较主环厚度和环带横向尺度，不用同图夸大误导。",
+      "estimated_duration_ms": 19000,
+      "parameters": {},
+      "shots": [
+        {
+          "id": "explain",
+          "visual": "比较主环厚度和环带横向尺度，不用同图夸大误导。按本幕动作标记呈现。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.planet_art.planet_surface"
+          ],
+          "actions": [
+            {
+              "id": "width",
+              "text": "揭示横向数量级"
+            },
+            {
+              "id": "height",
+              "text": "夸大局部剖面标注厚度"
+            },
+            {
+              "id": "compare",
+              "text": "对比内外轨的同向公转"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line_1",
+              "text": "土星环主要是无数冰块和碎屑，在各自的轨道上跑。"
+            },
+            {
+              "id": "line_2",
+              "text": "环带横向的跨度有数万公里。"
+            },
+            {
+              "id": "line_3",
+              "text": "但其中的主要环，典型厚度只在十米左右。"
+            },
+            {
+              "id": "line_4",
+              "text": "所以从侧边看，薄得几乎分辨不出上下两边。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_04",
+      "title": "为什么有时才变成线",
+      "objective": "区分地球观测过环面与土星太阳光照平面。",
+      "estimated_duration_ms": 21000,
+      "parameters": {},
+      "shots": [
+        {
+          "id": "explain",
+          "visual": "区分地球观测过环面与土星太阳光照平面。按本幕动作标记呈现。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.planet_art.planet_surface",
+            "components.astronomy.shaded_earth"
+          ],
+          "actions": [
+            {
+              "id": "above",
+              "text": "描绘地球从环面上方观察"
+            },
+            {
+              "id": "below",
+              "text": "演示环面下方的观察位置"
+            },
+            {
+              "id": "cross",
+              "text": "对比穿越环面时的方向"
+            },
+            {
+              "id": "note",
+              "text": "显示提示标注"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line_1",
+              "text": "土星绕太阳走，地球跟它的相对位置也一直在变。"
+            },
+            {
+              "id": "line_2",
+              "text": "有时地球看得到环的上面，有时看到环的下面。"
+            },
+            {
+              "id": "line_3",
+              "text": "如果从地球望去的视线刚好穿过环面，就最像一条线。"
+            },
+            {
+              "id": "line_4",
+              "text": "确切日期由两颗行星的位置决定，不是每年都一样。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_05",
+      "title": "消失的是宽度，不是环",
+      "objective": "用斜视和侧视回扣薄环判断。",
+      "estimated_duration_ms": 17000,
+      "parameters": {},
+      "shots": [
+        {
+          "id": "explain",
+          "visual": "用斜视和侧视回扣薄环判断。按本幕动作标记呈现。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.planet_art.planet_surface"
+          ],
+          "actions": [
+            {
+              "id": "open",
+              "text": "环面角度增大，投影重新张开"
+            },
+            {
+              "id": "resolve",
+              "text": "回扣视角而不是环的真实变化"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line_1",
+              "text": "刚才那条细线，左右仍伸出土星的圆盘。"
+            },
+            {
+              "id": "line_2",
+              "text": "如果视线重新离开环面，环就会慢慢展开。"
+            },
+            {
+              "id": "line_3",
+              "text": "因此变窄的是看到的投影，土星环本身一直在那里。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

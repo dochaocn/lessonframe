@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/project.schema.json",
+  "version": "0.1.0",
+  "project_id": "planet-birth-disk-illustrated",
+  "title": "为什么行星大多在同一个平面附近绕太阳转？",
+  "subject": "天文",
+  "audience": "初中生和普通科普观众",
+  "language": "zh-CN",
+  "objectives": [
+    "根据轨道侧视图解释近共面的来历",
+    "比较轨道在侧视图里的高度",
+    "指出收缩和旋转同时存在",
+    "解释上下运动为何减弱",
+    "判断稍微倾斜的轨道能否来自同一张盘"
+  ],
+  "renderer": "manimgx",
+  "art_style": "立体插画",
+  "style": "dark",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "duration_basis": "playback",
+    "target_duration_ms": 73965,
+    "tolerance_ms": 500
+  }
+}

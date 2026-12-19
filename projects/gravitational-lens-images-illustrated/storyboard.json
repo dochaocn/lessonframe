@@ -1,0 +1,375 @@
+{
+  "version": "0.1.0",
+  "project_id": "gravitational-lens-images-illustrated",
+  "$schema": "../../schemas/storyboard.schema.json",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "title": "一张照片里，为什么有几段相似蓝弧",
+      "objective": "使用虚构星系团和蓝色弧像，不冒充真实照片，也不与爱因斯坦十字混淆。",
+      "estimated_duration_ms": 25000,
+      "shots": [
+        {
+          "id": "evidence_1",
+          "visual": "使用虚构星系团和蓝色弧像，不冒充真实照片，也不与爱因斯坦十字混淆。 本镜观察：模型图，不是实拍",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.galaxy_art.spiral_galaxy"
+          ],
+          "actions": [
+            {
+              "id": "show",
+              "text": "模型图，不是实拍"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "这是一张模型图。前面有一个星系团，周围有几段蓝色弧。"
+            }
+          ]
+        },
+        {
+          "id": "evidence_2",
+          "visual": "使用虚构星系团和蓝色弧像，不冒充真实照片，也不与爱因斯坦十字混淆。 本镜观察：多个像，可能同源",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.galaxy_art.spiral_galaxy"
+          ],
+          "actions": [
+            {
+              "id": "show",
+              "text": "多个像，可能同源"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "它们不一定是几座不同的星系，也可能是同一个星系。"
+            }
+          ]
+        },
+        {
+          "id": "evidence_3",
+          "visual": "使用虚构星系团和蓝色弧像，不冒充真实照片，也不与爱因斯坦十字混淆。 本镜观察：同一观察点",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.galaxy_art.spiral_galaxy"
+          ],
+          "actions": [
+            {
+              "id": "show",
+              "text": "同一观察点"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "关键不是相机拍了几次，而是光能从不同方向到达相机。"
+            }
+          ]
+        },
+        {
+          "id": "evidence_4",
+          "visual": "使用虚构星系团和蓝色弧像，不冒充真实照片，也不与爱因斯坦十字混淆。 本镜观察：转到侧视示意",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.galaxy_art.spiral_galaxy"
+          ],
+          "actions": [
+            {
+              "id": "show",
+              "text": "转到侧视示意"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "要看出原因，我们把视角转到光路侧面。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_02",
+      "title": "同一光源，两条光路",
+      "objective": "用倾斜立体透镜星系与位置固定的源、望远镜，绘出两条定性的光线。",
+      "estimated_duration_ms": 25000,
+      "shots": [
+        {
+          "id": "evidence_1",
+          "visual": "用倾斜立体透镜星系与位置固定的源、望远镜，绘出两条定性的光线。 本镜观察：源与观察者位置固定",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.galaxy_art.spiral_galaxy"
+          ],
+          "actions": [
+            {
+              "id": "show",
+              "text": "源与观察者位置固定"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "左边是远处的星系，右边是观察者。"
+            }
+          ]
+        },
+        {
+          "id": "evidence_2",
+          "visual": "用倾斜立体透镜星系与位置固定的源、望远镜，绘出两条定性的光线。 本镜观察：前景质量使时空弯曲",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.galaxy_art.spiral_galaxy"
+          ],
+          "actions": [
+            {
+              "id": "show",
+              "text": "前景质量使时空弯曲"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "中间大质量的星系团，让附近的时空弯曲。"
+            }
+          ]
+        },
+        {
+          "id": "evidence_3",
+          "visual": "用倾斜立体透镜星系与位置固定的源、望远镜，绘出两条定性的光线。 本镜观察：第一条可达路径",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.galaxy_art.spiral_galaxy"
+          ],
+          "actions": [
+            {
+              "id": "show",
+              "text": "第一条可达路径"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "来自同一个星系的光，可以经星系团一侧绕到我们这里。"
+            }
+          ]
+        },
+        {
+          "id": "evidence_4",
+          "visual": "用倾斜立体透镜星系与位置固定的源、望远镜，绘出两条定性的光线。 本镜观察：第二条可达路径",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.galaxy_art.spiral_galaxy"
+          ],
+          "actions": [
+            {
+              "id": "show",
+              "text": "第二条可达路径"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "在合适的排列下，另一边的光也能到达同一个地方。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_03",
+      "title": "望远镜按来光方向给像定位",
+      "objective": "侧视保持静止，虚线沿不同到达方向向源侧反延，不能混入真实光路。",
+      "estimated_duration_ms": 25000,
+      "shots": [
+        {
+          "id": "evidence_1",
+          "visual": "侧视保持静止，虚线沿不同到达方向向源侧反延，不能混入真实光路。 本镜观察：来光方向",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.galaxy_art.spiral_galaxy"
+          ],
+          "actions": [
+            {
+              "id": "show",
+              "text": "来光方向"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "望远镜收到光时，可以测出光从哪个方向来。"
+            }
+          ]
+        },
+        {
+          "id": "evidence_2",
+          "visual": "侧视保持静止，虚线沿不同到达方向向源侧反延，不能混入真实光路。 本镜观察：第一处表观位置",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.galaxy_art.spiral_galaxy"
+          ],
+          "actions": [
+            {
+              "id": "show",
+              "text": "第一处表观位置"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "按第一条光的到达方向反推，会在天空中标出第一个像。"
+            }
+          ]
+        },
+        {
+          "id": "evidence_3",
+          "visual": "侧视保持静止，虚线沿不同到达方向向源侧反延，不能混入真实光路。 本镜观察：第二处表观位置",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.galaxy_art.spiral_galaxy"
+          ],
+          "actions": [
+            {
+              "id": "show",
+              "text": "第二处表观位置"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "第二束光来的方向不同，就标出第二个像。"
+            }
+          ]
+        },
+        {
+          "id": "evidence_4",
+          "visual": "侧视保持静止，虚线沿不同到达方向向源侧反延，不能混入真实光路。 本镜观察：实线：光路；虚线：反推方向",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.galaxy_art.spiral_galaxy"
+          ],
+          "actions": [
+            {
+              "id": "show",
+              "text": "实线：光路；虚线：反推方向"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "虚线只是反推方向，实际走的路线仍是那些弯曲的实线。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_04",
+      "title": "摆放一变，从弧像到环",
+      "objective": "回到像平面，比对不同轴对齐程度，补充用光谱检验。",
+      "estimated_duration_ms": 25000,
+      "shots": [
+        {
+          "id": "evidence_1",
+          "visual": "回到像平面，比对不同轴对齐程度，补充用光谱检验。 本镜观察：近似对准：可能成环",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.galaxy_art.spiral_galaxy"
+          ],
+          "actions": [
+            {
+              "id": "show",
+              "text": "近似对准：可能成环"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "若背景源与近似对称的透镜对得很准，就可能看到一个环。"
+            }
+          ]
+        },
+        {
+          "id": "evidence_2",
+          "visual": "回到像平面，比对不同轴对齐程度，补充用光谱检验。 本镜观察：一般排列：可能见多段弧",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.galaxy_art.spiral_galaxy"
+          ],
+          "actions": [
+            {
+              "id": "show",
+              "text": "一般排列：可能见多段弧"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "排列不一样，拉长的像就可能分成几段弧。"
+            }
+          ]
+        },
+        {
+          "id": "evidence_3",
+          "visual": "回到像平面，比对不同轴对齐程度，补充用光谱检验。 本镜观察：光谱帮助核验同源",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.galaxy_art.spiral_galaxy"
+          ],
+          "actions": [
+            {
+              "id": "show",
+              "text": "光谱帮助核验同源"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "天文学家也会比较各个像的光谱，看看是不是来自同一个源。"
+            }
+          ]
+        },
+        {
+          "id": "evidence_4",
+          "visual": "回到像平面，比对不同轴对齐程度，补充用光谱检验。 本镜观察：多个像 ≠ 多个星系",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.galaxy_art.spiral_galaxy"
+          ],
+          "actions": [
+            {
+              "id": "show",
+              "text": "多个像 ≠ 多个星系"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "所以照片里重复的，有时是同一个星系留下的几条光路。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

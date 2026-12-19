@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/project.schema.json",
+  "version": "0.1.0",
+  "project_id": "star-scintillation-illustrated",
+  "title": "为什么星星看起来会眨眼？",
+  "subject": "太空篇 · 从太阳系看星空",
+  "audience": "初中生和普通观众",
+  "language": "zh-CN",
+  "objectives": [
+    "区分星源恒定与接收亮度起伏",
+    "观察固定口径和折射聚散",
+    "从盘面多路径解释平均"
+  ],
+  "renderer": "manimgx",
+  "style": "dark",
+  "art_style": "立体插画",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "duration_basis": "playback",
+    "target_duration_ms": 97900,
+    "tolerance_ms": 3500
+  }
+}

@@ -1,0 +1,304 @@
+{
+  "$schema": "../../schemas/timeline.schema.json",
+  "version": "0.1.0",
+  "project_id": "moon-phase-geometry-illustrated",
+  "timing": "estimated",
+  "scenes": [
+    {
+      "scene_id": "scene_01",
+      "shots": [
+        {
+          "shot_id": "main",
+          "duration_ms": 24000,
+          "actions": [
+            {
+              "action_id": "open",
+              "start_ms": 80,
+              "duration_ms": 1350
+            },
+            {
+              "action_id": "sample",
+              "start_ms": 5800,
+              "duration_ms": 2200
+            },
+            {
+              "action_id": "explain",
+              "start_ms": 11900,
+              "duration_ms": 2200
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "vo_0",
+              "start_ms": 130,
+              "duration_ms": 5770
+            },
+            {
+              "narration_id": "vo_1",
+              "start_ms": 6060,
+              "duration_ms": 5770
+            },
+            {
+              "narration_id": "vo_2",
+              "start_ms": 11990,
+              "duration_ms": 5770
+            },
+            {
+              "narration_id": "vo_3",
+              "start_ms": 17920,
+              "duration_ms": 5770
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "vo_0",
+              "start_ms": 130,
+              "duration_ms": 5770,
+              "text": "细细的蛾眉月，半面亮的弦月，还有几乎整个都亮的满月。"
+            },
+            {
+              "narration_id": "vo_1",
+              "start_ms": 6060,
+              "duration_ms": 5770,
+              "text": "这三个轮廓看起来不同，仔细看，背后的球其实一样大。"
+            },
+            {
+              "narration_id": "vo_2",
+              "start_ms": 11990,
+              "duration_ms": 5770,
+              "text": "月球不会把自己点亮，明亮的部分是反射了阳光。"
+            },
+            {
+              "narration_id": "vo_3",
+              "start_ms": 17920,
+              "duration_ms": 5770,
+              "text": "它所处的位置变了，我们能看见的受光面就变了。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_02",
+      "shots": [
+        {
+          "shot_id": "main",
+          "duration_ms": 24000,
+          "actions": [
+            {
+              "action_id": "open",
+              "start_ms": 80,
+              "duration_ms": 1350
+            },
+            {
+              "action_id": "sample",
+              "start_ms": 5800,
+              "duration_ms": 2200
+            },
+            {
+              "action_id": "explain",
+              "start_ms": 11900,
+              "duration_ms": 2200
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "vo_0",
+              "start_ms": 130,
+              "duration_ms": 5770
+            },
+            {
+              "narration_id": "vo_1",
+              "start_ms": 6060,
+              "duration_ms": 5770
+            },
+            {
+              "narration_id": "vo_2",
+              "start_ms": 11990,
+              "duration_ms": 5770
+            },
+            {
+              "narration_id": "vo_3",
+              "start_ms": 17920,
+              "duration_ms": 5770
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "vo_0",
+              "start_ms": 130,
+              "duration_ms": 5770,
+              "text": "这张轨道俯视图里，让太阳始终在画面的右边。"
+            },
+            {
+              "narration_id": "vo_1",
+              "start_ms": 6060,
+              "duration_ms": 5770,
+              "text": "这些月球表示同一个月球先后经过的几个位置。"
+            },
+            {
+              "narration_id": "vo_2",
+              "start_ms": 11990,
+              "duration_ms": 5770,
+              "text": "每次都是朝太阳的一半受光，俯视图里都是右侧亮。"
+            },
+            {
+              "narration_id": "vo_3",
+              "start_ms": 17920,
+              "duration_ms": 5770,
+              "text": "但地球看向三个位置的方向不一样，接下来换视角。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_03",
+      "shots": [
+        {
+          "shot_id": "main",
+          "duration_ms": 24000,
+          "actions": [
+            {
+              "action_id": "open",
+              "start_ms": 80,
+              "duration_ms": 1350
+            },
+            {
+              "action_id": "sample",
+              "start_ms": 5800,
+              "duration_ms": 2200
+            },
+            {
+              "action_id": "explain",
+              "start_ms": 11900,
+              "duration_ms": 2200
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "vo_0",
+              "start_ms": 130,
+              "duration_ms": 5770
+            },
+            {
+              "narration_id": "vo_1",
+              "start_ms": 6060,
+              "duration_ms": 5770
+            },
+            {
+              "narration_id": "vo_2",
+              "start_ms": 11990,
+              "duration_ms": 5770
+            },
+            {
+              "narration_id": "vo_3",
+              "start_ms": 17920,
+              "duration_ms": 5770
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "vo_0",
+              "start_ms": 130,
+              "duration_ms": 5770,
+              "text": "月亮离太阳方向很近时，我们主要看见它背光的一面。"
+            },
+            {
+              "narration_id": "vo_1",
+              "start_ms": 6060,
+              "duration_ms": 5770,
+              "text": "当月球位于一侧，我们能看见一半亮面和一半暗面。"
+            },
+            {
+              "narration_id": "vo_2",
+              "start_ms": 11990,
+              "duration_ms": 5770,
+              "text": "背向太阳时，月球被照亮的一面朝着我们，接近满月。"
+            },
+            {
+              "narration_id": "vo_3",
+              "start_ms": 17920,
+              "duration_ms": 5770,
+              "text": "亮面的比例能从几乎为零，连续变化到接近全部。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_04",
+      "shots": [
+        {
+          "shot_id": "main",
+          "duration_ms": 24000,
+          "actions": [
+            {
+              "action_id": "open",
+              "start_ms": 80,
+              "duration_ms": 1350
+            },
+            {
+              "action_id": "sample",
+              "start_ms": 5800,
+              "duration_ms": 2200
+            },
+            {
+              "action_id": "explain",
+              "start_ms": 11900,
+              "duration_ms": 2200
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "vo_0",
+              "start_ms": 130,
+              "duration_ms": 5770
+            },
+            {
+              "narration_id": "vo_1",
+              "start_ms": 6060,
+              "duration_ms": 5770
+            },
+            {
+              "narration_id": "vo_2",
+              "start_ms": 11990,
+              "duration_ms": 5770
+            },
+            {
+              "narration_id": "vo_3",
+              "start_ms": 17920,
+              "duration_ms": 5770
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "vo_0",
+              "start_ms": 130,
+              "duration_ms": 5770,
+              "text": "普通满月虽然大致背对太阳，却通常从地影上方或下方经过。"
+            },
+            {
+              "narration_id": "vo_1",
+              "start_ms": 6060,
+              "duration_ms": 5770,
+              "text": "只有满足月食几何条件，地球的影子才遮到月球。"
+            },
+            {
+              "narration_id": "vo_2",
+              "start_ms": 11990,
+              "duration_ms": 5770,
+              "text": "平常月相不是哪里被地球遮住，而是我们看到的亮面不同。"
+            },
+            {
+              "narration_id": "vo_3",
+              "start_ms": 17920,
+              "duration_ms": 5770,
+              "text": "所以球还是同一个球，变的是看它受光半球的角度。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

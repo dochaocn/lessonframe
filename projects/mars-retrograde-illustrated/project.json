@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/project.schema.json",
+  "version": "0.1.0",
+  "project_id": "mars-retrograde-illustrated",
+  "title": "为什么火星有时会在星空中倒着走？",
+  "subject": "太空篇 · 走近太阳和行星",
+  "audience": "初中生与普通科普观众",
+  "language": "zh-CN",
+  "objectives": [
+    "用固定星座对照标出火星位置的变化。",
+    "用内外轨及共同时间定位地球赶上火星。",
+    "比较超越前中后的三条从地球出发的方向。",
+    "从角度模拟图读转向而不是火星轨道反转。",
+    "回到原观察参照解释谁在动。"
+  ],
+  "renderer": "manimgx",
+  "style": "dark",
+  "art_style": "立体插画",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "target_duration_ms": 102200,
+    "tolerance_ms": 0,
+    "duration_basis": "playback"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schemas/project.schema.json",
+  "version": "0.1.0",
+  "project_id": "venus-hotter-than-mercury-illustrated",
+  "title": "为什么金星比水星离太阳远，表面却更热？",
+  "subject": "太空篇 · 走近太阳和行星",
+  "audience": "初中生与普通科普观众",
+  "language": "zh-CN",
+  "renderer": "manimgx",
+  "style": "dark",
+  "art_style": "立体插画",
+  "objectives": [
+    "根据可见证据说出物理过程及适用条件。",
+    "将图中模型与真实观测作区分。"
+  ],
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "duration_basis": "playback",
+    "target_duration_ms": 103100,
+    "tolerance_ms": 0
+  }
+}

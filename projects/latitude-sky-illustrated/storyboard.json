@@ -1,0 +1,511 @@
+{
+  "$schema": "../../schemas/storyboard.schema.json",
+  "version": "0.1.0",
+  "project_id": "latitude-sky-illustrated",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "title": "同一颗星，两处地平线",
+      "objective": "确定当地的上方",
+      "parameters": {
+        "latitude": 40,
+        "polar_distance": 10,
+        "cues": [
+          "从地球两侧看天空",
+          "两个人脚下都是地心方向",
+          "当地的水平线",
+          "地平线把天空分成两半"
+        ]
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "沿地球子午面看同一经度的两个观测点。标出北纬和南纬各四十度的点，下方提示“从地球两侧看天空”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.orbital_art.relief_earth",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“从地球两侧看天空”"
+            },
+            {
+              "id": "show",
+              "text": "标出北纬和南纬各四十度的点"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "两位朋友，一位在北纬四十度，另一位在南纬四十度。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "沿地球子午面看同一经度的两个观测点。从地心向两处延长半径，下方提示“两个人脚下都是地心方向”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.orbital_art.relief_earth",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“两个人脚下都是地心方向”"
+            },
+            {
+              "id": "show",
+              "text": "从地心向两处延长半径"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "他们都觉得自己站得笔直，可头顶指向的方向并不一样。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "沿地球子午面看同一经度的两个观测点。在两点各画垂直半径的切线，下方提示“当地的水平线”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.orbital_art.relief_earth",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“当地的水平线”"
+            },
+            {
+              "id": "show",
+              "text": "在两点各画垂直半径的切线"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "在两人脚下各画一条水平线。它们分别垂直于当地的竖直方向。"
+            }
+          ]
+        },
+        {
+          "id": "step_4",
+          "visual": "沿地球子午面看同一经度的两个观测点。从两处向外标出可见一侧，下方提示“地平线把天空分成两半”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.orbital_art.relief_earth",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“地平线把天空分成两半”"
+            },
+            {
+              "id": "show",
+              "text": "从两处向外标出可见一侧"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "忽略山和楼房，星星要在各自的地平线上方，才有机会被看见。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 20934
+    },
+    {
+      "id": "scene_02",
+      "title": "抬头寻找天球北极",
+      "objective": "比较同一方向在两地的高度",
+      "parameters": {
+        "latitude": 40,
+        "polar_distance": 10,
+        "cues": [
+          "两人都面向北方",
+          "北纬四十度，地平线上方",
+          "南纬四十度，地平线下方",
+          "地球挡住了视线"
+        ]
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "并排局部图，地平线水平，向北均为右。标出两个图的北方地平点，下方提示“两人都面向北方”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.orbital_art.relief_earth",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“两人都面向北方”"
+            },
+            {
+              "id": "show",
+              "text": "标出两个图的北方地平点"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "把两人的地平线都摆平，面向北方，看看地轴往北指的方向。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "并排局部图，地平线水平，向北均为右。左侧向上画四十度光线，下方提示“北纬四十度，地平线上方”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.orbital_art.relief_earth",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“北纬四十度，地平线上方”"
+            },
+            {
+              "id": "show",
+              "text": "左侧向上画四十度光线"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "在北纬四十度，天球北极就在北方地平线上方四十度左右。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "并排局部图，地平线水平，向北均为右。右侧向下画四十度虚线，下方提示“南纬四十度，地平线下方”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.orbital_art.relief_earth",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“南纬四十度，地平线下方”"
+            },
+            {
+              "id": "show",
+              "text": "右侧向下画四十度虚线"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "到了南纬四十度，同一个方向却在地平线以下四十度。"
+            }
+          ]
+        },
+        {
+          "id": "step_4",
+          "visual": "并排局部图，地平线水平，向北均为右。标暗右侧地面并标记不可见方向，下方提示“地球挡住了视线”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.orbital_art.relief_earth",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“地球挡住了视线”"
+            },
+            {
+              "id": "show",
+              "text": "标暗右侧地面并标记不可见方向"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "所以住在这里的朋友，无论等到夜里几点，也看不到北极星。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 20711
+    },
+    {
+      "id": "scene_03",
+      "title": "转一圈能不能等到它",
+      "objective": "判断周日运动能否改变可见性",
+      "parameters": {
+        "latitude": 40,
+        "polar_distance": 10,
+        "cues": [
+          "挑一颗离北天极很近的星",
+          "北方站点，最低仍有三十度",
+          "南方站点，最高也差三十度",
+          "换一边看南天，情况反过来"
+        ]
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "两图各自保持地平线，显示北天极附近星的高度范围。在两图标出离天极十度的星，下方提示“挑一颗离北天极很近的星”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.orbital_art.relief_earth",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“挑一颗离北天极很近的星”"
+            },
+            {
+              "id": "show",
+              "text": "在两图标出离天极十度的星"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "再挑一颗离天球北极十度的星，让地球自转一圈。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "两图各自保持地平线，显示北天极附近星的高度范围。左图星高从五十度降到三十度，下方提示“北方站点，最低仍有三十度”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.orbital_art.relief_earth",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“北方站点，最低仍有三十度”"
+            },
+            {
+              "id": "show",
+              "text": "左图星高从五十度降到三十度"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "在北边的站点，它降到最低时，也还在地平线上方三十度。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "两图各自保持地平线，显示北天极附近星的高度范围。右图星高从负五十度升到负三十度，下方提示“南方站点，最高也差三十度”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.orbital_art.relief_earth",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“南方站点，最高也差三十度”"
+            },
+            {
+              "id": "show",
+              "text": "右图星高从负五十度升到负三十度"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "在南边的站点，它升到最高时，离钻出地平线还差三十度。"
+            }
+          ]
+        },
+        {
+          "id": "step_4",
+          "visual": "两图各自保持地平线，显示北天极附近星的高度范围。标注南天极附近的对称关系，下方提示“换一边看南天，情况反过来”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.orbital_art.relief_earth",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“换一边看南天，情况反过来”"
+            },
+            {
+              "id": "show",
+              "text": "标注南天极附近的对称关系"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "换成南天极附近的星，两个站点的情况就反过来了。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 19971
+    },
+    {
+      "id": "scene_04",
+      "title": "两片星空有没有交集",
+      "objective": "判断两地能否共享一颗星",
+      "parameters": {
+        "latitude": 40,
+        "polar_distance": 10,
+        "cues": [
+          "这次挑天赤道上的星",
+          "同一时刻，星星经过上中天",
+          "两个人都有机会看见吗？",
+          "两地都高出地平线五十度"
+        ]
+      },
+      "shots": [
+        {
+          "id": "step_1",
+          "visual": "同经度两个站点改看天赤道上的恒星，面向各自赤道方向。在地球剖面画出赤道延长线，下方提示“这次挑天赤道上的星”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.orbital_art.relief_earth",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“这次挑天赤道上的星”"
+            },
+            {
+              "id": "show",
+              "text": "在地球剖面画出赤道延长线"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "把地球赤道向天空延伸，得到天赤道。这次选它上面的一颗星。"
+            }
+          ]
+        },
+        {
+          "id": "step_2",
+          "visual": "同经度两个站点改看天赤道上的恒星，面向各自赤道方向。两站画出平行于赤道的视线，下方提示“同一时刻，星星经过上中天”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.orbital_art.relief_earth",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“同一时刻，星星经过上中天”"
+            },
+            {
+              "id": "show",
+              "text": "两站画出平行于赤道的视线"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "让两位朋友站在同一条经线上，等这颗星升到当天最高处。"
+            }
+          ]
+        },
+        {
+          "id": "step_3",
+          "visual": "同经度两个站点改看天赤道上的恒星，面向各自赤道方向。保留两条地平线作比较，下方提示“两个人都有机会看见吗？”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.orbital_art.relief_earth",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“两个人都有机会看见吗？”"
+            },
+            {
+              "id": "show",
+              "text": "保留两条地平线作比较"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "两个人都有机会看见吗？"
+            }
+          ]
+        },
+        {
+          "id": "step_4",
+          "visual": "同经度两个站点改看天赤道上的恒星，面向各自赤道方向。同时标出两处仰角，下方提示“两地都高出地平线五十度”。",
+          "assets": [
+            "components.guided.guided_steps",
+            "components.astronomy.rim_stars",
+            "components.astronomy.blank_stars",
+            "components.orbital_art.relief_earth",
+            "components.space_view.star_point"
+          ],
+          "actions": [
+            {
+              "id": "cue",
+              "text": "显示观察提示“两地都高出地平线五十度”"
+            },
+            {
+              "id": "show",
+              "text": "同时标出两处仰角"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "有！两地的仰角都是五十度。南北的星空各有独特的部分，也有共同的部分。"
+            }
+          ]
+        }
+      ],
+      "estimated_duration_ms": 22195
+    }
+  ]
+}

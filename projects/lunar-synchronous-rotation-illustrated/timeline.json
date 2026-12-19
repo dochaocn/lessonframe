@@ -1,0 +1,423 @@
+{
+  "$schema": "../../schemas/timeline.schema.json",
+  "version": "0.1.0",
+  "project_id": "lunar-synchronous-rotation-illustrated",
+  "timing": "estimated",
+  "scenes": [
+    {
+      "scene_id": "scene_01",
+      "shots": [
+        {
+          "shot_id": "beat_01",
+          "duration_ms": 6600,
+          "actions": [
+            {
+              "action_id": "demonstrate",
+              "start_ms": 350,
+              "duration_ms": 5700
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 6300
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 6300,
+              "text": "把月面的一个地标贴上金色标记，看看它朝哪里。"
+            }
+          ]
+        },
+        {
+          "shot_id": "beat_02",
+          "duration_ms": 6800,
+          "actions": [
+            {
+              "action_id": "demonstrate",
+              "start_ms": 350,
+              "duration_ms": 5900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 6500
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 6500,
+              "text": "月球在不同位置时，金点总大致朝着地球。"
+            }
+          ]
+        },
+        {
+          "shot_id": "beat_03",
+          "duration_ms": 6000,
+          "actions": [
+            {
+              "action_id": "demonstrate",
+              "start_ms": 350,
+              "duration_ms": 5100
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 5700
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 5700,
+              "text": "难道月球根本没自转？用下一张图试一试。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_02",
+      "shots": [
+        {
+          "shot_id": "beat_01",
+          "duration_ms": 6600,
+          "actions": [
+            {
+              "action_id": "demonstrate",
+              "start_ms": 350,
+              "duration_ms": 5700
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 6300
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 6300,
+              "text": "让月球绕地球走，但金点始终朝画面左边。"
+            }
+          ]
+        },
+        {
+          "shot_id": "beat_02",
+          "duration_ms": 6800,
+          "actions": [
+            {
+              "action_id": "demonstrate",
+              "start_ms": 350,
+              "duration_ms": 5900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 6500
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 6500,
+              "text": "到了地球上方，金点已经不正对地球了。"
+            }
+          ]
+        },
+        {
+          "shot_id": "beat_03",
+          "duration_ms": 6000,
+          "actions": [
+            {
+              "action_id": "demonstrate",
+              "start_ms": 350,
+              "duration_ms": 5100
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 5700
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 5700,
+              "text": "从起点算，走到半圈时，就换另一面朝向地球。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_03",
+      "shots": [
+        {
+          "shot_id": "beat_01",
+          "duration_ms": 6600,
+          "actions": [
+            {
+              "action_id": "demonstrate",
+              "start_ms": 350,
+              "duration_ms": 5700
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 6300
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 6300,
+              "text": "真的月球从右边走到上面时，自己也转四分之一圈。"
+            }
+          ]
+        },
+        {
+          "shot_id": "beat_02",
+          "duration_ms": 6800,
+          "actions": [
+            {
+              "action_id": "demonstrate",
+              "start_ms": 350,
+              "duration_ms": 5900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 6500
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 6500,
+              "text": "它走到左边时，两种转动都累计了半圈。"
+            }
+          ]
+        },
+        {
+          "shot_id": "beat_03",
+          "duration_ms": 6000,
+          "actions": [
+            {
+              "action_id": "demonstrate",
+              "start_ms": 350,
+              "duration_ms": 5100
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 5700
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 5700,
+              "text": "走完一圈，它自己也转完一圈，金点始终朝向地球。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_04",
+      "shots": [
+        {
+          "shot_id": "beat_01",
+          "duration_ms": 6600,
+          "actions": [
+            {
+              "action_id": "demonstrate",
+              "start_ms": 350,
+              "duration_ms": 5700
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 6300
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 6300,
+              "text": "月球绕地球一圈大约二十七点三天。"
+            }
+          ]
+        },
+        {
+          "shot_id": "beat_02",
+          "duration_ms": 6800,
+          "actions": [
+            {
+              "action_id": "demonstrate",
+              "start_ms": 350,
+              "duration_ms": 5900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 6500
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 6500,
+              "text": "它自己转一圈大致也是这个时间，方向也一样。"
+            }
+          ]
+        },
+        {
+          "shot_id": "beat_03",
+          "duration_ms": 6000,
+          "actions": [
+            {
+              "action_id": "demonstrate",
+              "start_ms": 350,
+              "duration_ms": 5100
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 5700
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 5700,
+              "text": "潮汐作用让月球长期演化，最终锁定了这样的节奏。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_05",
+      "shots": [
+        {
+          "shot_id": "beat_01",
+          "duration_ms": 6600,
+          "actions": [
+            {
+              "action_id": "demonstrate",
+              "start_ms": 350,
+              "duration_ms": 5700
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 6300
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 6300,
+              "text": "月球背面同样会被太阳照亮，这和朝向地球是两回事。"
+            }
+          ]
+        },
+        {
+          "shot_id": "beat_02",
+          "duration_ms": 6800,
+          "actions": [
+            {
+              "action_id": "demonstrate",
+              "start_ms": 350,
+              "duration_ms": 5900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 6500
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 6500,
+              "text": "细看时，月球会轻轻摇摆，边缘还能多露出一点。"
+            }
+          ]
+        },
+        {
+          "shot_id": "beat_03",
+          "duration_ms": 6000,
+          "actions": [
+            {
+              "action_id": "demonstrate",
+              "start_ms": 350,
+              "duration_ms": 5100
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 5700
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 5700,
+              "text": "所以我们看到的是大致相同的一面，不是完全不变。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

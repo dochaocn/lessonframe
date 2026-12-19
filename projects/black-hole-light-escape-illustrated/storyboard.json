@@ -1,0 +1,375 @@
+{
+  "version": "0.1.0",
+  "project_id": "black-hole-light-escape-illustrated",
+  "$schema": "../../schemas/storyboard.schema.json",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "title": "黑洞不是把光变慢的地方",
+      "objective": "从外部吸积盘示意切到独立视界截面，明确两种图像的定义不同。",
+      "estimated_duration_ms": 25000,
+      "shots": [
+        {
+          "id": "evidence_1",
+          "visual": "从外部吸积盘示意切到独立视界截面，明确两种图像的定义不同。 本镜观察：周围能发光，内部光不逃逸",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.black_hole.orbit"
+          ],
+          "actions": [
+            {
+              "id": "show",
+              "text": "周围能发光，内部光不逃逸"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "我们可以看见黑洞附近的发光物质，却收不到里面发出来的光。"
+            }
+          ]
+        },
+        {
+          "id": "evidence_2",
+          "visual": "从外部吸积盘示意切到独立视界截面，明确两种图像的定义不同。 本镜观察：事件视界",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.black_hole.orbit"
+          ],
+          "actions": [
+            {
+              "id": "show",
+              "text": "事件视界"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "把这条不能向外传信号的边界，叫作事件视界。"
+            }
+          ]
+        },
+        {
+          "id": "evidence_3",
+          "visual": "从外部吸积盘示意切到独立视界截面，明确两种图像的定义不同。 本镜观察：不是实体墙，也不是亮环",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.black_hole.orbit"
+          ],
+          "actions": [
+            {
+              "id": "show",
+              "text": "不是实体墙，也不是亮环"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "它不是挡光的实体墙，也不是那圈发亮的物质。"
+            }
+          ]
+        },
+        {
+          "id": "evidence_4",
+          "visual": "从外部吸积盘示意切到独立视界截面，明确两种图像的定义不同。 本镜观察：切换到时空图",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.black_hole.orbit"
+          ],
+          "actions": [
+            {
+              "id": "show",
+              "text": "切换到时空图"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "要看出理由，换一张能同时画位置和未来的图。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_02",
+      "title": "从视界外发出的光有路可走",
+      "objective": "时空屏横向面积半径，纵向未来，外侧外向和内向路径分离。",
+      "estimated_duration_ms": 25000,
+      "shots": [
+        {
+          "id": "evidence_1",
+          "visual": "时空屏横向面积半径，纵向未来，外侧外向和内向路径分离。 本镜观察：横向：离中心距离；纵向：未来",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.black_hole.orbit"
+          ],
+          "actions": [
+            {
+              "id": "show",
+              "text": "横向：离中心距离；纵向：未来"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "在图上，右边离中心更远，向上表示走向未来。"
+            }
+          ]
+        },
+        {
+          "id": "evidence_2",
+          "visual": "时空屏横向面积半径，纵向未来，外侧外向和内向路径分离。 本镜观察：金线：事件视界",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.black_hole.orbit"
+          ],
+          "actions": [
+            {
+              "id": "show",
+              "text": "金线：事件视界"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "这条金线标出事件视界，右边是视界外。"
+            }
+          ]
+        },
+        {
+          "id": "evidence_3",
+          "visual": "时空屏横向面积半径，纵向未来，外侧外向和内向路径分离。 本镜观察：向外光：能远离中心",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.black_hole.orbit"
+          ],
+          "actions": [
+            {
+              "id": "show",
+              "text": "向外光：能远离中心"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "同一个起点，向外发的光可以去到更大的半径。"
+            }
+          ]
+        },
+        {
+          "id": "evidence_4",
+          "visual": "时空屏横向面积半径，纵向未来，外侧外向和内向路径分离。 本镜观察：向内光：趋向中心",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.black_hole.orbit"
+          ],
+          "actions": [
+            {
+              "id": "show",
+              "text": "向内光：趋向中心"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "也可以把光向内发出，让它朝较小的半径传播。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_03",
+      "title": "越过边界，就没有向外的未来路径",
+      "objective": "保持坐标，以同一个外向发射比较视界上与内侧。",
+      "estimated_duration_ms": 25000,
+      "shots": [
+        {
+          "id": "evidence_1",
+          "visual": "保持坐标，以同一个外向发射比较视界上与内侧。 本镜观察：起点恰好在视界上",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.black_hole.orbit"
+          ],
+          "actions": [
+            {
+              "id": "show",
+              "text": "起点恰好在视界上"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "如果从视界上，正好向外发一束光，会怎样？"
+            }
+          ]
+        },
+        {
+          "id": "evidence_2",
+          "visual": "保持坐标，以同一个外向发射比较视界上与内侧。 本镜观察：沿视界，不越到外面",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.black_hole.orbit"
+          ],
+          "actions": [
+            {
+              "id": "show",
+              "text": "沿视界，不越到外面"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "它的路径沿着视界向未来走，却不会跑到外面。"
+            }
+          ]
+        },
+        {
+          "id": "evidence_3",
+          "visual": "保持坐标，以同一个外向发射比较视界上与内侧。 本镜观察：起点在视界内：半径仍减小",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.black_hole.orbit"
+          ],
+          "actions": [
+            {
+              "id": "show",
+              "text": "起点在视界内：半径仍减小"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "而从视界里面再向外发光，半径也只会继续减小。"
+            }
+          ]
+        },
+        {
+          "id": "evidence_4",
+          "visual": "保持坐标，以同一个外向发射比较视界上与内侧。 本镜观察：局部光速不变",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.black_hole.orbit"
+          ],
+          "actions": [
+            {
+              "id": "show",
+              "text": "局部光速不变"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "这不是光突然变慢了，而是能通往的未来方向变了。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_04",
+      "title": "看得见外侧，却收不到内侧的消息",
+      "objective": "便于对比的空间化小窗与坐标示意共同支撑回顾。",
+      "estimated_duration_ms": 25000,
+      "shots": [
+        {
+          "id": "evidence_1",
+          "visual": "便于对比的空间化小窗与坐标示意共同支撑回顾。 本镜观察：局部测量：光速不变",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.black_hole.orbit"
+          ],
+          "actions": [
+            {
+              "id": "show",
+              "text": "局部测量：光速不变"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "站在光附近测量，它在真空里仍以正常的光速传播。"
+            }
+          ]
+        },
+        {
+          "id": "evidence_2",
+          "visual": "便于对比的空间化小窗与坐标示意共同支撑回顾。 本镜观察：逃逸需要可达路径",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.black_hole.orbit"
+          ],
+          "actions": [
+            {
+              "id": "show",
+              "text": "逃逸需要可达路径"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "但是逃出去需要一条能一直通向外部的未来路径。"
+            }
+          ]
+        },
+        {
+          "id": "evidence_3",
+          "visual": "便于对比的空间化小窗与坐标示意共同支撑回顾。 本镜观察：视界内无外逃路径",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.black_hole.orbit"
+          ],
+          "actions": [
+            {
+              "id": "show",
+              "text": "视界内无外逃路径"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "视界内没有这样的路，所以连光也逃不出去。"
+            }
+          ]
+        },
+        {
+          "id": "evidence_4",
+          "visual": "便于对比的空间化小窗与坐标示意共同支撑回顾。 本镜观察：边界隔开能否传出去的信息",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.black_hole.orbit"
+          ],
+          "actions": [
+            {
+              "id": "show",
+              "text": "边界隔开能否传出去的信息"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "这就是事件视界的含义。它挡住的是因果联系，不是把光拦下来。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,362 @@
+{
+  "$schema": "../../schemas/storyboard.schema.json",
+  "version": "0.1.0",
+  "project_id": "orbital-period-altitude-illustrated",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "title": "两颗卫星的太空赛道",
+      "objective": "两颗卫星的太空赛道",
+      "estimated_duration_ms": 19400,
+      "parameters": {
+        "view": "同一颗地球 · 圆轨道"
+      },
+      "shots": [
+        {
+          "id": "beat_01",
+          "visual": "同方向靠地球近的青色轨与外侧金色轨。",
+          "assets": [
+            "components.orbital_art.relief_earth",
+            "components.astronomy.rim_stars"
+          ],
+          "actions": [
+            {
+              "id": "demonstrate",
+              "text": "同方向靠地球近的青色轨与外侧金色轨。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line",
+              "text": "一内一外两条圆轨道，两颗卫星从同一方向出发。"
+            }
+          ]
+        },
+        {
+          "id": "beat_02",
+          "visual": "点亮共同出发射线。",
+          "assets": [
+            "components.orbital_art.relief_earth",
+            "components.astronomy.rim_stars"
+          ],
+          "actions": [
+            {
+              "id": "demonstrate",
+              "text": "点亮共同出发射线。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line",
+              "text": "外圈离地球中心更远。猜猜哪颗先绕回起点？"
+            }
+          ]
+        },
+        {
+          "id": "beat_03",
+          "visual": "同步开跑至首个关键角。",
+          "assets": [
+            "components.orbital_art.relief_earth",
+            "components.astronomy.rim_stars"
+          ],
+          "actions": [
+            {
+              "id": "demonstrate",
+              "text": "同步开跑至首个关键角。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line",
+              "text": "同时放行，只比较它们跑过了圆的多少。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_02",
+      "title": "同一小时，高轨少走一大段",
+      "objective": "同一小时，高轨少走一大段",
+      "estimated_duration_ms": 19400,
+      "parameters": {
+        "view": "同一小时 · 地心扫角"
+      },
+      "shots": [
+        {
+          "id": "beat_01",
+          "visual": "同时开始移动，目标是共同一小时端点。",
+          "assets": [
+            "components.orbital_art.relief_earth",
+            "components.astronomy.rim_stars"
+          ],
+          "actions": [
+            {
+              "id": "demonstrate",
+              "text": "同时开始移动，目标是共同一小时端点。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line",
+              "text": "一小时后，内圈卫星已经绕过半圈。"
+            }
+          ]
+        },
+        {
+          "id": "beat_02",
+          "visual": "保留卫星停点与外圈角弧。",
+          "assets": [
+            "components.orbital_art.relief_earth",
+            "components.astronomy.rim_stars"
+          ],
+          "actions": [
+            {
+              "id": "demonstrate",
+              "text": "保留卫星停点与外圈角弧。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line",
+              "text": "外圈卫星只转了不到四分之一圈。"
+            }
+          ]
+        },
+        {
+          "id": "beat_03",
+          "visual": "标明两个实际角度。",
+          "assets": [
+            "components.orbital_art.relief_earth",
+            "components.astronomy.rim_stars"
+          ],
+          "actions": [
+            {
+              "id": "demonstrate",
+              "text": "标明两个实际角度。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line",
+              "text": "内圈扫过约二百二十二度，外圈约七十九度。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_03",
+      "title": "外圈的一圈，本来就更长",
+      "objective": "外圈的一圈，本来就更长",
+      "estimated_duration_ms": 19400,
+      "parameters": {
+        "view": "圆周长度 · 对照示意"
+      },
+      "shots": [
+        {
+          "id": "beat_01",
+          "visual": "左侧保留轨道参照，右侧展开内圈。",
+          "assets": [
+            "components.orbital_art.relief_earth",
+            "components.astronomy.rim_stars"
+          ],
+          "actions": [
+            {
+              "id": "demonstrate",
+              "text": "左侧保留轨道参照，右侧展开内圈。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line",
+              "text": "把两条轨道各自展开，外圈对应更长的路。"
+            }
+          ]
+        },
+        {
+          "id": "beat_02",
+          "visual": "展开外圈，起点对齐。",
+          "assets": [
+            "components.orbital_art.relief_earth",
+            "components.astronomy.rim_stars"
+          ],
+          "actions": [
+            {
+              "id": "demonstrate",
+              "text": "展开外圈，起点对齐。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line",
+              "text": "这两条示意轨道，离地心分别是七千和一万四千公里。"
+            }
+          ]
+        },
+        {
+          "id": "beat_03",
+          "visual": "突出两倍长度和地心半径。",
+          "assets": [
+            "components.orbital_art.relief_earth",
+            "components.astronomy.rim_stars"
+          ],
+          "actions": [
+            {
+              "id": "demonstrate",
+              "text": "突出两倍长度和地心半径。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line",
+              "text": "外圈半径是两倍，一圈的长度也就是两倍。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_04",
+      "title": "但它走得还更慢",
+      "objective": "但它走得还更慢",
+      "estimated_duration_ms": 19400,
+      "parameters": {
+        "view": "每秒前进距离 · 圆轨道"
+      },
+      "shots": [
+        {
+          "id": "beat_01",
+          "visual": "同标尺画内圈一秒的短位移。",
+          "assets": [
+            "components.orbital_art.relief_earth",
+            "components.astronomy.rim_stars"
+          ],
+          "actions": [
+            {
+              "id": "demonstrate",
+              "text": "同标尺画内圈一秒的短位移。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line",
+              "text": "同一秒里，内圈卫星能飞七点五公里左右。"
+            }
+          ]
+        },
+        {
+          "id": "beat_02",
+          "visual": "叠放外圈一秒的较短位移。",
+          "assets": [
+            "components.orbital_art.relief_earth",
+            "components.astronomy.rim_stars"
+          ],
+          "actions": [
+            {
+              "id": "demonstrate",
+              "text": "叠放外圈一秒的较短位移。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line",
+              "text": "外圈卫星只能飞五点三公里左右。"
+            }
+          ]
+        },
+        {
+          "id": "beat_03",
+          "visual": "用向内箭头标出引力和变弯方向。",
+          "assets": [
+            "components.orbital_art.relief_earth",
+            "components.astronomy.rim_stars"
+          ],
+          "actions": [
+            {
+              "id": "demonstrate",
+              "text": "用向内箭头标出引力和变弯方向。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line",
+              "text": "离地心更远时，引力更弱，维持圆轨道的速度更低。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_05",
+      "title": "绕得远，又飞得慢",
+      "objective": "绕得远，又飞得慢",
+      "estimated_duration_ms": 19400,
+      "parameters": {
+        "view": "同一天体的圆轨道"
+      },
+      "shots": [
+        {
+          "id": "beat_01",
+          "visual": "同一分层几何展示两轨。",
+          "assets": [
+            "components.orbital_art.relief_earth",
+            "components.astronomy.rim_stars"
+          ],
+          "actions": [
+            {
+              "id": "demonstrate",
+              "text": "同一分层几何展示两轨。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line",
+              "text": "所以外圈不仅路更长，连飞行速度也更低。"
+            }
+          ]
+        },
+        {
+          "id": "beat_02",
+          "visual": "给出据模型计算的周期。",
+          "assets": [
+            "components.orbital_art.relief_earth",
+            "components.astronomy.rim_stars"
+          ],
+          "actions": [
+            {
+              "id": "demonstrate",
+              "text": "给出据模型计算的周期。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line",
+              "text": "内圈约一点六小时一圈，外圈约四点六小时。"
+            }
+          ]
+        },
+        {
+          "id": "beat_03",
+          "visual": "给结论加圆轨道适用条件。",
+          "assets": [
+            "components.orbital_art.relief_earth",
+            "components.astronomy.rim_stars"
+          ],
+          "actions": [
+            {
+              "id": "demonstrate",
+              "text": "给结论加圆轨道适用条件。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line",
+              "text": "这个规律比较的是同一天体周围的圆轨道。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

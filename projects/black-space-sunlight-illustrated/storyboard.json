@@ -1,0 +1,227 @@
+{
+  "$schema": "../../schemas/storyboard.schema.json",
+  "version": "0.1.0",
+  "project_id": "black-space-sunlight-illustrated",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "title": "一边亮，一边黑",
+      "objective": "区分受光表面与没有进眼的背景光",
+      "estimated_duration_ms": 23500,
+      "parameters": {
+        "edge_rate": "+5%",
+        "schematic": true
+      },
+      "shots": [
+        {
+          "id": "view",
+          "visual": "程序生成厚层蓝地球和暖白太阳；观察者视线指向右侧空处并保留对照。",
+          "assets": [
+            "components.classroom.watermark",
+            "components.astronomy.rim_stars",
+            "components.drawing.line"
+          ],
+          "actions": [
+            {
+              "id": "a1",
+              "text": "从日面描亮一束到地球。"
+            },
+            {
+              "id": "a2",
+              "text": "示意观察者指向暗区。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line_1",
+              "text": "为什么有阳光的太空看起来还是黑的？"
+            },
+            {
+              "id": "line_2",
+              "text": "太阳很亮，被它照到的地球也亮。"
+            },
+            {
+              "id": "line_3",
+              "text": "旁边的背景却是近乎黑的。"
+            },
+            {
+              "id": "line_4",
+              "text": "有光经过，和这束光进入眼里，不是一回事。"
+            },
+            {
+              "id": "line_5",
+              "text": "我们保持视线不变，试两种环境。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_02",
+      "title": "真空侧视：阳光继续直走",
+      "objective": "在同样的视线位置建立无空气对照",
+      "estimated_duration_ms": 23500,
+      "parameters": {
+        "edge_rate": "+5%",
+        "schematic": true
+      },
+      "shots": [
+        {
+          "id": "view",
+          "visual": "从左往右的暖金入射束，侧面屏幕保持暗；指示视线虚线不代表有光。",
+          "assets": [
+            "components.classroom.watermark",
+            "components.astronomy.rim_stars",
+            "components.drawing.line"
+          ],
+          "actions": [
+            {
+              "id": "a1",
+              "text": "显出直达金色光路。"
+            },
+            {
+              "id": "a2",
+              "text": "标出侧视虚线和没有入射的观测点。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line_1",
+              "text": "左边发光，光束继续向右走。"
+            },
+            {
+              "id": "line_2",
+              "text": "而眼睛在侧面，看的不是太阳。"
+            },
+            {
+              "id": "line_3",
+              "text": "这条虚线只画看过去的方向。"
+            },
+            {
+              "id": "line_4",
+              "text": "近真空的散射物很少，没有多少光转过来。"
+            },
+            {
+              "id": "line_5",
+              "text": "所以那片背景暗，并不是没有阳光经过。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_03",
+      "title": "保持视线，只加一层空气",
+      "objective": "展示短波侧向散射进入眼睛",
+      "estimated_duration_ms": 23500,
+      "parameters": {
+        "edge_rate": "+5%",
+        "schematic": true
+      },
+      "shots": [
+        {
+          "id": "view",
+          "visual": "固定前幕几何，新增青蓝透明空气体积和多向散射，侧面读点变亮。",
+          "assets": [
+            "components.classroom.watermark",
+            "components.astronomy.rim_stars",
+            "components.drawing.line"
+          ],
+          "actions": [
+            {
+              "id": "a1",
+              "text": "空气盒现身，原光线和镜口不动。"
+            },
+            {
+              "id": "a2",
+              "text": "从空气内向多方向画部分散射。"
+            },
+            {
+              "id": "a3",
+              "text": "标注短波较易散射。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line_1",
+              "text": "把太阳和眼睛留在原地，只加空气。"
+            },
+            {
+              "id": "line_2",
+              "text": "空气分子会把部分阳光散到其他方向。"
+            },
+            {
+              "id": "line_3",
+              "text": "现在，一部分阳光散向侧面，进入眼睛。"
+            },
+            {
+              "id": "line_4",
+              "text": "可见光里，偏蓝那部分容易被空气散射。"
+            },
+            {
+              "id": "line_5",
+              "text": "所以晴天从地面看，天空往往是蓝的。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_04",
+      "title": "近真空里，物体仍然能亮",
+      "objective": "通过受照物反射推回开场",
+      "estimated_duration_ms": 23500,
+      "parameters": {
+        "edge_rate": "+5%",
+        "schematic": true
+      },
+      "shots": [
+        {
+          "id": "view",
+          "visual": "固定侧面眼睛和太阳；加入冰岩天体、反照光和保持暗的空处。",
+          "assets": [
+            "components.classroom.watermark",
+            "components.astronomy.rim_stars",
+            "components.drawing.line"
+          ],
+          "actions": [
+            {
+              "id": "a1",
+              "text": "加入受照的粗糙月面示意。"
+            },
+            {
+              "id": "a2",
+              "text": "显出反射路径进入观察端。"
+            },
+            {
+              "id": "a3",
+              "text": "区分亮月面和暗背景。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line_1",
+              "text": "那在太空里，为什么还能看见月球？"
+            },
+            {
+              "id": "line_2",
+              "text": "月面受到阳光照射，再把一部分光反射出去。"
+            },
+            {
+              "id": "line_3",
+              "text": "反射光能进入眼睛，我们就看见它了。"
+            },
+            {
+              "id": "line_4",
+              "text": "它旁边的近真空没有那么多东西散射。"
+            },
+            {
+              "id": "line_5",
+              "text": "关键不是有没有阳光，而是光有没有进眼。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

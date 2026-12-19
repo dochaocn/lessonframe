@@ -1,0 +1,444 @@
+{
+  "version": "0.1.0",
+  "project_id": "light-travel-time-illustrated",
+  "$schema": "../../schemas/timeline.schema.json",
+  "timing": "estimated",
+  "scenes": [
+    {
+      "scene_id": "scene_01",
+      "shots": [
+        {
+          "shot_id": "evidence_1",
+          "duration_ms": 6300,
+          "actions": [
+            {
+              "action_id": "show",
+              "start_ms": 130,
+              "duration_ms": 900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160,
+              "text": "今夜望向天空，月亮和恒星的光几乎同时进入眼睛。"
+            }
+          ]
+        },
+        {
+          "shot_id": "evidence_2",
+          "duration_ms": 6100,
+          "actions": [
+            {
+              "action_id": "show",
+              "start_ms": 130,
+              "duration_ms": 900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 5960
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 5960,
+              "text": "但我们看到的并不是同一个时刻发生的事。"
+            }
+          ]
+        },
+        {
+          "shot_id": "evidence_3",
+          "duration_ms": 6300,
+          "actions": [
+            {
+              "action_id": "show",
+              "start_ms": 130,
+              "duration_ms": 900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160,
+              "text": "你看到的月光，大约在一点三秒前离开月面。"
+            }
+          ]
+        },
+        {
+          "shot_id": "evidence_4",
+          "duration_ms": 6300,
+          "actions": [
+            {
+              "action_id": "show",
+              "start_ms": 130,
+              "duration_ms": 900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160,
+              "text": "而四光年外一颗恒星的光，在大约四年前就已出发。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_02",
+      "shots": [
+        {
+          "shot_id": "evidence_1",
+          "duration_ms": 6300,
+          "actions": [
+            {
+              "action_id": "show",
+              "start_ms": 130,
+              "duration_ms": 900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160,
+              "text": "先把两个发光点和同一个接收台，画在一张图里。"
+            }
+          ]
+        },
+        {
+          "shot_id": "evidence_2",
+          "duration_ms": 6100,
+          "actions": [
+            {
+              "action_id": "show",
+              "start_ms": 130,
+              "duration_ms": 900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 5960
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 5960,
+              "text": "光不是瞬间传到的。在真空里，它们的速度相同。"
+            }
+          ]
+        },
+        {
+          "shot_id": "evidence_3",
+          "duration_ms": 6300,
+          "actions": [
+            {
+              "action_id": "show",
+              "start_ms": 130,
+              "duration_ms": 900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160,
+              "text": "近处的光走一段就到，远处的光还有更多路要走。"
+            }
+          ]
+        },
+        {
+          "shot_id": "evidence_4",
+          "duration_ms": 6300,
+          "actions": [
+            {
+              "action_id": "show",
+              "start_ms": 130,
+              "duration_ms": 900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160,
+              "text": "如果要同时抵达，走远路的那束就必须更早出发。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_03",
+      "shots": [
+        {
+          "shot_id": "evidence_1",
+          "duration_ms": 6300,
+          "actions": [
+            {
+              "action_id": "show",
+              "start_ms": 130,
+              "duration_ms": 900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160,
+              "text": "把接收时刻标为现在，再沿两条光路倒着找起点。"
+            }
+          ]
+        },
+        {
+          "shot_id": "evidence_2",
+          "duration_ms": 6100,
+          "actions": [
+            {
+              "action_id": "show",
+              "start_ms": 130,
+              "duration_ms": 900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 5960
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 5960,
+              "text": "走得短的光，只能把我们带回较近的过去。"
+            }
+          ]
+        },
+        {
+          "shot_id": "evidence_3",
+          "duration_ms": 6300,
+          "actions": [
+            {
+              "action_id": "show",
+              "start_ms": 130,
+              "duration_ms": 900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160,
+              "text": "走得长的光，则保留了更早出发时的信息。"
+            }
+          ]
+        },
+        {
+          "shot_id": "evidence_4",
+          "duration_ms": 6300,
+          "actions": [
+            {
+              "action_id": "show",
+              "start_ms": 130,
+              "duration_ms": 900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160,
+              "text": "这里倒回去的是观察时间，不是望远镜让时间倒流。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_04",
+      "shots": [
+        {
+          "shot_id": "evidence_1",
+          "duration_ms": 6300,
+          "actions": [
+            {
+              "action_id": "show",
+              "start_ms": 130,
+              "duration_ms": 900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160,
+              "text": "这也解释了为什么深空图里，会同时有不同年代的星系。"
+            }
+          ]
+        },
+        {
+          "shot_id": "evidence_2",
+          "duration_ms": 6100,
+          "actions": [
+            {
+              "action_id": "show",
+              "start_ms": 130,
+              "duration_ms": 900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 5960
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 5960,
+              "text": "越遥远的星系，传来的光常常已经走了几十亿年。"
+            }
+          ]
+        },
+        {
+          "shot_id": "evidence_3",
+          "duration_ms": 6300,
+          "actions": [
+            {
+              "action_id": "show",
+              "start_ms": 130,
+              "duration_ms": 900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160,
+              "text": "在膨胀的宇宙里，不能简单用今天的距离直接去除以光速。"
+            }
+          ]
+        },
+        {
+          "shot_id": "evidence_4",
+          "duration_ms": 6300,
+          "actions": [
+            {
+              "action_id": "show",
+              "start_ms": 130,
+              "duration_ms": 900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "voice",
+              "start_ms": 60,
+              "duration_ms": 6160,
+              "text": "核心没有变。我们看到的，是光离开那里时的样子。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,423 @@
+{
+  "$schema": "../../schemas/timeline.schema.json",
+  "version": "0.1.0",
+  "project_id": "spacecraft-deorbit-illustrated",
+  "timing": "estimated",
+  "scenes": [
+    {
+      "scene_id": "scene_01",
+      "shots": [
+        {
+          "shot_id": "beat_01",
+          "duration_ms": 6600,
+          "actions": [
+            {
+              "action_id": "demonstrate",
+              "start_ms": 350,
+              "duration_ms": 5700
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 6300
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 6300,
+              "text": "飞船一直被地球拉着，却沿着轨道一圈一圈飞。"
+            }
+          ]
+        },
+        {
+          "shot_id": "beat_02",
+          "duration_ms": 6800,
+          "actions": [
+            {
+              "action_id": "demonstrate",
+              "start_ms": 350,
+              "duration_ms": 5900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 6500
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 6500,
+              "text": "它有很快的横向速度，地球表面不断从下方弯开。"
+            }
+          ]
+        },
+        {
+          "shot_id": "beat_03",
+          "duration_ms": 6000,
+          "actions": [
+            {
+              "action_id": "demonstrate",
+              "start_ms": 350,
+              "duration_ms": 5100
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 5700
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 5700,
+              "text": "要返回，得先让后面的路线改变。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_02",
+      "shots": [
+        {
+          "shot_id": "beat_01",
+          "duration_ms": 6600,
+          "actions": [
+            {
+              "action_id": "demonstrate",
+              "start_ms": 350,
+              "duration_ms": 5700
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 6300
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 6300,
+              "text": "飞船先沿原轨道飞，速度朝圆的切线方向。"
+            }
+          ]
+        },
+        {
+          "shot_id": "beat_02",
+          "duration_ms": 6800,
+          "actions": [
+            {
+              "action_id": "demonstrate",
+              "start_ms": 350,
+              "duration_ms": 5900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 6500
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 6500,
+              "text": "发动机短暂给飞船向后的推力，横向速度变小。"
+            }
+          ]
+        },
+        {
+          "shot_id": "beat_03",
+          "duration_ms": 6000,
+          "actions": [
+            {
+              "action_id": "demonstrate",
+              "start_ms": 350,
+              "duration_ms": 5100
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 5700
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 5700,
+              "text": "点火那一瞬间，飞船不掉头，也不突然下移。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_03",
+      "shots": [
+        {
+          "shot_id": "beat_01",
+          "duration_ms": 6600,
+          "actions": [
+            {
+              "action_id": "demonstrate",
+              "start_ms": 350,
+              "duration_ms": 5700
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 6300
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 6300,
+              "text": "减速后，原位置成为新轨迹最远的地方。"
+            }
+          ]
+        },
+        {
+          "shot_id": "beat_02",
+          "duration_ms": 6800,
+          "actions": [
+            {
+              "action_id": "demonstrate",
+              "start_ms": 350,
+              "duration_ms": 5900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 6500
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 6500,
+              "text": "对面那一侧变低，成为新的近地点。"
+            }
+          ]
+        },
+        {
+          "shot_id": "beat_03",
+          "duration_ms": 6000,
+          "actions": [
+            {
+              "action_id": "demonstrate",
+              "start_ms": 350,
+              "duration_ms": 5100
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 5700
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 5700,
+              "text": "减得合适，新轨迹会进入地球的大气层。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_04",
+      "shots": [
+        {
+          "shot_id": "beat_01",
+          "duration_ms": 6600,
+          "actions": [
+            {
+              "action_id": "demonstrate",
+              "start_ms": 350,
+              "duration_ms": 5700
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 6300
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 6300,
+              "text": "如果只减一点，近地点可能还在稀薄大气的外面。"
+            }
+          ]
+        },
+        {
+          "shot_id": "beat_02",
+          "duration_ms": 6800,
+          "actions": [
+            {
+              "action_id": "demonstrate",
+              "start_ms": 350,
+              "duration_ms": 5900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 6500
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 6500,
+              "text": "减得够多，新路才会深入更稠密的空气。"
+            }
+          ]
+        },
+        {
+          "shot_id": "beat_03",
+          "duration_ms": 6000,
+          "actions": [
+            {
+              "action_id": "demonstrate",
+              "start_ms": 350,
+              "duration_ms": 5100
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 5700
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 5700,
+              "text": "大气会带走更多速度，防热系统还要抵挡高温。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_05",
+      "shots": [
+        {
+          "shot_id": "beat_01",
+          "duration_ms": 6600,
+          "actions": [
+            {
+              "action_id": "demonstrate",
+              "start_ms": 350,
+              "duration_ms": 5700
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 6300
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 6300,
+              "text": "回地球不是直接往下飞，而是让轨道的一边下沉。"
+            }
+          ]
+        },
+        {
+          "shot_id": "beat_02",
+          "duration_ms": 6800,
+          "actions": [
+            {
+              "action_id": "demonstrate",
+              "start_ms": 350,
+              "duration_ms": 5900
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 6500
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 6500,
+              "text": "发动机先改路线，大气再带走许多速度。"
+            }
+          ]
+        },
+        {
+          "shot_id": "beat_03",
+          "duration_ms": 6000,
+          "actions": [
+            {
+              "action_id": "demonstrate",
+              "start_ms": 350,
+              "duration_ms": 5100
+            }
+          ],
+          "speech": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 5700
+            }
+          ],
+          "captions": [
+            {
+              "narration_id": "line",
+              "start_ms": 120,
+              "duration_ms": 5700,
+              "text": "这就是高速绕行的飞船，要先减速的原因。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

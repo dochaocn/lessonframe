@@ -1329,5 +1329,38 @@
     "parameters": [
       "x"
     ]
+  },
+  {
+    "id": "components.guided.guided_steps",
+    "name": "逐镜观察提示播放",
+    "category": "时间轴",
+    "aliases": [
+      "分步提示"
+    ],
+    "tags": [
+      "动作",
+      "提示",
+      "字幕"
+    ],
+    "description": "按制作时间轴逐镜更新观察提示，核对字幕与标题安全区",
+    "use_cases": [
+      "固定机位的分步演示"
+    ],
+    "limitations": [
+      "每镜一句旁白，使用 cue 和 show 两个动作"
+    ],
+    "example": "projects/planet-birth-disk-illustrated/scenes/art.py",
+    "preview": null,
+    "related": [
+      "components.lesson.Shot"
+    ],
+    "parameters": [
+      "scene",
+      "heading",
+      "backdrop",
+      "cues",
+      "animations",
+      "narration"
+    ]
   }
 ]

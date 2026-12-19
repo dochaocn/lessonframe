@@ -1,0 +1,350 @@
+{
+  "$schema": "../../schemas/storyboard.schema.json",
+  "version": "0.1.0",
+  "project_id": "geostationary-satellite-illustrated",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "title": "固定天线在追什么？",
+      "objective": "用地面天线的方向描述卫星相对静止。",
+      "estimated_duration_ms": 19400,
+      "parameters": {
+        "view": "从地面仰望"
+      },
+      "shots": [
+        {
+          "id": "beat_01",
+          "visual": "从地面上仰呈现暗面、卫星和地平线。",
+          "assets": [
+            "components.orbital_art.relief_earth",
+            "components.astronomy.station"
+          ],
+          "actions": [
+            {
+              "id": "demonstrate",
+              "text": "从地面上仰呈现暗面、卫星和地平线。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line",
+              "text": "有些卫星不但没掉下来，还总在天空同一个方向。"
+            }
+          ]
+        },
+        {
+          "id": "beat_02",
+          "visual": "画天线到卫星固定的示意准线。",
+          "assets": [
+            "components.orbital_art.relief_earth",
+            "components.astronomy.station"
+          ],
+          "actions": [
+            {
+              "id": "demonstrate",
+              "text": "画天线到卫星固定的示意准线。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line",
+              "text": "地面的天线不用一直转，就能对准它。"
+            }
+          ]
+        },
+        {
+          "id": "beat_03",
+          "visual": "突出方向不动不等于卫星不动。",
+          "assets": [
+            "components.orbital_art.relief_earth",
+            "components.astronomy.station"
+          ],
+          "actions": [
+            {
+              "id": "demonstrate",
+              "text": "突出方向不动不等于卫星不动。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line",
+              "text": "但从太空看，这颗卫星其实在飞。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_02",
+      "title": "把地标和卫星一起追踪",
+      "objective": "跟踪地标和卫星的地心夹角。",
+      "estimated_duration_ms": 19400,
+      "parameters": {
+        "view": "北极上空示意"
+      },
+      "shots": [
+        {
+          "id": "beat_01",
+          "visual": "北极俯视，地标在圆周边，卫星在外轨道。",
+          "assets": [
+            "components.astronomy.rim_stars"
+          ],
+          "actions": [
+            {
+              "id": "demonstrate",
+              "text": "北极俯视，地标在圆周边，卫星在外轨道。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line",
+              "text": "从北极上空看，青色标记是赤道上的一座地面站。"
+            }
+          ]
+        },
+        {
+          "id": "beat_02",
+          "visual": "地标、大陆和卫星同步转四分之一圈。",
+          "assets": [
+            "components.astronomy.rim_stars"
+          ],
+          "actions": [
+            {
+              "id": "demonstrate",
+              "text": "地标、大陆和卫星同步转四分之一圈。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line",
+              "text": "地球自转，地面站向东移动。金色卫星也向东绕。"
+            }
+          ]
+        },
+        {
+          "id": "beat_03",
+          "visual": "定格同经度射线。",
+          "assets": [
+            "components.astronomy.rim_stars"
+          ],
+          "actions": [
+            {
+              "id": "demonstrate",
+              "text": "定格同经度射线。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line",
+              "text": "跑过四分之一圈，它们仍在同一条地心射线上。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_03",
+      "title": "为什么两者能一直对齐？",
+      "objective": "说出地球静止卫星所需的轨道条件。",
+      "estimated_duration_ms": 19400,
+      "parameters": {
+        "view": "同方向 · 同周期"
+      },
+      "shots": [
+        {
+          "id": "beat_01",
+          "visual": "用同一个星空参照显示地球一日。",
+          "assets": [
+            "components.astronomy.rim_stars"
+          ],
+          "actions": [
+            {
+              "id": "demonstrate",
+              "text": "用同一个星空参照显示地球一日。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line",
+              "text": "地球对着远处恒星转一圈，约二十三小时五十六分。"
+            }
+          ]
+        },
+        {
+          "id": "beat_02",
+          "visual": "同速完成一整圈。",
+          "assets": [
+            "components.astronomy.rim_stars"
+          ],
+          "actions": [
+            {
+              "id": "demonstrate",
+              "text": "同速完成一整圈。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line",
+              "text": "让卫星用同样的时间向东绕一圈，它就不会超前或落后。"
+            }
+          ]
+        },
+        {
+          "id": "beat_03",
+          "visual": "列出赤道上空高度。",
+          "assets": [
+            "components.astronomy.rim_stars"
+          ],
+          "actions": [
+            {
+              "id": "demonstrate",
+              "text": "列出赤道上空高度。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line",
+              "text": "这种轨道离赤道地面约三万五千八百公里。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_04",
+      "title": "如果卫星转得更快呢？",
+      "objective": "说出地球静止卫星所需的轨道条件。",
+      "estimated_duration_ms": 19400,
+      "parameters": {
+        "view": "只改变卫星的公转周期"
+      },
+      "shots": [
+        {
+          "id": "beat_01",
+          "visual": "起点对齐，地面与低轨卫星保留两条方位射线。",
+          "assets": [
+            "components.astronomy.rim_stars"
+          ],
+          "actions": [
+            {
+              "id": "demonstrate",
+              "text": "起点对齐，地面与低轨卫星保留两条方位射线。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line",
+              "text": "换一颗低些、绕行周期更短的卫星。"
+            }
+          ]
+        },
+        {
+          "id": "beat_02",
+          "visual": "同一时间低轨卫星扫角更大。",
+          "assets": [
+            "components.astronomy.rim_stars"
+          ],
+          "actions": [
+            {
+              "id": "demonstrate",
+              "text": "同一时间低轨卫星扫角更大。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line",
+              "text": "同样一段时间，金色卫星扫过的角度更大。"
+            }
+          ]
+        },
+        {
+          "id": "beat_03",
+          "visual": "结束时标出分离角。",
+          "assets": [
+            "components.astronomy.rim_stars"
+          ],
+          "actions": [
+            {
+              "id": "demonstrate",
+              "text": "结束时标出分离角。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line",
+              "text": "卫星跑到地面站前方，天线就不能只守一个方向。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_05",
+      "title": "同一经度，还要留在赤道上空",
+      "objective": "说出地球静止卫星所需的轨道条件。",
+      "estimated_duration_ms": 19400,
+      "parameters": {
+        "view": "回到地面观察"
+      },
+      "shots": [
+        {
+          "id": "beat_01",
+          "visual": "沿赤道环给出卫星轨迹。",
+          "assets": [
+            "components.orbital_art.relief_earth"
+          ],
+          "actions": [
+            {
+              "id": "demonstrate",
+              "text": "沿赤道环给出卫星轨迹。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line",
+              "text": "静止轨道要是赤道上空的圆轨道，还要与地球同向。"
+            }
+          ]
+        },
+        {
+          "id": "beat_02",
+          "visual": "增加可对照的倾斜示意环。",
+          "assets": [
+            "components.orbital_art.relief_earth"
+          ],
+          "actions": [
+            {
+              "id": "demonstrate",
+              "text": "增加可对照的倾斜示意环。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line",
+              "text": "只把周期凑到一样，若轨道倾斜，卫星仍会南北摆动。"
+            }
+          ]
+        },
+        {
+          "id": "beat_03",
+          "visual": "合并三条件和地面得到的结果。",
+          "assets": [
+            "components.orbital_art.relief_earth"
+          ],
+          "actions": [
+            {
+              "id": "demonstrate",
+              "text": "合并三条件和地面得到的结果。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "line",
+              "text": "所以停住的是天空里的方向，不是卫星本身。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

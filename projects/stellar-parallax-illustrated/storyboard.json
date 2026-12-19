@@ -1,0 +1,375 @@
+{
+  "version": "0.1.0",
+  "project_id": "stellar-parallax-illustrated",
+  "$schema": "../../schemas/storyboard.schema.json",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "title": "把同一颗星拍两次",
+      "objective": "固定远背景，在两张星图上对齐参照星，让近星出现位置差。",
+      "estimated_duration_ms": 25000,
+      "shots": [
+        {
+          "id": "evidence_1",
+          "visual": "固定远背景，在两张星图上对齐参照星，让近星出现位置差。 本镜观察：相隔约半年",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.orbital_art.relief_earth"
+          ],
+          "actions": [
+            {
+              "id": "show",
+              "text": "相隔约半年"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "把同一片天空拍两次，两次间隔大约半年。"
+            }
+          ]
+        },
+        {
+          "id": "evidence_2",
+          "visual": "固定远背景，在两张星图上对齐参照星，让近星出现位置差。 本镜观察：背景星对齐",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.orbital_art.relief_earth"
+          ],
+          "actions": [
+            {
+              "id": "show",
+              "text": "背景星对齐"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "把照片上更远的背景星对齐，留意中间那颗近星。"
+            }
+          ]
+        },
+        {
+          "id": "evidence_3",
+          "visual": "固定远背景，在两张星图上对齐参照星，让近星出现位置差。 本镜观察：近星的表观偏移",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.orbital_art.relief_earth"
+          ],
+          "actions": [
+            {
+              "id": "show",
+              "text": "近星的表观偏移"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "它的位置会相对背景发生一点偏移。"
+            }
+          ]
+        },
+        {
+          "id": "evidence_4",
+          "visual": "固定远背景，在两张星图上对齐参照星，让近星出现位置差。 本镜观察：观察位置变了",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.orbital_art.relief_earth"
+          ],
+          "actions": [
+            {
+              "id": "show",
+              "text": "观察位置变了"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "并不是它突然横着跳了一下，而是我们换了观察位置。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_02",
+      "title": "两个观测点来自同一条地球轨道",
+      "objective": "俯视轨道示意；地球 A B 与同一近星连接，后方放置背景参照。",
+      "estimated_duration_ms": 25000,
+      "shots": [
+        {
+          "id": "evidence_1",
+          "visual": "俯视轨道示意；地球 A B 与同一近星连接，后方放置背景参照。 本镜观察：地球绕日轨道",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.orbital_art.relief_earth"
+          ],
+          "actions": [
+            {
+              "id": "show",
+              "text": "地球绕日轨道"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "从太阳系上方看，地球绕太阳转了一圈。"
+            }
+          ]
+        },
+        {
+          "id": "evidence_2",
+          "visual": "俯视轨道示意；地球 A B 与同一近星连接，后方放置背景参照。 本镜观察：相隔约半圈",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.orbital_art.relief_earth"
+          ],
+          "actions": [
+            {
+              "id": "show",
+              "text": "相隔约半圈"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "约半年后，相比第一次观测，地球到了轨道另一侧。"
+            }
+          ]
+        },
+        {
+          "id": "evidence_3",
+          "visual": "俯视轨道示意；地球 A B 与同一近星连接，后方放置背景参照。 本镜观察：从两处看同一颗星",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.orbital_art.relief_earth"
+          ],
+          "actions": [
+            {
+              "id": "show",
+              "text": "从两处看同一颗星"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "从两个地方看同一颗星，指向它的方向略有不同。"
+            }
+          ]
+        },
+        {
+          "id": "evidence_4",
+          "visual": "俯视轨道示意；地球 A B 与同一近星连接，后方放置背景参照。 本镜观察：背景作为参照",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.orbital_art.relief_earth"
+          ],
+          "actions": [
+            {
+              "id": "show",
+              "text": "背景作为参照"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "让视线继续指向同一片远背景，就能读出这个方向差。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_03",
+      "title": "同一个基线，近星偏得更多",
+      "objective": "固定两个观测点，同步对照远、近星视线夹角。",
+      "estimated_duration_ms": 25000,
+      "shots": [
+        {
+          "id": "evidence_1",
+          "visual": "固定两个观测点，同步对照远、近星视线夹角。 本镜观察：观测基线固定",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.orbital_art.relief_earth"
+          ],
+          "actions": [
+            {
+              "id": "show",
+              "text": "观测基线固定"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "现在让两个观测点保持不变，换成更远的一颗星。"
+            }
+          ]
+        },
+        {
+          "id": "evidence_2",
+          "visual": "固定两个观测点，同步对照远、近星视线夹角。 本镜观察：较远：方向差更小",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.orbital_art.relief_earth"
+          ],
+          "actions": [
+            {
+              "id": "show",
+              "text": "较远：方向差更小"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "它的两条观测方向更接近平行，方向差就更小。"
+            }
+          ]
+        },
+        {
+          "id": "evidence_3",
+          "visual": "固定两个观测点，同步对照远、近星视线夹角。 本镜观察：较近：方向差更大",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.orbital_art.relief_earth"
+          ],
+          "actions": [
+            {
+              "id": "show",
+              "text": "较近：方向差更大"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "反过来，近星的两条观测方向分开得更明显。"
+            }
+          ]
+        },
+        {
+          "id": "evidence_4",
+          "visual": "固定两个观测点，同步对照远、近星视线夹角。 本镜观察：已知基线与角度",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.orbital_art.relief_earth"
+          ],
+          "actions": [
+            {
+              "id": "show",
+              "text": "已知基线与角度"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "因此，只要知道基线和这个角，就能用三角关系算距离。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_04",
+      "title": "视差是半个角，不是两次偏移总和",
+      "objective": "对齐太阳居中参照，再从双边夹角指向半角 p。",
+      "estimated_duration_ms": 25000,
+      "shots": [
+        {
+          "id": "evidence_1",
+          "visual": "对齐太阳居中参照，再从双边夹角指向半角 p。 本镜观察：周年视差 p＝总偏移的一半",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.orbital_art.relief_earth"
+          ],
+          "actions": [
+            {
+              "id": "show",
+              "text": "周年视差 p＝总偏移的一半"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "在这个简化图里，通常所说的周年视差，只取总偏移的一半。"
+            }
+          ]
+        },
+        {
+          "id": "evidence_2",
+          "visual": "对齐太阳居中参照，再从双边夹角指向半角 p。 本镜观察：基线：1 天文单位",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.orbital_art.relief_earth"
+          ],
+          "actions": [
+            {
+              "id": "show",
+              "text": "基线：1 天文单位"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "因为对应的是太阳到地球的距离，而不是轨道的整个直径。"
+            }
+          ]
+        },
+        {
+          "id": "evidence_3",
+          "visual": "对齐太阳居中参照，再从双边夹角指向半角 p。 本镜观察：更远，更难测准",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.orbital_art.relief_earth"
+          ],
+          "actions": [
+            {
+              "id": "show",
+              "text": "更远，更难测准"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "视差越小就越难量，盖亚要用精密的定位反复观测。"
+            }
+          ]
+        },
+        {
+          "id": "evidence_4",
+          "visual": "对齐太阳居中参照，再从双边夹角指向半角 p。 本镜观察：地球轨道给出基线",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.orbital_art.relief_earth"
+          ],
+          "actions": [
+            {
+              "id": "show",
+              "text": "地球轨道给出基线"
+            }
+          ],
+          "narration": [
+            {
+              "id": "voice",
+              "text": "测星星的距离，就是用地球轨道做一把特别长的尺。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/project.schema.json",
+  "version": "0.1.0",
+  "project_id": "daytime-moon-illustrated",
+  "title": "为什么白天也能看到月亮？",
+  "subject": "天文",
+  "audience": "初中生及普通科普观众",
+  "language": "zh-CN",
+  "objectives": [
+    "蓝天中的淡月牙",
+    "地平线跟着观察者转",
+    "月相提示一个大概时段",
+    "在天上，不一定醒目"
+  ],
+  "renderer": "manimgx",
+  "style": "dark",
+  "art_style": "立体插画",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "duration_basis": "playback",
+    "target_duration_ms": 99900,
+    "tolerance_ms": 0
+  }
+}

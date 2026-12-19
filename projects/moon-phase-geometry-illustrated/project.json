@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/project.schema.json",
+  "version": "0.1.0",
+  "project_id": "moon-phase-geometry-illustrated",
+  "title": "为什么月亮有时像弯钩，有时像圆盘？",
+  "subject": "天文",
+  "audience": "初中生及普通科普观众",
+  "language": "zh-CN",
+  "objectives": [
+    "同一个月球，三种亮面",
+    "先把阳光方向固定",
+    "再站回地球看",
+    "月相并不是地影遮挡"
+  ],
+  "renderer": "manimgx",
+  "style": "dark",
+  "art_style": "立体插画",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "duration_basis": "playback",
+    "target_duration_ms": 99900,
+    "tolerance_ms": 0
+  }
+}

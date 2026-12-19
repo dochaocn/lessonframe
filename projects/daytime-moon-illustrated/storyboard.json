@@ -1,0 +1,207 @@
+{
+  "$schema": "../../schemas/storyboard.schema.json",
+  "version": "0.1.0",
+  "project_id": "daytime-moon-illustrated",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "title": "蓝天中的淡月牙",
+      "objective": "先来看地平线怎么改变我们能见到的天空。",
+      "estimated_duration_ms": 24000,
+      "shots": [
+        {
+          "id": "main",
+          "visual": "蓝天中的淡月牙。按本集照明关系确定空间位置、近远和遮挡，低对比装饰不遮画面证据与字幕。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.lunar_art.lunar_globe",
+            "components.orbital_art.relief_earth"
+          ],
+          "actions": [
+            {
+              "id": "open",
+              "text": "在一天还没结束时，抬头也可能看见一轮淡淡的月亮。"
+            },
+            {
+              "id": "sample",
+              "text": "它依然反射阳光，并不会只因为白天到了就暗下去。"
+            },
+            {
+              "id": "explain",
+              "text": "这时候它有两个条件：在可见天空里，并且能和背景分开。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "vo_0",
+              "text": "在一天还没结束时，抬头也可能看见一轮淡淡的月亮。"
+            },
+            {
+              "id": "vo_1",
+              "text": "它依然反射阳光，并不会只因为白天到了就暗下去。"
+            },
+            {
+              "id": "vo_2",
+              "text": "这时候它有两个条件：在可见天空里，并且能和背景分开。"
+            },
+            {
+              "id": "vo_3",
+              "text": "先来看地平线怎么改变我们能见到的天空。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_02",
+      "title": "地平线跟着观察者转",
+      "objective": "这里不是月亮跟着太阳转，而是观察者换了朝向。",
+      "estimated_duration_ms": 24000,
+      "shots": [
+        {
+          "id": "main",
+          "visual": "地平线跟着观察者转。按本集照明关系确定空间位置、近远和遮挡，低对比装饰不遮画面证据与字幕。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.lunar_art.lunar_globe",
+            "components.orbital_art.relief_earth"
+          ],
+          "actions": [
+            {
+              "id": "open",
+              "text": "地球转动，观察者的位置和地平线的方向也一起转动。"
+            },
+            {
+              "id": "sample",
+              "text": "在第一个位置，只有月球处在可见的一边，太阳还没升起来。"
+            },
+            {
+              "id": "explain",
+              "text": "转到第二个位置，太阳和月球就能同时在地平线上方。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "vo_0",
+              "text": "地球转动，观察者的位置和地平线的方向也一起转动。"
+            },
+            {
+              "id": "vo_1",
+              "text": "在第一个位置，只有月球处在可见的一边，太阳还没升起来。"
+            },
+            {
+              "id": "vo_2",
+              "text": "转到第二个位置，太阳和月球就能同时在地平线上方。"
+            },
+            {
+              "id": "vo_3",
+              "text": "这里不是月亮跟着太阳转，而是观察者换了朝向。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_03",
+      "title": "月相提示一个大概时段",
+      "objective": "这些是近似时段，具体要看日期和观测地点。",
+      "estimated_duration_ms": 24000,
+      "shots": [
+        {
+          "id": "main",
+          "visual": "月相提示一个大概时段。按本集照明关系确定空间位置、近远和遮挡，低对比装饰不遮画面证据与字幕。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.lunar_art.lunar_globe",
+            "components.orbital_art.relief_earth"
+          ],
+          "actions": [
+            {
+              "id": "open",
+              "text": "上弦月约在中午升起来，下午常能和太阳共享天空。"
+            },
+            {
+              "id": "sample",
+              "text": "下弦月约在午夜升起来，所以早晨可能还在天上。"
+            },
+            {
+              "id": "explain",
+              "text": "满月方向和太阳相反，常在傍晚前后升起。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "vo_0",
+              "text": "上弦月约在中午升起来，下午常能和太阳共享天空。"
+            },
+            {
+              "id": "vo_1",
+              "text": "下弦月约在午夜升起来，所以早晨可能还在天上。"
+            },
+            {
+              "id": "vo_2",
+              "text": "满月方向和太阳相反，常在傍晚前后升起。"
+            },
+            {
+              "id": "vo_3",
+              "text": "这些是近似时段，具体要看日期和观测地点。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_04",
+      "title": "在天上，不一定醒目",
+      "objective": "白昼只是改变了背景与视野，没有关掉月亮的反光。",
+      "estimated_duration_ms": 24000,
+      "shots": [
+        {
+          "id": "main",
+          "visual": "在天上，不一定醒目。按本集照明关系确定空间位置、近远和遮挡，低对比装饰不遮画面证据与字幕。",
+          "assets": [
+            "components.astronomy.rim_stars",
+            "components.classroom.watermark",
+            "components.lunar_art.lunar_globe",
+            "components.orbital_art.relief_earth"
+          ],
+          "actions": [
+            {
+              "id": "open",
+              "text": "白天的大气会把阳光散到各个方向，让天空背景很亮。"
+            },
+            {
+              "id": "sample",
+              "text": "月亮和太阳靠得太近时，亮面也可能细得难以分辨。"
+            },
+            {
+              "id": "explain",
+              "text": "要在白天看见月亮，它得在地平线上方，还得有足够的亮暗反差。"
+            }
+          ],
+          "narration": [
+            {
+              "id": "vo_0",
+              "text": "白天的大气会把阳光散到各个方向，让天空背景很亮。"
+            },
+            {
+              "id": "vo_1",
+              "text": "月亮和太阳靠得太近时，亮面也可能细得难以分辨。"
+            },
+            {
+              "id": "vo_2",
+              "text": "要在白天看见月亮，它得在地平线上方，还得有足够的亮暗反差。"
+            },
+            {
+              "id": "vo_3",
+              "text": "白昼只是改变了背景与视野，没有关掉月亮的反光。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

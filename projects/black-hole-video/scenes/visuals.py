@@ -7,7 +7,6 @@ from components.drawing import p
 from components.classroom import watermark
 from paths import bezier
 
-BG = "#070D1C"
 WHITE = "#F0F5FF"
 MUTED = "#A7B7D0"
 CYAN = "#62DFFF"
@@ -44,7 +43,6 @@ class Base(m.Scene):
     title = ""
 
     def setup_ui(self):
-        self.camera.background_color = BG
         rng = random.Random(87)
         stars = m.VGroup(
             *[

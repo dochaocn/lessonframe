@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/project.schema.json",
+  "version": "0.1.0",
+  "project_id": "geostationary-satellite-illustrated",
+  "title": "为什么有的卫星看起来停在空中？",
+  "subject": "太空科学",
+  "audience": "初中生和普通科普观众",
+  "language": "zh-CN",
+  "objectives": [
+    "用地面天线的方向描述卫星相对静止。",
+    "跟踪地标和卫星的地心夹角。",
+    "说出地球静止卫星所需的轨道条件。"
+  ],
+  "renderer": "manimgx",
+  "art_style": "立体插画",
+  "style": "dark",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "duration_basis": "playback",
+    "target_duration_ms": 102200,
+    "tolerance_ms": 500
+  }
+}

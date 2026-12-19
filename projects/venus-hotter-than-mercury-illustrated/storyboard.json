@@ -1,0 +1,203 @@
+{
+  "$schema": "../../schemas/storyboard.schema.json",
+  "version": "0.1.0",
+  "project_id": "venus-hotter-than-mercury-illustrated",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "title": "金星更远，表面却更热",
+      "objective": "金星更远，表面却更热",
+      "estimated_duration_ms": 24800,
+      "shots": [
+        {
+          "id": "explain",
+          "visual": "明暗有层次的太阳主体与量化对照；保持主光、暗面和参照稳定，按旁白揭示证据。",
+          "assets": [
+            "components.classroom.watermark",
+            "components.drawing.panel",
+            "components.drawing.arrow"
+          ],
+          "actions": [
+            {
+              "id": "step1",
+              "text": "亮出可见证据"
+            },
+            {
+              "id": "step2",
+              "text": "连出关键过程"
+            },
+            {
+              "id": "step3",
+              "text": "显示因果结果"
+            }
+          ],
+          "narration": [
+            {
+              "id": "v1",
+              "text": "水星离太阳更近；金星的轨道在它外面。"
+            },
+            {
+              "id": "v2",
+              "text": "但全球平均表面温度，金星远高于水星。"
+            },
+            {
+              "id": "v3",
+              "text": "水星白昼有些地方可达约四百三十摄氏度。"
+            },
+            {
+              "id": "v4",
+              "text": "这仍低于金星约四百六十四摄氏度的平均表面温度。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_02",
+      "title": "入射阳光和地面散热，不是同一束光",
+      "objective": "入射阳光和地面散热，不是同一束光",
+      "estimated_duration_ms": 24800,
+      "shots": [
+        {
+          "id": "explain",
+          "visual": "明暗有层次的太阳主体与量化对照；保持主光、暗面和参照稳定，按旁白揭示证据。",
+          "assets": [
+            "components.classroom.watermark",
+            "components.drawing.panel",
+            "components.drawing.arrow"
+          ],
+          "actions": [
+            {
+              "id": "step1",
+              "text": "亮出可见证据"
+            },
+            {
+              "id": "step2",
+              "text": "连出关键过程"
+            },
+            {
+              "id": "step3",
+              "text": "显示因果结果"
+            }
+          ],
+          "narration": [
+            {
+              "id": "v1",
+              "text": "入射太阳光以短波为主。有一部分被金星的云反射。"
+            },
+            {
+              "id": "v2",
+              "text": "一部分到达地表，被吸收。地表升温后放出热红外。"
+            },
+            {
+              "id": "v3",
+              "text": "水星几乎没有稠密大气，热红外能较直接地进入太空。"
+            },
+            {
+              "id": "v4",
+              "text": "金星上，地表发出的许多热红外，先遇到厚厚的大气。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_03",
+      "title": "稠密大气让热红外多走几步",
+      "objective": "稠密大气让热红外多走几步",
+      "estimated_duration_ms": 24800,
+      "shots": [
+        {
+          "id": "explain",
+          "visual": "明暗有层次的太阳主体与量化对照；保持主光、暗面和参照稳定，按旁白揭示证据。",
+          "assets": [
+            "components.classroom.watermark",
+            "components.drawing.panel",
+            "components.drawing.arrow"
+          ],
+          "actions": [
+            {
+              "id": "step1",
+              "text": "亮出可见证据"
+            },
+            {
+              "id": "step2",
+              "text": "连出关键过程"
+            },
+            {
+              "id": "step3",
+              "text": "显示因果结果"
+            }
+          ],
+          "narration": [
+            {
+              "id": "v1",
+              "text": "金星大气主要是二氧化碳，能吸收许多热红外。"
+            },
+            {
+              "id": "v2",
+              "text": "吸收能量的大气也会放出热红外，方向可以朝上或朝下。"
+            },
+            {
+              "id": "v3",
+              "text": "真正逃向太空的许多热红外，来自更高也更冷的大气层。"
+            },
+            {
+              "id": "v4",
+              "text": "同样的地表温度下，这种厚大气让热更难散出去。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_04",
+      "title": "升温到收支重新平衡，不是一直囤热",
+      "objective": "升温到收支重新平衡，不是一直囤热",
+      "estimated_duration_ms": 24800,
+      "shots": [
+        {
+          "id": "explain",
+          "visual": "明暗有层次的太阳主体与量化对照；保持主光、暗面和参照稳定，按旁白揭示证据。",
+          "assets": [
+            "components.classroom.watermark",
+            "components.drawing.panel",
+            "components.drawing.arrow"
+          ],
+          "actions": [
+            {
+              "id": "step1",
+              "text": "亮出可见证据"
+            },
+            {
+              "id": "step2",
+              "text": "连出关键过程"
+            },
+            {
+              "id": "step3",
+              "text": "显示因果结果"
+            }
+          ],
+          "narration": [
+            {
+              "id": "v1",
+              "text": "吸收的短波能量比散出太空的热红外多，行星就升温。"
+            },
+            {
+              "id": "v2",
+              "text": "整体升温以后，向太空放出的热红外也会变多。"
+            },
+            {
+              "id": "v3",
+              "text": "当两边收支重新相等，长期平均来看就不再持续升温。"
+            },
+            {
+              "id": "v4",
+              "text": "所以金星不是获得更多阳光，而是要更热才能散出足够的热。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

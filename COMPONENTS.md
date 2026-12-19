@@ -125,10 +125,10 @@ self.add(watermark(), earth(0, 0, 1.35), circle_arc(0, 0, 2, 1.57), satellite(0,
 
 | 分库 | 接口数 | 检索参数 |
 |---|---:|---|
-| [通用](components/catalogs/common.json) | 41 | `--domain common` |
-| [天文航天](components/catalogs/astronomy.json) | 34 | `--domain astronomy` |
+| [通用](components/catalogs/common.json) | 42 | `--domain common` |
+| [天文航天](components/catalogs/astronomy.json) | 42 | `--domain astronomy` |
 | [物理](components/catalogs/physics.json) | 7 | `--domain physics` |
-| [光学](components/catalogs/optics.json) | 7 | `--domain optics` |
+| [光学](components/catalogs/optics.json) | 9 | `--domain optics` |
 | [数学](components/catalogs/mathematics.json) | 4 | `--domain mathematics` |
 | [工程](components/catalogs/engineering.json) | 2 | `--domain engineering` |
 | [自然](components/catalogs/nature.json) | 0 | `--domain nature` |
@@ -159,13 +159,25 @@ self.add(watermark(), earth(0, 0, 1.35), circle_arc(0, 0, 2, 1.57), satellite(0,
 |:---:|:---:|:---:|
 | ![扁平矢量实验舱](docs/components/flat_capsule.png) | ![双色金球](docs/components/flat_amber_ball.png) | ![扁平矢量托球手套](docs/components/flat_palm.png) |
 
-| 观察者眼睛 |
-|:---:|
-| ![观察者眼睛](docs/components/eye.png) |
+| 相位立体月球 | 粒化光球与太阳黑子 | 带侧光的行星球面 |
+|:---:|:---:|:---:|
+| ![相位立体月球](docs/components/lunar_globe.png) | ![粒化光球与太阳黑子](docs/components/photosphere.png) | ![带侧光的行星球面](docs/components/planet_surface.png) |
+
+| 透视旋涡星系 | 彗星离子尾与尘埃尾 | 带隔热盾的返回舱 |
+|:---:|:---:|:---:|
+| ![透视旋涡星系](docs/components/spiral_galaxy.png) | ![彗星离子尾与尘埃尾](docs/components/tail_bundle.png) | ![带隔热盾的返回舱](docs/components/capsule.png) |
+
+| 带光晕的星点 | 撞击坑剖面 | 观察者眼睛 |
+|:---:|:---:|:---:|
+| ![带光晕的星点](docs/components/star_point.png) | ![撞击坑剖面](docs/components/crater_profile.png) | ![观察者眼睛](docs/components/eye.png) |
+
+| 行星落日 | 可见光谱带 |
+|:---:|:---:|
+| ![行星落日](docs/components/twilight.png) | ![可见光谱带](docs/components/visible_band.png) |
 
 ### 公开接口
 
-共 95 个接口。点名称看图例，点模块名查默认值和调用方式。
+共 106 个接口。点名称看图例，点模块名查默认值和调用方式。
 
 #### 通用 · [components.black_hole](components/black_hole.py)
 
@@ -253,6 +265,12 @@ self.add(watermark(), earth(0, 0, 1.35), circle_arc(0, 0, 2, 1.57), satellite(0,
 | 连续镜头计时 | `Motion` | 连续运动、同步多组动作 | 按镜头内相对秒数调用 phase，可处理并行动作 | [实例](projects/orbit-motion-study/scenes/scene_01.py) |
 | 五次缓动 | `smooth` | 连续运动、同步多组动作 | 匀速运动直接使用线性进度 | [实例](projects/orbit-motion-study/scenes/scene_01.py) |
 
+#### 通用 · [components.guided](components/guided.py)
+
+| 名称 | 接口 | 用途 | 使用条件 | 参考 |
+|---|---|---|---|---|
+| 逐镜观察提示播放 | `guided_steps` | 固定机位的分步演示 | 每镜一句旁白，使用 cue 和 show 两个动作 | [实例](projects/planet-birth-disk-illustrated/scenes/art.py) |
+
 #### 天文航天 · [components.astronomy](components/astronomy.py)
 
 | 名称 | 接口 | 用途 | 使用条件 | 参考 |
@@ -317,6 +335,49 @@ self.add(watermark(), earth(0, 0, 1.35), circle_arc(0, 0, 2, 1.57), satellite(0,
 | [双色金球（试验样片）](docs/components/flat_amber_ball.png) | `amber_ball` | 舱内放球、间距比较 | 设计坐标每 112.5 格为 1 场景单位 | [实例](projects/orbit-motion-study/cabin-flat/scenes/scene_01.py) |
 | [扁平矢量托球手套（试验样片）](docs/components/flat_palm.png) | `palm_up` | 舱内放球、间距比较 | 侧视，转动时与腕关节对齐 | [实例](projects/orbit-motion-study/cabin-flat/scenes/scene_01.py) |
 
+#### 天文航天 · [components.lunar_art](components/lunar_art.py)
+
+| 名称 | 接口 | 用途 | 使用条件 | 参考 |
+|---|---|---|---|---|
+| [相位立体月球（立体插画）](docs/components/lunar_globe.png) | `lunar_globe` | 月相视角对比、白昼月球辨认、日月食旁白的月面示意 | 程序示意，不能用于真实地貌定位或定量测光。地球阴影需由课程按几何关系单独绘制 | [实例](projects/moon-phase-geometry-illustrated/scenes/art.py) |
+
+#### 天文航天 · [components.solar_art](components/solar_art.py)
+
+| 名称 | 接口 | 用途 | 使用条件 | 参考 |
+|---|---|---|---|---|
+| [粒化光球与太阳黑子（立体插画）](docs/components/photosphere.png) | `photosphere` | 太阳发光与能量传递、太阳黑子对照、行星掩食光源 | 程序示意，不提供观测级测光或真实粒化运动。剖面边界仅作教具，非物理温度标尺 | [实例](projects/sun-fusion-longevity-illustrated/scenes/art.py) |
+
+#### 天文航天 · [components.planet_art](components/planet_art.py)
+
+| 名称 | 接口 | 用途 | 使用条件 | 参考 |
+|---|---|---|---|---|
+| [带侧光的行星球面（立体插画）](docs/components/planet_surface.png) | `planet_surface` | 火星在轨道与地面视角的比较、土星环前后遮挡下的带状云层、行星素材封面、卫星影子过境、天王星自转轴 | 地貌及云带是程序插画，非观测纹理。不包含环、轨道或科学尺寸比 | [实例](projects/mars-retrograde-illustrated/scenes/scene_01.py) |
+
+#### 天文航天 · [components.galaxy_art](components/galaxy_art.py)
+
+| 名称 | 接口 | 用途 | 使用条件 | 参考 |
+|---|---|---|---|---|
+| [透视旋涡星系（立体插画）](docs/components/spiral_galaxy.png) | `spiral_galaxy` | 深空观察与回看时间、引力透镜背景源与前景群、星系视角比较 | 不是实际天体的测光或形态复原。inclination 是轴比投影系数，非角度；不模拟透镜变形 | [实例](projects/gravitational-lens-images-illustrated/scenes/art.py) |
+
+#### 天文航天 · [components.comet_art](components/comet_art.py)
+
+| 名称 | 接口 | 用途 | 使用条件 | 参考 |
+|---|---|---|---|---|
+| [彗星离子尾与尘埃尾（立体插画）](docs/components/tail_bundle.png) | `tail_bundle` | 比较双尾的方向和形态、彗星越过近日点的相对几何、单集封面 | 示意曲率，不是给定轨道求出的形状。彗核和真实尘埃分布由课程提供 | [实例](projects/comet-tail-illustrated/scenes/art.py) |
+
+#### 天文航天 · [components.reentry_capsule](components/reentry_capsule.py)
+
+| 名称 | 接口 | 用途 | 使用条件 | 参考 |
+|---|---|---|---|---|
+| [带隔热盾的返回舱（立体插画）](docs/components/capsule.png) | `capsule` | 返回舱再入的视角示意、比较飞船与空间站外形、返回课封面 | 通用示意，不代表某一实物型号。不模拟热流、姿态控制或结构物理 | [实例](projects/spacecraft-deorbit-illustrated/scenes/episode.py) |
+
+#### 天文航天 · [components.space_view](components/space_view.py)
+
+| 名称 | 接口 | 用途 | 使用条件 | 参考 |
+|---|---|---|---|---|
+| [带光晕的星点](docs/components/star_point.png) | `star_point` | 天球北极 | 光晕不表示恒星半径 | [实例](projects/polaris-trails-illustrated/scenes/art.py) |
+| [撞击坑剖面](docs/components/crater_profile.png) | `crater_profile` | 撞击与地表更新 | 只作定性比较，不模拟撞击动力学 | [实例](projects/lunar-crater-record-illustrated/scenes/art.py) |
+
 #### 物理 · [components.buoyancy](components/buoyancy.py)
 
 | 名称 | 接口 | 用途 | 使用条件 | 参考 |
@@ -345,6 +406,18 @@ self.add(watermark(), earth(0, 0, 1.35), circle_arc(0, 0, 2, 1.57), satellite(0,
 | [光学圆弧](docs/components/rainbow.png) | `arc` | 视角标记、色带绘制 | 角度用弧度，起点约定与绕地圆弧不同 | [实例](projects/rainbow-circle/scenes/visuals.py) |
 | [七色彩虹](docs/components/rainbow.png) | `rainbow` | 为什么彩虹是弯的、完整彩虹 | gap ≥ 0 且 r > 6 × gap | [实例](projects/rainbow-circle/scenes/visuals.py) |
 | [水滴主虹光路](docs/components/ray.png) | `ray` | 雨滴中的光路、彩虹形成 | 单位球形水滴截面，1 < n < 2，仅适用主虹 | [实例](projects/rainbow-circle/scenes/visuals.py) |
+
+#### 光学 · [components.space_view](components/space_view.py)
+
+| 名称 | 接口 | 用途 | 使用条件 | 参考 |
+|---|---|---|---|---|
+| [行星落日](docs/components/twilight.png) | `twilight` | 尘埃散射 | 色彩示意，不可用于测光 | [实例](projects/mars-blue-sunset-illustrated/scenes/art.py) |
+
+#### 光学 · [components.spectrum](components/spectrum.py)
+
+| 名称 | 接口 | 用途 | 使用条件 | 参考 |
+|---|---|---|---|---|
+| [可见光谱带](docs/components/visible_band.png) | `visible_band` | 吸收光谱 | 示意色和线宽，不作光度分析 | [实例](projects/stellar-fingerprints-illustrated/scenes/art.py) |
 
 #### 数学 · [components.curves](components/curves.py)
 
