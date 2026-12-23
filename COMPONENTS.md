@@ -4,7 +4,7 @@
 
 先[按系列和栏目选库](docs/components.md#按系列和栏目选库)，例如 `uv run scripts/component_catalog.py --category physics --find 浮力 排水量`。已登记工程可用 `--project 工程名`，跨领域可追加 `--domain`。参见[分库列表](#按领域查找)与[总索引](components/catalog.json)。加 `--json` 可查看参数、命中理由和关联项。也可以先按图选对象，再从小节标题下的源码链接找函数。每组图下都有调用示例，组合图的完整写法见[渲染样例](scripts/component_samples.py)。这些 PNG 由 ManimGX 直接绘制，各图单独缩放，不能跨图比较大小。
 
-在新课的场景文件顶部导入组件，在 `construct` 内创建对象。默认原点为画面中心，向右、向上为正，角度用弧度。每幕左上角只加一次公共水印，已有页眉提供水印时直接沿用。
+在新课的场景文件顶部导入组件，在 `construct` 内创建对象。默认原点为画面中心，向右、向上为正，角度用弧度。每幕只调用一次水印组件，已有页眉调用时直接沿用。
 
 ```python
 from components.astronomy import earth, satellite, circle_arc
@@ -113,7 +113,7 @@ self.add(watermark(), earth(0, 0, 1.35), circle_arc(0, 0, 2, 1.57), satellite(0,
 | ![标题与公式](docs/components/classroom.png) | ![题面](docs/components/question.png) | ![封面元素](docs/components/cover.png) |
 | `formula("F = G - T")` | `text("哪一块更大？")` | `heading("轨道", 4, 1.6)` |
 
-用 `title` 检查标题边界，`watermark()` 固定左上角。主题由 `theme_for` 选择，`layout_for` 提供横、竖、方形安全区。`CourseCover` 支持自定义双画幅封面，用 `self.add_title(project["title"], w, h)` 自动按画幅排片名。`wrap_title`、`heading`、`frames` 负责断行、缩放和图标。
+用 `title` 检查标题边界，`watermark()` 当前返回空组，启用后水印位于左下角的字幕区下方。主题由 `theme_for` 选择，`layout_for` 提供横、竖、方形安全区。`CourseCover` 支持自定义双画幅封面，用 `self.add_title(project["title"], w, h)` 自动按画幅排片名。`wrap_title`、`heading`、`frames` 负责断行、缩放和图标。
 
 计时和停顿参见[可运行的分纸练习](projects/fractions/scenes/scene_01.py)。用 `Shot(self, shots()[镜头ID])` 创建计时器，按动作 ID 调用 `play`，最后 `finish()`。提问可用 `ask_and_hold`，已有题面时直接用 `hold_question`。静态图例只示意构图，停顿时长和运动路径需看预览视频。
 

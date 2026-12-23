@@ -19,10 +19,11 @@
 ## 画面与声音
 
 - 每集按[选择画风](../../.agents/skills/science-video-creator/references/art-direction.md#选择画风)确定 `art_style`，再按[栏目 ID](categories.json)和[组件选库说明](../../docs/components.md#按系列和栏目选库)检索。新选题用 `uv run scripts/component_catalog.py --series hundred-thousand-whys --category space --art-style 立体插画 --find 航天员`，把 `space` 换成本栏 ID。已有工程可用 `--project 工程名`。跨学科镜头追加 `--domain`，新建前用 `--all` 查重。首次制作有复用价值的素材就登记到所属分库。
-- 每幕用 `components.classroom.watermark()` 常驻左上角 `LF实验室 / DOCHAO`。栏目名、季号和 EP 编号放入目录和发布信息。独立封面不增加片头。
+- 每幕保留 `components.classroom.watermark()` 调用，水印暂时关闭。启用时在左下角显示 `LF实验室 / DOCHAO`，位于字幕区下方。栏目名、季号和 EP 编号放入目录和发布信息。独立封面不增加片头。
 - 默认用 Python + ManimGX 绘制封面，只有用户不满意或明确要求大模型出图时才改用大模型插画。按[独立封面出图标准](../../.agents/skills/science-video-creator/references/visual-design.md#6-独立封面出图标准)制作，每集只做 3:4 和 4:3 两张，分别构图，暖白引题、金黄突出问题，文字仅保留完整片名。
 - 字体、字号和安全区沿用[公共主题](../../docs/components.md)及[视觉规范](../../.agents/skills/science-video-creator/references/visual-design.md)。[栏目色](categories.json)用于片内图形与局部点缀。太空篇以深色背景配浅紫，青色跟踪运动，金色提醒关键变化。配合文字、箭头或线型，保持静音和灰度下可读。
-- 示意图标明非等比、压缩时间或局部放大。视角切换前后保留同一物体作参照。字幕一次只讲一个变化，避免关键运动与长句同时出现。
+- 右上角不加“原理示意”“非等比”“偏移放大”等说明。用旁白和字幕交代影响理解的比例变化、时间压缩或模拟条件，必要时在对应图形旁标明具体数值。复用旧场景时也要检查并去掉这类角标。
+- 视角切换前后保留同一物体作参照。字幕一次只讲一个变化，避免关键运动与长句同时出现。
 - 按[教学设计规范](../../.agents/skills/science-video-creator/references/teaching-design.md)在单集 brief.md 对齐目标、证据镜头、任务和判断依据。知识依据写入 knowledge.md，区分模拟与观测。用单集工程维护三份 JSON，分镜审阅、实帧检查和试听分开写入 review.md。
 - 新片按分镜编写解说并关联字幕。预览和正式构建默认使用 Edge TTS 云健（`zh-CN-YunjianNeural`），人声 +1 dB，配乐 `music/periodic.mp3` 为原曲音量的 40%。只制作纯音乐版时加 `--no-narration --music`。检查人声清晰度、配乐首尾、循环接缝和字幕阅读时间。变更声音或画幅时在单集说明里记录。
 

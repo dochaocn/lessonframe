@@ -24,7 +24,8 @@
 ## 新建与修改课程
 
 - 新课默认制作带字幕、旁白和配乐的版本。按分镜编写解说，使用 Edge TTS 云健（`zh-CN-YunjianNeural`），合成时人声 +1 dB。背景音乐默认用 `music/periodic.mp3`，音量为原曲的 40%。用户指定其他声音方案时按其要求执行。
-- 所有课程视频每一幕都要在左上角常驻显示 `LF实验室 / DOCHAO`。统一调用 [components.classroom.watermark()](components/classroom.py)，不另加课程专属栏目名。横屏、竖屏、方形及所有声音版本均适用。
+- 每幕保留 [components.classroom.watermark()](components/classroom.py) 调用。水印显示以该函数为准，当前暂时关闭，勿自行补画。启用时 `LF实验室 / DOCHAO` 常驻左下角字幕区下方，不另加课程专属栏目名。横屏、竖屏、方形及所有声音版本均适用。
+- 右上角不加示意、模拟、比例或时间压缩等说明。必要的解释写进旁白和字幕，或直接标在对应图形旁。复用旧场景时同样检查。
 - 独立封面按[出图标准](.agents/skills/science-video-creator/references/visual-design.md#6-独立封面出图标准)和[制作说明](docs/production.md#制作独立封面)执行。默认用 Python + ManimGX 直接绘制。仅当用户表示封面不满意或明确要求大模型直接出图时才改用大模型插画。每集只交付 3:4 和 4:3 两张 PNG，画面文字和文件名均用完整片名。视频水印不加到封面。
 - 编写课程大纲、旁白或练习前，应用[教学设计规范](.agents/skills/science-video-creator/references/teaching-design.md)，把学习目标、支撑镜头、学生任务和判断依据对应起来。
 - 按观众实际要做的事安排问答节奏。过渡性设问直接接演示，简单判断或一步心算读完即答或短停。预览时从提问开始计到答案出现，连同读题、静停、转场和淡入一起检查。遵守用户指定的作答时间，不照搬样例停顿或用静帧凑时长。

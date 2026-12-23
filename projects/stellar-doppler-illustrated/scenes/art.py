@@ -39,12 +39,10 @@ def teach(scene, index):
     heading.width = min(heading.width, 11.65)
     data = sc["parameters"]
     base, actions = [compare, waves, measure, compare][index - 1](data, index)
-    note = "波峰间距示意" if index == 2 else "模拟光谱 · 偏移放大"
     field = G(
         rim_stars(),
         line((-6, 2.36), (6, 2.36), RULE, 1.3),
         line((-6, 2.36), (-5, 2.36), CYAN, 5),
-        label(note, 4.66, 3.50, MUTED, 19),
         base,
     )
     cues = [

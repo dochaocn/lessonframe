@@ -147,7 +147,7 @@ SAMPLES = {
     "path_piece": path_marker,
     "eye": lambda: optics.eye(0, 0),
     "shapes": shapes,
-    "watermark": ui.watermark,
+    "watermark": ui._watermark_label,  # 图鉴保留字样，不受视频水印暂停显示的影响。
     "earth": lambda: space.earth(0, 0, 1.8),
     "shaded_earth": lambda: space.shaded_earth(0, 0, 1.8),
     "stars": lambda: space.stars(cover=True, size=5),

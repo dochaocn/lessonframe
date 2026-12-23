@@ -15,12 +15,18 @@ def text(value, *, size=None, color=None):
 
 
 def watermark():
-    """所有课程每幕常驻的左上角水印，左缘对齐当前画幅的安全边距。"""
+    """视频暂不显示水印。恢复时取消下一行的注释。"""
+    # return _watermark_label()
+    return m.Group()
+
+
+def _watermark_label():
+    """左下角常驻水印，左缘对齐安全边距，在字幕区下方的留白中垂直居中。"""
     w, h = m.config.frame_width, m.config.frame_height
     layout = layout_for(w, h)
-    mark = text("LF实验室 / DOCHAO", size=20, color=THEME.primary)
+    mark = text("LF实验室 / DOCHAO", size=17, color=THEME.primary)
     x = (layout.margin - .5) * w + mark.width / 2
-    y = (.5 - layout.title[0]) * h
+    y = -layout.captions[1] * h / 2
     return mark.move_to([x, y, 0])
 
 

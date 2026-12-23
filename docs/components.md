@@ -102,7 +102,7 @@ uv run scripts/component_catalog.py --all --find components.astronomy.earth --js
 
 ### 组件选择
 
-每幕首次播放动画前调用 `self.add(watermark())`，或在[共用页眉](../projects/satellite-orbit/scenes/visuals.py)中添加一次。左上角常驻 `LF实验室 / DOCHAO`，颜色跟随主题。独立封面不加视频水印。
+每幕首次播放动画前调用 `self.add(watermark())`，或在[共用页眉](../projects/satellite-orbit/scenes/visuals.py)中添加一次。水印暂时关闭。启用时，`LF实验室 / DOCHAO` 位于左下角的字幕区下方，颜色跟随主题。公共组件和单集场景都不在右上角添加示意、比例或时间压缩等说明。独立封面不加视频水印。
 
 | 需要 | 接口与约定 | 示例 |
 | --- | --- | --- |
